@@ -1,2777 +1,2777 @@
 [
- {
-  "id": "script_024:0000",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My attitude was officially, “Fuck it, we’ll do it live.” It was time to take things as they came.{{TAG_01}}",
-  "jp": "まさに“もうどうにでもな〜れ”っていう気分だよ。\\p;",
-  "ru": "Официально моё настроение было: «Да пошло оно всё, как-нибудь выкрутимся».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 0
- },
- {
-  "id": "script_024:0001",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Thinking about it, it wasn’t like I had any real reason to leave this world.{{TAG_01}}",
-  "jp": "そもそも、この世界から脱出しなくちゃいけない道理もない。\\p;",
-  "ru": "Если подумать, у меня ведь нет никакой причины уходить из этого мира.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 1
- },
- {
-  "id": "script_024:0002",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I mean, if anything, this world was the ideal place for me anyway. I felt more at home here than I did at my actual home.{{TAG_01}}",
-  "jp": "むしろ、僕にとってはこの世界の方が居心地がいいんだ。\\p;",
-  "ru": "Наоборот, этот мир для меня идеальное место. Здесь мне уютнее, чем в родном доме.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 2
- },
- {
-  "id": "script_024:0003",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And it wasn’t like staying here forever would be a bother to anyone.{{TAG_01}}",
-  "jp": "ずっとここにいたって、誰にも迷惑をかけないじゃないか。\\p;",
-  "ru": "И никому не будет мешать, если я останусь здесь навсегда.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 3
- },
- {
-  "id": "script_024:0004",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My powers as a {{TAG_01}}Gigalomaniac{{TAG_02}} were gone.{{TAG_03}}",
-  "jp": "\\c:$W(45);ギガロマニアックス\\c:0;としての力もなくしちゃったわけだし。\\p;",
-  "ru": "Свои силы как {{TAG_01}}гигаломаньяка{{TAG_02}} я тоже потерял.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 4
- },
- {
-  "id": "script_024:0005",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Even if I did wake up and end up back in reality, who was to say there wouldn’t be a second, or even third {{TAG_01}}Norose{{TAG_02}} waiting to pop up?{{TAG_03}}",
-  "jp": "目が覚めて現実へ戻れたとしても、第二、第三の\\c:$W(45);野呂瀬\\c:0;が僕の前に現れないとも限らない。\\p;",
-  "ru": "Даже если я проснусь и вернусь в реальность, кто сказал, что не появится второй или третий {{TAG_01}}Норосэ{{TAG_02}}?{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 5
- },
- {
-  "id": "script_024:0006",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "If that happened, how would I protect myself?{{TAG_01}}",
-  "jp": "そのとき、僕はどうやって自分を守ればいいんだ？\\p;",
-  "ru": "И как тогда мне себя защитить?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 6
- },
- {
-  "id": "script_024:0007",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It’d be impossible for me to do that on my own.{{TAG_01}}",
-  "jp": "守る術なんてないよ。\\p;",
-  "ru": "Да никак.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 7
- },
- {
-  "id": "script_024:0008",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Would Rimi and the other girls do it for me?{{TAG_01}}",
-  "jp": "梨深たちに守ってもらう？\\p;",
-  "ru": "Попросить Рими и остальных меня защищать?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 8
- },
- {
-  "id": "script_024:0009",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Hell no, they wouldn’t. That was expecting way too much of them.{{TAG_01}}",
-  "jp": "いいや、期待薄だね。\\p;",
-  "ru": "Хрен там, от них этого ждать — себе дороже.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 9
- },
- {
-  "id": "script_024:0010",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Rimi was an idiot who was far too obsessed with keeping secrets and jerking me around to pay attention to anything else; even if she tried to take on the new threat, she’d never get anywhere—she’d only ever make things worse.{{TAG_01}}",
-  "jp": "梨深はバカで秘密主義で、僕を混乱させるだけ混乱させてひとりで空回りするし。\\p;",
-  "ru": "Рими — дура, помешанная на секретах: только и делает, что путает меня, а сама мечется впустую.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 10
- },
- {
-  "id": "script_024:0011",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And who even knew if Yua and Nanami were even remotely competent as {{TAG_01}}Gigalomaniacs{{TAG_02}}.{{TAG_03}}",
-  "jp": "七海や優愛は\\c:$W(45);ギガロマニアックス\\c:0;としての実力は未知数だし。\\p;",
-  "ru": "А Нанами и Юа — их сила как {{TAG_01}}гигаломаньяков{{TAG_02}} вообще неизвестна.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 11
- },
- {
-  "id": "script_024:0012",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Then you had Ayase, the world’s biggest schizo.{{TAG_01}}",
-  "jp": "あやせはデンパだし。\\p;",
-  "ru": "Аясэ — та вообще с приветом.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 12
- },
- {
-  "id": "script_024:0013",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "As for Sena and Kozupii, they only used their {{TAG_01}}DI-swords{{TAG_02}} in the stupidest ways, to the point where they might as well have been playing swords like a bunch of little kids. Supposed that was in-character, though—especially for Sena. That bitch was {{TAG_03}}chuuni{{TAG_04}} to the max.{{TAG_05}}",
-  "jp": "セナとこずぴぃは、\\c:$W(45);ディソード\\c:0;をチャンバラごっこの道具にしか使わないし。\\c:$W(46);中二病\\c:0;かよ。\\p;",
-  "ru": "А Сэна с Кодзупи используют {{TAG_01}}дисворды{{TAG_02}} только как палки для войнушки. Это ж {{TAG_03}}тюни{{TAG_04}} в чистом виде.{{TAG_05}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\c:$W(46);",
-   "{{TAG_04}}": "\\c:0;",
-   "{{TAG_05}}": "\\p;"
-  },
-  "line": 13
- },
- {
-  "id": "script_024:0014",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "You’d have to be completely braindead to expect any of them to protect you.{{TAG_01}}",
-  "jp": "そんな連中に守ってもらえるって期待する方が、バカげてる。\\p;",
-  "ru": "Ждать от этих придурков защиты — само по себе глупо.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 14
- },
- {
-  "id": "script_024:0015",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Considering all of that, I couldn’t think of any reason why I shouldn’t just continue dreaming my warm, peaceful dream—hidden away from the world in my own little isolated shell.{{TAG_01}}",
-  "jp": "だったら、この閉じた殻の中で、ぬくぬくと平穏な夢を見続けている方が、ずっといいんじゃないか？\\p;",
-  "ru": "Так что лучше уж остаться в этой скорлупе и смотреть тёплый спокойный сон.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 15
- },
- {
-  "id": "script_024:0016",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "A delusionary world where only good things happened—things that suited my each and every need.{{TAG_01}}",
-  "jp": "僕にとって都合のいいことだけが起こる、妄想の世界。\\p;",
-  "ru": "Мир грёз, где происходит только то, что мне удобно.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 16
- },
- {
-  "id": "script_024:0017",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "A world where old age didn’t exist.{{TAG_01}}",
-  "jp": "永久に年は取らない。\\p;",
-  "ru": "Старость не наступит никогда.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 17
- },
- {
-  "id": "script_024:0018",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "A world where I would be forever 17.{{TAG_01}}",
-  "jp": "僕は永遠の１７歳。\\p;",
-  "ru": "Я навсегда семнадцатилетний.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 18
- },
- {
-  "id": "script_024:0019",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The very idea lit a fire in my heart.{{TAG_01}}",
-  "jp": "胸が熱くなるな。\\p;",
-  "ru": "От одной мысли сердце греется.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 19
- },
- {
-  "id": "script_024:0020",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Sure, it was nothing more than an escapist delusion.{{TAG_01}}",
-  "jp": "もちろん、妄想に逃げ込むことだっていうのは分かってる。\\p;",
-  "ru": "Конечно, я понимаю, что это побег в грёзы.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 20
- },
- {
-  "id": "script_024:0021",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And I knew deep down that I “mustn’t run away,” having told myself I wouldn’t anymore.{{TAG_01}}",
-  "jp": "もう、逃げないって、決めたはずだった。\\p;",
-  "ru": "Я ведь уже решил, что больше не буду убегать.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 21
- },
- {
-  "id": "script_024:0022",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But it wasn’t like I had to face the real world right away, right?{{TAG_01}}",
-  "jp": "だけど、今すぐじゃなくてもいいだろう？\\p;",
-  "ru": "Но ведь не обязательно прямо сейчас, верно?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 22
- },
- {
-  "id": "script_024:0023",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Even if hundreds of years passed here in this world, not a single day would pass in reality.{{TAG_01}}",
-  "jp": "この世界で何百年が経過したって、現実では２４時間すら経過してないはず。\\p;",
-  "ru": "Даже если здесь пройдут сотни лет, в реальности не пройдёт и суток.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 23
- },
- {
-  "id": "script_024:0024",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It was a perfectly static paradise.{{TAG_01}}",
-  "jp": "停止した楽園。\\p;",
-  "ru": "Остановленный рай.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 24
- },
- {
-  "id": "script_024:0025",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "If I had such an opportunity available to me, why not make use of it? What was wrong with having a little fun for a while?{{TAG_01}}",
-  "jp": "この場所で、ちょっとぐらい楽しんだっていいじゃないか。\\p;",
-  "ru": "Что плохого в том, чтобы немного повеселиться здесь?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 25
- },
- {
-  "id": "script_024:0026",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It wasn’t like I’d be bothering anyone.{{TAG_01}}",
-  "jp": "誰にも迷惑をかけてるわけじゃない。\\p;",
-  "ru": "Никому я ведь не мешаю.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 26
- },
- {
-  "id": "script_024:0027",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Rimi and the other girls wouldn’t have to worry in the slightest.{{TAG_01}}",
-  "jp": "梨深たちだって、僕なんかに煩わされなくて済む。\\p;",
-  "ru": "И Рими с остальными не будут из-за меня маяться.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 27
- },
- {
-  "id": "script_024:0028",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "In fact... they’d never needed to come all this way to save me in the first place.{{TAG_01}}",
-  "jp": "そうだよ、わざわざ助けになんか来なくてもよかったんだ。\\p;",
-  "ru": "Да, мог бы и не приходить меня спасать.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 28
- },
- {
-  "id": "script_024:0029",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Yeah... I’d already gone to hell and back countless times before all this.{{TAG_01}}",
-  "jp": "僕は、これまで散々ひどい目に遭ってきた。\\p;",
-  "ru": "Я и так успел хлебнуть по горло.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 29
- },
- {
-  "id": "script_024:0030",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "This world was just me getting what I was owed.{{TAG_01}}",
-  "jp": "その“貸し”を返してもらってるだけさ。\\p;",
-  "ru": "Это я просто забираю свой должок.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 30
- },
- {
-  "id": "script_024:0031",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "So how about I stay awhile?{{TAG_01}}",
-  "jp": "もうしばらくここにいて。\\p;",
-  "ru": "Так что пусть я ещё немного здесь побуду.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 31
- },
- {
-  "id": "script_024:0032",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I’d get serious and wake up once I got what I wanted out of this place. Once I was satisfied.{{TAG_01}}",
-  "jp": "満足したら、目を覚まして本気出す。\\p;",
-  "ru": "Когда насычусь, проснусь и возьмусь за дело по-настоящему.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 32
- },
- {
-  "id": "script_024:0033",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And if, when the time came, I couldn’t leave for whatever reason?{{TAG_01}}",
-  "jp": "もし、抜け出せなくなったら？\\p;",
-  "ru": "А если вдруг выбраться не смогу?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 33
- },
- {
-  "id": "script_024:0034",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Then I’d just give up trying. It’d make no difference to me—not like I’d have a choice.{{TAG_01}}",
-  "jp": "それはそれで仕方ないとあきらめてもいいかもね。\\p;",
-  "ru": "Ну и ладно, тогда смирюсь. Выбора-то всё равно не будет.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 34
- },
- {
-  "id": "script_024:0035",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "???",
-  "speaker_jp": "？？？",
-  "en": "〔???〕“Truly the most foolish of fools to the bitter end.”{{TAG_01}}",
-  "jp": "〔？？？〕「おぬしは実に馬鹿じゃな」\\p;",
-  "ru": "〔???〕«Воистину глупец из глупцов, до самого конца».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 35
- },
- {
-  "id": "script_024:0036",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I opened my eyes to the sight of my room.{{TAG_01}}",
-  "jp": "目を開けると、僕の部屋だった。\\p;",
-  "ru": "Открыв глаза, я увидел свою комнату.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 36
- },
- {
-  "id": "script_024:0037",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Erin was standing inside my monitor, smirking her usual smirk.{{TAG_01}}",
-  "jp": "ＰＣモニタの中から、エリンがニヤニヤしながらこっちを見ている。\\p;",
-  "ru": "Из монитора, ухмыляясь, на меня смотрела Эрин.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 37
- },
- {
-  "id": "script_024:0038",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Though in all honesty, one might posit that to be the very definition of who you are, Nishijou Takumi.”{{TAG_01}}",
-  "jp": "〔エリン〕「しかし、それでこそ西條拓巳であるとも言える」\\p;",
-  "ru": "〔Эрин〕«Однако ж, по чести сказать, сие и есть самое определение твоей сути, Нисидзё Такуми».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 38
- },
- {
-  "id": "script_024:0039",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Yeah, you have no right to judge me.”{{TAG_01}}",
-  "jp": "〔拓巳〕「僕を決めつけないでくれ」\\p;",
-  "ru": "〔Такуми〕«Да, судить меня ты не вправе».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 39
- },
- {
-  "id": "script_024:0040",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Oh, my pitiful peasant—it is <i_block>you</i_block> who is casting judgment upon yourself!”{{TAG_01}}",
-  "jp": "〔エリン〕「おぬしこそ、己を決めつけておるではないか」\\p;",
-  "ru": "〔Эрин〕«О жалкий мой смерд — <i_block>ты</i_block> сам вершишь суд над собой!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 40
- },
- {
-  "id": "script_024:0041",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“By repudiating yourself and claiming to be changed, you have—rather paradoxically—established yourself as nothing but the opposite: perfectly unchanged.”{{TAG_01}}",
-  "jp": "〔エリン〕「己を否定することで、逆説的に己を固定してしまっておるんじゃ」\\p;",
-  "ru": "〔Эрин〕«Отвергая себя и мня себя изменившимся, ты — по парадоксу — утверждаешь обратное: что ничуть не изменился.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 41
- },
- {
-  "id": "script_024:0042",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“In Japanese, plz.”{{TAG_01}}",
-  "jp": "〔拓巳〕「日本語でＯＫ」\\p;",
-  "ru": "〔Такуми〕«Давай по-японски, ок?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 42
- },
- {
-  "id": "script_024:0043",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“A mere peasant like you could never become a {{TAG_01}}normie{{TAG_02}}, you indignant nitwit☆”{{TAG_03}}",
-  "jp": "〔エリン〕「おぬしが\\c:$W(45);リア充\\c:0;になどなれるわけがなかろう、どたわけ☆」\\p;",
-  "ru": "〔Эрин〕«Такому смерду, как ты, никогда не стать {{TAG_01}}нормисом{{TAG_02}}, ты, возмутительный болван☆»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 43
- },
- {
-  "id": "script_024:0044",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Okay, see? That’s better.”{{TAG_01}}",
-  "jp": "〔拓巳〕「それはすごく分かりやすい」\\p;",
-  "ru": "〔Такуми〕«Во, так-то понятнее.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 44
- },
- {
-  "id": "script_024:0045",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Step outside right now. I swear to god, I’m gonna kick you so hard, because THIS IS SPARTA!”{{TAG_01}}",
-  "jp": "〔拓巳〕「ちょっと屋上に行こうか。久々にキレちまったぜ」\\p;",
-  "ru": "〔Такуми〕«А ну-ка, поднимемся на крышу. Я, блин, впервые за сто лет так озверел!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 45
- },
- {
-  "id": "script_024:0046",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Suffice it to say, this is Japan.”{{TAG_01}}",
-  "jp": "〔エリン〕「ここはすでに屋上じゃ」\\p;",
-  "ru": "〔Эрин〕«Это уже крыша, если что.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 46
- },
- {
-  "id": "script_024:0047",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Just get your ass out of the monitor...”{{TAG_01}}",
-  "jp": "〔拓巳〕「いいからモニタから出てこい」\\p;",
-  "ru": "〔Такуми〕«Да вылезай ты уже из монитора...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 47
- },
- {
-  "id": "script_024:0048",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Before that comes a more important matter: my dearest sister wishes to meet with you.”{{TAG_01}}",
-  "jp": "〔エリン〕「それより、姉様がおぬしに会いたがっておる」\\p;",
-  "ru": "〔Эрин〕«Прежде — дело поважнее: дражайшая сестрица изволит желать встречи с тобой.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 48
- },
- {
-  "id": "script_024:0049",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Huh? ...She... wants to meet with me...?”{{TAG_01}}",
-  "jp": "〔拓巳〕「え……？　会ってくれるの？」\\p;",
-  "ru": "〔Такуми〕«А? ...Она... встретится со мной...?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 49
- },
- {
-  "id": "script_024:0050",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Oh, yes—with the present you, that is.”{{TAG_01}}",
-  "jp": "〔エリン〕「今のおぬしならばのぅ」\\p;",
-  "ru": "〔Эрин〕«О да — коли ты нынешний, разумеется.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 50
- },
- {
-  "id": "script_024:0051",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I had no idea what the “present” version of myself was supposed to mean, but whatever.{{TAG_01}}",
-  "jp": "“今の”って、どういう意味なんだろう。\\p;",
-  "ru": "Что значит “нынешний”, интересно...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 51
- },
- {
-  "id": "script_024:0052",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Either way, all I knew was Seira had never wanted to meet with me until now, no matter how badly I’d wanted it.{{TAG_01}}",
-  "jp": "これまでは、僕がどれだけ望んでも、星来は会いに来てくれなかった。\\p;",
-  "ru": "Как бы то ни было, а до сих пор Сэйра не желала со мной встречаться, как бы я ни мечтал.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 52
- },
- {
-  "id": "script_024:0053",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Use your brain now, peon. Consider the reason for my sister’s birth.”{{TAG_01}}",
-  "jp": "〔エリン〕「考えてみるがよい。姉様が生まれた理由を」\\p;",
-  "ru": "〔Эрин〕«Пошевели же мозгами, смерд. Поразмысли, зачем сестрица моя явилась на свет.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 53
- },
- {
-  "id": "script_024:0054",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“It seems you’ve sought self-repudiation to such an extent that you’ve forgotten even that.”{{TAG_01}}",
-  "jp": "〔エリン〕「おぬしは、己を否定しようとするあまり、そんな当たり前のことすら忘れてしまっていたんじゃ」\\p;",
-  "ru": "〔Эрин〕«Ты столь усердствовал в самоотрицании, что позабыл даже столь очевидные вещи.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 54
- },
- {
-  "id": "script_024:0055",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“The reason why Seira was born...?”{{TAG_01}}",
-  "jp": "〔拓巳〕「星来が、生まれた理由……」\\p;",
-  "ru": "〔Такуми〕«Причина, по которой родилась Сэйра...?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 55
- },
- {
-  "id": "script_024:0056",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Because... our love is pure? Because she’s my one true love?”{{TAG_01}}",
-  "jp": "〔拓巳〕「僕の、星来への純愛？」\\p;",
-  "ru": "〔Такуми〕«Потому что... моя любовь к Сэйре чиста?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 56
- },
- {
-  "id": "script_024:0057",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“False pretenses I sense, nitwit☆! Leave thoughts of pure love in the wastebin where they belong—they’re putrid!”{{TAG_01}}",
-  "jp": "〔エリン〕「気取るな、どたわけ☆　なにが純愛じゃ、キモいわ」\\p;",
-  "ru": "〔Эрин〕«Кривляться вздумал, олух☆ Какая там “чистая любовь” — мерзость одна.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 57
- },
- {
-  "id": "script_024:0058",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“You shut your whore mouth, woman... I can end you with a thought...”{{TAG_01}}",
-  "jp": "〔拓巳〕「お前、いつか殺す……」\\p;",
-  "ru": "〔Такуми〕«Заткнись, сука... Я тебя одной мыслью прикончу...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 58
- },
- {
-  "id": "script_024:0059",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“The reason is naught but your virgin lust and the hormone-filled erotic delusions that come packaged with it.”{{TAG_01}}",
-  "jp": "〔エリン〕「童貞の劣情と、エロ妄想。そうじゃろう？」\\p;",
-  "ru": "〔Эрин〕«Причина — твоя девственная похоть да сопутствующие ей эротические фантазии. Так ведь?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 59
- },
- {
-  "id": "script_024:0060",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Jesus. Talk about blunt.”{{TAG_01}}",
-  "jp": "〔拓巳〕「うわ。そんな、身も蓋もない……」\\p;",
-  "ru": "〔Такуми〕«Ух... Ну зачем же так в лоб...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 60
- },
- {
-  "id": "script_024:0061",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Blunt as it may be, it is the truth.”{{TAG_01}}",
-  "jp": "〔エリン〕「されど、本当のことじゃ」\\p;",
-  "ru": "〔Эрин〕«Пусть и в лоб, но это правда.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 61
- },
- {
-  "id": "script_024:0062",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Goodness me... How my dearest sister fancies you so...”{{TAG_01}}",
-  "jp": "〔エリン〕「まったく、姉様はあれほどおぬしのことを慕っとると言うのに」\\p;",
-  "ru": "〔Эрин〕«Подумать только... Сестрица так тебя почитает...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 62
- },
- {
-  "id": "script_024:0063",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“...and yet the likes of you seem to only carry thoughts of 3D women!”{{TAG_01}}",
-  "jp": "〔エリン〕「三次元女になどうつつを抜かしおって」\\p;",
-  "ru": "〔Эрин〕«...а ты, гляди ж, только о трёхмерных бабах и мыслишь!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 63
- },
- {
-  "id": "script_024:0064",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“What are you talking about? Seira tried to kill me.”{{TAG_01}}",
-  "jp": "〔拓巳〕「星来は、僕を殺そうとした」\\p;",
-  "ru": "〔Такуми〕«О чём ты вообще? Сэйра пыталась меня убить.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 64
- },
- {
-  "id": "script_024:0065",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Back in the Inokashira Line tunnel.{{TAG_01}}",
-  "jp": "あの、井乃頭線のトンネルで。\\p;",
-  "ru": "Тогда... в том тоннеле линии Инокасира.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 65
- },
- {
-  "id": "script_024:0066",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“You attempted to repudiate the second dimension, and that weakness was seized upon. Nothing more.”{{TAG_01}}",
-  "jp": "〔エリン〕「おぬしが二次元を否定しようとした。そこにつけ込まれただけじゃ」\\p;",
-  "ru": "〔Эрин〕«Ты сам вознамерился отвергнуть двумерный мир. Этим лишь и воспользовались. И ничего более.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 66
- },
- {
-  "id": "script_024:0067",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Was she talking about the whole {{TAG_01}}Noah II{{TAG_02}} thing...?{{TAG_03}}",
-  "jp": "\\c:$W(45);ノアⅡ\\c:0;か……。\\p;",
-  "ru": "Это она про {{TAG_01}}“Ноа II”{{TAG_02}}...?{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 67
- },
- {
-  "id": "script_024:0068",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“The perception is dependent upon that of the subject.”{{TAG_01}}",
-  "jp": "〔エリン〕「見る者によって、見え方も変わる」\\p;",
-  "ru": "〔Эрин〕«Всё зависит от того, кто смотрит.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 68
- },
- {
-  "id": "script_024:0069",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“For some, it may take on the appearance of a swarm of enormous insects.”{{TAG_01}}",
-  "jp": "〔エリン〕「ある者にとっては、巨大な羽虫の大群だったやもしれん」\\p;",
-  "ru": "〔Эрин〕«Для иного оно могло бы предстать роем гигантских крылатых тварей.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 69
- },
- {
-  "id": "script_024:0070",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“For others, it may take on the appearance of agents in black suits and sunglasses.”{{TAG_01}}",
-  "jp": "〔エリン〕「またある者にとっては、黒服にサングラスをかけたエージェントだったやもしれん」\\p;",
-  "ru": "〔Эрин〕«Для другого — агентами в чёрном и тёмных очках.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 70
- },
- {
-  "id": "script_024:0071",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Each has their own object of fear and discomposure.”{{TAG_01}}",
-  "jp": "〔エリン〕「その者にとって“なにが恐怖や動揺の対象となるのか”」\\p;",
-  "ru": "〔Эрин〕«Кто-то видит то, что внушает ему страх и смятение.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 71
- },
- {
-  "id": "script_024:0072",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...”{{TAG_01}}",
-  "jp": "〔拓巳〕「…………」\\p;",
-  "ru": "〔Такуми〕«...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 72
- },
- {
-  "id": "script_024:0073",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“<i_block>You</i_block> were the one who repudiated <i_block>her</i_block>, Nishijou Takumi.”{{TAG_01}}",
-  "jp": "〔エリン〕「否定したのはおぬしの方なんじゃよ、西條拓巳」\\p;",
-  "ru": "〔Эрин〕«Отверг <i_block>ты</i_block> — <i_block>её</i_block>, Нисидзё Такуми.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 73
- },
- {
-  "id": "script_024:0074",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“But... what am I supposed to do?! I can’t just keep living as a shut-in forever, goddammit...!”{{TAG_01}}",
-  "jp": "〔拓巳〕「だって、いつまでも、引きこもってちゃ、いられない」\\p;",
-  "ru": "〔Такуми〕«Но... что же мне делать?! Я не могу вечно жить затворником, чёрт побери...!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 74
- },
- {
-  "id": "script_024:0075",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Oh, Takki... There’s no need to get so worked up, pumpkin...”{{TAG_01}}",
-  "jp": "〔星来〕「無理しないで、タッキー」\\p;",
-  "ru": "〔Сэйра〕«Не надо так накручивать себя, Такки...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 75
- },
- {
-  "id": "script_024:0076",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Before I knew it, Seira was standing beside me.{{TAG_01}}",
-  "jp": "いつの間にか、すぐ横に、星来が立っていた。\\p;",
-  "ru": "Незаметно для себя я обнаружил, что Сэйра стоит прямо рядом.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 76
- },
- {
-  "id": "script_024:0077",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Surprisingly, though, this wasn’t much of a shock to me.{{TAG_01}}",
-  "jp": "僕は、自分でも意外なことに、驚かなかった。\\p;",
-  "ru": "И, как ни странно, я даже не удивился.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 77
- },
- {
-  "id": "script_024:0078",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Shut-in behavior being met with disdain only applies to reality.”{{TAG_01}}",
-  "jp": "〔エリン〕「引きこもり禁止なのは、現実での話じゃ」\\p;",
-  "ru": "〔Эрин〕«Запрет на затворничество касается лишь реальности.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 78
- },
- {
-  "id": "script_024:0079",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“In fact, in this world, there is no difference between being a shut-in and not. It means naught.”{{TAG_01}}",
-  "jp": "〔エリン〕「この世界においては、引きこもりもクソもない」\\p;",
-  "ru": "〔Эрин〕«В этом мире — что затворник, что нет, всё едино.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 79
- },
- {
-  "id": "script_024:0080",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Yeah! ’Cause staying here is basically the same as being a shut-in anyway, right-o?”{{TAG_01}}",
-  "jp": "〔星来〕「だって、この世界にいるってことはさ、引きこもってるのと、同じ意味っしょ？」\\p;",
-  "ru": "〔Сэйра〕«Ага! Ведь быть в этом мире — это всё равно что сидеть безвылазно дома, так ведь?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 80
- },
- {
-  "id": "script_024:0081",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Why did you shut yourself away into this world?”{{TAG_01}}",
-  "jp": "〔エリン〕「なぜおぬしは、この世界に引きこもった？」\\p;",
-  "ru": "〔Эрин〕«Почто ты затворился в этом мире?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 81
- },
- {
-  "id": "script_024:0082",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Because you carry regrets, yes?”{{TAG_01}}",
-  "jp": "〔エリン〕「なにか、心残りがあったんじゃろう？」\\p;",
-  "ru": "〔Эрин〕«Ибо осталось у тебя что-то на сердце, так ведь?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 82
- },
- {
-  "id": "script_024:0083",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“My shackle...”{{TAG_01}}",
-  "jp": "〔拓巳〕「枷……」\\p;",
-  "ru": "〔Такуми〕«Оковы мои…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 83
- },
- {
-  "id": "script_024:0084",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Seira was the thing shackling me.{{TAG_01}}",
-  "jp": "星来は、枷。\\p;",
-  "ru": "Сэйра и была моими оковами.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 84
- },
- {
-  "id": "script_024:0085",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She was the thing preventing me from ever waking up.{{TAG_01}}",
-  "jp": "だから僕は、目覚めることができずにいる。\\p;",
-  "ru": "Поэтому я и не могу пробудиться.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 85
- },
- {
-  "id": "script_024:0086",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "If I didn’t kill her, there’d be no waking up from this.{{TAG_01}}",
-  "jp": "星来を殺さないと、目覚めることはできない。\\p;",
-  "ru": "Не убью её — не проснусь.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 86
- },
- {
-  "id": "script_024:0087",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Don’t be deceived by 3D, you nitwit☆”{{TAG_01}}",
-  "jp": "〔エリン〕「三次元に騙されるでないわ、どたわけ☆」\\p;",
-  "ru": "〔Эрин〕«Не поддавайся обману трёхмерности, дуралей☆»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 87
- },
- {
-  "id": "script_024:0088",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“This whole time, Takki, I’ve wanted nothin’ more than to come be with you, ya big dum-dum☆...”{{TAG_01}}",
-  "jp": "〔星来〕「あたしは、ずっとタッキーに会いたかったんよ？　ぼけなす☆」\\p;",
-  "ru": "〔Сэйра〕«Я всё это время, Такки, больше всего хотела встретиться с тобой, дурачина☆…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 88
- },
- {
-  "id": "script_024:0089",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Look inwardly. Submit all of yourself toward yourself.”{{TAG_01}}",
-  "jp": "〔エリン〕「心のままに、己を見つめるがいい」\\p;",
-  "ru": "〔Эрин〕«Следуй велению сердца и вглядись в себя.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 89
- },
- {
-  "id": "script_024:0090",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Look at me, Takki...”{{TAG_01}}",
-  "jp": "〔星来〕「あたしを見て、タッキー」\\p;",
-  "ru": "〔Сэйра〕«Посмотри на меня, Такки…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 90
- },
- {
-  "id": "script_024:0091",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I, Takumi...”{{TAG_01}}",
-  "jp": "〔拓巳〕「僕は……」\\p;",
-  "ru": "〔Такуми〕«Я, Такуми…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 91
- },
- {
-  "id": "script_024:0092",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“You, peasant...”{{TAG_01}}",
-  "jp": "〔エリン〕「おぬしは」\\p;",
-  "ru": "〔Эрин〕«Ты, смерд…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 92
- },
- {
-  "id": "script_024:0093",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“You, my snookums...”{{TAG_01}}",
-  "jp": "〔星来〕「あなたは」\\p;",
-  "ru": "〔Сэйра〕«Ты, лапушка моя…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 93
- },
- {
-  "id": "script_024:0094",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Now renounce all 3D...”{{TAG_01}}",
-  "jp": "〔エリン〕「三次元よりも」\\p;",
-  "ru": "〔Эрин〕«А теперь отрекись от всей трёхмерности…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 94
- },
- {
-  "id": "script_024:0095",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“And declare that 2D...”{{TAG_01}}",
-  "jp": "〔星来〕「二次元の方が」\\p;",
-  "ru": "〔Сэйра〕«И объяви, что двумерность…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 95
- },
- {
-  "id": "script_024:0096",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira/Erin",
-  "speaker_jp": "星来・エリン",
-  "en": "〔Seira/Erin〕“...will forever be your love.”{{TAG_01}}{{TAG_02}}“...will forever be your love.”{{TAG_03}}",
-  "jp": "〔星来・エリン〕「大好きだ」\\n;\\ls;「大好きだ」\\p;",
-  "ru": "〔Сэйра/Эрин〕«…навеки будет твоей любовью.»{{TAG_01}}{{TAG_02}}«…навеки будет твоей любовью.»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\n;",
-   "{{TAG_02}}": "\\ls;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 96
- },
- {
-  "id": "script_024:0097",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Was I hallucinating?{{TAG_01}}",
-  "jp": "目の錯覚だろうか？\\p;",
-  "ru": "Это галлюцинация?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 97
- },
- {
-  "id": "script_024:0098",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Or was someone implanting a delusion into my dead spots?{{TAG_01}}",
-  "jp": "それともデッドスポットに誰かの妄想が埋め込まれたのか。\\p;",
-  "ru": "Или в дед-споты кто-то вживил чужое заблуждение?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 98
- },
- {
-  "id": "script_024:0099",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It was getting harder and harder to tell Seira and Erin apart; the distinction between them was fading.{{TAG_01}}",
-  "jp": "星来とエリンの見分けが付かなくなってきている。\\p;",
-  "ru": "Сэйру и Эрин становилось всё труднее различить; граница между ними таяла.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 99
- },
- {
-  "id": "script_024:0100",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The boundary in perception was becoming ambiguous.{{TAG_01}}",
-  "jp": "認識の境界が、曖昧になっている。\\p;",
-  "ru": "Граница восприятия становилась размытой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 100
- },
- {
-  "id": "script_024:0101",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The very concept of individuality was destabilizing.{{TAG_01}}",
-  "jp": "“個”を固定できない。\\p;",
-  "ru": "Само понятие «я» переставало быть устойчивым.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 101
- },
- {
-  "id": "script_024:0102",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "What was happening?{{TAG_01}}",
-  "jp": "なにが起きてる？\\p;",
-  "ru": "Что происходит?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 102
- },
- {
-  "id": "script_024:0103",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira/Erin",
-  "speaker_jp": "星来・エリン",
-  "en": "〔Seira/Erin〕“Take a look at your body, why don’tcha?”{{TAG_01}}{{TAG_02}}“Take a look at your body, why don’tcha?”{{TAG_03}}",
-  "jp": "〔星来・エリン〕「自分の身体、見てみたら？」\\n;\\ls;「自分の身体、見てみたら？」\\p;",
-  "ru": "〔Сэйра/Эрин〕«Глянь-ка на своё тело, а?»{{TAG_01}}{{TAG_02}}«Глянь-ка на своё тело, а?»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\n;",
-   "{{TAG_02}}": "\\ls;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 103
- },
- {
-  "id": "script_024:0104",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira/Erin",
-  "speaker_jp": "星来・エリン",
-  "en": "〔Seira/Erin〕“You’ll find it super special, I promise♪”{{TAG_01}}{{TAG_02}}“You’ll find it super special, I promise♪”{{TAG_03}}",
-  "jp": "〔星来・エリン〕「きっと、面白いからさ♪」\\n;\\ls;「きっと、面白いからさ♪」\\p;",
-  "ru": "〔Сэйра/Эрин〕«Там будет жутко любопытно, обещаю♪»{{TAG_01}}{{TAG_02}}«Там будет жутко любопытно, обещаю♪»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\n;",
-   "{{TAG_02}}": "\\ls;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 104
- },
- {
-  "id": "script_024:0105",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I could tell even without looking.{{TAG_01}}",
-  "jp": "見なくても、分かった。\\p;",
-  "ru": "Я понял это даже не глядя.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 105
- },
- {
-  "id": "script_024:0106",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My body was dissolving.{{TAG_01}}",
-  "jp": "僕の身体は、溶け出していた。\\p;",
-  "ru": "Моё тело таяло.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 106
- },
- {
-  "id": "script_024:0107",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Like melted ice cream, it seeped into the world around me.{{TAG_01}}",
-  "jp": "アイスクリームが溶けるように、世界へと、染み出していた。\\p;",
-  "ru": "Словно растаявшее мороженое, оно просачивалось в окружающий мир.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 107
- },
- {
-  "id": "script_024:0108",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The boundary between the world and my cognition collapsed.{{TAG_01}}",
-  "jp": "僕と、世界との、認識の境界が、崩れてきている。\\p;",
-  "ru": "Граница восприятия между мной и миром рушилась.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 108
- },
- {
-  "id": "script_024:0109",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira/Erin",
-  "speaker_jp": "星来・エリン",
-  "en": "〔Seira/Erin〕“Truth is, this world was one from the very beginning.”{{TAG_01}}{{TAG_02}}“Truth is, this world was one from the very beginning.”{{TAG_03}}",
-  "jp": "〔星来・エリン〕「この世界はさ、最初から、ひとつなんよ」\\n;\\ls;「この世界はさ、最初から、ひとつなんよ」\\p;",
-  "ru": "〔Сэйра/Эрин〕«Этот мир, знаешь ли, с самого начала был единым.»{{TAG_01}}{{TAG_02}}«Этот мир, знаешь ли, с самого начала был единым.»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\n;",
-   "{{TAG_02}}": "\\ls;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 109
- },
- {
-  "id": "script_024:0110",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It was exactly the same as back then.{{TAG_01}}",
-  "jp": "あのときと、同じだ。\\p;",
-  "ru": "Всё точно как тогда.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 110
- },
- {
-  "id": "script_024:0111",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Back when I’d gone up against {{TAG_01}}Norose{{TAG_02}} to destroy {{TAG_03}}Noah II{{TAG_04}}.{{TAG_05}}",
-  "jp": "\\c:$W(45);ノアⅡ\\c:0;を破壊するために、\\c:$W(46);野呂瀬\\c:0;の元に乗り込んだとき。\\p;",
-  "ru": "Когда я вломился к {{TAG_01}}Норосэ{{TAG_02}}, чтобы уничтожить {{TAG_03}}Ноа II{{TAG_04}}.{{TAG_05}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(46);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\c:$W(45);",
-   "{{TAG_04}}": "\\c:0;",
-   "{{TAG_05}}": "\\p;"
-  },
-  "line": 111
- },
- {
-  "id": "script_024:0112",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "His delusional attack had nearly robbed me of my form and shape as a human being.{{TAG_01}}",
-  "jp": "ヤツの妄想攻撃を食らって、僕は人の形を失いかけた。\\p;",
-  "ru": "Его атака заблуждениями едва не лишила меня человеческого облика.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 112
- },
- {
-  "id": "script_024:0113",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Was the same thing happening again?{{TAG_01}}",
-  "jp": "そのときと同じことが、また起きている？\\p;",
-  "ru": "Неужели то же самое повторяется?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 113
- },
- {
-  "id": "script_024:0114",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "No... It might’ve seemed like it was the same, but it felt... different.{{TAG_01}}",
-  "jp": "いや、同じように見えるけど、違う気がする。\\p;",
-  "ru": "Нет… Внешне то же, но ощущается… иначе.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 114
- },
- {
-  "id": "script_024:0115",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira/Erin",
-  "speaker_jp": "星来・エリン",
-  "en": "〔Seira/Erin〕“Both myself and Erin...”{{TAG_01}}{{TAG_02}}“Both myself and Erin...”{{TAG_03}}",
-  "jp": "〔星来・エリン〕「あたしとエリンも」\\n;\\ls;「あたしとエリンも」\\p;",
-  "ru": "〔Сэйра/Эрин〕«И я, и Эрин…»{{TAG_01}}{{TAG_02}}«И я, и Эрин…»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\n;",
-   "{{TAG_02}}": "\\ls;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 115
- },
- {
-  "id": "script_024:0116",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira/Erin",
-  "speaker_jp": "星来・エリン",
-  "en": "〔Seira/Erin〕“Both myself... and Takki...”{{TAG_01}}{{TAG_02}}“Both myself... and Takki...”{{TAG_03}}",
-  "jp": "〔星来・エリン〕「あたしと……タッキーも」\\n;\\ls;「あたしと……タッキーも」\\p;",
-  "ru": "〔Сэйра/Эрин〕«И я… и Такки…»{{TAG_01}}{{TAG_02}}«И я… и Такки…»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\n;",
-   "{{TAG_02}}": "\\ls;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 116
- },
- {
-  "id": "script_024:0117",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I finally understood what Erin had been telling me.{{TAG_01}}",
-  "jp": "今さら、エリンの言葉の意味を悟った。\\p;",
-  "ru": "Только теперь я понял смысл слов Эрин.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 117
- },
- {
-  "id": "script_024:0118",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Seira</i_block> <i_block>Orgel</i_block> <i_block>is</i_block> <i_block>an</i_block> <i_block>omnipresent</i_block> <i_block>existence.</i_block>{{TAG_01}}",
-  "jp": "――星来オルジェルは、遍在している。\\p;",
-  "ru": "<i_block>Сэйра</i_block> <i_block>Оржел</i_block> <i_block>—</i_block> <i_block>та,</i_block> <i_block>что</i_block> <i_block>вездесуща.</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 118
- },
- {
-  "id": "script_024:0119",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It all made sense now.{{TAG_01}}",
-  "jp": "当然だよな。\\p;",
-  "ru": "Теперь всё сходится.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 119
- },
- {
-  "id": "script_024:0120",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She had been born from my delusions, so only inside my delusions could she exist.{{TAG_01}}",
-  "jp": "星来は、僕の妄想から生まれた。僕の妄想の中でしか生きられない。\\p;",
-  "ru": "Она родилась из моих грёз, а значит, существовать могла лишь в моих грёзах.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 120
- },
- {
-  "id": "script_024:0121",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "This world, too, had been born from my delusions.{{TAG_01}}",
-  "jp": "この世界も、僕の妄想から生まれた。\\p;",
-  "ru": "Этот мир тоже родился из моих грёз.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 121
- },
- {
-  "id": "script_024:0122",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Why not come together?”{{TAG_01}}",
-  "jp": "〔星来〕「一緒になろう？」\\p;",
-  "ru": "〔Сэйра〕«Почему бы нам не стать единым целым?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 122
- },
- {
-  "id": "script_024:0123",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Everything began to fuse.{{TAG_01}}",
-  "jp": "溶けていく。\\p;",
-  "ru": "Всё начало сливаться.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 123
- },
- {
-  "id": "script_024:0124",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Erin into Seira.{{TAG_01}}",
-  "jp": "エリンは星来へと。\\p;",
-  "ru": "Эрин — в Сэйру.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 124
- },
- {
-  "id": "script_024:0125",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Seira into me.{{TAG_01}}",
-  "jp": "星来は僕へと。\\p;",
-  "ru": "Сэйра — в меня.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 125
- },
- {
-  "id": "script_024:0126",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Me into the world.{{TAG_01}}",
-  "jp": "僕は世界へと。\\p;",
-  "ru": "Я — в мир.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 126
- },
- {
-  "id": "script_024:0127",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "All, an omnipresent existence.{{TAG_01}}",
-  "jp": "遍在していく。\\p;",
-  "ru": "Всё — в вездесущее существование.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 127
- },
- {
-  "id": "script_024:0128",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I could feel it. I could feel Seira’s warmth. It felt so real...{{TAG_01}}",
-  "jp": "まるで現実としか思えない、星来の温もり。感触。\\p;",
-  "ru": "Я чувствовал это. Чувствовал тепло Сэйры. Оно было таким настоящим…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 128
- },
- {
-  "id": "script_024:0129",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She pushed herself inside me. I submitted myself to her tender embrace.{{TAG_01}}",
-  "jp": "僕の中へと入ってくる。僕を優しく抱擁する。\\p;",
-  "ru": "Она проникла в меня. Я отдался её нежным объятиям.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 129
- },
- {
-  "id": "script_024:0130",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“For so, soooo long, I’ve wanted to return to my little Takki... To be one again...”{{TAG_01}}",
-  "jp": "〔星来〕「タッキーと、こうしてひとつに戻れるのをさ、あたし、ずっと望んでたんだよ」\\p;",
-  "ru": "〔Сэйра〕«Я так, так, ооочень долго мечтала вернуться к своему Таку… Снова стать единой…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 130
- },
- {
-  "id": "script_024:0131",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Taku! Stop!”{{TAG_01}}",
-  "jp": "〔梨深〕「タク！　やめて！」\\p;",
-  "ru": "〔Рими〕«Таку! Перестань!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 131
- },
- {
-  "id": "script_024:0132",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Big Bro! You can’t leave me!”{{TAG_01}}",
-  "jp": "〔七海〕「おにぃ！　ナナを置いていかないで！」\\p;",
-  "ru": "〔Нанами〕«Братец! Не оставляй Нана!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 132
- },
- {
-  "id": "script_024:0133",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Nishijou! Don’t do anything you might regret!”{{TAG_01}}",
-  "jp": "〔セナ〕「西條、早まるな！」\\p;",
-  "ru": "〔Сэна〕«Нисидзё! Не делай того, о чём пожалеешь!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 133
- },
- {
-  "id": "script_024:0134",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Takumi-shan! Wait-sies!”{{TAG_01}}",
-  "jp": "〔梢〕「拓巳しゃん！　待つのらー！」\\p;",
-  "ru": "〔Кодзуэ〕«Такуми-шааан! Подожди-и-си!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 134
- },
- {
-  "id": "script_024:0135",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Takumi! You must quell your wicked heart!”{{TAG_01}}",
-  "jp": "〔あやせ〕「邪心を振り払って、拓巳！」\\p;",
-  "ru": "〔Аясэ〕«Отряхни же скверну из сердца, Такуми!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 135
- },
- {
-  "id": "script_024:0136",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Nishijou-kun! Don’t go!”{{TAG_01}}",
-  "jp": "〔優愛〕「行っちゃダメです、西條くん！」\\p;",
-  "ru": "〔Юа〕«Нисидзё-кун! Не уходите!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 136
- },
- {
-  "id": "script_024:0137",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I could hear voices.{{TAG_01}}",
-  "jp": "声が聞こえる。\\p;",
-  "ru": "Я слышал голоса.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 137
- },
- {
-  "id": "script_024:0138",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Wait... voices?{{TAG_01}}",
-  "jp": "いや、声、なのかな？\\p;",
-  "ru": "Погоди… голоса?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 138
- },
- {
-  "id": "script_024:0139",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "No. Those weren’t voices. All I could hear was static. A discordant sea of static.{{TAG_01}}",
-  "jp": "僕の耳に届くのは、ノイズだけ。\\p;",
-  "ru": "Нет. Это были не голоса. Я слышал только помехи. Беснующееся море помех.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 139
- },
- {
-  "id": "script_024:0140",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“I’ve never been so happy in my whole darn life...”{{TAG_01}}",
-  "jp": "〔星来〕「嬉しい……」\\p;",
-  "ru": "〔Сэйра〕«Я никогда в жизни не была так счастлива…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 140
- },
- {
-  "id": "script_024:0141",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The only <i_block>voice</i_block> I could perceive was Seira’s.{{TAG_01}}",
-  "jp": "認識できる“声”は、星来だけ。\\p;",
-  "ru": "Единственный <i_block>голос</i_block>, который я различал, принадлежал Сэйре.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 141
- },
- {
-  "id": "script_024:0142",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“I’m so happy you chose me...”{{TAG_01}}",
-  "jp": "〔星来〕「あたしを、選んでくれたんだね」\\p;",
-  "ru": "〔Сэйра〕«Как же я счастлива, что ты выбрал меня…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 142
- },
- {
-  "id": "script_024:0143",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...Had I? Had I chosen her?{{TAG_01}}",
-  "jp": "選んだんだろうか？\\p;",
-  "ru": "…Неужели? Неужели я выбрал её?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 143
- },
- {
-  "id": "script_024:0144",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I had to have chosen her.{{TAG_01}}",
-  "jp": "きっと、選んだんだろう。\\p;",
-  "ru": "Должно быть, я выбрал её.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 144
- },
- {
-  "id": "script_024:0145",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Had I not chosen her... I wouldn’t be melting into the very world—merging with it.{{TAG_01}}",
-  "jp": "でないと、世界に溶け込むような状況にはならない。\\p;",
-  "ru": "Не выбери я её… я бы не таял в самом мире — не сливался бы с ним.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 145
- },
- {
-  "id": "script_024:0146",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Before I knew it, all form had been lost to me. My shape was gone.{{TAG_01}}",
-  "jp": "気が付けば、僕の形は喪われていて。\\p;",
-  "ru": "Не успел я опомниться, как всякая форма была утрачена. Мой облик исчез.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 146
- },
- {
-  "id": "script_024:0147",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My consciousness was diffusing from a microscale to a macroscale.{{TAG_01}}",
-  "jp": "意識はミクロからマクロへと拡散する。\\p;",
-  "ru": "Моё сознание рассеивалось от микро- к макромасштабу.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 147
- },
- {
-  "id": "script_024:0148",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Yet the sensation of my bodily flesh still persisted.{{TAG_01}}",
-  "jp": "でも、肉体の感覚は存在していた。\\p;",
-  "ru": "И всё же ощущение собственной плоти сохранялось.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 148
- },
- {
-  "id": "script_024:0149",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I became the very city of Shibuya.{{TAG_01}}",
-  "jp": "僕は渋谷の街そのものになっていた。\\p;",
-  "ru": "Я стал самим городом Сибуя.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 149
- },
- {
-  "id": "script_024:0150",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "With the station serving as my heart, sensation began to expand exponentially throughout the whole of the city.{{TAG_01}}",
-  "jp": "駅を中心にして、街全体まで行き渡るほどに“感覚”が引き伸ばされている。\\p;",
-  "ru": "Станция сделалась моим сердцем, а чувства растянулись на весь город.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 150
- },
- {
-  "id": "script_024:0151",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I simply lay there.{{TAG_01}}",
-  "jp": "僕はそこに横たわっている。\\p;",
-  "ru": "Я просто лежал.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 151
- },
- {
-  "id": "script_024:0152",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Rows upon rows of buildings of every size and scale erupted from my skin.{{TAG_01}}",
-  "jp": "僕の皮膚から、いくつものビルが生えている。\\p;",
-  "ru": "Ряды и ряды зданий всех размеров прорывались из моей кожи.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 152
- },
- {
-  "id": "script_024:0153",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Endless people and myriad vehicles crawled atop my body. It tickled, ever so slightly.{{TAG_01}}",
-  "jp": "たくさんの人、多くの車が、僕の肌の上を這い回る。\\p;",
-  "ru": "Бесконечные люди и неисчислимые машины ползали по моему телу. Было щекотно, совсем чуть-чуть.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 153
- },
- {
-  "id": "script_024:0154",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My gaze fixed itself upon the blue sky.{{TAG_01}}",
-  "jp": "わずかなくすぐったさを感じつつ、視線は青空に釘付けになっている。\\p;",
-  "ru": "Мой взгляд был прикован к синему небу.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 154
- },
- {
-  "id": "script_024:0155",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "A blanket of humongous clouds floated above me.{{TAG_01}}",
-  "jp": "いくつも連なる、大きな雲。\\p;",
-  "ru": "Надо мной плыло одеяло огромных облаков.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 155
- },
- {
-  "id": "script_024:0156",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "From there, the clouds all rapidly came together and changed into a form resembling that of a human.{{TAG_01}}",
-  "jp": "それらが急速に集まり、人の形へと変化していく。\\p;",
-  "ru": "Они стремительно собрались вместе и приняли очертания человека.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 156
- },
- {
-  "id": "script_024:0157",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I figured it was nothing more than an {{TAG_01}}optical illusion{{TAG_02}} at first, but no. It wasn’t. It wasn’t an illusion at all.{{TAG_03}}",
-  "jp": "はじめは、\\c:$W(45);錯視\\c:0;かと思った。でも、違う。\\p;",
-  "ru": "Сначала я подумал, что это всего лишь {{TAG_01}}оптическая иллюзия{{TAG_02}}, но нет. Это не так. Это вовсе не иллюзия.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 157
- },
- {
-  "id": "script_024:0158",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The dense cloud formation soon came to form a rough outline of someone.{{TAG_01}}",
-  "jp": "やがて密集した雲は、微妙な凹凸を形作っていき――\\p;",
-  "ru": "Плотное скопление облаков вскоре обрело смутные очертания кого-то.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 158
- },
- {
-  "id": "script_024:0159",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Then, the outline began to take on color.{{TAG_01}}",
-  "jp": "雲に色が付き――\\p;",
-  "ru": "Затем очертания начали обретать цвет.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 159
- },
- {
-  "id": "script_024:0160",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And then, at last, it took on the shape of Seira.{{TAG_01}}",
-  "jp": "星来の姿に変貌する。\\p;",
-  "ru": "И наконец, она обрела облик Сэйры.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 160
- },
- {
-  "id": "script_024:0161",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "A colossal Seira rested in the sky above, blanketing the entirety of Shibuya.{{TAG_01}}",
-  "jp": "渋谷全体を覆う、巨大な星来が、空に浮かんでいる。\\p;",
-  "ru": "Гигантская Сэйра нависла в небе, накрыв собой весь Сибуя.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 161
- },
- {
-  "id": "script_024:0162",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My gaze was no longer able to see the blue sky—it was blocked by her figure.{{TAG_01}}",
-  "jp": "青空は星来に遮られ、僕の視界からは見えなくなった。\\p;",
-  "ru": "Голубого неба я больше не видел — его заслонила её фигура.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 162
- },
- {
-  "id": "script_024:0163",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I stared at Seira.{{TAG_01}}",
-  "jp": "星来は僕を見つめている。\\p;",
-  "ru": "Я уставился на Сэйру.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 163
- },
- {
-  "id": "script_024:0164",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Seira stared at me.{{TAG_01}}",
-  "jp": "僕は星来を見つめている。\\p;",
-  "ru": "Сэйра смотрела на меня.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 164
- },
- {
-  "id": "script_024:0165",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "One as Shibuya’s heavens, the other as Shibuya’s earth.{{TAG_01}}",
-  "jp": "渋谷の、天と地に分かれた僕たち。\\p;",
-  "ru": "Один — как небеса Сибуи, другая — как земля Сибуи.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 165
- },
- {
-  "id": "script_024:0166",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Her face, lit by a transient smile, shed a single tear.{{TAG_01}}",
-  "jp": "儚い微笑みを浮かべた星来の目から、涙が\\rs;一滴\\rt;ひとしずく\\re;、こぼれた。\\p;",
-  "ru": "На её лице, озарённом мимолётной улыбкой, навернулась одинокая слеза.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 166
- },
- {
-  "id": "script_024:0167",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The tear then descended upon the asphalt resting on the surface of my body, triggering an enormous ripple which engulfed hundreds upon hundreds of passersby.{{TAG_01}}",
-  "jp": "それは僕の身体の表面のアスファルトに落下し、何百人という通行人を巻き込みながら、巨大な波紋となって砕ける。\\p;",
-  "ru": "Она упала на асфальт — на поверхность моего тела — и, увлекая сотни прохожих, разбилась огромной рябью.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 167
- },
- {
-  "id": "script_024:0168",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But it made no difference to me. I didn’t care how many people that had just killed.{{TAG_01}}",
-  "jp": "でも、その滴が何人殺そうと、どうでもよかった。\\p;",
-  "ru": "Но мне было всё равно. Плевать, сколько людей она только что убила.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 168
- },
- {
-  "id": "script_024:0169",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I had no interest left in this miniature Shibuya.{{TAG_01}}",
-  "jp": "ミニチュア渋谷になんて、もう興味はなかった。\\p;",
-  "ru": "Миниатюрный Сибуя меня больше не интересовал.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 169
- },
- {
-  "id": "script_024:0170",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Besides, all those maggots crawling atop my body were nothing more than a delusion anyway.{{TAG_01}}",
-  "jp": "それに体表を這い回るウジ虫どもは、全部僕の妄想でしかないんだ。\\p;",
-  "ru": "К тому же все эти черви, ползающие по моей поверхности, — всего лишь мои фантазии.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 170
- },
- {
-  "id": "script_024:0171",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "As I gazed above, Seira reached out her hand toward me.{{TAG_01}}",
-  "jp": "星来が、手を伸ばしてきた。\\p;",
-  "ru": "Я глядел ввысь, а Сэйра протянула ко мне руку.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 171
- },
- {
-  "id": "script_024:0172",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "A colossal ladder connecting the heavens and the earth.{{TAG_01}}",
-  "jp": "それは、空と大地を繋ぐ巨大な梯子となる。\\p;",
-  "ru": "Огромная лестница, соединяющая небо и землю.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 172
- },
- {
-  "id": "script_024:0173",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I moved my own hand, and with it, the earth wavered, collapsing scores of buildings.{{TAG_01}}",
-  "jp": "僕が手を動かすと、大地が揺らいで多くのビルが倒壊した。\\p;",
-  "ru": "Я шевельнул рукой — и земля заколебалась, десятки зданий рухнули.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 173
- },
- {
-  "id": "script_024:0174",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I took her hand in mine and grasped it tightly.{{TAG_01}}",
-  "jp": "星来の手を、握りしめる。\\p;",
-  "ru": "Я взял её руку и крепко сжал.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 174
- },
- {
-  "id": "script_024:0175",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She was drawing closer and closer.{{TAG_01}}",
-  "jp": "距離が、近付く。\\p;",
-  "ru": "Расстояние сокращалось.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 175
- },
- {
-  "id": "script_024:0176",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Seira—the heavens, the very sky—poured down upon me.{{TAG_01}}",
-  "jp": "星来が――空が――落ちてくる。\\p;",
-  "ru": "Сэйра — небеса, само небо — падала на меня.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 176
- },
- {
-  "id": "script_024:0177",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "All space between heaven and earth disappeared.{{TAG_01}}",
-  "jp": "天と地の空隙は消失し。\\p;",
-  "ru": "Зазор между небом и землёй исчез.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 177
- },
- {
-  "id": "script_024:0178",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My lips met Seira’s.{{TAG_01}}",
-  "jp": "僕と星来は口づけを交わした。\\p;",
-  "ru": "Мои губы встретились с губами Сэйры.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 178
- },
- {
-  "id": "script_024:0179",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Mmm...”{{TAG_01}}",
-  "jp": "〔星来〕「んぅ……」\\p;",
-  "ru": "〔Сэйра〕«Ммм…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 179
- },
- {
-  "id": "script_024:0180",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Her tongue wriggled inside me, invading my mouth’s every corner—washing every nook, every cranny with the ambrosia of her endlessly sweet saliva.{{TAG_01}}",
-  "jp": "星来の舌が蠢き、僕の口に侵入し、甘い唾液が流し込まれてくる。\\p;",
-  "ru": "Её язык шевелился во мне, вторгаясь в каждый уголок рта — омывая все закоулки нектаром её бесконечно сладкой слюны.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 180
- },
- {
-  "id": "script_024:0181",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Mm, aah... hahh, nnn...!”{{TAG_01}}",
-  "jp": "〔星来〕「はぁ……んっ……」\\p;",
-  "ru": "〔Сэйра〕«Мм, аа… хаа, ннн…!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 181
- },
- {
-  "id": "script_024:0182",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Entwining my tongue with her own, she took it in hers and sucked it firmly.{{TAG_01}}",
-  "jp": "僕の舌が絡み取られ、強く吸いつかれた。\\p;",
-  "ru": "Обвив мой язык своим, она втянула его и крепко засосала.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 182
- },
- {
-  "id": "script_024:0183",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Mmm... aah...!”{{TAG_01}}",
-  "jp": "〔星来〕「ちゅ……っ……」\\p;",
-  "ru": "〔Сэйра〕«Ммм… аа…!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 183
- },
- {
-  "id": "script_024:0184",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Having sensually violated every square centimeter of my mouth, her tongue finally withdrew from it, and she gently bit my lower lip.{{TAG_01}}",
-  "jp": "僕の口を犯していた星来の舌がようやく引っ込むと、今度は唇を優しく噛まれた。\\p;",
-  "ru": "Язык Сэйры, изнасиловавший мой рот, наконец отступил, а потом она нежно прикусила мою нижнюю губу.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 184
- },
- {
-  "id": "script_024:0185",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Hahh... hahh...”{{TAG_01}}",
-  "jp": "〔星来〕「はぁ……はぁ……」\\p;",
-  "ru": "〔Сэйра〕«Хаа… хаа…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 185
- },
- {
-  "id": "script_024:0186",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Oh, my snookums... I never wanna be apart again, Takki...”{{TAG_01}}",
-  "jp": "〔星来〕「もう、離さないでね、タッキー」\\p;",
-  "ru": "〔Сэйра〕«Ах, мой котик… Я больше никогда не хочу с тобой расставаться, Такки…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 186
- },
- {
-  "id": "script_024:0187",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Her silky, supple body began to overshadow my own.{{TAG_01}}",
-  "jp": "星来の柔らかな肉体が、僕に覆い被さる。\\p;",
-  "ru": "Её шелковистое, гибкое тело начало накрывать моё.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 187
- },
- {
-  "id": "script_024:0188",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And thus, we fused.{{TAG_01}}",
-  "jp": "そして――融合していく。\\p;",
-  "ru": "И вот — мы сливались.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 188
- },
- {
-  "id": "script_024:0189",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Seira came inside me.{{TAG_01}}",
-  "jp": "僕の中に、星来が入ってくる。\\p;",
-  "ru": "Сэйра проникала внутрь меня.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 189
- },
- {
-  "id": "script_024:0190",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My skin.{{TAG_01}}",
-  "jp": "体表。\\p;",
-  "ru": "Кожа.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 190
- },
- {
-  "id": "script_024:0191",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My viscera.{{TAG_01}}",
-  "jp": "内臓。\\p;",
-  "ru": "Внутренности.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 191
- },
- {
-  "id": "script_024:0192",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My nerves.{{TAG_01}}",
-  "jp": "神経。\\p;",
-  "ru": "Нервы.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 192
- },
- {
-  "id": "script_024:0193",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My spirit.{{TAG_01}}",
-  "jp": "精神。\\p;",
-  "ru": "Дух.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 193
- },
- {
-  "id": "script_024:0194",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My consciousness.{{TAG_01}}",
-  "jp": "意識。\\p;",
-  "ru": "Сознание.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 194
- },
- {
-  "id": "script_024:0195",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My existence.{{TAG_01}}",
-  "jp": "存在。\\p;",
-  "ru": "Существование.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 195
- },
- {
-  "id": "script_024:0196",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My memories.{{TAG_01}}",
-  "jp": "記憶。\\p;",
-  "ru": "Память.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 196
- },
- {
-  "id": "script_024:0197",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Seira melted into me, eroding each element of my composition.{{TAG_01}}",
-  "jp": "僕を構成するあらゆる要素に、星来が侵食し、溶け込んでくる。\\p;",
-  "ru": "Сэйра вплавлялась в меня, разъедая каждый элемент, из которого я состою.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 197
- },
- {
-  "id": "script_024:0198",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But... it wasn’t uncomfortable, nor was it unpleasant.{{TAG_01}}",
-  "jp": "でも不快じゃない。\\p;",
-  "ru": "Но… это не было ни неприятно, ни отвратительно.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 198
- },
- {
-  "id": "script_024:0199",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "No...{{TAG_01}}",
-  "jp": "むしろ――\\p;",
-  "ru": "Нет…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 199
- },
- {
-  "id": "script_024:0200",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "No, I was filled with such ecstasy that my consciousness nearly gave out from under me. The sheer, amazing insanity of it all was hard to comprehend.{{TAG_01}}",
-  "jp": "自意識が消失しそうになるほどのエクスタシーで、頭がおかしくなってしまいそうだった。\\p;",
-  "ru": "От экстаза сознание едва не исчезло, и я, казалось, сходил с ума. Осознать это безумие было невозможно.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 200
- },
- {
-  "id": "script_024:0201",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I wanted to surrender myself to this pleasure forever.{{TAG_01}}",
-  "jp": "この快楽に、いつまでも身を任せていたい。\\p;",
-  "ru": "Я хотел навеки отдаться этому наслаждению.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 201
- },
- {
-  "id": "script_024:0202",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I wanted to be connected with Seira forever.{{TAG_01}}",
-  "jp": "星来と、いつまでも繋がっていたい。\\p;",
-  "ru": "Я хотел навеки быть соединённым с Сэйрой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 202
- },
- {
-  "id": "script_024:0203",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My consciousness diffused, my existence now innumerable particles.{{TAG_01}}",
-  "jp": "意識が、拡散する。無数の粒となってばらまかれる。\\p;",
-  "ru": "Сознание рассеивалось. Рассыпалось на бесчисленные крупицы.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 203
- },
- {
-  "id": "script_024:0204",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The next thing I knew, the whole of my surroundings was a pure white.{{TAG_01}}",
-  "jp": "気が付けば、周囲は完全なる白。\\p;",
-  "ru": "Когда я очнулся, всё вокруг было абсолютно белым.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 204
- },
- {
-  "id": "script_024:0205",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I felt a warm, endlessly comforting sensation, as if floating in a sea of amniotic fluid.{{TAG_01}}",
-  "jp": "羊水の中にいるかのような、温かな浮遊感。\\p;",
-  "ru": "Тёплое парящее чувство, будто я в околоплодных водах.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 205
- },
- {
-  "id": "script_024:0206",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I could feel all of the chaos contained within me.{{TAG_01}}",
-  "jp": "僕の中にすべての\\rs;混沌\\rt;カオス\\re;が収まり。\\p;",
-  "ru": "Весь хаос — Каос — внутри меня улёгся.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 206
- },
- {
-  "id": "script_024:0207",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The world turned to nothing. Nothingness was all there was.{{TAG_01}}",
-  "jp": "世界は無となり。\\p;",
-  "ru": "Мир обратился в ничто.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 207
- },
- {
-  "id": "script_024:0208",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“I love you to death.”{{TAG_01}}",
-  "jp": "〔星来〕「大好き」\\p;",
-  "ru": "〔Сэйра〕«Люблю тебя до безумия.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 208
- },
- {
-  "id": "script_024:0209",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "With the most beautiful voice I’d ever heard singing sweetly to me...{{TAG_01}}",
-  "jp": "そんな、愛おしい声を聞きながら。\\p;",
-  "ru": "Слушая этот милый сердцу голос…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 209
- },
- {
-  "id": "script_024:0210",
-  "file": "CHLCC_AA20.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...I cradled my knees to my chest... and fell into a deep, dark sleep.{{TAG_01}}",
-  "jp": "僕は、膝を抱えて、眠りについた。\\p;",
-  "ru": "…Я обхватил колени и провалился в глубокий тёмный сон.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 210
- }
+  {
+    "id": "script_024:0000",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My attitude was officially, “Fuck it, we’ll do it live.” It was time to take things as they came.{{TAG_01}}",
+    "jp": "まさに“もうどうにでもな〜れ”っていう気分だよ。\\p;",
+    "ru": "Официально моё настроение было: «Да пошло оно всё, как-нибудь выкрутимся».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 0
+  },
+  {
+    "id": "script_024:0001",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Thinking about it, it wasn’t like I had any real reason to leave this world.{{TAG_01}}",
+    "jp": "そもそも、この世界から脱出しなくちゃいけない道理もない。\\p;",
+    "ru": "Если подумать, у меня ведь нет никакой причины уходить из этого мира.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 1
+  },
+  {
+    "id": "script_024:0002",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I mean, if anything, this world was the ideal place for me anyway. I felt more at home here than I did at my actual home.{{TAG_01}}",
+    "jp": "むしろ、僕にとってはこの世界の方が居心地がいいんだ。\\p;",
+    "ru": "Наоборот, этот мир для меня идеальное место. Здесь мне уютнее, чем в родном доме.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 2
+  },
+  {
+    "id": "script_024:0003",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And it wasn’t like staying here forever would be a bother to anyone.{{TAG_01}}",
+    "jp": "ずっとここにいたって、誰にも迷惑をかけないじゃないか。\\p;",
+    "ru": "И никому не будет мешать, если я останусь здесь навсегда.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 3
+  },
+  {
+    "id": "script_024:0004",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My powers as a {{TAG_01}}Gigalomaniac{{TAG_02}} were gone.{{TAG_03}}",
+    "jp": "\\c:$W(45);ギガロマニアックス\\c:0;としての力もなくしちゃったわけだし。\\p;",
+    "ru": "Свои силы как {{TAG_01}}гигаломаньяка{{TAG_02}} я тоже потерял.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 4
+  },
+  {
+    "id": "script_024:0005",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Even if I did wake up and end up back in reality, who was to say there wouldn’t be a second, or even third {{TAG_01}}Norose{{TAG_02}} waiting to pop up?{{TAG_03}}",
+    "jp": "目が覚めて現実へ戻れたとしても、第二、第三の\\c:$W(45);野呂瀬\\c:0;が僕の前に現れないとも限らない。\\p;",
+    "ru": "Даже если я проснусь и вернусь в реальность, кто сказал, что не появится второй или третий {{TAG_01}}Норосэ{{TAG_02}}?{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 5
+  },
+  {
+    "id": "script_024:0006",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "If that happened, how would I protect myself?{{TAG_01}}",
+    "jp": "そのとき、僕はどうやって自分を守ればいいんだ？\\p;",
+    "ru": "И как тогда мне себя защитить?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 6
+  },
+  {
+    "id": "script_024:0007",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It’d be impossible for me to do that on my own.{{TAG_01}}",
+    "jp": "守る術なんてないよ。\\p;",
+    "ru": "Да никак.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 7
+  },
+  {
+    "id": "script_024:0008",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Would Rimi and the other girls do it for me?{{TAG_01}}",
+    "jp": "梨深たちに守ってもらう？\\p;",
+    "ru": "Попросить Рими и остальных меня защищать?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 8
+  },
+  {
+    "id": "script_024:0009",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Hell no, they wouldn’t. That was expecting way too much of them.{{TAG_01}}",
+    "jp": "いいや、期待薄だね。\\p;",
+    "ru": "Хрен там, от них этого ждать — себе дороже.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 9
+  },
+  {
+    "id": "script_024:0010",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Rimi was an idiot who was far too obsessed with keeping secrets and jerking me around to pay attention to anything else; even if she tried to take on the new threat, she’d never get anywhere—she’d only ever make things worse.{{TAG_01}}",
+    "jp": "梨深はバカで秘密主義で、僕を混乱させるだけ混乱させてひとりで空回りするし。\\p;",
+    "ru": "Рими — дура, помешанная на секретах: только и делает, что путает меня, а сама мечется впустую.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 10
+  },
+  {
+    "id": "script_024:0011",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And who even knew if Yua and Nanami were even remotely competent as {{TAG_01}}Gigalomaniacs{{TAG_02}}.{{TAG_03}}",
+    "jp": "七海や優愛は\\c:$W(45);ギガロマニアックス\\c:0;としての実力は未知数だし。\\p;",
+    "ru": "А Нанами и Юа — их сила как {{TAG_01}}гигаломаньяков{{TAG_02}} вообще неизвестна.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 11
+  },
+  {
+    "id": "script_024:0012",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Then you had Ayase, the world’s biggest schizo.{{TAG_01}}",
+    "jp": "あやせはデンパだし。\\p;",
+    "ru": "Аясэ — та вообще с приветом.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 12
+  },
+  {
+    "id": "script_024:0013",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "As for Sena and Kozupii, they only used their {{TAG_01}}DI-swords{{TAG_02}} in the stupidest ways, to the point where they might as well have been playing swords like a bunch of little kids. Supposed that was in-character, though—especially for Sena. That bitch was {{TAG_03}}chuuni{{TAG_04}} to the max.{{TAG_05}}",
+    "jp": "セナとこずぴぃは、\\c:$W(45);ディソード\\c:0;をチャンバラごっこの道具にしか使わないし。\\c:$W(46);中二病\\c:0;かよ。\\p;",
+    "ru": "А Сэна с Кодзу-пии используют {{TAG_01}}Ди-мечи{{TAG_02}} только как палки для войнушки. Это ж {{TAG_03}}чуни{{TAG_04}} в чистом виде.{{TAG_05}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\c:$W(46);",
+      "{{TAG_04}}": "\\c:0;",
+      "{{TAG_05}}": "\\p;"
+    },
+    "line": 13
+  },
+  {
+    "id": "script_024:0014",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "You’d have to be completely braindead to expect any of them to protect you.{{TAG_01}}",
+    "jp": "そんな連中に守ってもらえるって期待する方が、バカげてる。\\p;",
+    "ru": "Ждать от этих придурков защиты — само по себе глупо.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 14
+  },
+  {
+    "id": "script_024:0015",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Considering all of that, I couldn’t think of any reason why I shouldn’t just continue dreaming my warm, peaceful dream—hidden away from the world in my own little isolated shell.{{TAG_01}}",
+    "jp": "だったら、この閉じた殻の中で、ぬくぬくと平穏な夢を見続けている方が、ずっといいんじゃないか？\\p;",
+    "ru": "Так что лучше уж остаться в этой скорлупе и смотреть тёплый спокойный сон.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 15
+  },
+  {
+    "id": "script_024:0016",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "A delusionary world where only good things happened—things that suited my each and every need.{{TAG_01}}",
+    "jp": "僕にとって都合のいいことだけが起こる、妄想の世界。\\p;",
+    "ru": "Мир грёз, где происходит только то, что мне удобно.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 16
+  },
+  {
+    "id": "script_024:0017",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "A world where old age didn’t exist.{{TAG_01}}",
+    "jp": "永久に年は取らない。\\p;",
+    "ru": "Старость не наступит никогда.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 17
+  },
+  {
+    "id": "script_024:0018",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "A world where I would be forever 17.{{TAG_01}}",
+    "jp": "僕は永遠の１７歳。\\p;",
+    "ru": "Я навсегда семнадцатилетний.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 18
+  },
+  {
+    "id": "script_024:0019",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The very idea lit a fire in my heart.{{TAG_01}}",
+    "jp": "胸が熱くなるな。\\p;",
+    "ru": "От одной мысли сердце греется.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 19
+  },
+  {
+    "id": "script_024:0020",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Sure, it was nothing more than an escapist delusion.{{TAG_01}}",
+    "jp": "もちろん、妄想に逃げ込むことだっていうのは分かってる。\\p;",
+    "ru": "Конечно, я понимаю, что это побег в грёзы.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 20
+  },
+  {
+    "id": "script_024:0021",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And I knew deep down that I “mustn’t run away,” having told myself I wouldn’t anymore.{{TAG_01}}",
+    "jp": "もう、逃げないって、決めたはずだった。\\p;",
+    "ru": "Я ведь уже решил, что больше не буду убегать.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 21
+  },
+  {
+    "id": "script_024:0022",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But it wasn’t like I had to face the real world right away, right?{{TAG_01}}",
+    "jp": "だけど、今すぐじゃなくてもいいだろう？\\p;",
+    "ru": "Но ведь не обязательно прямо сейчас, верно?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 22
+  },
+  {
+    "id": "script_024:0023",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Even if hundreds of years passed here in this world, not a single day would pass in reality.{{TAG_01}}",
+    "jp": "この世界で何百年が経過したって、現実では２４時間すら経過してないはず。\\p;",
+    "ru": "Даже если здесь пройдут сотни лет, в реальности не пройдёт и суток.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 23
+  },
+  {
+    "id": "script_024:0024",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It was a perfectly static paradise.{{TAG_01}}",
+    "jp": "停止した楽園。\\p;",
+    "ru": "Остановленный рай.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 24
+  },
+  {
+    "id": "script_024:0025",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "If I had such an opportunity available to me, why not make use of it? What was wrong with having a little fun for a while?{{TAG_01}}",
+    "jp": "この場所で、ちょっとぐらい楽しんだっていいじゃないか。\\p;",
+    "ru": "Что плохого в том, чтобы немного повеселиться здесь?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 25
+  },
+  {
+    "id": "script_024:0026",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It wasn’t like I’d be bothering anyone.{{TAG_01}}",
+    "jp": "誰にも迷惑をかけてるわけじゃない。\\p;",
+    "ru": "Никому я ведь не мешаю.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 26
+  },
+  {
+    "id": "script_024:0027",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Rimi and the other girls wouldn’t have to worry in the slightest.{{TAG_01}}",
+    "jp": "梨深たちだって、僕なんかに煩わされなくて済む。\\p;",
+    "ru": "И Рими с остальными не будут из-за меня маяться.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 27
+  },
+  {
+    "id": "script_024:0028",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "In fact... they’d never needed to come all this way to save me in the first place.{{TAG_01}}",
+    "jp": "そうだよ、わざわざ助けになんか来なくてもよかったんだ。\\p;",
+    "ru": "Да им вообще не надо было сюда тащиться меня спасать.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 28
+  },
+  {
+    "id": "script_024:0029",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Yeah... I’d already gone to hell and back countless times before all this.{{TAG_01}}",
+    "jp": "僕は、これまで散々ひどい目に遭ってきた。\\p;",
+    "ru": "Я и так успел хлебнуть по горло.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 29
+  },
+  {
+    "id": "script_024:0030",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "This world was just me getting what I was owed.{{TAG_01}}",
+    "jp": "その“貸し”を返してもらってるだけさ。\\p;",
+    "ru": "Это я просто забираю свой должок.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 30
+  },
+  {
+    "id": "script_024:0031",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "So how about I stay awhile?{{TAG_01}}",
+    "jp": "もうしばらくここにいて。\\p;",
+    "ru": "Так что пусть я ещё немного здесь побуду.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 31
+  },
+  {
+    "id": "script_024:0032",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I’d get serious and wake up once I got what I wanted out of this place. Once I was satisfied.{{TAG_01}}",
+    "jp": "満足したら、目を覚まして本気出す。\\p;",
+    "ru": "Когда насычусь, проснусь и возьмусь за дело по-настоящему.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 32
+  },
+  {
+    "id": "script_024:0033",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And if, when the time came, I couldn’t leave for whatever reason?{{TAG_01}}",
+    "jp": "もし、抜け出せなくなったら？\\p;",
+    "ru": "А если вдруг выбраться не смогу?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 33
+  },
+  {
+    "id": "script_024:0034",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Then I’d just give up trying. It’d make no difference to me—not like I’d have a choice.{{TAG_01}}",
+    "jp": "それはそれで仕方ないとあきらめてもいいかもね。\\p;",
+    "ru": "Ну и ладно, тогда смирюсь. Выбора-то всё равно не будет.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 34
+  },
+  {
+    "id": "script_024:0035",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "???",
+    "speaker_jp": "？？？",
+    "en": "〔???〕“Truly the most foolish of fools to the bitter end.”{{TAG_01}}",
+    "jp": "〔？？？〕「おぬしは実に馬鹿じゃな」\\p;",
+    "ru": "〔???〕«Воистину глупец из глупцов, до самого конца».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 35
+  },
+  {
+    "id": "script_024:0036",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I opened my eyes to the sight of my room.{{TAG_01}}",
+    "jp": "目を開けると、僕の部屋だった。\\p;",
+    "ru": "Открыв глаза, я увидел свою комнату.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 36
+  },
+  {
+    "id": "script_024:0037",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Erin was standing inside my monitor, smirking her usual smirk.{{TAG_01}}",
+    "jp": "ＰＣモニタの中から、エリンがニヤニヤしながらこっちを見ている。\\p;",
+    "ru": "Из монитора, ухмыляясь, на меня смотрела Эрин.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 37
+  },
+  {
+    "id": "script_024:0038",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Though in all honesty, one might posit that to be the very definition of who you are, Nishijou Takumi.”{{TAG_01}}",
+    "jp": "〔エリン〕「しかし、それでこそ西條拓巳であるとも言える」\\p;",
+    "ru": "〔Эрин〕«Однако ж, по чести сказать, сие и есть самое определение твоей сути, Нисидзё Такуми».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 38
+  },
+  {
+    "id": "script_024:0039",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Yeah, you have no right to judge me.”{{TAG_01}}",
+    "jp": "〔拓巳〕「僕を決めつけないでくれ」\\p;",
+    "ru": "〔Такуми〕«Да, судить меня ты не вправе».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 39
+  },
+  {
+    "id": "script_024:0040",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Oh, my pitiful peasant—it is <i_block>you</i_block> who is casting judgment upon yourself!”{{TAG_01}}",
+    "jp": "〔エリン〕「おぬしこそ、己を決めつけておるではないか」\\p;",
+    "ru": "〔Эрин〕«О жалкий мой смерд — <i_block>ты</i_block> сам вершишь суд над собой!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 40
+  },
+  {
+    "id": "script_024:0041",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“By repudiating yourself and claiming to be changed, you have—rather paradoxically—established yourself as nothing but the opposite: perfectly unchanged.”{{TAG_01}}",
+    "jp": "〔エリン〕「己を否定することで、逆説的に己を固定してしまっておるんじゃ」\\p;",
+    "ru": "〔Эрин〕«Отвергая себя и мня себя изменившимся, ты — по парадоксу — утверждаешь обратное: что ничуть не изменился.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 41
+  },
+  {
+    "id": "script_024:0042",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“In Japanese, plz.”{{TAG_01}}",
+    "jp": "〔拓巳〕「日本語でＯＫ」\\p;",
+    "ru": "〔Такуми〕«Давай по-японски, ок?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 42
+  },
+  {
+    "id": "script_024:0043",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“A mere peasant like you could never become a {{TAG_01}}normie{{TAG_02}}, you indignant nitwit☆”{{TAG_03}}",
+    "jp": "〔エリン〕「おぬしが\\c:$W(45);リア充\\c:0;になどなれるわけがなかろう、どたわけ☆」\\p;",
+    "ru": "〔Эрин〕«Такому смерду, как ты, никогда не стать {{TAG_01}}нормисом{{TAG_02}}, ты, возмутительный болван☆»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 43
+  },
+  {
+    "id": "script_024:0044",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Okay, see? That’s better.”{{TAG_01}}",
+    "jp": "〔拓巳〕「それはすごく分かりやすい」\\p;",
+    "ru": "〔Такуми〕«Во, так-то понятнее.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 44
+  },
+  {
+    "id": "script_024:0045",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Step outside right now. I swear to god, I’m gonna kick you so hard, because THIS IS SPARTA!”{{TAG_01}}",
+    "jp": "〔拓巳〕「ちょっと屋上に行こうか。久々にキレちまったぜ」\\p;",
+    "ru": "〔Такуми〕«А ну-ка, поднимемся на крышу. Я, блин, впервые за сто лет так озверел!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 45
+  },
+  {
+    "id": "script_024:0046",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Suffice it to say, this is Japan.”{{TAG_01}}",
+    "jp": "〔エリン〕「ここはすでに屋上じゃ」\\p;",
+    "ru": "〔Эрин〕«Это уже крыша, если что.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 46
+  },
+  {
+    "id": "script_024:0047",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Just get your ass out of the monitor...”{{TAG_01}}",
+    "jp": "〔拓巳〕「いいからモニタから出てこい」\\p;",
+    "ru": "〔Такуми〕«Да вылезай ты уже из монитора...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 47
+  },
+  {
+    "id": "script_024:0048",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Before that comes a more important matter: my dearest sister wishes to meet with you.”{{TAG_01}}",
+    "jp": "〔エリン〕「それより、姉様がおぬしに会いたがっておる」\\p;",
+    "ru": "〔Эрин〕«Прежде — дело поважнее: дражайшая сестрица изволит желать встречи с тобой.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 48
+  },
+  {
+    "id": "script_024:0049",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Huh? ...She... wants to meet with me...?”{{TAG_01}}",
+    "jp": "〔拓巳〕「え……？　会ってくれるの？」\\p;",
+    "ru": "〔Такуми〕«А? ...Она... встретится со мной...?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 49
+  },
+  {
+    "id": "script_024:0050",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Oh, yes—with the present you, that is.”{{TAG_01}}",
+    "jp": "〔エリン〕「今のおぬしならばのぅ」\\p;",
+    "ru": "〔Эрин〕«О да — коли ты нынешний, разумеется.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 50
+  },
+  {
+    "id": "script_024:0051",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I had no idea what the “present” version of myself was supposed to mean, but whatever.{{TAG_01}}",
+    "jp": "“今の”って、どういう意味なんだろう。\\p;",
+    "ru": "Что значит “нынешний”, интересно...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 51
+  },
+  {
+    "id": "script_024:0052",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Either way, all I knew was Seira had never wanted to meet with me until now, no matter how badly I’d wanted it.{{TAG_01}}",
+    "jp": "これまでは、僕がどれだけ望んでも、星来は会いに来てくれなかった。\\p;",
+    "ru": "Как бы то ни было, а до сих пор Сэйра не желала со мной встречаться, как бы я ни мечтал.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 52
+  },
+  {
+    "id": "script_024:0053",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Use your brain now, peon. Consider the reason for my sister’s birth.”{{TAG_01}}",
+    "jp": "〔エリン〕「考えてみるがよい。姉様が生まれた理由を」\\p;",
+    "ru": "〔Эрин〕«Пошевели же мозгами, смерд. Поразмысли, зачем сестрица моя явилась на свет.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 53
+  },
+  {
+    "id": "script_024:0054",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“It seems you’ve sought self-repudiation to such an extent that you’ve forgotten even that.”{{TAG_01}}",
+    "jp": "〔エリン〕「おぬしは、己を否定しようとするあまり、そんな当たり前のことすら忘れてしまっていたんじゃ」\\p;",
+    "ru": "〔Эрин〕«Ты столь усердствовал в самоотрицании, что позабыл даже столь очевидные вещи.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 54
+  },
+  {
+    "id": "script_024:0055",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“The reason why Seira was born...?”{{TAG_01}}",
+    "jp": "〔拓巳〕「星来が、生まれた理由……」\\p;",
+    "ru": "〔Такуми〕«Причина, по которой родилась Сэйра...?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 55
+  },
+  {
+    "id": "script_024:0056",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Because... our love is pure? Because she’s my one true love?”{{TAG_01}}",
+    "jp": "〔拓巳〕「僕の、星来への純愛？」\\p;",
+    "ru": "〔Такуми〕«Потому что... моя любовь к Сэйре чиста?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 56
+  },
+  {
+    "id": "script_024:0057",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“False pretenses I sense, nitwit☆! Leave thoughts of pure love in the wastebin where they belong—they’re putrid!”{{TAG_01}}",
+    "jp": "〔エリン〕「気取るな、どたわけ☆　なにが純愛じゃ、キモいわ」\\p;",
+    "ru": "〔Эрин〕«Кривляться вздумал, олух☆ Какая там “чистая любовь” — мерзость одна.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 57
+  },
+  {
+    "id": "script_024:0058",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“You shut your whore mouth, woman... I can end you with a thought...”{{TAG_01}}",
+    "jp": "〔拓巳〕「お前、いつか殺す……」\\p;",
+    "ru": "〔Такуми〕«Заткнись, сука... Я тебя одной мыслью прикончу...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 58
+  },
+  {
+    "id": "script_024:0059",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“The reason is naught but your virgin lust and the hormone-filled erotic delusions that come packaged with it.”{{TAG_01}}",
+    "jp": "〔エリン〕「童貞の劣情と、エロ妄想。そうじゃろう？」\\p;",
+    "ru": "〔Эрин〕«Причина — твоя девственная похоть да сопутствующие ей эротические фантазии. Так ведь?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 59
+  },
+  {
+    "id": "script_024:0060",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Jesus. Talk about blunt.”{{TAG_01}}",
+    "jp": "〔拓巳〕「うわ。そんな、身も蓋もない……」\\p;",
+    "ru": "〔Такуми〕«Ух... Ну зачем же так в лоб...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 60
+  },
+  {
+    "id": "script_024:0061",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Blunt as it may be, it is the truth.”{{TAG_01}}",
+    "jp": "〔エリン〕「されど、本当のことじゃ」\\p;",
+    "ru": "〔Эрин〕«Пусть и в лоб, но это правда.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 61
+  },
+  {
+    "id": "script_024:0062",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Goodness me... How my dearest sister fancies you so...”{{TAG_01}}",
+    "jp": "〔エリン〕「まったく、姉様はあれほどおぬしのことを慕っとると言うのに」\\p;",
+    "ru": "〔Эрин〕«Подумать только... Сестрица так тебя почитает...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 62
+  },
+  {
+    "id": "script_024:0063",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“...and yet the likes of you seem to only carry thoughts of 3D women!”{{TAG_01}}",
+    "jp": "〔エリン〕「三次元女になどうつつを抜かしおって」\\p;",
+    "ru": "〔Эрин〕«...а ты, гляди ж, только о трёхмерных бабах и мыслишь!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 63
+  },
+  {
+    "id": "script_024:0064",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“What are you talking about? Seira tried to kill me.”{{TAG_01}}",
+    "jp": "〔拓巳〕「星来は、僕を殺そうとした」\\p;",
+    "ru": "〔Такуми〕«О чём ты вообще? Сэйра пыталась меня убить.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 64
+  },
+  {
+    "id": "script_024:0065",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Back in the Inokashira Line tunnel.{{TAG_01}}",
+    "jp": "あの、井乃頭線のトンネルで。\\p;",
+    "ru": "Тогда... в том тоннеле линии Инокасира.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 65
+  },
+  {
+    "id": "script_024:0066",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“You attempted to repudiate the second dimension, and that weakness was seized upon. Nothing more.”{{TAG_01}}",
+    "jp": "〔エリン〕「おぬしが二次元を否定しようとした。そこにつけ込まれただけじゃ」\\p;",
+    "ru": "〔Эрин〕«Ты сам вознамерился отвергнуть двумерный мир. Этим лишь и воспользовались. И ничего более.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 66
+  },
+  {
+    "id": "script_024:0067",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Was she talking about the whole {{TAG_01}}Noah II{{TAG_02}} thing...?{{TAG_03}}",
+    "jp": "\\c:$W(45);ノアⅡ\\c:0;か……。\\p;",
+    "ru": "Это она про {{TAG_01}}“Ноа II”{{TAG_02}}...?{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 67
+  },
+  {
+    "id": "script_024:0068",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“The perception is dependent upon that of the subject.”{{TAG_01}}",
+    "jp": "〔エリン〕「見る者によって、見え方も変わる」\\p;",
+    "ru": "〔Эрин〕«Всё зависит от того, кто смотрит.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 68
+  },
+  {
+    "id": "script_024:0069",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“For some, it may take on the appearance of a swarm of enormous insects.”{{TAG_01}}",
+    "jp": "〔エリン〕「ある者にとっては、巨大な羽虫の大群だったやもしれん」\\p;",
+    "ru": "〔Эрин〕«Для иного оно могло бы предстать роем гигантских крылатых тварей.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 69
+  },
+  {
+    "id": "script_024:0070",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“For others, it may take on the appearance of agents in black suits and sunglasses.”{{TAG_01}}",
+    "jp": "〔エリン〕「またある者にとっては、黒服にサングラスをかけたエージェントだったやもしれん」\\p;",
+    "ru": "〔Эрин〕«Для другого — агентами в чёрном и тёмных очках.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 70
+  },
+  {
+    "id": "script_024:0071",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Each has their own object of fear and discomposure.”{{TAG_01}}",
+    "jp": "〔エリン〕「その者にとって“なにが恐怖や動揺の対象となるのか”」\\p;",
+    "ru": "〔Эрин〕«Кто-то видит то, что внушает ему страх и смятение.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 71
+  },
+  {
+    "id": "script_024:0072",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...”{{TAG_01}}",
+    "jp": "〔拓巳〕「…………」\\p;",
+    "ru": "〔Такуми〕«...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 72
+  },
+  {
+    "id": "script_024:0073",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“<i_block>You</i_block> were the one who repudiated <i_block>her</i_block>, Nishijou Takumi.”{{TAG_01}}",
+    "jp": "〔エリン〕「否定したのはおぬしの方なんじゃよ、西條拓巳」\\p;",
+    "ru": "〔Эрин〕«Отверг <i_block>ты</i_block> — <i_block>её</i_block>, Нисидзё Такуми.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 73
+  },
+  {
+    "id": "script_024:0074",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“But... what am I supposed to do?! I can’t just keep living as a shut-in forever, goddammit...!”{{TAG_01}}",
+    "jp": "〔拓巳〕「だって、いつまでも、引きこもってちゃ、いられない」\\p;",
+    "ru": "〔Такуми〕«Но... что же мне делать?! Я не могу вечно жить затворником, чёрт побери...!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 74
+  },
+  {
+    "id": "script_024:0075",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Oh, Takki... There’s no need to get so worked up, pumpkin...”{{TAG_01}}",
+    "jp": "〔星来〕「無理しないで、タッキー」\\p;",
+    "ru": "〔Сэйра〕«Не надо так накручивать себя, Такки...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 75
+  },
+  {
+    "id": "script_024:0076",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Before I knew it, Seira was standing beside me.{{TAG_01}}",
+    "jp": "いつの間にか、すぐ横に、星来が立っていた。\\p;",
+    "ru": "Незаметно для себя я обнаружил, что Сэйра стоит прямо рядом.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 76
+  },
+  {
+    "id": "script_024:0077",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Surprisingly, though, this wasn’t much of a shock to me.{{TAG_01}}",
+    "jp": "僕は、自分でも意外なことに、驚かなかった。\\p;",
+    "ru": "И, как ни странно, я даже не удивился.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 77
+  },
+  {
+    "id": "script_024:0078",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Shut-in behavior being met with disdain only applies to reality.”{{TAG_01}}",
+    "jp": "〔エリン〕「引きこもり禁止なのは、現実での話じゃ」\\p;",
+    "ru": "〔Эрин〕«Запрет на затворничество касается лишь реальности.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 78
+  },
+  {
+    "id": "script_024:0079",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“In fact, in this world, there is no difference between being a shut-in and not. It means naught.”{{TAG_01}}",
+    "jp": "〔エリン〕「この世界においては、引きこもりもクソもない」\\p;",
+    "ru": "〔Эрин〕«В этом мире — что затворник, что нет, всё едино.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 79
+  },
+  {
+    "id": "script_024:0080",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Yeah! ’Cause staying here is basically the same as being a shut-in anyway, right-o?”{{TAG_01}}",
+    "jp": "〔星来〕「だって、この世界にいるってことはさ、引きこもってるのと、同じ意味っしょ？」\\p;",
+    "ru": "〔Сэйра〕«Ага! Ведь быть в этом мире — это всё равно что сидеть безвылазно дома, так ведь?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 80
+  },
+  {
+    "id": "script_024:0081",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Why did you shut yourself away into this world?”{{TAG_01}}",
+    "jp": "〔エリン〕「なぜおぬしは、この世界に引きこもった？」\\p;",
+    "ru": "〔Эрин〕«Почто ты затворился в этом мире?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 81
+  },
+  {
+    "id": "script_024:0082",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Because you carry regrets, yes?”{{TAG_01}}",
+    "jp": "〔エリン〕「なにか、心残りがあったんじゃろう？」\\p;",
+    "ru": "〔Эрин〕«Ибо осталось у тебя что-то на сердце, так ведь?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 82
+  },
+  {
+    "id": "script_024:0083",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“My shackle...”{{TAG_01}}",
+    "jp": "〔拓巳〕「枷……」\\p;",
+    "ru": "〔Такуми〕«Оковы мои…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 83
+  },
+  {
+    "id": "script_024:0084",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Seira was the thing shackling me.{{TAG_01}}",
+    "jp": "星来は、枷。\\p;",
+    "ru": "Сэйра и была моими оковами.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 84
+  },
+  {
+    "id": "script_024:0085",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She was the thing preventing me from ever waking up.{{TAG_01}}",
+    "jp": "だから僕は、目覚めることができずにいる。\\p;",
+    "ru": "Поэтому я и не могу пробудиться.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 85
+  },
+  {
+    "id": "script_024:0086",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "If I didn’t kill her, there’d be no waking up from this.{{TAG_01}}",
+    "jp": "星来を殺さないと、目覚めることはできない。\\p;",
+    "ru": "Не убью её — не проснусь.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 86
+  },
+  {
+    "id": "script_024:0087",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Don’t be deceived by 3D, you nitwit☆”{{TAG_01}}",
+    "jp": "〔エリン〕「三次元に騙されるでないわ、どたわけ☆」\\p;",
+    "ru": "〔Эрин〕«Не поддавайся обману трёхмерности, дуралей☆»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 87
+  },
+  {
+    "id": "script_024:0088",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“This whole time, Takki, I’ve wanted nothin’ more than to come be with you, ya big dum-dum☆...”{{TAG_01}}",
+    "jp": "〔星来〕「あたしは、ずっとタッキーに会いたかったんよ？　ぼけなす☆」\\p;",
+    "ru": "〔Сэйра〕«Я всё это время, Такки, больше всего хотела встретиться с тобой, дурачина☆…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 88
+  },
+  {
+    "id": "script_024:0089",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Look inwardly. Submit all of yourself toward yourself.”{{TAG_01}}",
+    "jp": "〔エリン〕「心のままに、己を見つめるがいい」\\p;",
+    "ru": "〔Эрин〕«Следуй велению сердца и вглядись в себя.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 89
+  },
+  {
+    "id": "script_024:0090",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Look at me, Takki...”{{TAG_01}}",
+    "jp": "〔星来〕「あたしを見て、タッキー」\\p;",
+    "ru": "〔Сэйра〕«Посмотри на меня, Такки…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 90
+  },
+  {
+    "id": "script_024:0091",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I, Takumi...”{{TAG_01}}",
+    "jp": "〔拓巳〕「僕は……」\\p;",
+    "ru": "〔Такуми〕«Я, Такуми…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 91
+  },
+  {
+    "id": "script_024:0092",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“You, peasant...”{{TAG_01}}",
+    "jp": "〔エリン〕「おぬしは」\\p;",
+    "ru": "〔Эрин〕«Ты, плебей…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 92
+  },
+  {
+    "id": "script_024:0093",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“You, my snookums...”{{TAG_01}}",
+    "jp": "〔星来〕「あなたは」\\p;",
+    "ru": "〔Сэйра〕«Ты, лапушка моя…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 93
+  },
+  {
+    "id": "script_024:0094",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Now renounce all 3D...”{{TAG_01}}",
+    "jp": "〔エリン〕「三次元よりも」\\p;",
+    "ru": "〔Эрин〕«А теперь отрекись от всей трёхмерности…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 94
+  },
+  {
+    "id": "script_024:0095",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“And declare that 2D...”{{TAG_01}}",
+    "jp": "〔星来〕「二次元の方が」\\p;",
+    "ru": "〔Сэйра〕«И объяви, что двумерность…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 95
+  },
+  {
+    "id": "script_024:0096",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira/Erin",
+    "speaker_jp": "星来・エリン",
+    "en": "〔Seira/Erin〕“...will forever be your love.”{{TAG_01}}{{TAG_02}}“...will forever be your love.”{{TAG_03}}",
+    "jp": "〔星来・エリン〕「大好きだ」\\n;\\ls;「大好きだ」\\p;",
+    "ru": "〔Сэйра/Эрин〕«…навеки будет твоей любовью.»{{TAG_01}}{{TAG_02}}«…навеки будет твоей любовью.»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\n;",
+      "{{TAG_02}}": "\\ls;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 96
+  },
+  {
+    "id": "script_024:0097",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Was I hallucinating?{{TAG_01}}",
+    "jp": "目の錯覚だろうか？\\p;",
+    "ru": "Это галлюцинация?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 97
+  },
+  {
+    "id": "script_024:0098",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Or was someone implanting a delusion into my dead spots?{{TAG_01}}",
+    "jp": "それともデッドスポットに誰かの妄想が埋め込まれたのか。\\p;",
+    "ru": "Или в дед-споты кто-то вживил чужое заблуждение?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 98
+  },
+  {
+    "id": "script_024:0099",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It was getting harder and harder to tell Seira and Erin apart; the distinction between them was fading.{{TAG_01}}",
+    "jp": "星来とエリンの見分けが付かなくなってきている。\\p;",
+    "ru": "Сэйру и Эрин становилось всё труднее различить; граница между ними таяла.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 99
+  },
+  {
+    "id": "script_024:0100",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The boundary in perception was becoming ambiguous.{{TAG_01}}",
+    "jp": "認識の境界が、曖昧になっている。\\p;",
+    "ru": "Граница восприятия становилась размытой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 100
+  },
+  {
+    "id": "script_024:0101",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The very concept of individuality was destabilizing.{{TAG_01}}",
+    "jp": "“個”を固定できない。\\p;",
+    "ru": "Само понятие «я» переставало быть устойчивым.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 101
+  },
+  {
+    "id": "script_024:0102",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "What was happening?{{TAG_01}}",
+    "jp": "なにが起きてる？\\p;",
+    "ru": "Что происходит?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 102
+  },
+  {
+    "id": "script_024:0103",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira/Erin",
+    "speaker_jp": "星来・エリン",
+    "en": "〔Seira/Erin〕“Take a look at your body, why don’tcha?”{{TAG_01}}{{TAG_02}}“Take a look at your body, why don’tcha?”{{TAG_03}}",
+    "jp": "〔星来・エリン〕「自分の身体、見てみたら？」\\n;\\ls;「自分の身体、見てみたら？」\\p;",
+    "ru": "〔Сэйра/Эрин〕«Глянь-ка на своё тело, а?»{{TAG_01}}{{TAG_02}}«Глянь-ка на своё тело, а?»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\n;",
+      "{{TAG_02}}": "\\ls;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 103
+  },
+  {
+    "id": "script_024:0104",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira/Erin",
+    "speaker_jp": "星来・エリン",
+    "en": "〔Seira/Erin〕“You’ll find it super special, I promise♪”{{TAG_01}}{{TAG_02}}“You’ll find it super special, I promise♪”{{TAG_03}}",
+    "jp": "〔星来・エリン〕「きっと、面白いからさ♪」\\n;\\ls;「きっと、面白いからさ♪」\\p;",
+    "ru": "〔Сэйра/Эрин〕«Там будет жутко любопытно, обещаю♪»{{TAG_01}}{{TAG_02}}«Там будет жутко любопытно, обещаю♪»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\n;",
+      "{{TAG_02}}": "\\ls;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 104
+  },
+  {
+    "id": "script_024:0105",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I could tell even without looking.{{TAG_01}}",
+    "jp": "見なくても、分かった。\\p;",
+    "ru": "Я понял это даже не глядя.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 105
+  },
+  {
+    "id": "script_024:0106",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My body was dissolving.{{TAG_01}}",
+    "jp": "僕の身体は、溶け出していた。\\p;",
+    "ru": "Моё тело таяло.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 106
+  },
+  {
+    "id": "script_024:0107",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Like melted ice cream, it seeped into the world around me.{{TAG_01}}",
+    "jp": "アイスクリームが溶けるように、世界へと、染み出していた。\\p;",
+    "ru": "Словно растаявшее мороженое, оно просачивалось в окружающий мир.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 107
+  },
+  {
+    "id": "script_024:0108",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The boundary between the world and my cognition collapsed.{{TAG_01}}",
+    "jp": "僕と、世界との、認識の境界が、崩れてきている。\\p;",
+    "ru": "Граница восприятия между мной и миром рушилась.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 108
+  },
+  {
+    "id": "script_024:0109",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira/Erin",
+    "speaker_jp": "星来・エリン",
+    "en": "〔Seira/Erin〕“Truth is, this world was one from the very beginning.”{{TAG_01}}{{TAG_02}}“Truth is, this world was one from the very beginning.”{{TAG_03}}",
+    "jp": "〔星来・エリン〕「この世界はさ、最初から、ひとつなんよ」\\n;\\ls;「この世界はさ、最初から、ひとつなんよ」\\p;",
+    "ru": "〔Сэйра/Эрин〕«Этот мир, знаешь ли, с самого начала был единым.»{{TAG_01}}{{TAG_02}}«Этот мир, знаешь ли, с самого начала был единым.»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\n;",
+      "{{TAG_02}}": "\\ls;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 109
+  },
+  {
+    "id": "script_024:0110",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It was exactly the same as back then.{{TAG_01}}",
+    "jp": "あのときと、同じだ。\\p;",
+    "ru": "Всё точно как тогда.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 110
+  },
+  {
+    "id": "script_024:0111",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Back when I’d gone up against {{TAG_01}}Norose{{TAG_02}} to destroy {{TAG_03}}Noah II{{TAG_04}}.{{TAG_05}}",
+    "jp": "\\c:$W(45);ノアⅡ\\c:0;を破壊するために、\\c:$W(46);野呂瀬\\c:0;の元に乗り込んだとき。\\p;",
+    "ru": "Когда я вломился к {{TAG_01}}Норосэ{{TAG_02}}, чтобы уничтожить {{TAG_03}}Ноа II{{TAG_04}}.{{TAG_05}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(46);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\c:$W(45);",
+      "{{TAG_04}}": "\\c:0;",
+      "{{TAG_05}}": "\\p;"
+    },
+    "line": 111
+  },
+  {
+    "id": "script_024:0112",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "His delusional attack had nearly robbed me of my form and shape as a human being.{{TAG_01}}",
+    "jp": "ヤツの妄想攻撃を食らって、僕は人の形を失いかけた。\\p;",
+    "ru": "Его атака заблуждениями едва не лишила меня человеческого облика.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 112
+  },
+  {
+    "id": "script_024:0113",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Was the same thing happening again?{{TAG_01}}",
+    "jp": "そのときと同じことが、また起きている？\\p;",
+    "ru": "Неужели то же самое повторяется?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 113
+  },
+  {
+    "id": "script_024:0114",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "No... It might’ve seemed like it was the same, but it felt... different.{{TAG_01}}",
+    "jp": "いや、同じように見えるけど、違う気がする。\\p;",
+    "ru": "Нет… Внешне то же, но ощущается… иначе.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 114
+  },
+  {
+    "id": "script_024:0115",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira/Erin",
+    "speaker_jp": "星来・エリン",
+    "en": "〔Seira/Erin〕“Both myself and Erin...”{{TAG_01}}{{TAG_02}}“Both myself and Erin...”{{TAG_03}}",
+    "jp": "〔星来・エリン〕「あたしとエリンも」\\n;\\ls;「あたしとエリンも」\\p;",
+    "ru": "〔Сэйра/Эрин〕«И я, и Эрин…»{{TAG_01}}{{TAG_02}}«И я, и Эрин…»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\n;",
+      "{{TAG_02}}": "\\ls;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 115
+  },
+  {
+    "id": "script_024:0116",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira/Erin",
+    "speaker_jp": "星来・エリン",
+    "en": "〔Seira/Erin〕“Both myself... and Takki...”{{TAG_01}}{{TAG_02}}“Both myself... and Takki...”{{TAG_03}}",
+    "jp": "〔星来・エリン〕「あたしと……タッキーも」\\n;\\ls;「あたしと……タッキーも」\\p;",
+    "ru": "〔Сэйра/Эрин〕«И я… и Такки…»{{TAG_01}}{{TAG_02}}«И я… и Такки…»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\n;",
+      "{{TAG_02}}": "\\ls;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 116
+  },
+  {
+    "id": "script_024:0117",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I finally understood what Erin had been telling me.{{TAG_01}}",
+    "jp": "今さら、エリンの言葉の意味を悟った。\\p;",
+    "ru": "Только теперь я понял смысл слов Эрин.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 117
+  },
+  {
+    "id": "script_024:0118",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Seira</i_block> <i_block>Orgel</i_block> <i_block>is</i_block> <i_block>an</i_block> <i_block>omnipresent</i_block> <i_block>existence.</i_block>{{TAG_01}}",
+    "jp": "――星来オルジェルは、遍在している。\\p;",
+    "ru": "<i_block>Сэйра</i_block> <i_block>Оргель</i_block> <i_block>—</i_block> <i_block>та,</i_block> <i_block>что</i_block> <i_block>вездесуща.</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 118
+  },
+  {
+    "id": "script_024:0119",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It all made sense now.{{TAG_01}}",
+    "jp": "当然だよな。\\p;",
+    "ru": "Теперь всё сходится.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 119
+  },
+  {
+    "id": "script_024:0120",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She had been born from my delusions, so only inside my delusions could she exist.{{TAG_01}}",
+    "jp": "星来は、僕の妄想から生まれた。僕の妄想の中でしか生きられない。\\p;",
+    "ru": "Она родилась из моих грёз, а значит, существовать могла лишь в моих грёзах.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 120
+  },
+  {
+    "id": "script_024:0121",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "This world, too, had been born from my delusions.{{TAG_01}}",
+    "jp": "この世界も、僕の妄想から生まれた。\\p;",
+    "ru": "Этот мир тоже родился из моих грёз.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 121
+  },
+  {
+    "id": "script_024:0122",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Why not come together?”{{TAG_01}}",
+    "jp": "〔星来〕「一緒になろう？」\\p;",
+    "ru": "〔Сэйра〕«Почему бы нам не стать единым целым?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 122
+  },
+  {
+    "id": "script_024:0123",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Everything began to fuse.{{TAG_01}}",
+    "jp": "溶けていく。\\p;",
+    "ru": "Всё начало сливаться.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 123
+  },
+  {
+    "id": "script_024:0124",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Erin into Seira.{{TAG_01}}",
+    "jp": "エリンは星来へと。\\p;",
+    "ru": "Эрин — в Сэйру.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 124
+  },
+  {
+    "id": "script_024:0125",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Seira into me.{{TAG_01}}",
+    "jp": "星来は僕へと。\\p;",
+    "ru": "Сэйра — в меня.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 125
+  },
+  {
+    "id": "script_024:0126",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Me into the world.{{TAG_01}}",
+    "jp": "僕は世界へと。\\p;",
+    "ru": "Я — в мир.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 126
+  },
+  {
+    "id": "script_024:0127",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "All, an omnipresent existence.{{TAG_01}}",
+    "jp": "遍在していく。\\p;",
+    "ru": "Всё — в вездесущее существование.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 127
+  },
+  {
+    "id": "script_024:0128",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I could feel it. I could feel Seira’s warmth. It felt so real...{{TAG_01}}",
+    "jp": "まるで現実としか思えない、星来の温もり。感触。\\p;",
+    "ru": "Я чувствовал это. Чувствовал тепло Сэйры. Оно было таким настоящим…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 128
+  },
+  {
+    "id": "script_024:0129",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She pushed herself inside me. I submitted myself to her tender embrace.{{TAG_01}}",
+    "jp": "僕の中へと入ってくる。僕を優しく抱擁する。\\p;",
+    "ru": "Она проникла в меня. Я отдался её нежным объятиям.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 129
+  },
+  {
+    "id": "script_024:0130",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“For so, soooo long, I’ve wanted to return to my little Takki... To be one again...”{{TAG_01}}",
+    "jp": "〔星来〕「タッキーと、こうしてひとつに戻れるのをさ、あたし、ずっと望んでたんだよ」\\p;",
+    "ru": "〔Сэйра〕«Я так, так, ооочень долго мечтала вернуться к своему Такки… Снова стать единой…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 130
+  },
+  {
+    "id": "script_024:0131",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Taku! Stop!”{{TAG_01}}",
+    "jp": "〔梨深〕「タク！　やめて！」\\p;",
+    "ru": "〔Рими〕«Таку! Перестань!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 131
+  },
+  {
+    "id": "script_024:0132",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Big Bro! You can’t leave me!”{{TAG_01}}",
+    "jp": "〔七海〕「おにぃ！　ナナを置いていかないで！」\\p;",
+    "ru": "〔Нанами〕«Братец! Не оставляй меня!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 132
+  },
+  {
+    "id": "script_024:0133",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Nishijou! Don’t do anything you might regret!”{{TAG_01}}",
+    "jp": "〔セナ〕「西條、早まるな！」\\p;",
+    "ru": "〔Сэна〕«Нисидзё! Не делай того, о чём пожалеешь!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 133
+  },
+  {
+    "id": "script_024:0134",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Takumi-shan! Wait-sies!”{{TAG_01}}",
+    "jp": "〔梢〕「拓巳しゃん！　待つのらー！」\\p;",
+    "ru": "〔Кодзуэ〕«Такуми-шааан! Подожди-и-си!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 134
+  },
+  {
+    "id": "script_024:0135",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Takumi! You must quell your wicked heart!”{{TAG_01}}",
+    "jp": "〔あやせ〕「邪心を振り払って、拓巳！」\\p;",
+    "ru": "〔Аясэ〕«Такуми! Ты должен усмирить своё порочное сердце!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 135
+  },
+  {
+    "id": "script_024:0136",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Nishijou-kun! Don’t go!”{{TAG_01}}",
+    "jp": "〔優愛〕「行っちゃダメです、西條くん！」\\p;",
+    "ru": "〔Юа〕«Нисидзё-кун! Не уходите!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 136
+  },
+  {
+    "id": "script_024:0137",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I could hear voices.{{TAG_01}}",
+    "jp": "声が聞こえる。\\p;",
+    "ru": "Я слышал голоса.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 137
+  },
+  {
+    "id": "script_024:0138",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Wait... voices?{{TAG_01}}",
+    "jp": "いや、声、なのかな？\\p;",
+    "ru": "Погоди… голоса?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 138
+  },
+  {
+    "id": "script_024:0139",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "No. Those weren’t voices. All I could hear was static. A discordant sea of static.{{TAG_01}}",
+    "jp": "僕の耳に届くのは、ノイズだけ。\\p;",
+    "ru": "Нет. Это были не голоса. Я слышал только помехи. Беснующееся море помех.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 139
+  },
+  {
+    "id": "script_024:0140",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“I’ve never been so happy in my whole darn life...”{{TAG_01}}",
+    "jp": "〔星来〕「嬉しい……」\\p;",
+    "ru": "〔Сэйра〕«Я никогда в жизни не была так счастлива…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 140
+  },
+  {
+    "id": "script_024:0141",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The only <i_block>voice</i_block> I could perceive was Seira’s.{{TAG_01}}",
+    "jp": "認識できる“声”は、星来だけ。\\p;",
+    "ru": "Единственный <i_block>голос</i_block>, который я различал, принадлежал Сэйре.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 141
+  },
+  {
+    "id": "script_024:0142",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“I’m so happy you chose me...”{{TAG_01}}",
+    "jp": "〔星来〕「あたしを、選んでくれたんだね」\\p;",
+    "ru": "〔Сэйра〕«Как же я счастлива, что ты выбрал меня…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 142
+  },
+  {
+    "id": "script_024:0143",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...Had I? Had I chosen her?{{TAG_01}}",
+    "jp": "選んだんだろうか？\\p;",
+    "ru": "…Неужели? Неужели я выбрал её?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 143
+  },
+  {
+    "id": "script_024:0144",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I had to have chosen her.{{TAG_01}}",
+    "jp": "きっと、選んだんだろう。\\p;",
+    "ru": "Должно быть, я выбрал её.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 144
+  },
+  {
+    "id": "script_024:0145",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Had I not chosen her... I wouldn’t be melting into the very world—merging with it.{{TAG_01}}",
+    "jp": "でないと、世界に溶け込むような状況にはならない。\\p;",
+    "ru": "Не выбери я её… я бы не таял в самом мире — не сливался бы с ним.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 145
+  },
+  {
+    "id": "script_024:0146",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Before I knew it, all form had been lost to me. My shape was gone.{{TAG_01}}",
+    "jp": "気が付けば、僕の形は喪われていて。\\p;",
+    "ru": "Не успел я опомниться, как всякая форма была утрачена. Мой облик исчез.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 146
+  },
+  {
+    "id": "script_024:0147",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My consciousness was diffusing from a microscale to a macroscale.{{TAG_01}}",
+    "jp": "意識はミクロからマクロへと拡散する。\\p;",
+    "ru": "Моё сознание рассеивалось от микро- к макромасштабу.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 147
+  },
+  {
+    "id": "script_024:0148",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Yet the sensation of my bodily flesh still persisted.{{TAG_01}}",
+    "jp": "でも、肉体の感覚は存在していた。\\p;",
+    "ru": "И всё же ощущение собственной плоти сохранялось.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 148
+  },
+  {
+    "id": "script_024:0149",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I became the very city of Shibuya.{{TAG_01}}",
+    "jp": "僕は渋谷の街そのものになっていた。\\p;",
+    "ru": "Я стал самим городом Сибуя.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 149
+  },
+  {
+    "id": "script_024:0150",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "With the station serving as my heart, sensation began to expand exponentially throughout the whole of the city.{{TAG_01}}",
+    "jp": "駅を中心にして、街全体まで行き渡るほどに“感覚”が引き伸ばされている。\\p;",
+    "ru": "Станция сделалась моим сердцем, а чувства растянулись на весь город.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 150
+  },
+  {
+    "id": "script_024:0151",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I simply lay there.{{TAG_01}}",
+    "jp": "僕はそこに横たわっている。\\p;",
+    "ru": "Я просто лежал.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 151
+  },
+  {
+    "id": "script_024:0152",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Rows upon rows of buildings of every size and scale erupted from my skin.{{TAG_01}}",
+    "jp": "僕の皮膚から、いくつものビルが生えている。\\p;",
+    "ru": "Ряды и ряды зданий всех размеров прорывались из моей кожи.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 152
+  },
+  {
+    "id": "script_024:0153",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Endless people and myriad vehicles crawled atop my body. It tickled, ever so slightly.{{TAG_01}}",
+    "jp": "たくさんの人、多くの車が、僕の肌の上を這い回る。\\p;",
+    "ru": "Бесконечные люди и неисчислимые машины ползали по моему телу. Было щекотно, совсем чуть-чуть.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 153
+  },
+  {
+    "id": "script_024:0154",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My gaze fixed itself upon the blue sky.{{TAG_01}}",
+    "jp": "わずかなくすぐったさを感じつつ、視線は青空に釘付けになっている。\\p;",
+    "ru": "Мой взгляд был прикован к синему небу.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 154
+  },
+  {
+    "id": "script_024:0155",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "A blanket of humongous clouds floated above me.{{TAG_01}}",
+    "jp": "いくつも連なる、大きな雲。\\p;",
+    "ru": "Надо мной плыло одеяло огромных облаков.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 155
+  },
+  {
+    "id": "script_024:0156",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "From there, the clouds all rapidly came together and changed into a form resembling that of a human.{{TAG_01}}",
+    "jp": "それらが急速に集まり、人の形へと変化していく。\\p;",
+    "ru": "Они стремительно собрались вместе и приняли очертания человека.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 156
+  },
+  {
+    "id": "script_024:0157",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I figured it was nothing more than an {{TAG_01}}optical illusion{{TAG_02}} at first, but no. It wasn’t. It wasn’t an illusion at all.{{TAG_03}}",
+    "jp": "はじめは、\\c:$W(45);錯視\\c:0;かと思った。でも、違う。\\p;",
+    "ru": "Сначала я подумал, что это всего лишь {{TAG_01}}оптическая иллюзия{{TAG_02}}, но нет. Это не так. Это вовсе не иллюзия.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 157
+  },
+  {
+    "id": "script_024:0158",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The dense cloud formation soon came to form a rough outline of someone.{{TAG_01}}",
+    "jp": "やがて密集した雲は、微妙な凹凸を形作っていき――\\p;",
+    "ru": "Плотное скопление облаков вскоре обрело смутные очертания кого-то.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 158
+  },
+  {
+    "id": "script_024:0159",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Then, the outline began to take on color.{{TAG_01}}",
+    "jp": "雲に色が付き――\\p;",
+    "ru": "Затем очертания начали обретать цвет.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 159
+  },
+  {
+    "id": "script_024:0160",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And then, at last, it took on the shape of Seira.{{TAG_01}}",
+    "jp": "星来の姿に変貌する。\\p;",
+    "ru": "И наконец, она обрела облик Сэйры.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 160
+  },
+  {
+    "id": "script_024:0161",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "A colossal Seira rested in the sky above, blanketing the entirety of Shibuya.{{TAG_01}}",
+    "jp": "渋谷全体を覆う、巨大な星来が、空に浮かんでいる。\\p;",
+    "ru": "Гигантская Сэйра нависла в небе, накрыв собой всю Сибую.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 161
+  },
+  {
+    "id": "script_024:0162",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My gaze was no longer able to see the blue sky—it was blocked by her figure.{{TAG_01}}",
+    "jp": "青空は星来に遮られ、僕の視界からは見えなくなった。\\p;",
+    "ru": "Голубого неба я больше не видел — его заслонила её фигура.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 162
+  },
+  {
+    "id": "script_024:0163",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I stared at Seira.{{TAG_01}}",
+    "jp": "星来は僕を見つめている。\\p;",
+    "ru": "Я уставился на Сэйру.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 163
+  },
+  {
+    "id": "script_024:0164",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Seira stared at me.{{TAG_01}}",
+    "jp": "僕は星来を見つめている。\\p;",
+    "ru": "Сэйра смотрела на меня.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 164
+  },
+  {
+    "id": "script_024:0165",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "One as Shibuya’s heavens, the other as Shibuya’s earth.{{TAG_01}}",
+    "jp": "渋谷の、天と地に分かれた僕たち。\\p;",
+    "ru": "Один — как небеса Сибуи, другая — как земля Сибуи.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 165
+  },
+  {
+    "id": "script_024:0166",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Her face, lit by a transient smile, shed a single tear.{{TAG_01}}",
+    "jp": "儚い微笑みを浮かべた星来の目から、涙が\\rs;一滴\\rt;ひとしずく\\re;、こぼれた。\\p;",
+    "ru": "На её лице, озарённом мимолётной улыбкой, навернулась одинокая слеза.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 166
+  },
+  {
+    "id": "script_024:0167",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The tear then descended upon the asphalt resting on the surface of my body, triggering an enormous ripple which engulfed hundreds upon hundreds of passersby.{{TAG_01}}",
+    "jp": "それは僕の身体の表面のアスファルトに落下し、何百人という通行人を巻き込みながら、巨大な波紋となって砕ける。\\p;",
+    "ru": "Она упала на асфальт — на поверхность моего тела — и, увлекая сотни прохожих, разбилась огромной рябью.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 167
+  },
+  {
+    "id": "script_024:0168",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But it made no difference to me. I didn’t care how many people that had just killed.{{TAG_01}}",
+    "jp": "でも、その滴が何人殺そうと、どうでもよかった。\\p;",
+    "ru": "Но мне было всё равно. Плевать, сколько людей она только что убила.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 168
+  },
+  {
+    "id": "script_024:0169",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I had no interest left in this miniature Shibuya.{{TAG_01}}",
+    "jp": "ミニチュア渋谷になんて、もう興味はなかった。\\p;",
+    "ru": "Миниатюрная Сибуя меня больше не интересовала.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 169
+  },
+  {
+    "id": "script_024:0170",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Besides, all those maggots crawling atop my body were nothing more than a delusion anyway.{{TAG_01}}",
+    "jp": "それに体表を這い回るウジ虫どもは、全部僕の妄想でしかないんだ。\\p;",
+    "ru": "К тому же все эти черви, ползающие по моей поверхности, — всего лишь мои фантазии.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 170
+  },
+  {
+    "id": "script_024:0171",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "As I gazed above, Seira reached out her hand toward me.{{TAG_01}}",
+    "jp": "星来が、手を伸ばしてきた。\\p;",
+    "ru": "Я глядел ввысь, а Сэйра протянула ко мне руку.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 171
+  },
+  {
+    "id": "script_024:0172",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "A colossal ladder connecting the heavens and the earth.{{TAG_01}}",
+    "jp": "それは、空と大地を繋ぐ巨大な梯子となる。\\p;",
+    "ru": "Огромная лестница, соединяющая небо и землю.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 172
+  },
+  {
+    "id": "script_024:0173",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I moved my own hand, and with it, the earth wavered, collapsing scores of buildings.{{TAG_01}}",
+    "jp": "僕が手を動かすと、大地が揺らいで多くのビルが倒壊した。\\p;",
+    "ru": "Я шевельнул рукой — и земля заколебалась, десятки зданий рухнули.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 173
+  },
+  {
+    "id": "script_024:0174",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I took her hand in mine and grasped it tightly.{{TAG_01}}",
+    "jp": "星来の手を、握りしめる。\\p;",
+    "ru": "Я взял её руку и крепко сжал.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 174
+  },
+  {
+    "id": "script_024:0175",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She was drawing closer and closer.{{TAG_01}}",
+    "jp": "距離が、近付く。\\p;",
+    "ru": "Расстояние сокращалось.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 175
+  },
+  {
+    "id": "script_024:0176",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Seira—the heavens, the very sky—poured down upon me.{{TAG_01}}",
+    "jp": "星来が――空が――落ちてくる。\\p;",
+    "ru": "Сэйра — небеса, само небо — падала на меня.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 176
+  },
+  {
+    "id": "script_024:0177",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "All space between heaven and earth disappeared.{{TAG_01}}",
+    "jp": "天と地の空隙は消失し。\\p;",
+    "ru": "Зазор между небом и землёй исчез.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 177
+  },
+  {
+    "id": "script_024:0178",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My lips met Seira’s.{{TAG_01}}",
+    "jp": "僕と星来は口づけを交わした。\\p;",
+    "ru": "Мои губы встретились с губами Сэйры.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 178
+  },
+  {
+    "id": "script_024:0179",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Mmm...”{{TAG_01}}",
+    "jp": "〔星来〕「んぅ……」\\p;",
+    "ru": "〔Сэйра〕«Ммм…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 179
+  },
+  {
+    "id": "script_024:0180",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Her tongue wriggled inside me, invading my mouth’s every corner—washing every nook, every cranny with the ambrosia of her endlessly sweet saliva.{{TAG_01}}",
+    "jp": "星来の舌が蠢き、僕の口に侵入し、甘い唾液が流し込まれてくる。\\p;",
+    "ru": "Её язык шевелился у меня во рту, вторгаясь в каждый уголок — омывая все закоулки нектаром её бесконечно сладкой слюны.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 180
+  },
+  {
+    "id": "script_024:0181",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Mm, aah... hahh, nnn...!”{{TAG_01}}",
+    "jp": "〔星来〕「はぁ……んっ……」\\p;",
+    "ru": "〔Сэйра〕«Мм, аа… хаа, ннн…!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 181
+  },
+  {
+    "id": "script_024:0182",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Entwining my tongue with her own, she took it in hers and sucked it firmly.{{TAG_01}}",
+    "jp": "僕の舌が絡み取られ、強く吸いつかれた。\\p;",
+    "ru": "Обвив мой язык своим, она втянула его и крепко засосала.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 182
+  },
+  {
+    "id": "script_024:0183",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Mmm... aah...!”{{TAG_01}}",
+    "jp": "〔星来〕「ちゅ……っ……」\\p;",
+    "ru": "〔Сэйра〕«Ммм… аа…!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 183
+  },
+  {
+    "id": "script_024:0184",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Having sensually violated every square centimeter of my mouth, her tongue finally withdrew from it, and she gently bit my lower lip.{{TAG_01}}",
+    "jp": "僕の口を犯していた星来の舌がようやく引っ込むと、今度は唇を優しく噛まれた。\\p;",
+    "ru": "Чувственно надругавшись над каждым сантиметром моего рта, её язык наконец отступил, а потом она нежно прикусила мою нижнюю губу.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 184
+  },
+  {
+    "id": "script_024:0185",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Hahh... hahh...”{{TAG_01}}",
+    "jp": "〔星来〕「はぁ……はぁ……」\\p;",
+    "ru": "〔Сэйра〕«Хаа… хаа…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 185
+  },
+  {
+    "id": "script_024:0186",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Oh, my snookums... I never wanna be apart again, Takki...”{{TAG_01}}",
+    "jp": "〔星来〕「もう、離さないでね、タッキー」\\p;",
+    "ru": "〔Сэйра〕«Ах, мой котик… Я больше никогда не хочу с тобой расставаться, Такки…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 186
+  },
+  {
+    "id": "script_024:0187",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Her silky, supple body began to overshadow my own.{{TAG_01}}",
+    "jp": "星来の柔らかな肉体が、僕に覆い被さる。\\p;",
+    "ru": "Её шелковистое, гибкое тело начало накрывать моё.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 187
+  },
+  {
+    "id": "script_024:0188",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And thus, we fused.{{TAG_01}}",
+    "jp": "そして――融合していく。\\p;",
+    "ru": "И вот — мы слились.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 188
+  },
+  {
+    "id": "script_024:0189",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Seira came inside me.{{TAG_01}}",
+    "jp": "僕の中に、星来が入ってくる。\\p;",
+    "ru": "Сэйра проникла внутрь меня.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 189
+  },
+  {
+    "id": "script_024:0190",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My skin.{{TAG_01}}",
+    "jp": "体表。\\p;",
+    "ru": "Кожа.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 190
+  },
+  {
+    "id": "script_024:0191",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My viscera.{{TAG_01}}",
+    "jp": "内臓。\\p;",
+    "ru": "Внутренности.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 191
+  },
+  {
+    "id": "script_024:0192",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My nerves.{{TAG_01}}",
+    "jp": "神経。\\p;",
+    "ru": "Нервы.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 192
+  },
+  {
+    "id": "script_024:0193",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My spirit.{{TAG_01}}",
+    "jp": "精神。\\p;",
+    "ru": "Дух.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 193
+  },
+  {
+    "id": "script_024:0194",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My consciousness.{{TAG_01}}",
+    "jp": "意識。\\p;",
+    "ru": "Сознание.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 194
+  },
+  {
+    "id": "script_024:0195",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My existence.{{TAG_01}}",
+    "jp": "存在。\\p;",
+    "ru": "Существование.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 195
+  },
+  {
+    "id": "script_024:0196",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My memories.{{TAG_01}}",
+    "jp": "記憶。\\p;",
+    "ru": "Память.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 196
+  },
+  {
+    "id": "script_024:0197",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Seira melted into me, eroding each element of my composition.{{TAG_01}}",
+    "jp": "僕を構成するあらゆる要素に、星来が侵食し、溶け込んでくる。\\p;",
+    "ru": "Сэйра вплавлялась в меня, разъедая каждый элемент, из которого я состою.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 197
+  },
+  {
+    "id": "script_024:0198",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But... it wasn’t uncomfortable, nor was it unpleasant.{{TAG_01}}",
+    "jp": "でも不快じゃない。\\p;",
+    "ru": "Но… это не было ни неприятно, ни отвратительно.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 198
+  },
+  {
+    "id": "script_024:0199",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "No...{{TAG_01}}",
+    "jp": "むしろ――\\p;",
+    "ru": "Нет…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 199
+  },
+  {
+    "id": "script_024:0200",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "No, I was filled with such ecstasy that my consciousness nearly gave out from under me. The sheer, amazing insanity of it all was hard to comprehend.{{TAG_01}}",
+    "jp": "自意識が消失しそうになるほどのエクスタシーで、頭がおかしくなってしまいそうだった。\\p;",
+    "ru": "Нет, меня захлестнул такой экстаз, что сознание едва не покинуло меня. Осознать всё это безумие было невозможно.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 200
+  },
+  {
+    "id": "script_024:0201",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I wanted to surrender myself to this pleasure forever.{{TAG_01}}",
+    "jp": "この快楽に、いつまでも身を任せていたい。\\p;",
+    "ru": "Я хотел навеки отдаться этому наслаждению.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 201
+  },
+  {
+    "id": "script_024:0202",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I wanted to be connected with Seira forever.{{TAG_01}}",
+    "jp": "星来と、いつまでも繋がっていたい。\\p;",
+    "ru": "Я хотел навеки быть соединённым с Сэйрой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 202
+  },
+  {
+    "id": "script_024:0203",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My consciousness diffused, my existence now innumerable particles.{{TAG_01}}",
+    "jp": "意識が、拡散する。無数の粒となってばらまかれる。\\p;",
+    "ru": "Сознание рассеивалось. Существование рассыпалось на бесчисленные крупицы.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 203
+  },
+  {
+    "id": "script_024:0204",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The next thing I knew, the whole of my surroundings was a pure white.{{TAG_01}}",
+    "jp": "気が付けば、周囲は完全なる白。\\p;",
+    "ru": "Когда я очнулся, всё вокруг было абсолютно белым.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 204
+  },
+  {
+    "id": "script_024:0205",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I felt a warm, endlessly comforting sensation, as if floating in a sea of amniotic fluid.{{TAG_01}}",
+    "jp": "羊水の中にいるかのような、温かな浮遊感。\\p;",
+    "ru": "Тёплое, бесконечно уютное чувство, будто я парю в море околоплодных вод.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 205
+  },
+  {
+    "id": "script_024:0206",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I could feel all of the chaos contained within me.{{TAG_01}}",
+    "jp": "僕の中にすべての\\rs;混沌\\rt;カオス\\re;が収まり。\\p;",
+    "ru": "Я чувствовал весь хаос, заключённый внутри меня.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 206
+  },
+  {
+    "id": "script_024:0207",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The world turned to nothing. Nothingness was all there was.{{TAG_01}}",
+    "jp": "世界は無となり。\\p;",
+    "ru": "Мир обратился в ничто. И не было ничего, кроме этого ничто.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 207
+  },
+  {
+    "id": "script_024:0208",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“I love you to death.”{{TAG_01}}",
+    "jp": "〔星来〕「大好き」\\p;",
+    "ru": "〔Сэйра〕«Люблю тебя до безумия.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 208
+  },
+  {
+    "id": "script_024:0209",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "With the most beautiful voice I’d ever heard singing sweetly to me...{{TAG_01}}",
+    "jp": "そんな、愛おしい声を聞きながら。\\p;",
+    "ru": "Под самый красивый голос, что я когда-либо слышал, нежно поющий мне…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 209
+  },
+  {
+    "id": "script_024:0210",
+    "file": "CHLCC_AA20.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...I cradled my knees to my chest... and fell into a deep, dark sleep.{{TAG_01}}",
+    "jp": "僕は、膝を抱えて、眠りについた。\\p;",
+    "ru": "…Я обхватил колени и провалился в глубокий тёмный сон.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 210
+  }
 ]

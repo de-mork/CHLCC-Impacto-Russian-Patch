@@ -1,2924 +1,2924 @@
 [
- {
-  "id": "script_044:0000",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My head was in the clouds.{{TAG_01}}",
-  "jp": "気持ちが、フワフワしている。\\p;",
-  "ru": "Голова у меня была в облаках.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 0
- },
- {
-  "id": "script_044:0001",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I couldn’t seem to get my feet back on the ground.{{TAG_01}}",
-  "jp": "地に足が付いていない。\\p;",
-  "ru": "А ноги словно не касались земли.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 1
- },
- {
-  "id": "script_044:0002",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "At the same time, though, it was weird—my memories starting from yesterday evening onward were pretty fuzzy.{{TAG_01}}",
-  "jp": "昨日の夕方からの記憶が、曖昧だ。\\p;",
-  "ru": "И вместе с тем странно: воспоминания со вчерашнего вечера у меня какие-то смутные.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 2
- },
- {
-  "id": "script_044:0003",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I knew I’d been walking around Shibuya looking for Seira—as had basically become routine at this point—but I couldn’t remember exactly where I’d actually gone.{{TAG_01}}",
-  "jp": "例によって、星来を捜して渋谷を歩き回っていた気がするけど、どこを歩いたのかはっきり思い出せない。\\p;",
-  "ru": "Кажется, я как обычно бродил по Сибуе в поисках Сэйры, но вот где именно ходил — вспомнить не могу.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 3
- },
- {
-  "id": "script_044:0004",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I couldn’t even remember what I’d eaten for dinner.{{TAG_01}}",
-  "jp": "夕食になにを食べたのかも、覚えていない。\\p;",
-  "ru": "Не помню даже, что ел на ужин.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 4
- },
- {
-  "id": "script_044:0005",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "What I did remember though...{{TAG_01}}",
-  "jp": "……昨日。\\p;",
-  "ru": "А вот что помню…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 5
- },
- {
-  "id": "script_044:0006",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...was that I’d kissed my sister.{{TAG_01}}",
-  "jp": "僕は、妹とキスをした。\\p;",
-  "ru": "…что поцеловал собственную сестру.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 6
- },
- {
-  "id": "script_044:0007",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I could still feel the softness of her lips against my own.{{TAG_01}}",
-  "jp": "七海の唇の柔らかな感触を、いまだ鮮明に思い出すことができる。\\p;",
-  "ru": "Мягкость её губ я до сих пор чувствую отчётливо.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 7
- },
- {
-  "id": "script_044:0008",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Her teary eyes... her warmth... her breaths... her voice...{{TAG_01}}",
-  "jp": "七海の潤んだ瞳や、七海の身体の温もりや、七海の吐息、七海の声。\\p;",
-  "ru": "Её влажные глаза… её тепло… её дыхание… её голос…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 8
- },
- {
-  "id": "script_044:0009",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Ever since that kiss, all I’d been able to think about was my day with Nanami. And when I said all, I really meant <i_block>all</i_block>—I physically couldn’t think about anything else.{{TAG_01}}",
-  "jp": "昨日の七海に関する記憶のすべてが、あのキス以来、僕の脳裏をずっとぐるぐる回っている。\\p;",
-  "ru": "С того поцелуя <i_block>всё</i_block>, что связано с Нанами, крутится у меня в голове.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 9
- },
- {
-  "id": "script_044:0010",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It made it practically impossible to get anything done.{{TAG_01}}",
-  "jp": "というか、それ以外のことを考えられない。なにも手に付かない。\\p;",
-  "ru": "Точнее, я вообще не могу думать ни о чём другом. Руки ни до чего не доходят.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 10
- },
- {
-  "id": "script_044:0011",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "How had the two of us gotten to this point...?{{TAG_01}}",
-  "jp": "どうしてこうなった？\\p;",
-  "ru": "Как мы вообще до такого дошли…?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 11
- },
- {
-  "id": "script_044:0012",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Just the idea that I had to go to school today made me want to become an hero.{{TAG_01}}",
-  "jp": "学校に行くのが憂鬱だった。\\p;",
-  "ru": "Одна мысль о том, что сегодня надо в школу, вгоняла меня в тоску.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 12
- },
- {
-  "id": "script_044:0013",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It’d been a decently long time since I’d last felt like that.{{TAG_01}}",
-  "jp": "この感覚は久しぶりだ。\\p;",
-  "ru": "Такое чувство у меня давненько не появлялось.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 13
- },
- {
-  "id": "script_044:0014",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Or at least, it hadn’t happened since I’d entered my image world.{{TAG_01}}",
-  "jp": "少なくとも、この心象世界に来てからは、一度もなかった。\\p;",
-  "ru": "По крайней мере, с тех пор как я попал в этот мир образов, — ни разу.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 14
- },
- {
-  "id": "script_044:0015",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Fuck...</i_block> <i_block>What</i_block> <i_block>do</i_block> <i_block>I</i_block> <i_block>do</i_block> <i_block>if</i_block> <i_block>I</i_block> <i_block>bump</i_block> <i_block>into</i_block> <i_block>Nanami?</i_block>{{TAG_01}}",
-  "jp": "――もし七海と顔を合わせたらどうしよう。\\p;",
-  "ru": "<i_block>Бля...</i_block> <i_block>Что</i_block> <i_block>делать,</i_block> <i_block>если</i_block> <i_block>встречу</i_block> <i_block>Нанами?</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 15
- },
- {
-  "id": "script_044:0016",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I wasn’t sure I’d be able to face her after what had happened.{{TAG_01}}",
-  "jp": "なんか、まともに顔も見られないような気がする。\\p;",
-  "ru": "Кажется, я даже взглянуть ей в лицо толком не смогу.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 16
- },
- {
-  "id": "script_044:0017",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Knowing her, she’d probably treat me like I was a total freak and that she couldn’t believe I was her big brother.{{TAG_01}}",
-  "jp": "七海は七海で、どうせ僕のことを変態兄貴として扱うんだ。\\p;",
-  "ru": "Нанами есть Нанами — всё равно будет смотреть на меня как на братца-извращенца.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 17
- },
- {
-  "id": "script_044:0018",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Honestly, it’d make total sense if she hated me now.{{TAG_01}}",
-  "jp": "軽蔑されてもおかしくない。\\p;",
-  "ru": "Неудивительно, если она теперь меня презирает.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 18
- },
- {
-  "id": "script_044:0019",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Not that I’d really care—she could straight-up despise me if she wanted.{{TAG_01}}",
-  "jp": "七海に嫌われても別にどうでもいいけど――\\p;",
-  "ru": "Да и по хуй, если честно, — пусть хоть презирает, мне без разницы.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 19
- },
- {
-  "id": "script_044:0020",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...Or at least, that was what I was <i_block>trying</i_block> to convince myself of—so why wouldn’t my stupid fucking brain stop thinking about yesterday?!{{TAG_01}}",
-  "jp": "嫌われてもいい、と思いつつ、なんであのときのことを思い出すんだよ！\\p;",
-  "ru": "…по крайней мере, я <i_block>пытался</i_block> себя в этом убедить — так какого хуя мой тупой мозг всё возвращается ко вчерашнему дню?!{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 20
- },
- {
-  "id": "script_044:0021",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Nanami...</i_block> <i_block>I</i_block> <i_block>hope</i_block> <i_block>she’s</i_block> <i_block>not</i_block> <i_block>mad</i_block> <i_block>at</i_block> <i_block>me...</i_block>{{TAG_01}}",
-  "jp": "七海……怒ってないかな……。\\p;",
-  "ru": "<i_block>Нанами...</i_block> <i_block>Надеюсь,</i_block> <i_block>она</i_block> <i_block>не</i_block> <i_block>злится</i_block> <i_block>на</i_block> <i_block>меня...</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 21
- },
- {
-  "id": "script_044:0022",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I subconsciously touched my fingers to my lips, only to immediately stop myself.{{TAG_01}}",
-  "jp": "無意識のうちに、僕は自分の唇を指先で撫でていた。\\p;",
-  "ru": "Я сам того не заметил, как провёл кончиками пальцев по своим губам.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 22
- },
- {
-  "id": "script_044:0023",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I couldn’t believe I’d just done that—I couldn’t believe I’d just done something so fucking gross.{{TAG_01}}",
-  "jp": "すぐに気付いて、自分のキモさに愕然となる。\\p;",
-  "ru": "Тут же опомнился и ужаснулся, какой же я мерзкий.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 23
- },
- {
-  "id": "script_044:0024",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She was my blood-related sister, for fuck’s sake!{{TAG_01}}",
-  "jp": "実の妹だぞ！？\\p;",
-  "ru": "Она же моя родная сестра!{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 24
- },
- {
-  "id": "script_044:0025",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...Wait. Wait a second here. If I had been born from a delusion, that meant we technically weren’t related by blood... Then again, since I had inherited “{{TAG_01}}Shogun{{TAG_02}}”’s memories, I held the memories of Nanami’s blood-related older brother, <i_block>Nishijou</i_block> <i_block>Takumi</i_block>.{{TAG_03}}",
-  "jp": "だが待て。僕は妄想から生まれた存在だから、厳密には血は繋がってないぞ。『\\c:$W(45);将軍\\c:0;』から記憶を受け継いでるから、七海の実の兄であるニシジョウタクミとしての記憶は持ってるけど。\\p;",
-  "ru": "Но постой. Я ведь рождён из домысла, так что кровного родства у нас строго говоря нет. Память я унаследовал от «{{TAG_01}}Сёгун{{TAG_02}}», так что воспоминания <i_block>Нисидзё Такуми</i_block>, родного брата Нанами, у меня есть.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 25
- },
- {
-  "id": "script_044:0026",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>...Also,</i_block> <i_block>for</i_block> <i_block>the</i_block> <i_block>record,</i_block> <i_block>everyone</i_block> <i_block>agrees</i_block> <i_block>that</i_block> <i_block>the</i_block> <i_block>blood-related</i_block> <i_block>younger</i_block> <i_block>sister</i_block> <i_block>route</i_block> <i_block>is</i_block> <i_block>both</i_block> <i_block>moe</i_block> <i_block>as</i_block> <i_block>fuck</i_block> <i_block>and</i_block> <i_block>hot</i_block> <i_block>as</i_block> <i_block>fuck.</i_block> <i_block>(Note:</i_block> <i_block>Only</i_block> <i_block>applies</i_block> <i_block>to</i_block> <i_block>2D.)</i_block>{{TAG_01}}",
-  "jp": "……実妹ルートって萌えるよね。※ただし二次元に限る。\\p;",
-  "ru": "…<i_block>И</i_block> <i_block>кстати,</i_block> <i_block>все</i_block> <i_block>согласятся:</i_block> <i_block>роут</i_block> <i_block>с</i_block> <i_block>родной</i_block> <i_block>младшей</i_block> <i_block>сестрой</i_block> <i_block>—</i_block> <i_block>это</i_block> <i_block>пиздец</i_block> <i_block>как</i_block> <i_block>моэ</i_block> <i_block>и</i_block> <i_block>горячо.</i_block> <i_block>(Примечание:</i_block> <i_block>только</i_block> <i_block>для</i_block> <i_block>2D.)</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 26
- },
- {
-  "id": "script_044:0027",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Blood-related what now?”{{TAG_01}}",
-  "jp": "〔梨深〕「じつまい？」\\p;",
-  "ru": "〔Рими〕«Родная... кто?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 27
- },
- {
-  "id": "script_044:0028",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Aaaahh!”{{TAG_01}}",
-  "jp": "〔拓巳〕「うわあっ！」\\p;",
-  "ru": "〔Такуми〕«Аааах!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 28
- },
- {
-  "id": "script_044:0029",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“G’morning, Taku♪”{{TAG_01}}",
-  "jp": "〔梨深〕「タク、おはよー♪」\\p;",
-  "ru": "〔Рими〕«Доброе утро, Таку♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 29
- },
- {
-  "id": "script_044:0030",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Without me even realizing, Rimi had come up to me and was now standing right in front of me.{{TAG_01}}",
-  "jp": "いつの間にか梨深がすぐ横に立っていた。\\p;",
-  "ru": "Я и не заметил, как Рими очутилась прямо передо мной.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 30
- },
- {
-  "id": "script_044:0031",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Forget about that, though—when had I started talking out loud?{{TAG_01}}",
-  "jp": "というか、いつの間にか僕は思考を口に出してしまっていたのか？\\p;",
-  "ru": "И вообще — когда это я начал разговаривать вслух?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 31
- },
- {
-  "id": "script_044:0032",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Or... had she read my mind?!{{TAG_01}}",
-  "jp": "それとも……僕の思考を読まれた？\\p;",
-  "ru": "Или… она прочла мои мысли?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 32
- },
- {
-  "id": "script_044:0033",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Son</i_block> <i_block>of</i_block> <i_block>a...</i_block> <i_block>Go</i_block> <i_block>to</i_block> <i_block>hell,</i_block> <i_block>you</i_block> <i_block>freak-ass</i_block> <i_block>Peeping</i_block> <i_block>Tom!</i_block>{{TAG_01}}",
-  "jp": "くっ、この、のぞき魔めぇ……！\\p;",
-  "ru": "<i_block>Ух,</i_block> <i_block>ты...</i_block> <i_block>Чтоб</i_block> <i_block>тебя,</i_block> <i_block>чёртов</i_block> <i_block>подглядыватель!</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 33
- },
- {
-  "id": "script_044:0034",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“You didn’t wait for me, so I had to run after you all frantic-like!”{{TAG_01}}",
-  "jp": "〔梨深〕「タクが先に行っちゃうから、慌てて追いかけてきたんだよ」\\p;",
-  "ru": "〔Рими〕«Ты ушёл, не дождавшись, вот мне и пришлось бежать за тобой сломя голову!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 34
- },
- {
-  "id": "script_044:0035",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“We live in the same building now, so we should take advantage of that and walk together!”{{TAG_01}}",
-  "jp": "〔梨深〕「せっかく同じところに住んでるんだし、たまには一緒に行こうよ」\\p;",
-  "ru": "〔Рими〕«Мы же теперь живём в одном месте — вот и будем иногда ходить вместе!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 35
- },
- {
-  "id": "script_044:0036",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I-I guess...”{{TAG_01}}",
-  "jp": "〔拓巳〕「う、うん……」\\p;",
-  "ru": "〔Такуми〕«А-ага…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 36
- },
- {
-  "id": "script_044:0037",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“What’s wrong? You look like you didn’t sleep a wink last night.”{{TAG_01}}",
-  "jp": "〔梨深〕「どうかした？　なんか、元気ないみたいだけど」\\p;",
-  "ru": "〔Рими〕«Что случилось? Ты выглядишь так, будто всю ночь не спал.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 37
- },
- {
-  "id": "script_044:0038",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Don’t you worry, though♪ I’ll figure out a way to deal with Seira-chan—just you wait!”{{TAG_01}}",
-  "jp": "〔梨深〕「大丈夫だよ〜♪　星来ちゃんをなんとかする方法は、あたしがちゃんと考えてるから」\\p;",
-  "ru": "〔Рими〕«Не волнуйся♪ Я что-нибудь придумаю с Сэйрой-тян — вот увидишь!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 38
- },
- {
-  "id": "script_044:0039",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“I’m gonna get you out of here, Taku. It’s gonna be fine, I swear. All you gotta do is trust in me.”{{TAG_01}}",
-  "jp": "〔梨深〕「絶対にこの世界から、タクを脱出させてあげる。タクはなんにも心配しなくていいからね！」\\p;",
-  "ru": "〔Рими〕«Я вытащу тебя отсюда, Таку. Всё будет хорошо, обещаю. Просто поверь мне.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 39
- },
- {
-  "id": "script_044:0040",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Yeah, well, I’ve got the distinct feeling that if I trust you with everything, shit’s just gonna get way worse.”{{TAG_01}}",
-  "jp": "〔拓巳〕「……梨深に任せてたら、問題が雪だるま式に大変になっていく気がする」\\p;",
-  "ru": "〔Такуми〕«……Ну, у меня стойкое чувство, что если довериться тебе полностью, всё покатится как снежный ком.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 40
- },
- {
-  "id": "script_044:0041",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“What?! That was <i_block>so</i_block> uncalled for!”{{TAG_01}}",
-  "jp": "〔梨深〕「ええっ？　そんな言い方ひどいよタク〜」\\p;",
-  "ru": "〔Рими〕«Э?! Это <i_block>так</i_block> жестоко, Таку~»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 41
- },
- {
-  "id": "script_044:0042",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“But... I guess I do have to admit we’ve been going in circles lately...”{{TAG_01}}",
-  "jp": "〔梨深〕「よく空回りするのは認めるけど……」\\p;",
-  "ru": "〔Рими〕«Но... признаю, последнее время мы и правда топчемся на месте...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 42
- },
- {
-  "id": "script_044:0043",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Honestly, I couldn’t really care less about any of that right now.{{TAG_01}}",
-  "jp": "というか、そんなことは今はどうでもいいんだ……。\\p;",
-  "ru": "Да плевать мне сейчас на всё это.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 43
- },
- {
-  "id": "script_044:0044",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Realistically I should have, but I really didn’t.{{TAG_01}}",
-  "jp": "どうでもよくないけど、どうでもいい。\\p;",
-  "ru": "По уму не должно было быть плевать, но мне было плевать.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 44
- },
- {
-  "id": "script_044:0045",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“C’mon, let’s get to school! We’re gonna be late!”{{TAG_01}}",
-  "jp": "〔梨深〕「ほら、学校行こっ。遅刻しちゃうよ」\\p;",
-  "ru": "〔Рими〕«Ну, пошли в школу! Опоздаем!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 45
- },
- {
-  "id": "script_044:0046",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Rimi yanked me by the hand.{{TAG_01}}",
-  "jp": "梨深が手を引っ張ってくる。\\p;",
-  "ru": "Рими потащила меня за руку.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 46
- },
- {
-  "id": "script_044:0047",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I staggered a bit, but figured it wasn’t worth the effort to resist her.{{TAG_01}}",
-  "jp": "僕はよろけながら、仕方なく歩き出した。\\p;",
-  "ru": "Я пошатнулся, но решил, что упираться не стоит.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 47
- },
- {
-  "id": "script_044:0048",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "As always, Rimi had been completely unable to tell how I was actually feeling. She never had been able to read the room worth shit...{{TAG_01}}",
-  "jp": "相変わらず梨深は空気が読めないな。\\p;",
-  "ru": "Как всегда, Рими совершенно не читала атмосферу.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 48
- },
- {
-  "id": "script_044:0049",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Takumi-shan! Takumi-shaaan♪”{{TAG_01}}",
-  "jp": "〔梢〕「拓巳しゃん拓巳しゃーん♪」\\p;",
-  "ru": "〔Кодзуэ〕«Такуми-шааан! Такуми-шааан♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 49
- },
- {
-  "id": "script_044:0050",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "As soon as the bell for lunch rang, Kozupii rushed over to my desk.{{TAG_01}}",
-  "jp": "昼休みになると同時に、こずぴぃが僕の席に突進してきた。\\p;",
-  "ru": "Как только прозвенел звонок на обед, Кодзупи примчалась к моей парте.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 50
- },
- {
-  "id": "script_044:0051",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Todaisies, Kozupii made Takumi-shan some yummy-yum for his tummy-tum!”{{TAG_01}}",
-  "jp": "〔梢〕「今日はこずぴぃが、おべんと作ってきたのれす」\\p;",
-  "ru": "〔Кодзуэ〕«Сегодня Кодзупи сделала Такуми-шану вкусняшку для пузика, да-с♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 51
- },
- {
-  "id": "script_044:0052",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Eat it! Eat it, nom nommm!”{{TAG_01}}",
-  "jp": "〔梢〕「食べてー。食べて食ーべーてー」\\p;",
-  "ru": "〔Кодзуэ〕«Кушай! Кушай, ням-няммм!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 52
- },
- {
-  "id": "script_044:0053",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>STFUUUUUUUUU</i_block> <i_block>KOZUPIIIIIII!</i_block>{{TAG_01}}",
-  "jp": "こずぴぃＵＺＥＥＥＥ！\\p;",
-  "ru": "<i_block>ДА ЗАТКНИИИИСЬ</i_block> <i_block>КОДЗУПИИИИ!</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 53
- },
- {
-  "id": "script_044:0054",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "There were so many things wrong with this—no one had asked her to make me anything!{{TAG_01}}",
-  "jp": "そもそも誰も弁当を作ってきてくれなんて、頼んでないのに。\\p;",
-  "ru": "Тут уже столько всего было не так — никто не просил её мне готовить!{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 54
- },
- {
-  "id": "script_044:0055",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...Wait, did she even know how to cook?{{TAG_01}}",
-  "jp": "っていうか、こずぴぃって料理できるのか？\\p;",
-  "ru": "...Стой, а она вообще умеет готовить?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 55
- },
- {
-  "id": "script_044:0056",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Upi?”{{TAG_01}}",
-  "jp": "〔梢〕「うぴ？」\\p;",
-  "ru": "〔Кодзуэ〕«Упи?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 56
- },
- {
-  "id": "script_044:0057",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Yeah, didn’t think so. Epic fail.{{TAG_01}}",
-  "jp": "どう見てもできなさそうです。本当にありがとうございました。\\p;",
-  "ru": "Ага, так и думал. Эпичный фейл.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 57
- },
- {
-  "id": "script_044:0058",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "There was no doubt in my mind: if Kozupii had made it, forget food porn—that shit would’ve been food <i_block>gore</i_block>.{{TAG_01}}",
-  "jp": "間違いない。こずぴぃ弁当はグロ注意だ。\\p;",
-  "ru": "Сомнений нет: если это готовила Кодзупи, то это даже не фуд-порно — это фуд-<i_block>хоррор</i_block>.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 58
- },
- {
-  "id": "script_044:0059",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I-I’m not hungry... Just go give it to Rimi or Misumi-kun or something.”{{TAG_01}}",
-  "jp": "〔拓巳〕「ぼ、僕はお腹空いてないから、梨深か三住くんにでも、食べてもらいなよ」\\p;",
-  "ru": "〔Такуми〕«Я-я не голоден... Отдай лучше Рими или Мицуми-куну.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 59
- },
- {
-  "id": "script_044:0060",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Wehhhhh?!”{{TAG_01}}",
-  "jp": "〔梢〕「ふぇうー……」\\p;",
-  "ru": "〔Кодзуэ〕«Фэээ...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 60
- },
- {
-  "id": "script_044:0061",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Having said my piece, I left the classroom.{{TAG_01}}",
-  "jp": "言い訳して、僕は教室から出た。\\p;",
-  "ru": "Отговорившись, я вышел из класса.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 61
- },
- {
-  "id": "script_044:0062",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I then ran all the way to the courtyard. Now that I was safe, I let out a heavy sigh.{{TAG_01}}",
-  "jp": "中庭まで逃げてきて、ため息をついた。\\p;",
-  "ru": "Я убежал во двор и тяжело вздохнул.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 62
- },
- {
-  "id": "script_044:0063",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Huh... Why had I run away...?{{TAG_01}}",
-  "jp": "なんで、逃げてきたんだろう……。\\p;",
-  "ru": "А? С чего это я убежал...?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 63
- },
- {
-  "id": "script_044:0064",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Well, it made perfect sense to be afraid of Kozupii’s cooking—if it had come from her, the only place it belonged was in the garbage. ...At the same time, though, maybe it’d been a bit harsh to just blow her off like that without even examining the extent of the damage.{{TAG_01}}",
-  "jp": "確かにこずぴぃのグロ弁当が怖かったっていう理由もある。だけど、中身を確かめもせずに、一方的に拒否する必要なんて、なかったはず。\\p;",
-  "ru": "Страх перед жутким бэнто Кодзупи я понимаю — ему место только в мусорке. Но, наверное, не стоило так отшивать её, даже не проверив степень ущерба.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 64
- },
- {
-  "id": "script_044:0065",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Why had I reacted like that...?{{TAG_01}}",
-  "jp": "だったら、なんで――\\p;",
-  "ru": "Тогда почему я так среагировал...?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 65
- },
- {
-  "id": "script_044:0066",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Ulp... Not again...”{{TAG_01}}",
-  "jp": "〔拓巳〕「う……。まただよ……」\\p;",
-  "ru": "〔Такуми〕«У... Опять...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 66
- },
- {
-  "id": "script_044:0067",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My kiss with Nanami just would not leave my head.{{TAG_01}}",
-  "jp": "どうしても、七海とのキスを思い出してしまう。\\p;",
-  "ru": "Поцелуй с Нанами никак не выходил у меня из головы.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 67
- },
- {
-  "id": "script_044:0068",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "This had to be why I’d been acting so weird.{{TAG_01}}",
-  "jp": "そうだ、原因はこれだ。\\p;",
-  "ru": "Вот оно, причина.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 68
- },
- {
-  "id": "script_044:0069",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Yeah. There was no doubt in my mind. Ever since the day before, I’d been feeling very, very off.{{TAG_01}}",
-  "jp": "確信した。僕は昨日から、間違いなく動揺している。\\p;",
-  "ru": "Уверен. Со вчерашнего дня я определённо весь на нервах.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 69
- },
- {
-  "id": "script_044:0070",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Why was it getting to me so much?{{TAG_01}}",
-  "jp": "なんで、こんなにうろたえてるんだ？\\p;",
-  "ru": "Почему меня так колбасит?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 70
- },
- {
-  "id": "script_044:0071",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Was it just because I’d gotten freaky with my actual, real-life sister?{{TAG_01}}",
-  "jp": "リアル妹にハァハァしちゃったからか？\\p;",
-  "ru": "Из-за того, что я пускал слюни на собственную реальную сестру?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 71
- },
- {
-  "id": "script_044:0072",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "In the 2D world, that was just another Tuesday, but in the 3D one, it was a whole different can of worms.{{TAG_01}}",
-  "jp": "確かに二次元妹ならともかく、三次元妹はいろいろマズイよな。\\p;",
-  "ru": "С двумерной сестрой ещё куда ни шло, но трёхмерная — это уже совсем другой расклад.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 72
- },
- {
-  "id": "script_044:0073",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But was that really all it was?{{TAG_01}}",
-  "jp": "でも、ホントにそれだけか？\\p;",
-  "ru": "Но неужели дело только в этом?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 73
- },
- {
-  "id": "script_044:0074",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I wasn’t sure.{{TAG_01}}",
-  "jp": "分からない。\\p;",
-  "ru": "Не уверен.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 74
- },
- {
-  "id": "script_044:0075",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "For now though, I went ahead and grabbed some Cola from the courtyard’s vending machine in an attempt to cool off.{{TAG_01}}",
-  "jp": "頭を冷やすため、僕は中庭に設置されている自販機でコーラを買った。\\p;",
-  "ru": "А пока я решил охладить голову и купил колу в автомате во дворе.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 75
- },
- {
-  "id": "script_044:0076",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I gulped it down in one go.{{TAG_01}}",
-  "jp": "一気にあおる。\\p;",
-  "ru": "Выпил залпом.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 76
- },
- {
-  "id": "script_044:0077",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Whew... Cola on a hot summer day was a godsend. Truly, elixir intellectualis, {{TAG_01}}lol{{TAG_02}}.{{TAG_03}}",
-  "jp": "ふぅー。夏の暑い日に飲むコーラうめぇ\\c:$W(45);ｗ\\c:0;\\p;",
-  "ru": "Фух... В жару кола — просто благословение небес. Воистину эликсир интеллекта, {{TAG_01}}лол{{TAG_02}}.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 77
- },
- {
-  "id": "script_044:0078",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Oh god...”{{TAG_01}}",
-  "jp": "〔七海〕「うわ……」\\p;",
-  "ru": "〔Нанами〕«О боже...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 78
- },
- {
-  "id": "script_044:0079",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Someone’s voice startled me.{{TAG_01}}",
-  "jp": "ギクリとした。\\p;",
-  "ru": "Чей-то голос заставил меня вздрогнуть.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 79
- },
- {
-  "id": "script_044:0080",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“It’s you...”{{TAG_01}}",
-  "jp": "〔七海〕「おにぃ……」\\p;",
-  "ru": "〔Нанами〕«Это ты...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 80
- },
- {
-  "id": "script_044:0081",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Nanami?! Dammit, why’d she have to show up here <i_block>now</i_block> of all times?{{TAG_01}}",
-  "jp": "七海！？　なんでこいつが、こんなところにいるんだよ……。\\p;",
-  "ru": "Нанами?! Чёрт, какого хрена она явилась именно <i_block>сейчас</i_block>?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 81
- },
- {
-  "id": "script_044:0082",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Also, had she really just said, “Oh god”? What was her problem?! I had feelings too!{{TAG_01}}",
-  "jp": "あと、うわ、とか言うな。本気でヘコむだろ！\\p;",
-  "ru": "И вообще, не говори «ух ты»! Меня это реально убивает!{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 82
- },
- {
-  "id": "script_044:0083",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Well, not like I was any better—I’d been just about to say “ew” myself.{{TAG_01}}",
-  "jp": "まあ、僕も同様に“げげっ”と言いたくなったわけだが。\\p;",
-  "ru": "Ну, я и сам, честно говоря, чуть не выдал «бля-я-я».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 83
- },
- {
-  "id": "script_044:0084",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“...”{{TAG_01}}",
-  "jp": "〔七海〕「…………」\\p;",
-  "ru": "〔Нанами〕«...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 84
- },
- {
-  "id": "script_044:0085",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...”{{TAG_01}}",
-  "jp": "〔拓巳〕「…………」\\p;",
-  "ru": "〔Такуми〕«...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 85
- },
- {
-  "id": "script_044:0086",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "God... This was so awkward...{{TAG_01}}",
-  "jp": "う……。気まずい……。\\p;",
-  "ru": "Э-э-э... Как же неловко...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 86
- },
- {
-  "id": "script_044:0087",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Dammit,</i_block> <i_block>Nanami,</i_block> <i_block>why’s</i_block> <i_block>your</i_block> <i_block>face</i_block> <i_block>getting</i_block> <i_block>all</i_block> <i_block>red?</i_block>{{TAG_01}}",
-  "jp": "七海のヤツ、なぜか顔を赤くしてるし。\\p;",
-  "ru": "<i_block>Чёрт,</i_block> <i_block>Нанами,</i_block> <i_block>чего</i_block> <i_block>это</i_block> <i_block>ты</i_block> <i_block>так</i_block> <i_block>покраснела</i_block> <i_block>вся?</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 87
- },
- {
-  "id": "script_044:0088",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>And</i_block> <i_block>why</i_block> <i_block>are</i_block> <i_block>you</i_block> <i_block>being</i_block> <i_block>so</i_block> <i_block>quiet?!</i_block> <i_block>I</i_block> <i_block>can</i_block> <i_block>tell</i_block> <i_block>you</i_block> <i_block>have</i_block> <i_block>something</i_block> <i_block>to</i_block> <i_block>say,</i_block> <i_block>so</i_block> <i_block>just</i_block> <i_block>say</i_block> <i_block>it,</i_block> <i_block>for</i_block> <i_block>fuck’s</i_block> <i_block>sake!</i_block>{{TAG_01}}",
-  "jp": "なんだよその思わせぶりな態度は。ふざけるな。\\p;",
-  "ru": "<i_block>Да</i_block> <i_block>чего</i_block> <i_block>ты</i_block> <i_block>молчишь,</i_block> <i_block>я</i_block> <i_block>же</i_block> <i_block>вижу,</i_block> <i_block>что</i_block> <i_block>ты</i_block> <i_block>хочешь</i_block> <i_block>что-то</i_block> <i_block>сказать,</i_block> <i_block>так</i_block> <i_block>скажи</i_block> <i_block>уже,</i_block> <i_block>какого</i_block> <i_block>чёрта,</i_block> <i_block>не</i_block> <i_block>тяни</i_block> <i_block>кота</i_block> <i_block>за</i_block> <i_block>хвост!</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 88
- },
- {
-  "id": "script_044:0089",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Why</i_block> <i_block>can’t</i_block> <i_block>we</i_block> <i_block>just</i_block> <i_block>act</i_block> <i_block>like</i_block> <i_block>normal</i_block> <i_block>siblings?!</i_block> <i_block>We’re</i_block> <i_block>here</i_block> <i_block>in</i_block> <i_block>this</i_block> <i_block>deserted-ass</i_block> <i_block>courtyard,</i_block> <i_block>and</i_block> <i_block>all</i_block> <i_block>we’re</i_block> <i_block>doing</i_block> <i_block>is</i_block> <i_block>gazing</i_block> <i_block>at</i_block> <i_block>each</i_block> <i_block>other</i_block> <i_block>without</i_block> <i_block>saying</i_block> <i_block>a</i_block> <i_block>word!</i_block> <i_block>Are</i_block> <i_block>we</i_block> <i_block>stupid?!</i_block> <i_block>Wanna</i_block> <i_block>die?!</i_block>{{TAG_01}}",
-  "jp": "なんで兄妹が、人があまりいない中庭で、互いに顔を赤くしながら黙り込んでるんだよ！？　バカなの？　死ぬの！？\\p;",
-  "ru": "<i_block>И</i_block> <i_block>чего</i_block> <i_block>это</i_block> <i_block>брат</i_block> <i_block>с</i_block> <i_block>сестрой</i_block> <i_block>тут,</i_block> <i_block>в</i_block> <i_block>пустом</i_block> <i_block>дворе,</i_block> <i_block>молча</i_block> <i_block>сидят,</i_block> <i_block>оба</i_block> <i_block>краснеют,</i_block> <i_block>как</i_block> <i_block>дураки,</i_block> <i_block>и</i_block> <i_block>таращатся</i_block> <i_block>друг</i_block> <i_block>на</i_block> <i_block>друга?</i_block> <i_block>Мы</i_block> <i_block>что,</i_block> <i_block>вообще,</i_block> <i_block>совсем</i_block> <i_block>тупые,</i_block> <i_block>а?</i_block> <i_block>Сдохнуть,</i_block> <i_block>что</i_block> <i_block>ли,</i_block> <i_block>оба</i_block> <i_block>захотели?</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 89
- },
- {
-  "id": "script_044:0090",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“D-Do you need something?”{{TAG_01}}",
-  "jp": "〔七海〕「な、なんか用？」\\p;",
-  "ru": "〔Нанами〕«Т-тебе чего надо?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 90
- },
- {
-  "id": "script_044:0091",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Excuse me?”{{TAG_01}}",
-  "jp": "〔拓巳〕「はあ？」\\p;",
-  "ru": "〔Такуми〕«А?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 91
- },
- {
-  "id": "script_044:0092",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "After all that deafening silence, <i_block>that</i_block> was all she had to say?{{TAG_01}}",
-  "jp": "長い沈黙の末に出た言葉がそれですか。\\p;",
-  "ru": "После такой гробовой тишины <i_block>это</i_block> — всё, что она выдавила?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 92
- },
- {
-  "id": "script_044:0093",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Th-This is the courtyard!”{{TAG_01}}",
-  "jp": "〔拓巳〕「こ、ここは、中庭だぞっ」\\p;",
-  "ru": "〔Такуми〕«Э-это вообще-то двор!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 93
- },
- {
-  "id": "script_044:0094",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“If I wanted to ask you something, how the hell would I have known you’d randomly show up here?”{{TAG_01}}",
-  "jp": "〔拓巳〕「お前が、ここに現れるなんて、僕に分かるわけないだろ……！」\\p;",
-  "ru": "〔Такуми〕«С чего бы мне знать, что ты вдруг тут объявишься?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 94
- },
- {
-  "id": "script_044:0095",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“I mean, I dunno...”{{TAG_01}}",
-  "jp": "〔七海〕「どうだか」\\p;",
-  "ru": "〔Нанами〕«Ну, не знаю...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 95
- },
- {
-  "id": "script_044:0096",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Like, this world is your delusion and all, so...”{{TAG_01}}",
-  "jp": "〔七海〕「だってこの世界って、おにぃの妄想じゃん」\\p;",
-  "ru": "〔Нанами〕«Ведь этот мир — твои фантазии, так?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 96
- },
- {
-  "id": "script_044:0097",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Wouldn’t that make it easy for you to know exactly where I’m at, like, at all times?”{{TAG_01}}",
-  "jp": "〔七海〕「ナナがどこに行こうとしてるかとか、簡単に分かっちゃうんじゃないの？」\\p;",
-  "ru": "〔Нанами〕«Разве ты не должен в любой момент знать, где Нана и что она делает?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 97
- },
- {
-  "id": "script_044:0098",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Yeah, that makes total sense... NOT!”{{TAG_01}}",
-  "jp": "〔拓巳〕「あるあ……ねーよ」\\p;",
-  "ru": "〔Такуми〕«Ага, как же... НЕ-А!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 98
- },
- {
-  "id": "script_044:0099",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Although... if I <i_block>did</i_block> know all that, I could’ve definitely put all that knowledge to very, very good use... Fuhihi.{{TAG_01}}",
-  "jp": "分かったら分かったで、それはいろいろ面白いことに使えそうですけどね、ふひひ。\\p;",
-  "ru": "Хотя... кабы я <i_block>правда</i_block> всё это знал, можно было бы такое знание пустить в дело... Хи-хи-хи.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 99
- },
- {
-  "id": "script_044:0100",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“B-Besides, <i_block>you’re</i_block> the one who’s been wandering all around the school trying to find me. Isn’t that right?”{{TAG_01}}",
-  "jp": "〔拓巳〕「そ、そういうお前こそ、僕に会いたくて、校内をウロチョロしてたんじゃね？」\\p;",
-  "ru": "〔Такуми〕«А-а-а, так это <i_block>ты</i_block> сама носилась по школе в поисках меня. Так ведь?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 100
- },
- {
-  "id": "script_044:0101",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“How did—?!”{{TAG_01}}",
-  "jp": "〔七海〕「なっ……」\\p;",
-  "ru": "〔Нанами〕«Ты как...?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 101
- },
- {
-  "id": "script_044:0102",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“...”{{TAG_01}}",
-  "jp": "〔七海〕「…………」\\p;",
-  "ru": "〔Нанами〕«...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 102
- },
- {
-  "id": "script_044:0103",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Wait, what?{{TAG_01}}",
-  "jp": "あれ……？\\p;",
-  "ru": "Погоди, что?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 103
- },
- {
-  "id": "script_044:0104",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Under normal circumstances, she would’ve just spazzed out and screamed, “Whatever! Shut up, you big jerk!” or whatever at me and run off.{{TAG_01}}",
-  "jp": "いつもなら、“なんでよ！　おにぃのバカー！”って怒鳴ってくるはずなのに。\\p;",
-  "ru": "Обычно она бы тут же взорвалась и заорала «Да ну тебя! Заткнись, дурак!» — и убежала.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 104
- },
- {
-  "id": "script_044:0105",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "So why wasn’t she doing that here?{{TAG_01}}",
-  "jp": "なんでそこで、黙り込む？\\p;",
-  "ru": "Так чего же она сейчас молчит?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 105
- },
- {
-  "id": "script_044:0106",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Things were <i_block>really</i_block> gonna start to feel off if she didn’t start squawking like she always did.{{TAG_01}}",
-  "jp": "いつもみたいに、ギャーギャー文句付けてきてくれないと、調子狂うだろ……。\\p;",
-  "ru": "Если она не будет, как всегда, громко возмущаться, я <i_block>реально</i_block> с ума сойду...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 106
- },
- {
-  "id": "script_044:0107",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“...”{{TAG_01}}",
-  "jp": "〔七海〕「…………」\\p;",
-  "ru": "〔Нанами〕«...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 107
- },
- {
-  "id": "script_044:0108",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Nanami let her gaze fall to the ground; then, as if trying to ignore me, she headed straight to the vending machine without saying anything.{{TAG_01}}",
-  "jp": "七海はうなだれると、僕の存在を無視するかのように、自販機の前へ歩いていった。\\p;",
-  "ru": "Нанами потупилась, а затем, словно игнорируя меня, молча направилась к автомату.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 108
- },
- {
-  "id": "script_044:0109",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "However, right after she took out her wallet, she froze.{{TAG_01}}",
-  "jp": "でも、財布を取り出した状態で、固まってしまった。\\p;",
-  "ru": "Однако, едва достав кошелёк, она застыла.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 109
- },
- {
-  "id": "script_044:0110",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Huh? Why’d she stop?{{TAG_01}}",
-  "jp": "どうしたんだ？\\p;",
-  "ru": "А? Чего встала?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 110
- },
- {
-  "id": "script_044:0111",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Wait—don’t tell me she didn’t have enough money for a fucking <i_block>soda</i_block>?!{{TAG_01}}",
-  "jp": "あ、まさか、ジュースを買う金も持ち合わせてなかったとか？\\p;",
-  "ru": "Погоди — неужели у неё не хватает денег на какую-то паршивую <i_block>газировку</i_block>?!{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 111
- },
- {
-  "id": "script_044:0112",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Fuhihi, broke-ass loser. {{TAG_01}}Pwned{{TAG_02}}, {{TAG_03}}lmao{{TAG_04}}{{TAG_05}}",
-  "jp": "ふひひ、貧乏人が。ざまぁ\\c:$W(45);ｗｗｗ\\c:0;\\p;",
-  "ru": "Хи-хи-хи, нищебродка. {{TAG_01}}Получила{{TAG_02}}, {{TAG_03}}ах-ха-ха{{TAG_04}}{{TAG_05}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\c:$W(46);",
-   "{{TAG_04}}": "\\c:0;",
-   "{{TAG_05}}": "\\p;"
-  },
-  "line": 112
- },
- {
-  "id": "script_044:0113",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“H-Here.”{{TAG_01}}",
-  "jp": "〔拓巳〕「ほ、ほら」\\p;",
-  "ru": "〔Такуми〕«В-вот.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 113
- },
- {
-  "id": "script_044:0114",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Reluctantly, I took a single hundred-yen coin and held it out to her.{{TAG_01}}",
-  "jp": "渋々、七海の眼前に百円玉を差し出した。\\p;",
-  "ru": "Неохотно я протянул ей одну монетку в сотню иен.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 114
- },
- {
-  "id": "script_044:0115",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Huh...?”{{TAG_01}}",
-  "jp": "〔七海〕「えっ……？」\\p;",
-  "ru": "〔Нанами〕«Э...?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 115
- },
- {
-  "id": "script_044:0116",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Oh...”{{TAG_01}}",
-  "jp": "〔七海〕「あ……」\\p;",
-  "ru": "〔Нанами〕«А...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 116
- },
- {
-  "id": "script_044:0117",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“...”{{TAG_01}}",
-  "jp": "〔七海〕「…………」\\p;",
-  "ru": "〔Нанами〕«...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 117
- },
- {
-  "id": "script_044:0118",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Instead of taking it, though, Nanami just started fidgeting even more.{{TAG_01}}",
-  "jp": "七海はモジモジとしたまま、受け取ろうとしない。\\p;",
-  "ru": "Но вместо того чтобы взять, Нанами ещё пуще заёрзала.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 118
- },
- {
-  "id": "script_044:0119",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Take it...”{{TAG_01}}",
-  "jp": "〔拓巳〕「ほら」\\p;",
-  "ru": "〔Такуми〕«Бери же...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 119
- },
- {
-  "id": "script_044:0120",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I urged her to take the stupid coin.{{TAG_01}}",
-  "jp": "もう一度、受け取るように促した。\\p;",
-  "ru": "Я ещё раз велел ей взять эту дурацкую монету.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 120
- },
- {
-  "id": "script_044:0121",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But she just shook her head faintly.{{TAG_01}}",
-  "jp": "だが七海は、かすかに首を振った。\\p;",
-  "ru": "Но она лишь едва покачала головой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 121
- },
- {
-  "id": "script_044:0122",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“A-A hundred yen... isn’t enough...”{{TAG_01}}",
-  "jp": "〔七海〕「ひ、１００円じゃ……足りないもん……」\\p;",
-  "ru": "〔Нанами〕«С-сто йен… этого… мало…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 122
- },
- {
-  "id": "script_044:0123",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Nanami pointed to a Cola, the same drink I’d just bought.{{TAG_01}}",
-  "jp": "七海が指差したのは、僕がさっき買ったのと同じ、コーラだった。\\p;",
-  "ru": "Нанами указала на колу — ту же, что я только что купил.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 123
- },
- {
-  "id": "script_044:0124",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Sure enough, the amount displayed was 120 yen.{{TAG_01}}",
-  "jp": "金額表示は“￥１２０”。\\p;",
-  "ru": "На табло и правда значилось «￥120».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 124
- },
- {
-  "id": "script_044:0125",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“You don’t even have twenty yen? That’s pathetic.”{{TAG_01}}",
-  "jp": "〔拓巳〕「２０円すら、持ってないのか……。これはひどい」\\p;",
-  "ru": "〔Такуми〕«У тебя даже двадцати йен нет? Жалко.{{TAG_01}}»",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 125
- },
- {
-  "id": "script_044:0126",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Also, you’re a literal {{TAG_01}}Gigalomaniac{{TAG_02}}—can’t you just conjure up twenty yen?”{{TAG_03}}",
-  "jp": "〔拓巳〕「って言うか、七海も\\c:$W(45);ギガロマニアックス\\c:0;なんだから、２０円ぐらい、妄想で出せばいいだろ……」\\p;",
-  "ru": "〔Такуми〕«Да ты же сама {{TAG_01}}Гигаломаниак{{TAG_02}} — не можешь, что ли, двадцать йен из мыслей наколдовать?»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 126
- },
- {
-  "id": "script_044:0127",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“G-God, you’re so annoying.”{{TAG_01}}",
-  "jp": "〔七海〕「……う、うるさいなぁ」\\p;",
-  "ru": "〔Нанами〕«…У-у, зануда.{{TAG_01}}»",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 127
- },
- {
-  "id": "script_044:0128",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Ultimately, I had to give her both a hundred-yen coin and two ten-yen coins.{{TAG_01}}",
-  "jp": "仕方ないので１００円玉１枚と１０円玉２枚を、七海に差し出した。\\p;",
-  "ru": "В итоге пришлось дать ей одну монету в сто йен и две по десять.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 128
- },
- {
-  "id": "script_044:0129",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Rather than picking them up from my hand, though, she held out her own with her palm facing up.{{TAG_01}}",
-  "jp": "七海は僕の手から直接取ろうとせず、おずおずと掌を上にして待っている。\\p;",
-  "ru": "Но брать из моей руки она не стала — сама протянула раскрытую ладонь вверх.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 129
- },
- {
-  "id": "script_044:0130",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She was wanting me to drop the coins into her hand.{{TAG_01}}",
-  "jp": "そこに落とせ、ということらしい。\\p;",
-  "ru": "Мол, положи монеты ей туда.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 130
- },
- {
-  "id": "script_044:0131",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Jesus... Did she not even want to <i_block>touch</i_block> me now?{{TAG_01}}",
-  "jp": "僕とは指先が触れるのもイヤだ、という意思表示か？\\p;",
-  "ru": "Господи… Она теперь и <i_block>касаться</i_block> меня не хочет?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 131
- },
- {
-  "id": "script_044:0132",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "We’d literally kissed yesterday! What was her problem?{{TAG_01}}",
-  "jp": "昨日は、キスしたくせに……。\\p;",
-  "ru": "Мы же вчера буквально целовались! Что с ней не так?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 132
- },
- {
-  "id": "script_044:0133",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Wait,</i_block> <i_block>hold</i_block> <i_block>up,</i_block> <i_block>hold</i_block> <i_block>up,</i_block> <i_block>hold</i_block> <i_block>up!</i_block> <i_block>Hold</i_block> <i_block>those</i_block> <i_block>thoughts!</i_block>{{TAG_01}}",
-  "jp": "って、ダメだダメだダメだ！　意識するな！\\p;",
-  "ru": "<i_block>Стоп,</i_block> <i_block>стоп,</i_block> <i_block>стоп!</i_block> <i_block>Не</i_block> <i_block>думать</i_block> <i_block>об</i_block> <i_block>этом!</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 133
- },
- {
-  "id": "script_044:0134",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "If I started theorizing now, I’d end up losing all leverage I had.{{TAG_01}}",
-  "jp": "あのことを意識したら負けかなと思ってる。\\p;",
-  "ru": "Если я сейчас начну об этом думать — всё, проиграл.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 134
- },
- {
-  "id": "script_044:0135",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“...”{{TAG_01}}",
-  "jp": "〔七海〕「…………」\\p;",
-  "ru": "〔Нанами〕«…………»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 135
- },
- {
-  "id": "script_044:0136",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Once I dropped the coins, Nanami took them away without even so much as a thank you.{{TAG_01}}",
-  "jp": "小銭を落としたら、七海は礼すら言わずに受け取った。\\p;",
-  "ru": "Как только я уронил монеты, Нанами забрала их даже без спасибо.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 136
- },
- {
-  "id": "script_044:0137",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She then inserted them in the vending machine and bought a Cola without saying a word.{{TAG_01}}",
-  "jp": "黙ったままそれを自販機に入れ、コーラを買う。\\p;",
-  "ru": "Потом молча бросила их в автомат и купила колу.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 137
- },
- {
-  "id": "script_044:0138",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Wha...?”{{TAG_01}}",
-  "jp": "〔七海〕「あ……」\\p;",
-  "ru": "〔Нанами〕«А…?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 138
- },
- {
-  "id": "script_044:0139",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Upon crouching down to take the soda out, Nanami froze in place for the second time that day.{{TAG_01}}",
-  "jp": "しゃがみ込んでコーラを取り出した七海が、その姿勢のまま、また固まった。\\p;",
-  "ru": "Нанами присела, вытащила колу — и снова застыла в этой позе.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 139
- },
- {
-  "id": "script_044:0140",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Her gaze was locked onto the one I’d just bought.{{TAG_01}}",
-  "jp": "視線は、僕が持っているコーラの缶に向けられていた。\\p;",
-  "ru": "Её взгляд был прикован к банке колы у меня в руке.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 140
- },
- {
-  "id": "script_044:0141",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“You... got a Cola too...”{{TAG_01}}",
-  "jp": "〔七海〕「おにぃもコーラ……」\\p;",
-  "ru": "〔Нанами〕«Братец тоже колу…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 141
- },
- {
-  "id": "script_044:0142",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Her gaze shifted to meet my own.{{TAG_01}}",
-  "jp": "七海の視線が、そのまま僕の目に移動して――\\p;",
-  "ru": "Потом её взгляд переметнулся на мой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 142
- },
- {
-  "id": "script_044:0143",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“...”{{TAG_01}}",
-  "jp": "〔七海〕「…………」\\p;",
-  "ru": "〔Нанами〕«…………»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 143
- },
- {
-  "id": "script_044:0144",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...”{{TAG_01}}",
-  "jp": "〔拓巳〕「…………」\\p;",
-  "ru": "〔Такуми〕«…………»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 144
- },
- {
-  "id": "script_044:0145",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Ugh...{{TAG_01}}",
-  "jp": "う……。\\p;",
-  "ru": "У…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 145
- },
- {
-  "id": "script_044:0146",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "We were siblings, for fuck’s sake! Wh-Why were we staring at each other so awkwardly?!{{TAG_01}}",
-  "jp": "な、なんで僕らは、兄妹で見つめ合ってるんだ？\\p;",
-  "ru": "Мы же брат с сестрой, чёрт возьми! Ч-чего мы так неловко пялимся друг на друга?!{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 146
- },
- {
-  "id": "script_044:0147",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Jesus Christ, how were her eyes shimmering <i_block>even</i_block> <i_block>more</i_block> than before?! She looked like a chihuahua!{{TAG_01}}",
-  "jp": "しかも七海のヤツ、さっきよりも目がウルウルしてないか？　なんというチワワ状態！\\p;",
-  "ru": "Господи, да у неё глаза блестят <i_block>ещё</i_block> <i_block>сильнее</i_block>, чем раньше?! Чистокровная чихуахуа!{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 147
- },
- {
-  "id": "script_044:0148",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "God, they looked just like they had yesterday...{{TAG_01}}",
-  "jp": "このウルウルっぷりはまさに、昨日と同じ……。\\p;",
-  "ru": "Господи, этот влажный блеск — точь-в-точь как вчера…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 148
- },
- {
-  "id": "script_044:0149",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Nanami...”{{TAG_01}}",
-  "jp": "〔拓巳〕「七海……」\\p;",
-  "ru": "〔Такуми〕«Нанами…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 149
- },
- {
-  "id": "script_044:0150",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Without thinking, I took a step toward her.{{TAG_01}}",
-  "jp": "無意識のうちに、七海の方へ一歩、踏み出していた。\\p;",
-  "ru": "Не думая, я шагнул к ней.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 150
- },
- {
-  "id": "script_044:0151",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But right when I did, Nanami visibly shuddered and immediately took a few steps back.{{TAG_01}}",
-  "jp": "その瞬間、七海はビクッと身を震わせて、僕から逃げるように二、三歩後ずさる。\\p;",
-  "ru": "Но в тот же миг Нанами вздрогнула и поспешно отступила на пару шагов.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 151
- },
- {
-  "id": "script_044:0152",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She was keeping her eyes locked to the ground.{{TAG_01}}",
-  "jp": "視線はもう伏せられていた。\\p;",
-  "ru": "Взгляд её уже был опущен в пол.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 152
- },
- {
-  "id": "script_044:0153",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Despite that, though, I could still see just how red her face was. She looked like a tomato.{{TAG_01}}",
-  "jp": "けれど七海の顔が相変わらず真っ赤なのは分かった。\\p;",
-  "ru": "И всё же было видно, что лицо у неё по-прежнему красное, как помидор.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 153
- },
- {
-  "id": "script_044:0154",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Why was she blushing so hard?{{TAG_01}}",
-  "jp": "七海が顔を赤くしてるのは、なんでだ？\\p;",
-  "ru": "С чего это Нанами так покраснела?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 154
- },
- {
-  "id": "script_044:0155",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And why was <i_block>my</i_block> face feeling so hot, too?{{TAG_01}}",
-  "jp": "僕も顔が凄まじく火照っているのは、なんでだ？\\p;",
-  "ru": "И с чего у <i_block>меня</i_block> самого лицо горит?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 155
- },
- {
-  "id": "script_044:0156",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Why was I just as flustered as I’d been yesterday?{{TAG_01}}",
-  "jp": "僕は、昨日と同じように、動揺している？\\p;",
-  "ru": "Почему я так же растерян, как вчера?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 156
- },
- {
-  "id": "script_044:0157",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Big Bro... Your face is beet red right now...”{{TAG_01}}",
-  "jp": "〔七海〕「おにぃ……顔真っ赤だけど……」\\p;",
-  "ru": "〔Нанами〕«Братец… у тебя лицо красное…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 157
- },
- {
-  "id": "script_044:0158",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“S-So’s yours...”{{TAG_01}}",
-  "jp": "〔拓巳〕「お、お前こそ……」\\p;",
-  "ru": "〔Такуми〕«У т-тебя самой…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 158
- },
- {
-  "id": "script_044:0159",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“...”{{TAG_01}}",
-  "jp": "〔七海〕「…………」\\p;",
-  "ru": "〔Нанами〕«…………»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 159
- },
- {
-  "id": "script_044:0160",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...”{{TAG_01}}",
-  "jp": "〔拓巳〕「…………」\\p;",
-  "ru": "〔Такуми〕«…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 160
- },
- {
-  "id": "script_044:0161",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It wasn’t because of the summer heat that I was running so hot.{{TAG_01}}",
-  "jp": "やたら暑く感じるのは、夏だからっていうことだけじゃない。\\p;",
-  "ru": "Дело было не в летней жаре — меня так развезло не поэтому.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 161
- },
- {
-  "id": "script_044:0162",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Unable to control it, my gaze began to drift toward Nanami’s lips.{{TAG_01}}",
-  "jp": "僕の目は、どうしても七海の唇へと注がれてしまう。\\p;",
-  "ru": "Не в силах совладать с собой, я то и дело поглядывал на губы Нанами.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 162
- },
- {
-  "id": "script_044:0163",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I suddenly felt so thirsty that I couldn’t keep myself from chugging down my Cola.{{TAG_01}}",
-  "jp": "喉がカラカラに渇いてしまっていて、慌ててコーラで潤した。\\p;",
-  "ru": "В горле вдруг пересохло — я не выдержал и залпом глотнул колы.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 163
- },
- {
-  "id": "script_044:0164",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Somehow, though, almost like we were in sync, Nanami did the same exact thing at the same exact time.{{TAG_01}}",
-  "jp": "それとシンクロするかのように、七海も同じタイミングでコーラを飲む。\\p;",
-  "ru": "И Нанами словно в унисон со мной в тот же миг сделала то же самое.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 164
- },
- {
-  "id": "script_044:0165",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "When we lowered our cans, our eyes met once again.{{TAG_01}}",
-  "jp": "缶を傾けた状態でまたも目が合う。\\p;",
-  "ru": "Когда мы опустили банки, наши взгляды снова встретились.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 165
- },
- {
-  "id": "script_044:0166",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "A brother and sister gulping down the same drink in unison...{{TAG_01}}",
-  "jp": "兄妹でまったく同じ体勢で、まったく同じ飲み物を飲んでいるこの状況。\\p;",
-  "ru": "Брат и сестра разом, в одинаковых позах, тянут один и тот же напиток...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 166
- },
- {
-  "id": "script_044:0167",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Although it was nothing special, my heart began to beat faster.{{TAG_01}}",
-  "jp": "それだけのことなのに、胸の動悸が一段、跳ね上がった。\\p;",
-  "ru": "Вроде бы ничего особенного — но сердце забилось быстрее.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 167
- },
- {
-  "id": "script_044:0168",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“S-S-S...!”{{TAG_01}}",
-  "jp": "〔七海〕「ま、ま、ま……」\\p;",
-  "ru": "〔Нанами〕«М-м-м...!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 168
- },
- {
-  "id": "script_044:0169",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "As Nanami pulled the can away from her mouth, she forcibly and flusteredly broke the silence.{{TAG_01}}",
-  "jp": "口から缶を離した七海が、あわあわとしながらなにか口走る。\\p;",
-  "ru": "Отняв банку от губ, Нанами в растерянности что-то затараторила.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 169
- },
- {
-  "id": "script_044:0170",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Stop copying me!”{{TAG_01}}",
-  "jp": "〔七海〕「真似しないでよっ」\\p;",
-  "ru": "〔Нанами〕«Не передразнивай меня!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 170
- },
- {
-  "id": "script_044:0171",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I-I’m not copying you!”{{TAG_01}}",
-  "jp": "〔拓巳〕「し、してないっ」\\p;",
-  "ru": "〔Такуми〕«Я-я не передразниваю!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 171
- },
- {
-  "id": "script_044:0172",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I-I was drinking first!”{{TAG_01}}",
-  "jp": "〔拓巳〕「先に飲み始めたのは、ぼ、僕だっ」\\p;",
-  "ru": "〔Такуми〕«Я-я первый начал пить!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 172
- },
- {
-  "id": "script_044:0173",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“What, so you’re saying <i_block>I’m</i_block> copying <i_block>you</i_block>?!”{{TAG_01}}",
-  "jp": "〔七海〕「ナナがおにぃの真似したって言うの！？」\\p;",
-  "ru": "〔Нанами〕«То есть <i_block>Нана</i_block> передразнивает <i_block>тебя</i_block>?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 173
- },
- {
-  "id": "script_044:0174",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Am I wrong?!”{{TAG_01}}",
-  "jp": "〔拓巳〕「違うのかよ！？」\\p;",
-  "ru": "〔Такуми〕«А разве нет?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 174
- },
- {
-  "id": "script_044:0175",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Of freaking course you’re wrong, what?!”{{TAG_01}}",
-  "jp": "〔七海〕「違うに決まってんじゃん！」\\p;",
-  "ru": "〔Нанами〕«Конечно нет, что за бред?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 175
- },
- {
-  "id": "script_044:0176",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Okay, sure, whatever! But did you forget who just paid for your drink? The least you could do is thank me.”{{TAG_01}}",
-  "jp": "〔拓巳〕「どうでもいいけど、ジュース代おごってやったんだから、礼ぐらい言え！」\\p;",
-  "ru": "〔Такуми〕«Да ладно, плевать! Но ты забыла, кто тебе напиток оплатил? Спасибо хоть скажи.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 176
- },
- {
-  "id": "script_044:0177",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Like you’re one to talk!”{{TAG_01}}",
-  "jp": "〔七海〕「おにぃがそういうこと言うの！？」\\p;",
-  "ru": "〔Нанами〕«Кто бы говорил!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 177
- },
- {
-  "id": "script_044:0178",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“You never thank me when <i_block>I</i_block> bring you food!”{{TAG_01}}",
-  "jp": "〔七海〕「ナナがおにぃの部屋に差し入れ持っていっても、ありがとうの一言もないくせに！」\\p;",
-  "ru": "〔Нанами〕«Нана тебе в комнату вкусняшки таскает, а ты даже <i_block>спасибо</i_block> не скажешь!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 178
- },
- {
-  "id": "script_044:0179",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“<i_block>You</i_block> never make that food, and you sure as hell don’t pay for it! So I don’t owe you shit!”{{TAG_01}}",
-  "jp": "〔拓巳〕「差し入れは別に、お前が作ったとか、金出したとかじゃ、ないだろ！」\\p;",
-  "ru": "〔Такуми〕«<i_block>Ты</i_block> их не готовишь и денег за них не платишь — так что я тебе ничего не должен!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 179
- },
- {
-  "id": "script_044:0180",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Yeah?! Well, at least I worry about you! I <i_block>always</i_block> do!”{{TAG_01}}",
-  "jp": "〔七海〕「ナナは、おにぃのことを心配して、いつも――」\\p;",
-  "ru": "〔Нанами〕«Да?! Зато я о тебе беспокоюсь! <i_block>Всегда</i_block>!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 180
- },
- {
-  "id": "script_044:0181",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Grr...”{{TAG_01}}",
-  "jp": "〔七海〕「ぅ〜〜〜……」\\p;",
-  "ru": "〔Нанами〕«У-у-у...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 181
- },
- {
-  "id": "script_044:0182",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "What was with the growling?{{TAG_01}}",
-  "jp": "なんかうなってるぞ……。\\p;",
-  "ru": "Чего это она рычит?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 182
- },
- {
-  "id": "script_044:0183",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "That was the first thought that popped into my head—but that was when she started shaking her head. Hard.{{TAG_01}}",
-  "jp": "と思ったら、今度はひとりでブンブンと首を左右に振った。\\p;",
-  "ru": "Только я так подумал — как она принялась мотать головой. Изо всех сил.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 183
- },
- {
-  "id": "script_044:0184",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Had she finally broken down?{{TAG_01}}",
-  "jp": "こいつ、ついに壊れたか？\\p;",
-  "ru": "Она что, наконец с катушек слетела?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 184
- },
- {
-  "id": "script_044:0185",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Hey, Big Bro...?”{{TAG_01}}",
-  "jp": "〔七海〕「ねえ、おにぃ……」\\p;",
-  "ru": "〔Нанами〕«Слушай, братец...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 185
- },
- {
-  "id": "script_044:0186",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“About yesterday...”{{TAG_01}}",
-  "jp": "〔七海〕「昨日のことは――」\\p;",
-  "ru": "〔Нанами〕«Насчёт вчерашнего...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 186
- },
- {
-  "id": "script_044:0187",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“—?!”{{TAG_01}}",
-  "jp": "〔拓巳〕「っ！？」\\p;",
-  "ru": "〔Такуми〕«—?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 187
- },
- {
-  "id": "script_044:0188",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I almost choked.{{TAG_01}}",
-  "jp": "ギクリとした。\\p;",
-  "ru": "Я чуть не поперхнулся.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 188
- },
- {
-  "id": "script_044:0189",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I didn’t think she’d bring yesterday up at all, let alone right now.{{TAG_01}}",
-  "jp": "まさかここで昨日のことを持ち出してくるとは思わなかったんだ。\\p;",
-  "ru": "Не думал, что она вообще вспомнит про вчерашнее — тем более сейчас.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 189
- },
- {
-  "id": "script_044:0190",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“S-Stop talking! That’s just part of our Dark Past now!”{{TAG_01}}",
-  "jp": "〔拓巳〕「あ、あんなのは、黒歴史だ！」\\p;",
-  "ru": "〔Такуми〕«З-замолчи! Это же чёрная история!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 190
- },
- {
-  "id": "script_044:0191",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Dark Past? What’s that mean?”{{TAG_01}}",
-  "jp": "〔七海〕「なに、その黒歴史って？」\\p;",
-  "ru": "〔Нанами〕«Чего? Что за чёрная история?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 191
- },
- {
-  "id": "script_044:0192",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“It means stuff from your past you don’t want to remember! Hurr durr!”{{TAG_01}}",
-  "jp": "〔拓巳〕「思い出したくもない過去ってことだよ、常識的に考えて！」\\p;",
-  "ru": "〔Такуми〕«Это прошлое, которое не хочешь вспоминать! Ну, это же очевидно!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 192
- },
- {
-  "id": "script_044:0193",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Huh...?”{{TAG_01}}",
-  "jp": "〔七海〕「ぇ……」\\p;",
-  "ru": "〔Нанами〕«Э...?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 193
- },
- {
-  "id": "script_044:0194",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Nanami’s attitude suddenly shifted.{{TAG_01}}",
-  "jp": "いきなり七海の態度が急変した。\\p;",
-  "ru": "Нанами вдруг резко переменилась в лице.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 194
- },
- {
-  "id": "script_044:0195",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She looked completely shocked, and her lips started to tremble.{{TAG_01}}",
-  "jp": "愕然として、唇を震わせている。\\p;",
-  "ru": "Она выглядела ошарашенной, губы её дрожали.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 195
- },
- {
-  "id": "script_044:0196",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Wh-What the...?{{TAG_01}}",
-  "jp": "な、なんだ？\\p;",
-  "ru": "Ч-чего...?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 196
- },
- {
-  "id": "script_044:0197",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“...”{{TAG_01}}",
-  "jp": "〔七海〕「…………っ」\\p;",
-  "ru": "〔Нанами〕«…!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 197
- },
- {
-  "id": "script_044:0198",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“You big JERK!”{{TAG_01}}",
-  "jp": "〔七海〕「おにぃのバカ！」\\p;",
-  "ru": "〔Нанами〕«Братец — дурак!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 198
- },
- {
-  "id": "script_044:0199",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And then, completely unprompted, she threw her Cola can at me.{{TAG_01}}",
-  "jp": "と思ったら、いきなり、コーラの缶を投げつけてきた。\\p;",
-  "ru": "И тут она ни с того ни с сего запустила в меня банкой колы.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 199
- },
- {
-  "id": "script_044:0200",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My clothes were splashed by the cold liquid that had still been in the can.{{TAG_01}}",
-  "jp": "僕の服に、まだ入っていた冷たいコーラがぶちまけられる。\\p;",
-  "ru": "Меня облило холодной колой, ещё остававшейся в банке.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 200
- },
- {
-  "id": "script_044:0201",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Screw you! It’s way more my Dark Past than it is yours!”{{TAG_01}}",
-  "jp": "〔七海〕「おにぃが思ってるより、ナナの方がよっぽど、黒歴史だよ！」\\p;",
-  "ru": "〔Нанами〕«У Наны тёмной истории куда больше, чем братец думает!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 201
- },
- {
-  "id": "script_044:0202",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“As far as I’m concerned, nothing even happened! Period!”{{TAG_01}}",
-  "jp": "〔七海〕「あんなの、無かったことなんだからねっ」\\p;",
-  "ru": "〔Нанами〕«Считай, ничего такого и не было! Точка!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 202
- },
- {
-  "id": "script_044:0203",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“S-Sounds good to me!”{{TAG_01}}",
-  "jp": "〔拓巳〕「と、当然だろっ」\\p;",
-  "ru": "〔Такуми〕«Т-Так и должно быть!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 203
- },
- {
-  "id": "script_044:0204",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Grrrr...!”{{TAG_01}}",
-  "jp": "〔七海〕「ぅく〜〜っ」\\p;",
-  "ru": "〔Нанами〕«Рррр...!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 204
- },
- {
-  "id": "script_044:0205",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“I hope you die! I hope you get swallowed up by a tsunami of Cola and drown forever and die!”{{TAG_01}}",
-  "jp": "〔七海〕「死んじゃえ！　おにぃなんか、コーラの津波に呑まれて、溺死しちゃえー！」\\p;",
-  "ru": "〔Нанами〕«Чтоб ты сдох! Чтоб тебя накрыло цунами из колы, ты захлебнулся и сдох навсегда!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 205
- },
- {
-  "id": "script_044:0206",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕<i_block>“JERK!”</i_block>{{TAG_01}}",
-  "jp": "〔七海〕「バカー！」\\p;",
-  "ru": "〔Нанами〕<i_block>«ДУРАК!»</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 206
- },
- {
-  "id": "script_044:0207",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Once she was done screeching, Nanami took off.{{TAG_01}}",
-  "jp": "言うだけ言って、七海は走り去ってしまった。\\p;",
-  "ru": "Высказав всё, что хотела, Нанами убежала.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 207
- },
- {
-  "id": "script_044:0208",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...”{{TAG_01}}",
-  "jp": "〔拓巳〕「…………」\\p;",
-  "ru": "〔Такуми〕«...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 208
- },
- {
-  "id": "script_044:0209",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Jesus... she’d totally snapped...{{TAG_01}}",
-  "jp": "キレすぎだろ……。\\p;",
-  "ru": "Охренеть... ну и переклинило же её...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 209
- },
- {
-  "id": "script_044:0210",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Great. Now my uniform was soaked.{{TAG_01}}",
-  "jp": "っていうか、制服が汚れちゃったじゃないか。\\p;",
-  "ru": "Зашибись. Теперь у меня вся форма в коле.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 210
- },
- {
-  "id": "script_044:0211",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>What</i_block> <i_block>am</i_block> <i_block>I</i_block> <i_block>supposed</i_block> <i_block>to</i_block> <i_block>do</i_block> <i_block>now?!</i_block> <i_block>Give</i_block> <i_block>me</i_block> <i_block>a</i_block> <i_block>fucking</i_block> <i_block>break!</i_block>{{TAG_01}}",
-  "jp": "どうしてくれるんだ！　ふざけるな！\\p;",
-  "ru": "<i_block>Что</i_block> <i_block>мне</i_block> <i_block>теперь</i_block> <i_block>делать?!</i_block> <i_block>Какого</i_block> <i_block>хрена</i_block> <i_block>так</i_block> <i_block>нельзя!</i_block> <i_block>Дайте</i_block> <i_block>мне</i_block> <i_block>передохнуть,</i_block> <i_block>блядь!</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 211
- },
- {
-  "id": "script_044:0212",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Ughhh...</i_block> <i_block>What</i_block> <i_block>is</i_block> <i_block>her</i_block> problem<i_block>?!</i_block> <i_block>Seriously!</i_block>{{TAG_01}}",
-  "jp": "うう、なんなんだよ、あいつ。\\p;",
-  "ru": "<i_block>Ууу...</i_block> <i_block>Что</i_block> <i_block>с</i_block> <i_block>ней</i_block> <i_block>не</i_block> <i_block>так?!</i_block> <i_block>Серьёзно!</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 212
- },
- {
-  "id": "script_044:0213",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Why</i_block> <i_block>does</i_block> <i_block>she</i_block> <i_block>always</i_block> <i_block>have</i_block> <i_block>to</i_block> <i_block>be</i_block> <i_block>so</i_block> <i_block>fucking</i_block> <i_block>annoying?</i_block>{{TAG_01}}",
-  "jp": "なんでいつもいつも、あんなクソ生意気なんだ。\\p;",
-  "ru": "<i_block>Какого</i_block> <i_block>хрена</i_block> <i_block>она</i_block> <i_block>всегда</i_block> <i_block>такая</i_block> <i_block>бесячая,</i_block> <i_block>такая</i_block> <i_block>стервозная,</i_block> <i_block>просто</i_block> <i_block>кошмар!</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 213
- },
- {
-  "id": "script_044:0214",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>God...</i_block> <i_block>And</i_block> <i_block>to</i_block> <i_block>think</i_block> <i_block>that</i_block> <i_block>yesterday,</i_block> <i_block>I’d</i_block> <i_block>actually...</i_block> <i_block>found</i_block> <i_block>her</i_block> <i_block>kinda...</i_block> <i_block>cute...</i_block>{{TAG_01}}",
-  "jp": "昨日、キスしたときは……すごく……かわいかったのに……。\\p;",
-  "ru": "<i_block>Господи...</i_block> <i_block>И</i_block> <i_block>подумать</i_block> <i_block>только,</i_block> <i_block>что</i_block> <i_block>вчера</i_block> <i_block>я</i_block> <i_block>её</i_block> <i_block>даже</i_block> <i_block>находил</i_block> <i_block>вроде</i_block> <i_block>милой...</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 214
- },
- {
-  "id": "script_044:0215",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“—?! D-Did I just...? What did I...?”{{TAG_01}}",
-  "jp": "〔拓巳〕「ハッ！？　ぼ、僕は今、なにを……！？」\\p;",
-  "ru": "〔Такуми〕«—?! Я-я сейчас... что я...?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 215
- },
- {
-  "id": "script_044:0216",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Had</i_block> <i_block>I</i_block> <i_block>just</i_block> <i_block>called</i_block> <i_block>Nanami</i_block> <i_block>“cute”?!</i_block>{{TAG_01}}",
-  "jp": "七海を“かわいい”と思ってしまった！\\p;",
-  "ru": "<i_block>Неужели</i_block> <i_block>я</i_block> <i_block>только</i_block> <i_block>что</i_block> <i_block>назвал</i_block> <i_block>Нанами «милой»?!</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 216
- },
- {
-  "id": "script_044:0217",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "GAAAAAH, FUCKING END ME NOW!{{TAG_01}}",
-  "jp": "ぐおおお、最悪すぐる！\\p;",
-  "ru": "ГАААА, ПРИКОНЧИТЕ МЕНЯ, БЛЯДЬ!{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 217
- },
- {
-  "id": "script_044:0218",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Being into my actual 3D sister wasn’t just wrong—it was sacrilegious!{{TAG_01}}",
-  "jp": "僕は三次元のリアル妹になんて、興味はないはずだったのにー！\\p;",
-  "ru": "Тащиться от собственной трёхмерной сестры — не просто неправильно, это кощунство!{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 218
- },
- {
-  "id": "script_044:0219",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Dammit... All this just because of one kiss...{{TAG_01}}",
-  "jp": "それもこれも、昨日のあのキスが全部原因なんだ。\\p;",
-  "ru": "Чёрт... и всё это из-за одного поцелуя...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 219
- },
- {
-  "id": "script_044:0220",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Maybe that’d actually been a delusional attack from Nanami?{{TAG_01}}",
-  "jp": "もしかして、あれは七海による妄想攻撃だったんじゃないか？\\p;",
-  "ru": "Может, это была атака заблуждений от Нанами?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 220
- },
- {
-  "id": "script_044:0221",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Had she been trying to lure me into a trap?{{TAG_01}}",
-  "jp": "僕を罠にはめようとしている？\\p;",
-  "ru": "Не пыталась ли она заманить меня в ловушку?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 221
- },
- {
-  "id": "script_044:0222",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...Nah, there was no way.{{TAG_01}}",
-  "jp": "……そんなわけないか。\\p;",
-  "ru": "...Да нет, вряд ли.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 222
- },
- {
-  "id": "script_044:0223",
-  "file": "CHLCC_NA01.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "In any case, though, I figured the doubt I held in my chest wasn’t going anywhere anytime soon.{{TAG_01}}",
-  "jp": "いずれにせよ、この胸のモヤモヤはなかなか晴れてくれそうにないかもしれない。そう思った。\\p;",
-  "ru": "Так или иначе, думаю, эта муть в груди ещё долго не развеется.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 223
- }
+  {
+    "id": "script_044:0000",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My head was in the clouds.{{TAG_01}}",
+    "jp": "気持ちが、フワフワしている。\\p;",
+    "ru": "Голова у меня была в облаках.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 0
+  },
+  {
+    "id": "script_044:0001",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I couldn’t seem to get my feet back on the ground.{{TAG_01}}",
+    "jp": "地に足が付いていない。\\p;",
+    "ru": "А ноги словно не касались земли.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 1
+  },
+  {
+    "id": "script_044:0002",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "At the same time, though, it was weird—my memories starting from yesterday evening onward were pretty fuzzy.{{TAG_01}}",
+    "jp": "昨日の夕方からの記憶が、曖昧だ。\\p;",
+    "ru": "И вместе с тем странно: воспоминания со вчерашнего вечера у меня какие-то смутные.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 2
+  },
+  {
+    "id": "script_044:0003",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I knew I’d been walking around Shibuya looking for Seira—as had basically become routine at this point—but I couldn’t remember exactly where I’d actually gone.{{TAG_01}}",
+    "jp": "例によって、星来を捜して渋谷を歩き回っていた気がするけど、どこを歩いたのかはっきり思い出せない。\\p;",
+    "ru": "Кажется, я как обычно бродил по Сибуе в поисках Сэйры, но вот где именно ходил — вспомнить не могу.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 3
+  },
+  {
+    "id": "script_044:0004",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I couldn’t even remember what I’d eaten for dinner.{{TAG_01}}",
+    "jp": "夕食になにを食べたのかも、覚えていない。\\p;",
+    "ru": "Не помню даже, что ел на ужин.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 4
+  },
+  {
+    "id": "script_044:0005",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "What I did remember though...{{TAG_01}}",
+    "jp": "……昨日。\\p;",
+    "ru": "А вот что помню…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 5
+  },
+  {
+    "id": "script_044:0006",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...was that I’d kissed my sister.{{TAG_01}}",
+    "jp": "僕は、妹とキスをした。\\p;",
+    "ru": "…что поцеловал собственную сестру.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 6
+  },
+  {
+    "id": "script_044:0007",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I could still feel the softness of her lips against my own.{{TAG_01}}",
+    "jp": "七海の唇の柔らかな感触を、いまだ鮮明に思い出すことができる。\\p;",
+    "ru": "Мягкость её губ я до сих пор чувствую отчётливо.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 7
+  },
+  {
+    "id": "script_044:0008",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Her teary eyes... her warmth... her breaths... her voice...{{TAG_01}}",
+    "jp": "七海の潤んだ瞳や、七海の身体の温もりや、七海の吐息、七海の声。\\p;",
+    "ru": "Её влажные глаза… её тепло… её дыхание… её голос…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 8
+  },
+  {
+    "id": "script_044:0009",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Ever since that kiss, all I’d been able to think about was my day with Nanami. And when I said all, I really meant <i_block>all</i_block>—I physically couldn’t think about anything else.{{TAG_01}}",
+    "jp": "昨日の七海に関する記憶のすべてが、あのキス以来、僕の脳裏をずっとぐるぐる回っている。\\p;",
+    "ru": "С того поцелуя я только и думаю, что о том дне с Нанами. И когда я говорю «только», я имею в виду <i_block>только</i_block> — физически не могу думать ни о чём другом.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 9
+  },
+  {
+    "id": "script_044:0010",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It made it practically impossible to get anything done.{{TAG_01}}",
+    "jp": "というか、それ以外のことを考えられない。なにも手に付かない。\\p;",
+    "ru": "Из-за этого вообще ничего не успеваю.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 10
+  },
+  {
+    "id": "script_044:0011",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "How had the two of us gotten to this point...?{{TAG_01}}",
+    "jp": "どうしてこうなった？\\p;",
+    "ru": "Как мы вообще до такого дошли…?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 11
+  },
+  {
+    "id": "script_044:0012",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Just the idea that I had to go to school today made me want to become an hero.{{TAG_01}}",
+    "jp": "学校に行くのが憂鬱だった。\\p;",
+    "ru": "Одна мысль о том, что сегодня надо в школу, вгоняла меня в тоску.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 12
+  },
+  {
+    "id": "script_044:0013",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It’d been a decently long time since I’d last felt like that.{{TAG_01}}",
+    "jp": "この感覚は久しぶりだ。\\p;",
+    "ru": "Такое чувство у меня давненько не появлялось.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 13
+  },
+  {
+    "id": "script_044:0014",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Or at least, it hadn’t happened since I’d entered my image world.{{TAG_01}}",
+    "jp": "少なくとも、この心象世界に来てからは、一度もなかった。\\p;",
+    "ru": "По крайней мере, с тех пор как я попал в этот мир образов, — ни разу.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 14
+  },
+  {
+    "id": "script_044:0015",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Fuck...</i_block> <i_block>What</i_block> <i_block>do</i_block> <i_block>I</i_block> <i_block>do</i_block> <i_block>if</i_block> <i_block>I</i_block> <i_block>bump</i_block> <i_block>into</i_block> <i_block>Nanami?</i_block>{{TAG_01}}",
+    "jp": "――もし七海と顔を合わせたらどうしよう。\\p;",
+    "ru": "<i_block>Бля...</i_block> <i_block>Что</i_block> <i_block>делать,</i_block> <i_block>если</i_block> <i_block>встречу</i_block> <i_block>Нанами?</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 15
+  },
+  {
+    "id": "script_044:0016",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I wasn’t sure I’d be able to face her after what had happened.{{TAG_01}}",
+    "jp": "なんか、まともに顔も見られないような気がする。\\p;",
+    "ru": "Кажется, я даже взглянуть ей в лицо толком не смогу.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 16
+  },
+  {
+    "id": "script_044:0017",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Knowing her, she’d probably treat me like I was a total freak and that she couldn’t believe I was her big brother.{{TAG_01}}",
+    "jp": "七海は七海で、どうせ僕のことを変態兄貴として扱うんだ。\\p;",
+    "ru": "Нанами есть Нанами — всё равно будет смотреть на меня как на братца-извращенца.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 17
+  },
+  {
+    "id": "script_044:0018",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Honestly, it’d make total sense if she hated me now.{{TAG_01}}",
+    "jp": "軽蔑されてもおかしくない。\\p;",
+    "ru": "Неудивительно, если она теперь меня презирает.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 18
+  },
+  {
+    "id": "script_044:0019",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Not that I’d really care—she could straight-up despise me if she wanted.{{TAG_01}}",
+    "jp": "七海に嫌われても別にどうでもいいけど――\\p;",
+    "ru": "Да и по хуй, если честно, — пусть хоть презирает, мне без разницы.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 19
+  },
+  {
+    "id": "script_044:0020",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...Or at least, that was what I was <i_block>trying</i_block> to convince myself of—so why wouldn’t my stupid fucking brain stop thinking about yesterday?!{{TAG_01}}",
+    "jp": "嫌われてもいい、と思いつつ、なんであのときのことを思い出すんだよ！\\p;",
+    "ru": "…по крайней мере, я <i_block>пытался</i_block> себя в этом убедить — так какого хуя мой тупой мозг всё возвращается ко вчерашнему дню?!{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 20
+  },
+  {
+    "id": "script_044:0021",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Nanami...</i_block> <i_block>I</i_block> <i_block>hope</i_block> <i_block>she’s</i_block> <i_block>not</i_block> <i_block>mad</i_block> <i_block>at</i_block> <i_block>me...</i_block>{{TAG_01}}",
+    "jp": "七海……怒ってないかな……。\\p;",
+    "ru": "<i_block>Нанами...</i_block> <i_block>Надеюсь,</i_block> <i_block>она</i_block> <i_block>не</i_block> <i_block>злится</i_block> <i_block>на</i_block> <i_block>меня...</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 21
+  },
+  {
+    "id": "script_044:0022",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I subconsciously touched my fingers to my lips, only to immediately stop myself.{{TAG_01}}",
+    "jp": "無意識のうちに、僕は自分の唇を指先で撫でていた。\\p;",
+    "ru": "Я сам того не заметил, как провёл кончиками пальцев по своим губам.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 22
+  },
+  {
+    "id": "script_044:0023",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I couldn’t believe I’d just done that—I couldn’t believe I’d just done something so fucking gross.{{TAG_01}}",
+    "jp": "すぐに気付いて、自分のキモさに愕然となる。\\p;",
+    "ru": "Тут же опомнился и ужаснулся, какой же я мерзкий.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 23
+  },
+  {
+    "id": "script_044:0024",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She was my blood-related sister, for fuck’s sake!{{TAG_01}}",
+    "jp": "実の妹だぞ！？\\p;",
+    "ru": "Она же моя родная сестра!{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 24
+  },
+  {
+    "id": "script_044:0025",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...Wait. Wait a second here. If I had been born from a delusion, that meant we technically weren’t related by blood... Then again, since I had inherited “{{TAG_01}}Shogun{{TAG_02}}”’s memories, I held the memories of Nanami’s blood-related older brother, <i_block>Nishijou</i_block> <i_block>Takumi</i_block>.{{TAG_03}}",
+    "jp": "だが待て。僕は妄想から生まれた存在だから、厳密には血は繋がってないぞ。『\\c:$W(45);将軍\\c:0;』から記憶を受け継いでるから、七海の実の兄であるニシジョウタクミとしての記憶は持ってるけど。\\p;",
+    "ru": "Но постой. Я ведь рождён из иллюзии, так что кровного родства у нас строго говоря нет. Память я унаследовал от «{{TAG_01}}Сёгун{{TAG_02}}», так что воспоминания <i_block>Нисидзё Такуми</i_block>, родного брата Нанами, у меня есть.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 25
+  },
+  {
+    "id": "script_044:0026",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>...Also,</i_block> <i_block>for</i_block> <i_block>the</i_block> <i_block>record,</i_block> <i_block>everyone</i_block> <i_block>agrees</i_block> <i_block>that</i_block> <i_block>the</i_block> <i_block>blood-related</i_block> <i_block>younger</i_block> <i_block>sister</i_block> <i_block>route</i_block> <i_block>is</i_block> <i_block>both</i_block> <i_block>moe</i_block> <i_block>as</i_block> <i_block>fuck</i_block> <i_block>and</i_block> <i_block>hot</i_block> <i_block>as</i_block> <i_block>fuck.</i_block> <i_block>(Note:</i_block> <i_block>Only</i_block> <i_block>applies</i_block> <i_block>to</i_block> <i_block>2D.)</i_block>{{TAG_01}}",
+    "jp": "……実妹ルートって萌えるよね。※ただし二次元に限る。\\p;",
+    "ru": "…<i_block>И</i_block> <i_block>кстати,</i_block> <i_block>все</i_block> <i_block>согласятся:</i_block> <i_block>роут</i_block> <i_block>с</i_block> <i_block>родной</i_block> <i_block>младшей</i_block> <i_block>сестрой</i_block> <i_block>—</i_block> <i_block>это</i_block> <i_block>пиздец</i_block> <i_block>как</i_block> <i_block>моэ</i_block> <i_block>и</i_block> <i_block>горячо.</i_block> <i_block>(Примечание:</i_block> <i_block>только</i_block> <i_block>для</i_block> <i_block>2D.)</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 26
+  },
+  {
+    "id": "script_044:0027",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Blood-related what now?”{{TAG_01}}",
+    "jp": "〔梨深〕「じつまい？」\\p;",
+    "ru": "〔Рими〕«Родная... кто?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 27
+  },
+  {
+    "id": "script_044:0028",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Aaaahh!”{{TAG_01}}",
+    "jp": "〔拓巳〕「うわあっ！」\\p;",
+    "ru": "〔Такуми〕«Аааах!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 28
+  },
+  {
+    "id": "script_044:0029",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“G’morning, Taku♪”{{TAG_01}}",
+    "jp": "〔梨深〕「タク、おはよー♪」\\p;",
+    "ru": "〔Рими〕«Доброе утро, Таку♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 29
+  },
+  {
+    "id": "script_044:0030",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Without me even realizing, Rimi had come up to me and was now standing right in front of me.{{TAG_01}}",
+    "jp": "いつの間にか梨深がすぐ横に立っていた。\\p;",
+    "ru": "Я и не заметил, как Рими очутилась прямо передо мной.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 30
+  },
+  {
+    "id": "script_044:0031",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Forget about that, though—when had I started talking out loud?{{TAG_01}}",
+    "jp": "というか、いつの間にか僕は思考を口に出してしまっていたのか？\\p;",
+    "ru": "И вообще — когда это я начал разговаривать вслух?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 31
+  },
+  {
+    "id": "script_044:0032",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Or... had she read my mind?!{{TAG_01}}",
+    "jp": "それとも……僕の思考を読まれた？\\p;",
+    "ru": "Или… она прочла мои мысли?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 32
+  },
+  {
+    "id": "script_044:0033",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Son</i_block> <i_block>of</i_block> <i_block>a...</i_block> <i_block>Go</i_block> <i_block>to</i_block> <i_block>hell,</i_block> <i_block>you</i_block> <i_block>freak-ass</i_block> <i_block>Peeping</i_block> <i_block>Tom!</i_block>{{TAG_01}}",
+    "jp": "くっ、この、のぞき魔めぇ……！\\p;",
+    "ru": "<i_block>Ух,</i_block> <i_block>ты...</i_block> <i_block>Чтоб</i_block> <i_block>тебя,</i_block> <i_block>чёртов</i_block> <i_block>подглядыватель!</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 33
+  },
+  {
+    "id": "script_044:0034",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“You didn’t wait for me, so I had to run after you all frantic-like!”{{TAG_01}}",
+    "jp": "〔梨深〕「タクが先に行っちゃうから、慌てて追いかけてきたんだよ」\\p;",
+    "ru": "〔Рими〕«Ты ушёл, не дождавшись, вот мне и пришлось бежать за тобой сломя голову!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 34
+  },
+  {
+    "id": "script_044:0035",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“We live in the same building now, so we should take advantage of that and walk together!”{{TAG_01}}",
+    "jp": "〔梨深〕「せっかく同じところに住んでるんだし、たまには一緒に行こうよ」\\p;",
+    "ru": "〔Рими〕«Мы же теперь живём в одном доме — вот и будем ходить вместе!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 35
+  },
+  {
+    "id": "script_044:0036",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I-I guess...”{{TAG_01}}",
+    "jp": "〔拓巳〕「う、うん……」\\p;",
+    "ru": "〔Такуми〕«А-ага…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 36
+  },
+  {
+    "id": "script_044:0037",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“What’s wrong? You look like you didn’t sleep a wink last night.”{{TAG_01}}",
+    "jp": "〔梨深〕「どうかした？　なんか、元気ないみたいだけど」\\p;",
+    "ru": "〔Рими〕«Что случилось? Ты выглядишь так, будто всю ночь не спал.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 37
+  },
+  {
+    "id": "script_044:0038",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Don’t you worry, though♪ I’ll figure out a way to deal with Seira-chan—just you wait!”{{TAG_01}}",
+    "jp": "〔梨深〕「大丈夫だよ〜♪　星来ちゃんをなんとかする方法は、あたしがちゃんと考えてるから」\\p;",
+    "ru": "〔Рими〕«Не волнуйся♪ Я что-нибудь придумаю с Сэйрой-тян — вот увидишь!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 38
+  },
+  {
+    "id": "script_044:0039",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“I’m gonna get you out of here, Taku. It’s gonna be fine, I swear. All you gotta do is trust in me.”{{TAG_01}}",
+    "jp": "〔梨深〕「絶対にこの世界から、タクを脱出させてあげる。タクはなんにも心配しなくていいからね！」\\p;",
+    "ru": "〔Рими〕«Я вытащу тебя отсюда, Таку. Всё будет хорошо, обещаю. Просто поверь мне.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 39
+  },
+  {
+    "id": "script_044:0040",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Yeah, well, I’ve got the distinct feeling that if I trust you with everything, shit’s just gonna get way worse.”{{TAG_01}}",
+    "jp": "〔拓巳〕「……梨深に任せてたら、問題が雪だるま式に大変になっていく気がする」\\p;",
+    "ru": "〔Такуми〕«……Ну, у меня стойкое чувство, что если довериться тебе полностью, всё покатится как снежный ком.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 40
+  },
+  {
+    "id": "script_044:0041",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“What?! That was <i_block>so</i_block> uncalled for!”{{TAG_01}}",
+    "jp": "〔梨深〕「ええっ？　そんな言い方ひどいよタク〜」\\p;",
+    "ru": "〔Рими〕«Э?! Это <i_block>так</i_block> жестоко, Таку~»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 41
+  },
+  {
+    "id": "script_044:0042",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“But... I guess I do have to admit we’ve been going in circles lately...”{{TAG_01}}",
+    "jp": "〔梨深〕「よく空回りするのは認めるけど……」\\p;",
+    "ru": "〔Рими〕«Но... признаю, последнее время мы и правда топчемся на месте...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 42
+  },
+  {
+    "id": "script_044:0043",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Honestly, I couldn’t really care less about any of that right now.{{TAG_01}}",
+    "jp": "というか、そんなことは今はどうでもいいんだ……。\\p;",
+    "ru": "Да плевать мне сейчас на всё это.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 43
+  },
+  {
+    "id": "script_044:0044",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Realistically I should have, but I really didn’t.{{TAG_01}}",
+    "jp": "どうでもよくないけど、どうでもいい。\\p;",
+    "ru": "По уму не должно было быть плевать, но мне было плевать.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 44
+  },
+  {
+    "id": "script_044:0045",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“C’mon, let’s get to school! We’re gonna be late!”{{TAG_01}}",
+    "jp": "〔梨深〕「ほら、学校行こっ。遅刻しちゃうよ」\\p;",
+    "ru": "〔Рими〕«Ну, пошли в школу! Опоздаем!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 45
+  },
+  {
+    "id": "script_044:0046",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Rimi yanked me by the hand.{{TAG_01}}",
+    "jp": "梨深が手を引っ張ってくる。\\p;",
+    "ru": "Рими потащила меня за руку.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 46
+  },
+  {
+    "id": "script_044:0047",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I staggered a bit, but figured it wasn’t worth the effort to resist her.{{TAG_01}}",
+    "jp": "僕はよろけながら、仕方なく歩き出した。\\p;",
+    "ru": "Я пошатнулся, но решил, что упираться не стоит.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 47
+  },
+  {
+    "id": "script_044:0048",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "As always, Rimi had been completely unable to tell how I was actually feeling. She never had been able to read the room worth shit...{{TAG_01}}",
+    "jp": "相変わらず梨深は空気が読めないな。\\p;",
+    "ru": "Как всегда, Рими совершенно не умела читать атмосферу.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 48
+  },
+  {
+    "id": "script_044:0049",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Takumi-shan! Takumi-shaaan♪”{{TAG_01}}",
+    "jp": "〔梢〕「拓巳しゃん拓巳しゃーん♪」\\p;",
+    "ru": "〔Кодзуэ〕«Такуми-шааан! Такуми-шааан♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 49
+  },
+  {
+    "id": "script_044:0050",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "As soon as the bell for lunch rang, Kozupii rushed over to my desk.{{TAG_01}}",
+    "jp": "昼休みになると同時に、こずぴぃが僕の席に突進してきた。\\p;",
+    "ru": "Как только прозвенел звонок на обед, Кодзу-пии примчалась к моей парте.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 50
+  },
+  {
+    "id": "script_044:0051",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Todaisies, Kozupii made Takumi-shan some yummy-yum for his tummy-tum!”{{TAG_01}}",
+    "jp": "〔梢〕「今日はこずぴぃが、おべんと作ってきたのれす」\\p;",
+    "ru": "〔Кодзуэ〕«Сегодня Кодзу-пии сделала Такуми-шану вкусняшку для пузика, да-с♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 51
+  },
+  {
+    "id": "script_044:0052",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Eat it! Eat it, nom nommm!”{{TAG_01}}",
+    "jp": "〔梢〕「食べてー。食べて食ーべーてー」\\p;",
+    "ru": "〔Кодзуэ〕«Кушай! Кушай, ням-няммм!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 52
+  },
+  {
+    "id": "script_044:0053",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>STFUUUUUUUUU</i_block> <i_block>KOZUPIIIIIII!</i_block>{{TAG_01}}",
+    "jp": "こずぴぃＵＺＥＥＥＥ！\\p;",
+    "ru": "<i_block>ДА ЗАТКНИИИИСЬ</i_block> <i_block>КОДЗУ-ПИИИИ!</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 53
+  },
+  {
+    "id": "script_044:0054",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "There were so many things wrong with this—no one had asked her to make me anything!{{TAG_01}}",
+    "jp": "そもそも誰も弁当を作ってきてくれなんて、頼んでないのに。\\p;",
+    "ru": "Тут уже столько всего было не так — никто не просил её мне готовить!{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 54
+  },
+  {
+    "id": "script_044:0055",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...Wait, did she even know how to cook?{{TAG_01}}",
+    "jp": "っていうか、こずぴぃって料理できるのか？\\p;",
+    "ru": "...Стой, а она вообще умеет готовить?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 55
+  },
+  {
+    "id": "script_044:0056",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Upi?”{{TAG_01}}",
+    "jp": "〔梢〕「うぴ？」\\p;",
+    "ru": "〔Кодзуэ〕«Упи?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 56
+  },
+  {
+    "id": "script_044:0057",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Yeah, didn’t think so. Epic fail.{{TAG_01}}",
+    "jp": "どう見てもできなさそうです。本当にありがとうございました。\\p;",
+    "ru": "Ага, так и думал. Эпичный фейл.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 57
+  },
+  {
+    "id": "script_044:0058",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "There was no doubt in my mind: if Kozupii had made it, forget food porn—that shit would’ve been food <i_block>gore</i_block>.{{TAG_01}}",
+    "jp": "間違いない。こずぴぃ弁当はグロ注意だ。\\p;",
+    "ru": "Сомнений нет: если это готовила Кодзу-пии, то это даже не фуд-порно — это фуд-<i_block>хоррор</i_block>.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 58
+  },
+  {
+    "id": "script_044:0059",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I-I’m not hungry... Just go give it to Rimi or Misumi-kun or something.”{{TAG_01}}",
+    "jp": "〔拓巳〕「ぼ、僕はお腹空いてないから、梨深か三住くんにでも、食べてもらいなよ」\\p;",
+    "ru": "〔Такуми〕«Я-я не голоден... Отдай лучше Рими или Мисуми-куну.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 59
+  },
+  {
+    "id": "script_044:0060",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Wehhhhh?!”{{TAG_01}}",
+    "jp": "〔梢〕「ふぇうー……」\\p;",
+    "ru": "〔Кодзуэ〕«Фэээ...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 60
+  },
+  {
+    "id": "script_044:0061",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Having said my piece, I left the classroom.{{TAG_01}}",
+    "jp": "言い訳して、僕は教室から出た。\\p;",
+    "ru": "Отговорившись, я вышел из класса.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 61
+  },
+  {
+    "id": "script_044:0062",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I then ran all the way to the courtyard. Now that I was safe, I let out a heavy sigh.{{TAG_01}}",
+    "jp": "中庭まで逃げてきて、ため息をついた。\\p;",
+    "ru": "Я убежал во двор и тяжело вздохнул.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 62
+  },
+  {
+    "id": "script_044:0063",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Huh... Why had I run away...?{{TAG_01}}",
+    "jp": "なんで、逃げてきたんだろう……。\\p;",
+    "ru": "А? С чего это я убежал...?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 63
+  },
+  {
+    "id": "script_044:0064",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Well, it made perfect sense to be afraid of Kozupii’s cooking—if it had come from her, the only place it belonged was in the garbage. ...At the same time, though, maybe it’d been a bit harsh to just blow her off like that without even examining the extent of the damage.{{TAG_01}}",
+    "jp": "確かにこずぴぃのグロ弁当が怖かったっていう理由もある。だけど、中身を確かめもせずに、一方的に拒否する必要なんて、なかったはず。\\p;",
+    "ru": "Страх перед жутким бэнто Кодзу-пии я понимаю — ему место только в мусорке. Но, наверное, не стоило так отшивать её, даже не проверив степень ущерба.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 64
+  },
+  {
+    "id": "script_044:0065",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Why had I reacted like that...?{{TAG_01}}",
+    "jp": "だったら、なんで――\\p;",
+    "ru": "Тогда почему я так среагировал...?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 65
+  },
+  {
+    "id": "script_044:0066",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Ulp... Not again...”{{TAG_01}}",
+    "jp": "〔拓巳〕「う……。まただよ……」\\p;",
+    "ru": "〔Такуми〕«У... Опять...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 66
+  },
+  {
+    "id": "script_044:0067",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My kiss with Nanami just would not leave my head.{{TAG_01}}",
+    "jp": "どうしても、七海とのキスを思い出してしまう。\\p;",
+    "ru": "Поцелуй с Нанами никак не выходил у меня из головы.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 67
+  },
+  {
+    "id": "script_044:0068",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "This had to be why I’d been acting so weird.{{TAG_01}}",
+    "jp": "そうだ、原因はこれだ。\\p;",
+    "ru": "Вот оно, причина.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 68
+  },
+  {
+    "id": "script_044:0069",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Yeah. There was no doubt in my mind. Ever since the day before, I’d been feeling very, very off.{{TAG_01}}",
+    "jp": "確信した。僕は昨日から、間違いなく動揺している。\\p;",
+    "ru": "Уверен. Со вчерашнего дня я определённо весь на нервах.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 69
+  },
+  {
+    "id": "script_044:0070",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Why was it getting to me so much?{{TAG_01}}",
+    "jp": "なんで、こんなにうろたえてるんだ？\\p;",
+    "ru": "Почему меня так колбасит?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 70
+  },
+  {
+    "id": "script_044:0071",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Was it just because I’d gotten freaky with my actual, real-life sister?{{TAG_01}}",
+    "jp": "リアル妹にハァハァしちゃったからか？\\p;",
+    "ru": "Из-за того, что я пускал слюни на собственную реальную сестру?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 71
+  },
+  {
+    "id": "script_044:0072",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "In the 2D world, that was just another Tuesday, but in the 3D one, it was a whole different can of worms.{{TAG_01}}",
+    "jp": "確かに二次元妹ならともかく、三次元妹はいろいろマズイよな。\\p;",
+    "ru": "С двумерной сестрой ещё куда ни шло, но трёхмерная — это уже совсем другой расклад.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 72
+  },
+  {
+    "id": "script_044:0073",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But was that really all it was?{{TAG_01}}",
+    "jp": "でも、ホントにそれだけか？\\p;",
+    "ru": "Но неужели дело только в этом?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 73
+  },
+  {
+    "id": "script_044:0074",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I wasn’t sure.{{TAG_01}}",
+    "jp": "分からない。\\p;",
+    "ru": "Не уверен.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 74
+  },
+  {
+    "id": "script_044:0075",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "For now though, I went ahead and grabbed some Cola from the courtyard’s vending machine in an attempt to cool off.{{TAG_01}}",
+    "jp": "頭を冷やすため、僕は中庭に設置されている自販機でコーラを買った。\\p;",
+    "ru": "А пока я решил охладить голову и купил колу в автомате во дворе.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 75
+  },
+  {
+    "id": "script_044:0076",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I gulped it down in one go.{{TAG_01}}",
+    "jp": "一気にあおる。\\p;",
+    "ru": "Выпил залпом.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 76
+  },
+  {
+    "id": "script_044:0077",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Whew... Cola on a hot summer day was a godsend. Truly, elixir intellectualis, {{TAG_01}}lol{{TAG_02}}.{{TAG_03}}",
+    "jp": "ふぅー。夏の暑い日に飲むコーラうめぇ\\c:$W(45);ｗ\\c:0;\\p;",
+    "ru": "Фух... В жару кола — просто благословение небес. Воистину эликсир интеллекта, {{TAG_01}}лол{{TAG_02}}.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 77
+  },
+  {
+    "id": "script_044:0078",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Oh god...”{{TAG_01}}",
+    "jp": "〔七海〕「うわ……」\\p;",
+    "ru": "〔Нанами〕«О боже...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 78
+  },
+  {
+    "id": "script_044:0079",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Someone’s voice startled me.{{TAG_01}}",
+    "jp": "ギクリとした。\\p;",
+    "ru": "Чей-то голос заставил меня вздрогнуть.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 79
+  },
+  {
+    "id": "script_044:0080",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“It’s you...”{{TAG_01}}",
+    "jp": "〔七海〕「おにぃ……」\\p;",
+    "ru": "〔Нанами〕«Это ты...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 80
+  },
+  {
+    "id": "script_044:0081",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Nanami?! Dammit, why’d she have to show up here <i_block>now</i_block> of all times?{{TAG_01}}",
+    "jp": "七海！？　なんでこいつが、こんなところにいるんだよ……。\\p;",
+    "ru": "Нанами?! Чёрт, какого хрена она явилась именно <i_block>сейчас</i_block>?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 81
+  },
+  {
+    "id": "script_044:0082",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Also, had she really just said, “Oh god”? What was her problem?! I had feelings too!{{TAG_01}}",
+    "jp": "あと、うわ、とか言うな。本気でヘコむだろ！\\p;",
+    "ru": "И вообще, она правда только что сказала «о боже»? Что с ней не так?! У меня тоже есть чувства!{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 82
+  },
+  {
+    "id": "script_044:0083",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Well, not like I was any better—I’d been just about to say “ew” myself.{{TAG_01}}",
+    "jp": "まあ、僕も同様に“げげっ”と言いたくなったわけだが。\\p;",
+    "ru": "Ну, я и сам, честно говоря, чуть не выдал «бля-я-я».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 83
+  },
+  {
+    "id": "script_044:0084",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“...”{{TAG_01}}",
+    "jp": "〔七海〕「…………」\\p;",
+    "ru": "〔Нанами〕«...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 84
+  },
+  {
+    "id": "script_044:0085",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...”{{TAG_01}}",
+    "jp": "〔拓巳〕「…………」\\p;",
+    "ru": "〔Такуми〕«...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 85
+  },
+  {
+    "id": "script_044:0086",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "God... This was so awkward...{{TAG_01}}",
+    "jp": "う……。気まずい……。\\p;",
+    "ru": "Э-э-э... Как же неловко...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 86
+  },
+  {
+    "id": "script_044:0087",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Dammit,</i_block> <i_block>Nanami,</i_block> <i_block>why’s</i_block> <i_block>your</i_block> <i_block>face</i_block> <i_block>getting</i_block> <i_block>all</i_block> <i_block>red?</i_block>{{TAG_01}}",
+    "jp": "七海のヤツ、なぜか顔を赤くしてるし。\\p;",
+    "ru": "<i_block>Чёрт,</i_block> <i_block>Нанами,</i_block> <i_block>чего</i_block> <i_block>это</i_block> <i_block>ты</i_block> <i_block>так</i_block> <i_block>покраснела</i_block> <i_block>вся?</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 87
+  },
+  {
+    "id": "script_044:0088",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>And</i_block> <i_block>why</i_block> <i_block>are</i_block> <i_block>you</i_block> <i_block>being</i_block> <i_block>so</i_block> <i_block>quiet?!</i_block> <i_block>I</i_block> <i_block>can</i_block> <i_block>tell</i_block> <i_block>you</i_block> <i_block>have</i_block> <i_block>something</i_block> <i_block>to</i_block> <i_block>say,</i_block> <i_block>so</i_block> <i_block>just</i_block> <i_block>say</i_block> <i_block>it,</i_block> <i_block>for</i_block> <i_block>fuck’s</i_block> <i_block>sake!</i_block>{{TAG_01}}",
+    "jp": "なんだよその思わせぶりな態度は。ふざけるな。\\p;",
+    "ru": "<i_block>Да</i_block> <i_block>чего</i_block> <i_block>ты</i_block> <i_block>молчишь,</i_block> <i_block>я</i_block> <i_block>же</i_block> <i_block>вижу,</i_block> <i_block>что</i_block> <i_block>ты</i_block> <i_block>хочешь</i_block> <i_block>что-то</i_block> <i_block>сказать,</i_block> <i_block>так</i_block> <i_block>скажи</i_block> <i_block>уже,</i_block> <i_block>какого</i_block> <i_block>чёрта,</i_block> <i_block>не</i_block> <i_block>тяни</i_block> <i_block>кота</i_block> <i_block>за</i_block> <i_block>хвост!</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 88
+  },
+  {
+    "id": "script_044:0089",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Why</i_block> <i_block>can’t</i_block> <i_block>we</i_block> <i_block>just</i_block> <i_block>act</i_block> <i_block>like</i_block> <i_block>normal</i_block> <i_block>siblings?!</i_block> <i_block>We’re</i_block> <i_block>here</i_block> <i_block>in</i_block> <i_block>this</i_block> <i_block>deserted-ass</i_block> <i_block>courtyard,</i_block> <i_block>and</i_block> <i_block>all</i_block> <i_block>we’re</i_block> <i_block>doing</i_block> <i_block>is</i_block> <i_block>gazing</i_block> <i_block>at</i_block> <i_block>each</i_block> <i_block>other</i_block> <i_block>without</i_block> <i_block>saying</i_block> <i_block>a</i_block> <i_block>word!</i_block> <i_block>Are</i_block> <i_block>we</i_block> <i_block>stupid?!</i_block> <i_block>Wanna</i_block> <i_block>die?!</i_block>{{TAG_01}}",
+    "jp": "なんで兄妹が、人があまりいない中庭で、互いに顔を赤くしながら黙り込んでるんだよ！？　バカなの？　死ぬの！？\\p;",
+    "ru": "<i_block>И</i_block> <i_block>чего</i_block> <i_block>это</i_block> <i_block>брат</i_block> <i_block>с</i_block> <i_block>сестрой</i_block> <i_block>тут,</i_block> <i_block>в</i_block> <i_block>пустом</i_block> <i_block>дворе,</i_block> <i_block>молча</i_block> <i_block>сидят,</i_block> <i_block>оба</i_block> <i_block>краснеют,</i_block> <i_block>как</i_block> <i_block>дураки,</i_block> <i_block>и</i_block> <i_block>таращатся</i_block> <i_block>друг</i_block> <i_block>на</i_block> <i_block>друга?</i_block> <i_block>Мы</i_block> <i_block>что,</i_block> <i_block>вообще,</i_block> <i_block>совсем</i_block> <i_block>тупые,</i_block> <i_block>а?</i_block> <i_block>Сдохнуть,</i_block> <i_block>что</i_block> <i_block>ли,</i_block> <i_block>оба</i_block> <i_block>захотели?</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 89
+  },
+  {
+    "id": "script_044:0090",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“D-Do you need something?”{{TAG_01}}",
+    "jp": "〔七海〕「な、なんか用？」\\p;",
+    "ru": "〔Нанами〕«Т-тебе чего надо?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 90
+  },
+  {
+    "id": "script_044:0091",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Excuse me?”{{TAG_01}}",
+    "jp": "〔拓巳〕「はあ？」\\p;",
+    "ru": "〔Такуми〕«А?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 91
+  },
+  {
+    "id": "script_044:0092",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "After all that deafening silence, <i_block>that</i_block> was all she had to say?{{TAG_01}}",
+    "jp": "長い沈黙の末に出た言葉がそれですか。\\p;",
+    "ru": "После такой гробовой тишины <i_block>это</i_block> — всё, что она выдавила?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 92
+  },
+  {
+    "id": "script_044:0093",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Th-This is the courtyard!”{{TAG_01}}",
+    "jp": "〔拓巳〕「こ、ここは、中庭だぞっ」\\p;",
+    "ru": "〔Такуми〕«Э-это вообще-то двор!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 93
+  },
+  {
+    "id": "script_044:0094",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“If I wanted to ask you something, how the hell would I have known you’d randomly show up here?”{{TAG_01}}",
+    "jp": "〔拓巳〕「お前が、ここに現れるなんて、僕に分かるわけないだろ……！」\\p;",
+    "ru": "〔Такуми〕«С чего бы мне знать, что ты вдруг тут объявишься?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 94
+  },
+  {
+    "id": "script_044:0095",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“I mean, I dunno...”{{TAG_01}}",
+    "jp": "〔七海〕「どうだか」\\p;",
+    "ru": "〔Нанами〕«Ну, не знаю...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 95
+  },
+  {
+    "id": "script_044:0096",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Like, this world is your delusion and all, so...”{{TAG_01}}",
+    "jp": "〔七海〕「だってこの世界って、おにぃの妄想じゃん」\\p;",
+    "ru": "〔Нанами〕«Ведь этот мир — твои иллюзии, так?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 96
+  },
+  {
+    "id": "script_044:0097",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Wouldn’t that make it easy for you to know exactly where I’m at, like, at all times?”{{TAG_01}}",
+    "jp": "〔七海〕「ナナがどこに行こうとしてるかとか、簡単に分かっちゃうんじゃないの？」\\p;",
+    "ru": "〔Нанами〕«Разве ты не должен в любой момент знать, где я и что делаю?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 97
+  },
+  {
+    "id": "script_044:0098",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Yeah, that makes total sense... NOT!”{{TAG_01}}",
+    "jp": "〔拓巳〕「あるあ……ねーよ」\\p;",
+    "ru": "〔Такуми〕«Ага, как же... НЕ-А!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 98
+  },
+  {
+    "id": "script_044:0099",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Although... if I <i_block>did</i_block> know all that, I could’ve definitely put all that knowledge to very, very good use... Fuhihi.{{TAG_01}}",
+    "jp": "分かったら分かったで、それはいろいろ面白いことに使えそうですけどね、ふひひ。\\p;",
+    "ru": "Хотя... кабы я <i_block>правда</i_block> всё это знал, можно было бы такое знание пустить в дело... Хи-хи-хи.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 99
+  },
+  {
+    "id": "script_044:0100",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“B-Besides, <i_block>you’re</i_block> the one who’s been wandering all around the school trying to find me. Isn’t that right?”{{TAG_01}}",
+    "jp": "〔拓巳〕「そ、そういうお前こそ、僕に会いたくて、校内をウロチョロしてたんじゃね？」\\p;",
+    "ru": "〔Такуми〕«А-а-а, так это <i_block>ты</i_block> сама носилась по школе в поисках меня. Так ведь?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 100
+  },
+  {
+    "id": "script_044:0101",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“How did—?!”{{TAG_01}}",
+    "jp": "〔七海〕「なっ……」\\p;",
+    "ru": "〔Нанами〕«Ты как...?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 101
+  },
+  {
+    "id": "script_044:0102",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“...”{{TAG_01}}",
+    "jp": "〔七海〕「…………」\\p;",
+    "ru": "〔Нанами〕«...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 102
+  },
+  {
+    "id": "script_044:0103",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Wait, what?{{TAG_01}}",
+    "jp": "あれ……？\\p;",
+    "ru": "Погоди, что?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 103
+  },
+  {
+    "id": "script_044:0104",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Under normal circumstances, she would’ve just spazzed out and screamed, “Whatever! Shut up, you big jerk!” or whatever at me and run off.{{TAG_01}}",
+    "jp": "いつもなら、“なんでよ！　おにぃのバカー！”って怒鳴ってくるはずなのに。\\p;",
+    "ru": "Обычно она бы тут же взорвалась и заорала «Да ну тебя! Заткнись, дурак!» — и убежала.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 104
+  },
+  {
+    "id": "script_044:0105",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "So why wasn’t she doing that here?{{TAG_01}}",
+    "jp": "なんでそこで、黙り込む？\\p;",
+    "ru": "Так чего же она сейчас молчит?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 105
+  },
+  {
+    "id": "script_044:0106",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Things were <i_block>really</i_block> gonna start to feel off if she didn’t start squawking like she always did.{{TAG_01}}",
+    "jp": "いつもみたいに、ギャーギャー文句付けてきてくれないと、調子狂うだろ……。\\p;",
+    "ru": "Если она не будет, как всегда, громко возмущаться, я <i_block>реально</i_block> с ума сойду...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 106
+  },
+  {
+    "id": "script_044:0107",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“...”{{TAG_01}}",
+    "jp": "〔七海〕「…………」\\p;",
+    "ru": "〔Нанами〕«...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 107
+  },
+  {
+    "id": "script_044:0108",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Nanami let her gaze fall to the ground; then, as if trying to ignore me, she headed straight to the vending machine without saying anything.{{TAG_01}}",
+    "jp": "七海はうなだれると、僕の存在を無視するかのように、自販機の前へ歩いていった。\\p;",
+    "ru": "Нанами потупилась, а затем, словно игнорируя меня, молча направилась к автомату.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 108
+  },
+  {
+    "id": "script_044:0109",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "However, right after she took out her wallet, she froze.{{TAG_01}}",
+    "jp": "でも、財布を取り出した状態で、固まってしまった。\\p;",
+    "ru": "Однако, едва достав кошелёк, она застыла.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 109
+  },
+  {
+    "id": "script_044:0110",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Huh? Why’d she stop?{{TAG_01}}",
+    "jp": "どうしたんだ？\\p;",
+    "ru": "А? Чего встала?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 110
+  },
+  {
+    "id": "script_044:0111",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Wait—don’t tell me she didn’t have enough money for a fucking <i_block>soda</i_block>?!{{TAG_01}}",
+    "jp": "あ、まさか、ジュースを買う金も持ち合わせてなかったとか？\\p;",
+    "ru": "Погоди — неужели у неё не хватает денег на какую-то паршивую <i_block>газировку</i_block>?!{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 111
+  },
+  {
+    "id": "script_044:0112",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Fuhihi, broke-ass loser. {{TAG_01}}Pwned{{TAG_02}}, {{TAG_03}}lmao{{TAG_04}}{{TAG_05}}",
+    "jp": "ふひひ、貧乏人が。ざまぁ\\c:$W(45);ｗｗｗ\\c:0;\\p;",
+    "ru": "Хи-хи-хи, нищебродка. {{TAG_01}}Получила{{TAG_02}}, {{TAG_03}}ах-ха-ха{{TAG_04}}{{TAG_05}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\c:$W(46);",
+      "{{TAG_04}}": "\\c:0;",
+      "{{TAG_05}}": "\\p;"
+    },
+    "line": 112
+  },
+  {
+    "id": "script_044:0113",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“H-Here.”{{TAG_01}}",
+    "jp": "〔拓巳〕「ほ、ほら」\\p;",
+    "ru": "〔Такуми〕«В-вот.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 113
+  },
+  {
+    "id": "script_044:0114",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Reluctantly, I took a single hundred-yen coin and held it out to her.{{TAG_01}}",
+    "jp": "渋々、七海の眼前に百円玉を差し出した。\\p;",
+    "ru": "Неохотно я протянул ей одну монетку в сотню иен.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 114
+  },
+  {
+    "id": "script_044:0115",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Huh...?”{{TAG_01}}",
+    "jp": "〔七海〕「えっ……？」\\p;",
+    "ru": "〔Нанами〕«Э...?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 115
+  },
+  {
+    "id": "script_044:0116",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Oh...”{{TAG_01}}",
+    "jp": "〔七海〕「あ……」\\p;",
+    "ru": "〔Нанами〕«А...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 116
+  },
+  {
+    "id": "script_044:0117",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“...”{{TAG_01}}",
+    "jp": "〔七海〕「…………」\\p;",
+    "ru": "〔Нанами〕«...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 117
+  },
+  {
+    "id": "script_044:0118",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Instead of taking it, though, Nanami just started fidgeting even more.{{TAG_01}}",
+    "jp": "七海はモジモジとしたまま、受け取ろうとしない。\\p;",
+    "ru": "Но вместо того чтобы взять, Нанами ещё пуще заёрзала.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 118
+  },
+  {
+    "id": "script_044:0119",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Take it...”{{TAG_01}}",
+    "jp": "〔拓巳〕「ほら」\\p;",
+    "ru": "〔Такуми〕«Бери же...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 119
+  },
+  {
+    "id": "script_044:0120",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I urged her to take the stupid coin.{{TAG_01}}",
+    "jp": "もう一度、受け取るように促した。\\p;",
+    "ru": "Я ещё раз велел ей взять эту дурацкую монету.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 120
+  },
+  {
+    "id": "script_044:0121",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But she just shook her head faintly.{{TAG_01}}",
+    "jp": "だが七海は、かすかに首を振った。\\p;",
+    "ru": "Но она лишь едва покачала головой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 121
+  },
+  {
+    "id": "script_044:0122",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“A-A hundred yen... isn’t enough...”{{TAG_01}}",
+    "jp": "〔七海〕「ひ、１００円じゃ……足りないもん……」\\p;",
+    "ru": "〔Нанами〕«С-сто йен… этого… мало…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 122
+  },
+  {
+    "id": "script_044:0123",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Nanami pointed to a Cola, the same drink I’d just bought.{{TAG_01}}",
+    "jp": "七海が指差したのは、僕がさっき買ったのと同じ、コーラだった。\\p;",
+    "ru": "Нанами указала на колу — ту же, что я только что купил.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 123
+  },
+  {
+    "id": "script_044:0124",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Sure enough, the amount displayed was 120 yen.{{TAG_01}}",
+    "jp": "金額表示は“￥１２０”。\\p;",
+    "ru": "На табло и правда значилось «￥120».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 124
+  },
+  {
+    "id": "script_044:0125",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“You don’t even have twenty yen? That’s pathetic.”{{TAG_01}}",
+    "jp": "〔拓巳〕「２０円すら、持ってないのか……。これはひどい」\\p;",
+    "ru": "〔Такуми〕«У тебя даже двадцати йен нет? Жалко.{{TAG_01}}»",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 125
+  },
+  {
+    "id": "script_044:0126",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Also, you’re a literal {{TAG_01}}Gigalomaniac{{TAG_02}}—can’t you just conjure up twenty yen?”{{TAG_03}}",
+    "jp": "〔拓巳〕「って言うか、七海も\\c:$W(45);ギガロマニアックス\\c:0;なんだから、２０円ぐらい、妄想で出せばいいだろ……」\\p;",
+    "ru": "〔Такуми〕«Да ты же сама {{TAG_01}}гигаломаньяк{{TAG_02}} — не можешь, что ли, двадцать йен из мыслей наколдовать?»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 126
+  },
+  {
+    "id": "script_044:0127",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“G-God, you’re so annoying.”{{TAG_01}}",
+    "jp": "〔七海〕「……う、うるさいなぁ」\\p;",
+    "ru": "〔Нанами〕«…У-у, зануда.{{TAG_01}}»",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 127
+  },
+  {
+    "id": "script_044:0128",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Ultimately, I had to give her both a hundred-yen coin and two ten-yen coins.{{TAG_01}}",
+    "jp": "仕方ないので１００円玉１枚と１０円玉２枚を、七海に差し出した。\\p;",
+    "ru": "В итоге пришлось дать ей одну монету в сто йен и две по десять.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 128
+  },
+  {
+    "id": "script_044:0129",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Rather than picking them up from my hand, though, she held out her own with her palm facing up.{{TAG_01}}",
+    "jp": "七海は僕の手から直接取ろうとせず、おずおずと掌を上にして待っている。\\p;",
+    "ru": "Но брать из моей руки она не стала — сама протянула раскрытую ладонь вверх.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 129
+  },
+  {
+    "id": "script_044:0130",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She was wanting me to drop the coins into her hand.{{TAG_01}}",
+    "jp": "そこに落とせ、ということらしい。\\p;",
+    "ru": "Мол, положи монеты ей туда.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 130
+  },
+  {
+    "id": "script_044:0131",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Jesus... Did she not even want to <i_block>touch</i_block> me now?{{TAG_01}}",
+    "jp": "僕とは指先が触れるのもイヤだ、という意思表示か？\\p;",
+    "ru": "Господи… Она теперь и <i_block>касаться</i_block> меня не хочет?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 131
+  },
+  {
+    "id": "script_044:0132",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "We’d literally kissed yesterday! What was her problem?{{TAG_01}}",
+    "jp": "昨日は、キスしたくせに……。\\p;",
+    "ru": "Мы же вчера буквально целовались! Что с ней не так?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 132
+  },
+  {
+    "id": "script_044:0133",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Wait,</i_block> <i_block>hold</i_block> <i_block>up,</i_block> <i_block>hold</i_block> <i_block>up,</i_block> <i_block>hold</i_block> <i_block>up!</i_block> <i_block>Hold</i_block> <i_block>those</i_block> <i_block>thoughts!</i_block>{{TAG_01}}",
+    "jp": "って、ダメだダメだダメだ！　意識するな！\\p;",
+    "ru": "<i_block>Стоп,</i_block> <i_block>стоп,</i_block> <i_block>стоп!</i_block> <i_block>Не</i_block> <i_block>думать</i_block> <i_block>об</i_block> <i_block>этом!</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 133
+  },
+  {
+    "id": "script_044:0134",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "If I started theorizing now, I’d end up losing all leverage I had.{{TAG_01}}",
+    "jp": "あのことを意識したら負けかなと思ってる。\\p;",
+    "ru": "Если я сейчас начну об этом думать — всё, проиграл.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 134
+  },
+  {
+    "id": "script_044:0135",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“...”{{TAG_01}}",
+    "jp": "〔七海〕「…………」\\p;",
+    "ru": "〔Нанами〕«…………»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 135
+  },
+  {
+    "id": "script_044:0136",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Once I dropped the coins, Nanami took them away without even so much as a thank you.{{TAG_01}}",
+    "jp": "小銭を落としたら、七海は礼すら言わずに受け取った。\\p;",
+    "ru": "Как только я уронил монеты, Нанами забрала их даже без спасибо.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 136
+  },
+  {
+    "id": "script_044:0137",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She then inserted them in the vending machine and bought a Cola without saying a word.{{TAG_01}}",
+    "jp": "黙ったままそれを自販機に入れ、コーラを買う。\\p;",
+    "ru": "Потом молча бросила их в автомат и купила колу.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 137
+  },
+  {
+    "id": "script_044:0138",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Wha...?”{{TAG_01}}",
+    "jp": "〔七海〕「あ……」\\p;",
+    "ru": "〔Нанами〕«А…?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 138
+  },
+  {
+    "id": "script_044:0139",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Upon crouching down to take the soda out, Nanami froze in place for the second time that day.{{TAG_01}}",
+    "jp": "しゃがみ込んでコーラを取り出した七海が、その姿勢のまま、また固まった。\\p;",
+    "ru": "Нанами присела, вытащила колу — и снова застыла в этой позе.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 139
+  },
+  {
+    "id": "script_044:0140",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Her gaze was locked onto the one I’d just bought.{{TAG_01}}",
+    "jp": "視線は、僕が持っているコーラの缶に向けられていた。\\p;",
+    "ru": "Её взгляд был прикован к банке колы у меня в руке.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 140
+  },
+  {
+    "id": "script_044:0141",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“You... got a Cola too...”{{TAG_01}}",
+    "jp": "〔七海〕「おにぃもコーラ……」\\p;",
+    "ru": "〔Нанами〕«Братец тоже колу…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 141
+  },
+  {
+    "id": "script_044:0142",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Her gaze shifted to meet my own.{{TAG_01}}",
+    "jp": "七海の視線が、そのまま僕の目に移動して――\\p;",
+    "ru": "Потом её взгляд переметнулся на мой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 142
+  },
+  {
+    "id": "script_044:0143",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“...”{{TAG_01}}",
+    "jp": "〔七海〕「…………」\\p;",
+    "ru": "〔Нанами〕«…………»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 143
+  },
+  {
+    "id": "script_044:0144",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...”{{TAG_01}}",
+    "jp": "〔拓巳〕「…………」\\p;",
+    "ru": "〔Такуми〕«…………»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 144
+  },
+  {
+    "id": "script_044:0145",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Ugh...{{TAG_01}}",
+    "jp": "う……。\\p;",
+    "ru": "У…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 145
+  },
+  {
+    "id": "script_044:0146",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "We were siblings, for fuck’s sake! Wh-Why were we staring at each other so awkwardly?!{{TAG_01}}",
+    "jp": "な、なんで僕らは、兄妹で見つめ合ってるんだ？\\p;",
+    "ru": "Мы же брат с сестрой, какого чёрта! Ч-чего мы так неловко пялимся друг на друга?!{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 146
+  },
+  {
+    "id": "script_044:0147",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Jesus Christ, how were her eyes shimmering <i_block>even</i_block> <i_block>more</i_block> than before?! She looked like a chihuahua!{{TAG_01}}",
+    "jp": "しかも七海のヤツ、さっきよりも目がウルウルしてないか？　なんというチワワ状態！\\p;",
+    "ru": "Господи, да у неё глаза блестят <i_block>ещё</i_block> <i_block>сильнее</i_block>, чем раньше?! Чистокровная чихуахуа!{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 147
+  },
+  {
+    "id": "script_044:0148",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "God, they looked just like they had yesterday...{{TAG_01}}",
+    "jp": "このウルウルっぷりはまさに、昨日と同じ……。\\p;",
+    "ru": "Господи, этот влажный блеск — точь-в-точь как вчера…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 148
+  },
+  {
+    "id": "script_044:0149",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Nanami...”{{TAG_01}}",
+    "jp": "〔拓巳〕「七海……」\\p;",
+    "ru": "〔Такуми〕«Нанами…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 149
+  },
+  {
+    "id": "script_044:0150",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Without thinking, I took a step toward her.{{TAG_01}}",
+    "jp": "無意識のうちに、七海の方へ一歩、踏み出していた。\\p;",
+    "ru": "Не думая, я шагнул к ней.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 150
+  },
+  {
+    "id": "script_044:0151",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But right when I did, Nanami visibly shuddered and immediately took a few steps back.{{TAG_01}}",
+    "jp": "その瞬間、七海はビクッと身を震わせて、僕から逃げるように二、三歩後ずさる。\\p;",
+    "ru": "Но в тот же миг Нанами вздрогнула и поспешно отступила на пару шагов.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 151
+  },
+  {
+    "id": "script_044:0152",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She was keeping her eyes locked to the ground.{{TAG_01}}",
+    "jp": "視線はもう伏せられていた。\\p;",
+    "ru": "Взгляд её уже был опущен в пол.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 152
+  },
+  {
+    "id": "script_044:0153",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Despite that, though, I could still see just how red her face was. She looked like a tomato.{{TAG_01}}",
+    "jp": "けれど七海の顔が相変わらず真っ赤なのは分かった。\\p;",
+    "ru": "И всё же было видно, что лицо у неё по-прежнему красное, как помидор.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 153
+  },
+  {
+    "id": "script_044:0154",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Why was she blushing so hard?{{TAG_01}}",
+    "jp": "七海が顔を赤くしてるのは、なんでだ？\\p;",
+    "ru": "С чего это Нанами так покраснела?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 154
+  },
+  {
+    "id": "script_044:0155",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And why was <i_block>my</i_block> face feeling so hot, too?{{TAG_01}}",
+    "jp": "僕も顔が凄まじく火照っているのは、なんでだ？\\p;",
+    "ru": "И с чего у <i_block>меня</i_block> самого лицо горит?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 155
+  },
+  {
+    "id": "script_044:0156",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Why was I just as flustered as I’d been yesterday?{{TAG_01}}",
+    "jp": "僕は、昨日と同じように、動揺している？\\p;",
+    "ru": "Почему я так же растерян, как вчера?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 156
+  },
+  {
+    "id": "script_044:0157",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Big Bro... Your face is beet red right now...”{{TAG_01}}",
+    "jp": "〔七海〕「おにぃ……顔真っ赤だけど……」\\p;",
+    "ru": "〔Нанами〕«Братец… у тебя лицо красное…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 157
+  },
+  {
+    "id": "script_044:0158",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“S-So’s yours...”{{TAG_01}}",
+    "jp": "〔拓巳〕「お、お前こそ……」\\p;",
+    "ru": "〔Такуми〕«У т-тебя самой…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 158
+  },
+  {
+    "id": "script_044:0159",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“...”{{TAG_01}}",
+    "jp": "〔七海〕「…………」\\p;",
+    "ru": "〔Нанами〕«…………»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 159
+  },
+  {
+    "id": "script_044:0160",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...”{{TAG_01}}",
+    "jp": "〔拓巳〕「…………」\\p;",
+    "ru": "〔Такуми〕«…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 160
+  },
+  {
+    "id": "script_044:0161",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It wasn’t because of the summer heat that I was running so hot.{{TAG_01}}",
+    "jp": "やたら暑く感じるのは、夏だからっていうことだけじゃない。\\p;",
+    "ru": "Дело было не в летней жаре — меня так развезло не поэтому.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 161
+  },
+  {
+    "id": "script_044:0162",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Unable to control it, my gaze began to drift toward Nanami’s lips.{{TAG_01}}",
+    "jp": "僕の目は、どうしても七海の唇へと注がれてしまう。\\p;",
+    "ru": "Не в силах совладать с собой, я то и дело поглядывал на губы Нанами.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 162
+  },
+  {
+    "id": "script_044:0163",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I suddenly felt so thirsty that I couldn’t keep myself from chugging down my Cola.{{TAG_01}}",
+    "jp": "喉がカラカラに渇いてしまっていて、慌ててコーラで潤した。\\p;",
+    "ru": "В горле вдруг пересохло — я не выдержал и залпом глотнул колы.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 163
+  },
+  {
+    "id": "script_044:0164",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Somehow, though, almost like we were in sync, Nanami did the same exact thing at the same exact time.{{TAG_01}}",
+    "jp": "それとシンクロするかのように、七海も同じタイミングでコーラを飲む。\\p;",
+    "ru": "И Нанами словно в унисон со мной в тот же миг сделала то же самое.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 164
+  },
+  {
+    "id": "script_044:0165",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "When we lowered our cans, our eyes met once again.{{TAG_01}}",
+    "jp": "缶を傾けた状態でまたも目が合う。\\p;",
+    "ru": "Когда мы опустили банки, наши взгляды снова встретились.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 165
+  },
+  {
+    "id": "script_044:0166",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "A brother and sister gulping down the same drink in unison...{{TAG_01}}",
+    "jp": "兄妹でまったく同じ体勢で、まったく同じ飲み物を飲んでいるこの状況。\\p;",
+    "ru": "Брат и сестра разом, в одинаковых позах, тянут один и тот же напиток...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 166
+  },
+  {
+    "id": "script_044:0167",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Although it was nothing special, my heart began to beat faster.{{TAG_01}}",
+    "jp": "それだけのことなのに、胸の動悸が一段、跳ね上がった。\\p;",
+    "ru": "Вроде бы ничего особенного — но сердце забилось быстрее.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 167
+  },
+  {
+    "id": "script_044:0168",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“S-S-S...!”{{TAG_01}}",
+    "jp": "〔七海〕「ま、ま、ま……」\\p;",
+    "ru": "〔Нанами〕«М-м-м...!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 168
+  },
+  {
+    "id": "script_044:0169",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "As Nanami pulled the can away from her mouth, she forcibly and flusteredly broke the silence.{{TAG_01}}",
+    "jp": "口から缶を離した七海が、あわあわとしながらなにか口走る。\\p;",
+    "ru": "Отняв банку от губ, Нанами в растерянности что-то затараторила.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 169
+  },
+  {
+    "id": "script_044:0170",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Stop copying me!”{{TAG_01}}",
+    "jp": "〔七海〕「真似しないでよっ」\\p;",
+    "ru": "〔Нанами〕«Не передразнивай меня!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 170
+  },
+  {
+    "id": "script_044:0171",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I-I’m not copying you!”{{TAG_01}}",
+    "jp": "〔拓巳〕「し、してないっ」\\p;",
+    "ru": "〔Такуми〕«Я-я не передразниваю!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 171
+  },
+  {
+    "id": "script_044:0172",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I-I was drinking first!”{{TAG_01}}",
+    "jp": "〔拓巳〕「先に飲み始めたのは、ぼ、僕だっ」\\p;",
+    "ru": "〔Такуми〕«Я-я первый начал пить!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 172
+  },
+  {
+    "id": "script_044:0173",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“What, so you’re saying <i_block>I’m</i_block> copying <i_block>you</i_block>?!”{{TAG_01}}",
+    "jp": "〔七海〕「ナナがおにぃの真似したって言うの！？」\\p;",
+    "ru": "〔Нанами〕«То есть <i_block>Нана</i_block> передразнивает <i_block>тебя</i_block>?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 173
+  },
+  {
+    "id": "script_044:0174",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Am I wrong?!”{{TAG_01}}",
+    "jp": "〔拓巳〕「違うのかよ！？」\\p;",
+    "ru": "〔Такуми〕«А разве нет?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 174
+  },
+  {
+    "id": "script_044:0175",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Of freaking course you’re wrong, what?!”{{TAG_01}}",
+    "jp": "〔七海〕「違うに決まってんじゃん！」\\p;",
+    "ru": "〔Нанами〕«Конечно нет, что за бред?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 175
+  },
+  {
+    "id": "script_044:0176",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Okay, sure, whatever! But did you forget who just paid for your drink? The least you could do is thank me.”{{TAG_01}}",
+    "jp": "〔拓巳〕「どうでもいいけど、ジュース代おごってやったんだから、礼ぐらい言え！」\\p;",
+    "ru": "〔Такуми〕«Да ладно, плевать! Но ты забыла, кто тебе напиток оплатил? Спасибо хоть скажи.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 176
+  },
+  {
+    "id": "script_044:0177",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Like you’re one to talk!”{{TAG_01}}",
+    "jp": "〔七海〕「おにぃがそういうこと言うの！？」\\p;",
+    "ru": "〔Нанами〕«Кто бы говорил!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 177
+  },
+  {
+    "id": "script_044:0178",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“You never thank me when <i_block>I</i_block> bring you food!”{{TAG_01}}",
+    "jp": "〔七海〕「ナナがおにぃの部屋に差し入れ持っていっても、ありがとうの一言もないくせに！」\\p;",
+    "ru": "〔Нанами〕«Нана тебе в комнату вкусняшки таскает, а ты даже <i_block>спасибо</i_block> не скажешь!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 178
+  },
+  {
+    "id": "script_044:0179",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“<i_block>You</i_block> never make that food, and you sure as hell don’t pay for it! So I don’t owe you shit!”{{TAG_01}}",
+    "jp": "〔拓巳〕「差し入れは別に、お前が作ったとか、金出したとかじゃ、ないだろ！」\\p;",
+    "ru": "〔Такуми〕«<i_block>Ты</i_block> их не готовишь и денег за них не платишь — так что я тебе ничего не должен!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 179
+  },
+  {
+    "id": "script_044:0180",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Yeah?! Well, at least I worry about you! I <i_block>always</i_block> do!”{{TAG_01}}",
+    "jp": "〔七海〕「ナナは、おにぃのことを心配して、いつも――」\\p;",
+    "ru": "〔Нанами〕«Да?! Зато я о тебе беспокоюсь! <i_block>Всегда</i_block>!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 180
+  },
+  {
+    "id": "script_044:0181",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Grr...”{{TAG_01}}",
+    "jp": "〔七海〕「ぅ〜〜〜……」\\p;",
+    "ru": "〔Нанами〕«У-у-у...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 181
+  },
+  {
+    "id": "script_044:0182",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "What was with the growling?{{TAG_01}}",
+    "jp": "なんかうなってるぞ……。\\p;",
+    "ru": "Чего это она рычит?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 182
+  },
+  {
+    "id": "script_044:0183",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "That was the first thought that popped into my head—but that was when she started shaking her head. Hard.{{TAG_01}}",
+    "jp": "と思ったら、今度はひとりでブンブンと首を左右に振った。\\p;",
+    "ru": "Только я так подумал — как она принялась мотать головой. Изо всех сил.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 183
+  },
+  {
+    "id": "script_044:0184",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Had she finally broken down?{{TAG_01}}",
+    "jp": "こいつ、ついに壊れたか？\\p;",
+    "ru": "Она что, наконец с катушек слетела?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 184
+  },
+  {
+    "id": "script_044:0185",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Hey, Big Bro...?”{{TAG_01}}",
+    "jp": "〔七海〕「ねえ、おにぃ……」\\p;",
+    "ru": "〔Нанами〕«Слушай, братец...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 185
+  },
+  {
+    "id": "script_044:0186",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“About yesterday...”{{TAG_01}}",
+    "jp": "〔七海〕「昨日のことは――」\\p;",
+    "ru": "〔Нанами〕«Насчёт вчерашнего...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 186
+  },
+  {
+    "id": "script_044:0187",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“—?!”{{TAG_01}}",
+    "jp": "〔拓巳〕「っ！？」\\p;",
+    "ru": "〔Такуми〕«—?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 187
+  },
+  {
+    "id": "script_044:0188",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I almost choked.{{TAG_01}}",
+    "jp": "ギクリとした。\\p;",
+    "ru": "Я чуть не поперхнулся.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 188
+  },
+  {
+    "id": "script_044:0189",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I didn’t think she’d bring yesterday up at all, let alone right now.{{TAG_01}}",
+    "jp": "まさかここで昨日のことを持ち出してくるとは思わなかったんだ。\\p;",
+    "ru": "Не думал, что она вообще вспомнит про вчерашнее — тем более сейчас.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 189
+  },
+  {
+    "id": "script_044:0190",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“S-Stop talking! That’s just part of our Dark Past now!”{{TAG_01}}",
+    "jp": "〔拓巳〕「あ、あんなのは、黒歴史だ！」\\p;",
+    "ru": "〔Такуми〕«З-замолчи! Это уже наша тёмная история!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 190
+  },
+  {
+    "id": "script_044:0191",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Dark Past? What’s that mean?”{{TAG_01}}",
+    "jp": "〔七海〕「なに、その黒歴史って？」\\p;",
+    "ru": "〔Нанами〕«Чего? Что за тёмная история?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 191
+  },
+  {
+    "id": "script_044:0192",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“It means stuff from your past you don’t want to remember! Hurr durr!”{{TAG_01}}",
+    "jp": "〔拓巳〕「思い出したくもない過去ってことだよ、常識的に考えて！」\\p;",
+    "ru": "〔Такуми〕«Это прошлое, которое не хочешь вспоминать! Ну, это же очевидно!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 192
+  },
+  {
+    "id": "script_044:0193",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Huh...?”{{TAG_01}}",
+    "jp": "〔七海〕「ぇ……」\\p;",
+    "ru": "〔Нанами〕«Э...?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 193
+  },
+  {
+    "id": "script_044:0194",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Nanami’s attitude suddenly shifted.{{TAG_01}}",
+    "jp": "いきなり七海の態度が急変した。\\p;",
+    "ru": "Нанами вдруг резко переменилась в лице.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 194
+  },
+  {
+    "id": "script_044:0195",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She looked completely shocked, and her lips started to tremble.{{TAG_01}}",
+    "jp": "愕然として、唇を震わせている。\\p;",
+    "ru": "Она выглядела ошарашенной, губы её дрожали.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 195
+  },
+  {
+    "id": "script_044:0196",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Wh-What the...?{{TAG_01}}",
+    "jp": "な、なんだ？\\p;",
+    "ru": "Ч-чего...?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 196
+  },
+  {
+    "id": "script_044:0197",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“...”{{TAG_01}}",
+    "jp": "〔七海〕「…………っ」\\p;",
+    "ru": "〔Нанами〕«…!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 197
+  },
+  {
+    "id": "script_044:0198",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“You big JERK!”{{TAG_01}}",
+    "jp": "〔七海〕「おにぃのバカ！」\\p;",
+    "ru": "〔Нанами〕«Братец — дурак!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 198
+  },
+  {
+    "id": "script_044:0199",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And then, completely unprompted, she threw her Cola can at me.{{TAG_01}}",
+    "jp": "と思ったら、いきなり、コーラの缶を投げつけてきた。\\p;",
+    "ru": "И тут она ни с того ни с сего запустила в меня банкой колы.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 199
+  },
+  {
+    "id": "script_044:0200",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My clothes were splashed by the cold liquid that had still been in the can.{{TAG_01}}",
+    "jp": "僕の服に、まだ入っていた冷たいコーラがぶちまけられる。\\p;",
+    "ru": "Меня облило холодной колой, ещё остававшейся в банке.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 200
+  },
+  {
+    "id": "script_044:0201",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Screw you! It’s way more my Dark Past than it is yours!”{{TAG_01}}",
+    "jp": "〔七海〕「おにぃが思ってるより、ナナの方がよっぽど、黒歴史だよ！」\\p;",
+    "ru": "〔Нанами〕«Да пошёл ты! Это куда больше моя тёмная история, чем твоя!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 201
+  },
+  {
+    "id": "script_044:0202",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“As far as I’m concerned, nothing even happened! Period!”{{TAG_01}}",
+    "jp": "〔七海〕「あんなの、無かったことなんだからねっ」\\p;",
+    "ru": "〔Нанами〕«Считай, ничего такого и не было! Точка!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 202
+  },
+  {
+    "id": "script_044:0203",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“S-Sounds good to me!”{{TAG_01}}",
+    "jp": "〔拓巳〕「と、当然だろっ」\\p;",
+    "ru": "〔Такуми〕«Т-Так и должно быть!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 203
+  },
+  {
+    "id": "script_044:0204",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Grrrr...!”{{TAG_01}}",
+    "jp": "〔七海〕「ぅく〜〜っ」\\p;",
+    "ru": "〔Нанами〕«Рррр...!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 204
+  },
+  {
+    "id": "script_044:0205",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“I hope you die! I hope you get swallowed up by a tsunami of Cola and drown forever and die!”{{TAG_01}}",
+    "jp": "〔七海〕「死んじゃえ！　おにぃなんか、コーラの津波に呑まれて、溺死しちゃえー！」\\p;",
+    "ru": "〔Нанами〕«Чтоб ты сдох! Чтоб тебя накрыло цунами из колы, ты захлебнулся и сдох навсегда!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 205
+  },
+  {
+    "id": "script_044:0206",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕<i_block>“JERK!”</i_block>{{TAG_01}}",
+    "jp": "〔七海〕「バカー！」\\p;",
+    "ru": "〔Нанами〕<i_block>«ДУРАК!»</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 206
+  },
+  {
+    "id": "script_044:0207",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Once she was done screeching, Nanami took off.{{TAG_01}}",
+    "jp": "言うだけ言って、七海は走り去ってしまった。\\p;",
+    "ru": "Высказав всё, что хотела, Нанами убежала.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 207
+  },
+  {
+    "id": "script_044:0208",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...”{{TAG_01}}",
+    "jp": "〔拓巳〕「…………」\\p;",
+    "ru": "〔Такуми〕«...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 208
+  },
+  {
+    "id": "script_044:0209",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Jesus... she’d totally snapped...{{TAG_01}}",
+    "jp": "キレすぎだろ……。\\p;",
+    "ru": "Охренеть... ну и переклинило же её...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 209
+  },
+  {
+    "id": "script_044:0210",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Great. Now my uniform was soaked.{{TAG_01}}",
+    "jp": "っていうか、制服が汚れちゃったじゃないか。\\p;",
+    "ru": "Зашибись. Теперь у меня вся форма в коле.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 210
+  },
+  {
+    "id": "script_044:0211",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>What</i_block> <i_block>am</i_block> <i_block>I</i_block> <i_block>supposed</i_block> <i_block>to</i_block> <i_block>do</i_block> <i_block>now?!</i_block> <i_block>Give</i_block> <i_block>me</i_block> <i_block>a</i_block> <i_block>fucking</i_block> <i_block>break!</i_block>{{TAG_01}}",
+    "jp": "どうしてくれるんだ！　ふざけるな！\\p;",
+    "ru": "<i_block>Что</i_block> <i_block>мне</i_block> <i_block>теперь</i_block> <i_block>делать?!</i_block> <i_block>Какого</i_block> <i_block>хрена</i_block> <i_block>так</i_block> <i_block>нельзя!</i_block> <i_block>Дайте</i_block> <i_block>мне</i_block> <i_block>передохнуть,</i_block> <i_block>блядь!</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 211
+  },
+  {
+    "id": "script_044:0212",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Ughhh...</i_block> <i_block>What</i_block> <i_block>is</i_block> <i_block>her</i_block> problem<i_block>?!</i_block> <i_block>Seriously!</i_block>{{TAG_01}}",
+    "jp": "うう、なんなんだよ、あいつ。\\p;",
+    "ru": "<i_block>Ууу...</i_block> <i_block>Что</i_block> <i_block>с</i_block> <i_block>ней</i_block> <i_block>не</i_block> <i_block>так?!</i_block> <i_block>Серьёзно!</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 212
+  },
+  {
+    "id": "script_044:0213",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Why</i_block> <i_block>does</i_block> <i_block>she</i_block> <i_block>always</i_block> <i_block>have</i_block> <i_block>to</i_block> <i_block>be</i_block> <i_block>so</i_block> <i_block>fucking</i_block> <i_block>annoying?</i_block>{{TAG_01}}",
+    "jp": "なんでいつもいつも、あんなクソ生意気なんだ。\\p;",
+    "ru": "<i_block>Какого</i_block> <i_block>хрена</i_block> <i_block>она</i_block> <i_block>всегда</i_block> <i_block>такая</i_block> <i_block>бесячая,</i_block> <i_block>такая</i_block> <i_block>стервозная,</i_block> <i_block>просто</i_block> <i_block>кошмар!</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 213
+  },
+  {
+    "id": "script_044:0214",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>God...</i_block> <i_block>And</i_block> <i_block>to</i_block> <i_block>think</i_block> <i_block>that</i_block> <i_block>yesterday,</i_block> <i_block>I’d</i_block> <i_block>actually...</i_block> <i_block>found</i_block> <i_block>her</i_block> <i_block>kinda...</i_block> <i_block>cute...</i_block>{{TAG_01}}",
+    "jp": "昨日、キスしたときは……すごく……かわいかったのに……。\\p;",
+    "ru": "<i_block>Господи...</i_block> <i_block>И</i_block> <i_block>подумать</i_block> <i_block>только,</i_block> <i_block>что</i_block> <i_block>вчера</i_block> <i_block>я</i_block> <i_block>её</i_block> <i_block>даже</i_block> <i_block>находил</i_block> <i_block>вроде</i_block> <i_block>милой...</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 214
+  },
+  {
+    "id": "script_044:0215",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“—?! D-Did I just...? What did I...?”{{TAG_01}}",
+    "jp": "〔拓巳〕「ハッ！？　ぼ、僕は今、なにを……！？」\\p;",
+    "ru": "〔Такуми〕«—?! Я-я сейчас... что я...?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 215
+  },
+  {
+    "id": "script_044:0216",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Had</i_block> <i_block>I</i_block> <i_block>just</i_block> <i_block>called</i_block> <i_block>Nanami</i_block> <i_block>“cute”?!</i_block>{{TAG_01}}",
+    "jp": "七海を“かわいい”と思ってしまった！\\p;",
+    "ru": "<i_block>Неужели</i_block> <i_block>я</i_block> <i_block>только</i_block> <i_block>что</i_block> <i_block>назвал</i_block> <i_block>Нанами «милой»?!</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 216
+  },
+  {
+    "id": "script_044:0217",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "GAAAAAH, FUCKING END ME NOW!{{TAG_01}}",
+    "jp": "ぐおおお、最悪すぐる！\\p;",
+    "ru": "ГАААА, ПРИКОНЧИТЕ МЕНЯ, БЛЯДЬ!{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 217
+  },
+  {
+    "id": "script_044:0218",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Being into my actual 3D sister wasn’t just wrong—it was sacrilegious!{{TAG_01}}",
+    "jp": "僕は三次元のリアル妹になんて、興味はないはずだったのにー！\\p;",
+    "ru": "Тащиться от собственной трёхмерной сестры — не просто неправильно, это кощунство!{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 218
+  },
+  {
+    "id": "script_044:0219",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Dammit... All this just because of one kiss...{{TAG_01}}",
+    "jp": "それもこれも、昨日のあのキスが全部原因なんだ。\\p;",
+    "ru": "Чёрт... и всё это из-за одного поцелуя...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 219
+  },
+  {
+    "id": "script_044:0220",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Maybe that’d actually been a delusional attack from Nanami?{{TAG_01}}",
+    "jp": "もしかして、あれは七海による妄想攻撃だったんじゃないか？\\p;",
+    "ru": "Может, это была атака иллюзий от Нанами?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 220
+  },
+  {
+    "id": "script_044:0221",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Had she been trying to lure me into a trap?{{TAG_01}}",
+    "jp": "僕を罠にはめようとしている？\\p;",
+    "ru": "Не пыталась ли она заманить меня в ловушку?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 221
+  },
+  {
+    "id": "script_044:0222",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...Nah, there was no way.{{TAG_01}}",
+    "jp": "……そんなわけないか。\\p;",
+    "ru": "...Да нет, вряд ли.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 222
+  },
+  {
+    "id": "script_044:0223",
+    "file": "CHLCC_NA01.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "In any case, though, I figured the doubt I held in my chest wasn’t going anywhere anytime soon.{{TAG_01}}",
+    "jp": "いずれにせよ、この胸のモヤモヤはなかなか晴れてくれそうにないかもしれない。そう思った。\\p;",
+    "ru": "Так или иначе, думаю, эта муть в груди ещё долго не развеется.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 223
+  }
 ]

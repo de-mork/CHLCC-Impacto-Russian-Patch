@@ -1,966 +1,966 @@
 [
- {
-  "id": "script_042:0000",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>I</i_block> <i_block>can</i_block> <i_block>hardly</i_block> <i_block>breathe...</i_block>{{TAG_01}}",
-  "jp": "――少し、息苦しかった。\\p;",
-  "ru": "<i_block>Я</i_block> <i_block>едва</i_block> <i_block>могу</i_block> <i_block>дышать...</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 0
- },
- {
-  "id": "script_042:0001",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I slowly open my eyes.{{TAG_01}}",
-  "jp": "目を開けてみる。\\p;",
-  "ru": "Я медленно открываю глаза.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 1
- },
- {
-  "id": "script_042:0002",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Everything’s pitch-black, so I can’t even tell where I am.{{TAG_01}}",
-  "jp": "真っ暗で、ここがどこだか認識できない。\\p;",
-  "ru": "Всё черным-черно, даже не понять, где я.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 2
- },
- {
-  "id": "script_042:0003",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Something’s in front of me blocking my vision.{{TAG_01}}",
-  "jp": "目の前になにかがあって、視界が塞がれている。\\p;",
-  "ru": "Что-то передо мной перекрывает обзор.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 3
- },
- {
-  "id": "script_042:0004",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It feels like my entire head is... covered or something.{{TAG_01}}",
-  "jp": "頭全体を、すっぽりと覆われてしまってる感じ。\\p;",
-  "ru": "Кажется, будто вся голова... накрыта чем-то.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 4
- },
- {
-  "id": "script_042:0005",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "No, that’s not quite right.{{TAG_01}}",
-  "jp": "いや、違う。\\p;",
-  "ru": "Нет, не то.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 5
- },
- {
-  "id": "script_042:0006",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It’s more like someone’s... holding my head in their arms.{{TAG_01}}",
-  "jp": "この感触は、誰かに、頭を抱きしめられているんだ。\\p;",
-  "ru": "Скорее кто-то... держит мою голову в руках.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 6
- },
- {
-  "id": "script_042:0007",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It’s so warm...{{TAG_01}}",
-  "jp": "とても温かい。\\p;",
-  "ru": "Так тепло...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 7
- },
- {
-  "id": "script_042:0008",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "As cold as everything else around me is, the warmth from their arms puts me completely at ease.{{TAG_01}}",
-  "jp": "その温もりのおかげで、周囲は寒いけど、全然苦にならなかった。\\p;",
-  "ru": "Вокруг холодно, но от их тепла мне совсем не тревожно.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 8
- },
- {
-  "id": "script_042:0009",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Good mornies, Takumi-shan.”{{TAG_01}}",
-  "jp": "〔梢〕「おはよ……。拓巳しゃん」\\p;",
-  "ru": "〔Кодзуэ〕«Доброго утречка, Такуми-шааан».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 9
- },
- {
-  "id": "script_042:0010",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I know that voice.{{TAG_01}}",
-  "jp": "この声。\\p;",
-  "ru": "Этот голос.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 10
- },
- {
-  "id": "script_042:0011",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I’d know it anywhere.{{TAG_01}}",
-  "jp": "聞き間違うはずもない。\\p;",
-  "ru": "Я бы его ни с чем не спутал.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 11
- },
- {
-  "id": "script_042:0012",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "For it belongs to the girl I’m madly in love with.{{TAG_01}}",
-  "jp": "僕の大好きな女の子。\\p;",
-  "ru": "Ведь он принадлежит девочке, в которую я безумно влюблён.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 12
- },
- {
-  "id": "script_042:0013",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "A quirky, reckless klutz who can’t walk two steps without getting into trouble. A young girl who needs to be protected.{{TAG_01}}",
-  "jp": "放っておけない、暴走癖のあるドジっ娘。\\p;",
-  "ru": "Чудачка, оторва-недотёпа, которая двух шагов не пройдёт без приключений. Девочка, нуждающаяся в защите.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 13
- },
- {
-  "id": "script_042:0014",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My classmate.{{TAG_01}}",
-  "jp": "僕のクラスメイト。\\p;",
-  "ru": "Моя одноклассница.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 14
- },
- {
-  "id": "script_042:0015",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Kozupii...”{{TAG_01}}",
-  "jp": "〔拓巳〕「こずぴぃ……」\\p;",
-  "ru": "〔Такуми〕«Кодзупи...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 15
- },
- {
-  "id": "script_042:0016",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Das me.”{{TAG_01}}",
-  "jp": "〔梢〕「うん……」\\p;",
-  "ru": "〔Кодзуэ〕«Эт я...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 16
- },
- {
-  "id": "script_042:0017",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Thought so.{{TAG_01}}",
-  "jp": "やっぱり、そうだ。\\p;",
-  "ru": "Так и думал.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 17
- },
- {
-  "id": "script_042:0018",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Where are we?”{{TAG_01}}",
-  "jp": "〔拓巳〕「ここは？」\\p;",
-  "ru": "〔Такуми〕«Где мы?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 18
- },
- {
-  "id": "script_042:0019",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“The real world.”{{TAG_01}}",
-  "jp": "〔梢〕「“現実”」\\p;",
-  "ru": "〔Кодзуэ〕«В “реальности”».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 19
- },
- {
-  "id": "script_042:0020",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>We’re</i_block> <i_block>back,</i_block> <i_block>then.</i_block> <i_block>We’re</i_block> <i_block>really</i_block> <i_block>back.</i_block>{{TAG_01}}",
-  "jp": "戻って、こられたんだ。\\p;",
-  "ru": "<i_block>Значит,</i_block> <i_block>мы</i_block> <i_block>вернулись.</i_block> <i_block>Мы</i_block> <i_block>правда</i_block> <i_block>вернулись.</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 20
- },
- {
-  "id": "script_042:0021",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>We</i_block> <i_block>seem</i_block> <i_block>to</i_block> <i_block>be</i_block> <i_block>inside</i_block> <i_block>a</i_block> <i_block>building</i_block> <i_block>somewhere...</i_block> <i_block>Is</i_block> <i_block>this</i_block> <i_block>the</i_block> <i_block>Roft</i_block> <i_block>staircase?</i_block>{{TAG_01}}",
-  "jp": "屋内みたいだけど、もしかしてここも、Ｒｏｆｔの階段？\\p;",
-  "ru": "<i_block>Кажется,</i_block> <i_block>мы</i_block> <i_block>в</i_block> <i_block>каком-то</i_block> <i_block>здании...</i_block> <i_block>Неужели</i_block> <i_block>это</i_block> <i_block>лестница</i_block> <i_block>Roft?</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 21
- },
- {
-  "id": "script_042:0022",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Mhm.”{{TAG_01}}",
-  "jp": "〔梢〕「そう」\\p;",
-  "ru": "〔Кодзуэ〕«Угу».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 22
- },
- {
-  "id": "script_042:0023",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Kozupii, with her ability to read minds, immediately answers my question.{{TAG_01}}",
-  "jp": "心を読むことのできるこずぴぃは、僕の思考にすぐに答えてくれた。\\p;",
-  "ru": "Кодзупи, умеющая читать мысли, сразу отвечает на мой вопрос.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 23
- },
- {
-  "id": "script_042:0024",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“It’s Kozupii’s favoritest place!”{{TAG_01}}",
-  "jp": "〔梢〕「こずぴぃのお気に入りの場所だよ〜」\\p;",
-  "ru": "〔Кодзуэ〕«Это любимое местечко Кодзупи!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 24
- },
- {
-  "id": "script_042:0025",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Somehows, it didn’t break up into itty-bitty piecey-pieces. It’s still here-sies.”{{TAG_01}}",
-  "jp": "〔梢〕「崩れずにね、なんとか残ってるのら」\\p;",
-  "ru": "〔Кодзуэ〕«Оно кое-как не рассыпалось на мелкие кусочки. Всё ещё туточки».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 25
- },
- {
-  "id": "script_042:0026",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“It’s gotta be much more warmer in here than it isses out there.”{{TAG_01}}",
-  "jp": "〔梢〕「外よりはね、あったか〜いでしょ？」\\p;",
-  "ru": "〔Кодзуэ〕«Здесь же намного теплее, чем там снаружи, да?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 26
- },
- {
-  "id": "script_042:0027",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Is</i_block> <i_block>that</i_block> <i_block>why</i_block> <i_block>we’re</i_block> <i_block>in</i_block> <i_block>here?</i_block>{{TAG_01}}",
-  "jp": "だから僕をここに？\\p;",
-  "ru": "<i_block>Вот</i_block> <i_block>почему</i_block> <i_block>я</i_block> <i_block>здесь?</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 27
- },
- {
-  "id": "script_042:0028",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>How</i_block> <i_block>long</i_block> <i_block>have</i_block> <i_block>we</i_block> <i_block>been</i_block> <i_block>like</i_block> <i_block>this...?</i_block>{{TAG_01}}",
-  "jp": "ずっと、こうしていてくれたの……？\\p;",
-  "ru": "<i_block>Сколько</i_block> <i_block>же</i_block> <i_block>ты</i_block> <i_block>так...</i_block> <i_block>сидела?</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 28
- },
- {
-  "id": "script_042:0029",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Y’know-sies... Kozupii would dewey-do aaanything to make Takumi-shan happy...”{{TAG_01}}",
-  "jp": "〔梢〕「こずぴぃはね、拓巳しゃんが喜ぶことなら、なんでもす〜るよ」\\p;",
-  "ru": "〔Кодзуэ〕«Знаешь... Кодзупи сделает что угодно, лишь бы Такуми-шааан был счастлив...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 29
- },
- {
-  "id": "script_042:0030",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Whatever Takumi-shan wishes for... Kozupii’ll never ever never give up trying to make it hadplen!”{{TAG_01}}",
-  "jp": "〔梢〕「拓巳しゃんが望むならね、諦めたりしないのら」\\p;",
-  "ru": "〔Кодзуэ〕«Если Такуми-шааан чего-то пожелает... Кодзупи ни за что не сдастся, пока не исполнит это!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 30
- },
- {
-  "id": "script_042:0031",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Heh...</i_block> <i_block>Would</i_block> <i_block>you</i_block> <i_block>now...?</i_block>{{TAG_01}}",
-  "jp": "そうだったね……。\\p;",
-  "ru": "<i_block>Хех...</i_block> <i_block>Неужели...</i_block> <i_block>правда?</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 31
- },
- {
-  "id": "script_042:0032",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Thank</i_block> <i_block>you,</i_block> <i_block>Kozupii.</i_block>{{TAG_01}}",
-  "jp": "ありがとう。こずぴぃ。\\p;",
-  "ru": "<i_block>Спасибо</i_block> <i_block>тебе,</i_block> <i_block>Кодзупи.</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 32
- },
- {
-  "id": "script_042:0033",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Overcome with happiness, I can’t keep myself from wrapping my arms around her and giving her the biggest hug I can muster.{{TAG_01}}",
-  "jp": "嬉しくて、腕をこずぴぃの身体に回して、きつく抱きしめた。\\p;",
-  "ru": "Меня переполняет счастье, и я, не сдержавшись, обнимаю её изо всех сил.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 33
- },
- {
-  "id": "script_042:0034",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Thank goodiness...”{{TAG_01}}",
-  "jp": "〔梢〕「よかったね……」\\p;",
-  "ru": "〔Кодзуэ〕«Как хорошо...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 34
- },
- {
-  "id": "script_042:0035",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Kozupii’s thanking so much goodiness that Takumi-shan woke up...”{{TAG_01}}",
-  "jp": "〔梢〕「目が覚めてくれて、よかったぁ」\\p;",
-  "ru": "〔Кодзуэ〕«Как хорошо, что Такуми-шааан проснулся...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 35
- },
- {
-  "id": "script_042:0036",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“If Takumi-shan didn’t waked up for just a tiny bit longer, Kozupii knew he was gonna totally disappear forevers...”{{TAG_01}}",
-  "jp": "〔梢〕「もう少しで、拓巳しゃんはね、消えちゃうところだったんだよ」\\p;",
-  "ru": "〔Кодзуэ〕«Ещё чуть-чуть, и Такуми-шааан исчез бы насовсем...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 36
- },
- {
-  "id": "script_042:0037",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I have no clue if she means that literally or figuratively.{{TAG_01}}",
-  "jp": "消えちゃう、っていうのが比喩なのかそのままの意味なのかは、分からない。\\p;",
-  "ru": "Не знаю, говорит она в переносном смысле или в прямом.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 37
- },
- {
-  "id": "script_042:0038",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I’m sure Rimi and the others are still hiding things from me, just so I won’t worry.{{TAG_01}}",
-  "jp": "きっと、梨深たちが僕を不安にさせたくなくて隠していたことが、まだあったんだろう。\\p;",
-  "ru": "Наверняка Рими и остальные всё ещё что-то скрывают от меня, чтобы я не волновался.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 38
- },
- {
-  "id": "script_042:0039",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But now that I’m awake, I couldn’t care any less about that anymore.{{TAG_01}}",
-  "jp": "でも、それもこうして目覚めることができた今となっては、どうでもいいことだ。\\p;",
-  "ru": "Но теперь, когда я проснулся, мне на это плевать.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 39
- },
- {
-  "id": "script_042:0040",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Here, Takumi-shan—take a little lookie-loo at this!”{{TAG_01}}",
-  "jp": "〔梢〕「拓巳しゃん、ほら。これ見て〜」\\p;",
-  "ru": "〔Кодзуэ〕«Такуми-шааан, глянь-ка сюда~»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 40
- },
- {
-  "id": "script_042:0041",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Kozupii slowly scooches backward so she can give me a good look at what’s in her hands.{{TAG_01}}",
-  "jp": "こずぴぃが、わずかに身体を離して、手許を見せてくれる。\\p;",
-  "ru": "Кодзупи чуть-чуть отодвигается, чтобы показать мне, что у неё в руках.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 41
- },
- {
-  "id": "script_042:0042",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She’s holding a Seira Post-Awakening Version figure.{{TAG_01}}",
-  "jp": "握られていたのは、星来覚醒後バージョンのフィギュア。\\p;",
-  "ru": "В её руках — фигурка Сэйры в версии «после пробуждения».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 42
- },
- {
-  "id": "script_042:0043",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Where did you...?”{{TAG_01}}",
-  "jp": "〔拓巳〕「これって……」\\p;",
-  "ru": "〔Такуми〕«Это же...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 43
- },
- {
-  "id": "script_042:0044",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Kozupii doesn’t know how she gotsed it...”{{TAG_01}}",
-  "jp": "〔梢〕「いつの間にかね、持ってたのれす」\\p;",
-  "ru": "〔Кодзуэ〕«Кодзупи и сама не заметила, как она у неё появилась...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 44
- },
- {
-  "id": "script_042:0045",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It’s too dark in here to see it clearly... but I knew.{{TAG_01}}",
-  "jp": "薄暗くて、はっきりとは確認できないけど。\\p;",
-  "ru": "В темноте толком не разглядеть... но я знал.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 45
- },
- {
-  "id": "script_042:0046",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It has to be the Seira I dropped at Scramble Crossing before the {{TAG_01}}Third Melt{{TAG_02}} hit.{{TAG_03}}",
-  "jp": "これは、僕が\\c:$W(45);サードメルト\\c:0;の直前に、スクランブル交差点で落とした星来に違いない。\\p;",
-  "ru": "Это наверняка та самая Сэйра, которую я обронил на перекрёстке Сибуя прямо перед {{TAG_01}}Третьим Плавлением{{TAG_02}}.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 46
- },
- {
-  "id": "script_042:0047",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>You’re</i_block> <i_block>back</i_block> <i_block>too,</i_block> <i_block>Seira...?</i_block>{{TAG_01}}",
-  "jp": "戻ってきてくれたんだね。星来。\\p;",
-  "ru": "<i_block>Ты</i_block> <i_block>ведь</i_block> <i_block>вернулась,</i_block> <i_block>Сэйра...?</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 47
- },
- {
-  "id": "script_042:0048",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I can’t believe it...”{{TAG_01}}",
-  "jp": "〔拓巳〕「不思議だね……」\\p;",
-  "ru": "〔Такуми〕«Не верится...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 48
- },
- {
-  "id": "script_042:0049",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Beleeb it, Takumi-shan!”{{TAG_01}}",
-  "jp": "〔梢〕「不思議じゃな〜いよ」\\p;",
-  "ru": "〔Кодзуэ〕«И ничего тут не странного, Такуми-шаан!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 49
- },
- {
-  "id": "script_042:0050",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Just an itty-bitty bit ago, Seira-shan and Kozupii kissed-ed Takumi-shan.”{{TAG_01}}",
-  "jp": "〔梢〕「さっき、星来しゃんとこずぴぃで、拓巳しゃんにキスしたばっかりなのら」\\p;",
-  "ru": "〔Кодзуэ〕«Совсем недавно Сэйра-шаан и Кодзупи поцеловали Такуми-шаана.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 50
- },
- {
-  "id": "script_042:0051",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Takumi-shan and Seira-shan have been together with Kozupii for a really-billy long time...”{{TAG_01}}",
-  "jp": "〔梢〕「こずぴぃたちはね、ずっと一緒にいたんだよ」\\p;",
-  "ru": "〔Кодзуэ〕«Кодзупи и компания с Такуми-шааном уже ооочень давно вместе...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 51
- },
- {
-  "id": "script_042:0052",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...Oh. I see... I understand now...”{{TAG_01}}",
-  "jp": "〔拓巳〕「……ああ、そっか。そうだった」\\p;",
-  "ru": "〔Такуми〕«...А. Точно. Так оно и было...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 52
- },
- {
-  "id": "script_042:0053",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Seira was omnipresent in that world.{{TAG_01}}",
-  "jp": "あの世界で、星来オルジェルは、遍在していた。\\p;",
-  "ru": "Сэйра была вездесуща в том мире.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 53
- },
- {
-  "id": "script_042:0054",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She has, quite literally, been with us this entire time.{{TAG_01}}",
-  "jp": "僕らは、文字通り、ずっと、一緒にいたんだ。\\p;",
-  "ru": "Она, буквально, всё это время была с нами.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 54
- },
- {
-  "id": "script_042:0055",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I’ll bet there’s even a Clickity-Clackity ring painted on this small figure’s pinky—the one Kozupii gifted her.{{TAG_01}}",
-  "jp": "きっと、この小さなフィギュアの小指には、こずぴぃがプレゼントしたぶちゅぶちゅさんが、ちゃんとペイントされているに違いない。\\p;",
-  "ru": "Держу пари, на мизинце этой маленькой фигурки нарисовано «Чмок-Чмок-сан» — колечко, подаренное Кодзупи.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 55
- },
- {
-  "id": "script_042:0056",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Just like how there’s a Clickity-Clackity ring on the pinky of my own right hand.{{TAG_01}}",
-  "jp": "今の僕の右手小指に、ぶちゅぶちゅさんがちゃんとはめられているのと同じように。\\p;",
-  "ru": "Совсем как «Чмок-Чмок-сан» на мизинце моей собственной правой руки.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 56
- },
- {
-  "id": "script_042:0057",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Kozupii... I... I swear I’ll keep my promise.”{{TAG_01}}",
-  "jp": "〔拓巳〕「こずぴぃ、僕、約束は、守るよ」\\p;",
-  "ru": "〔Такуми〕«Кодзупи... я... я клянусь, я сдержу обещание.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 57
- },
- {
-  "id": "script_042:0058",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Huh? Does Takumi-shan means the one about the Clickity-Clackity?”{{TAG_01}}",
-  "jp": "〔梢〕「約束？　ぶちゅぶちゅさんだよね〜？」\\p;",
-  "ru": "〔Кодзуэ〕«А? Такуми-шаан про «Чмок-Чмок-сан», да?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 58
- },
- {
-  "id": "script_042:0059",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Yeah. That’s the one.”{{TAG_01}}",
-  "jp": "〔拓巳〕「うん、そう」\\p;",
-  "ru": "〔Такуми〕«Ага. Про него.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 59
- },
- {
-  "id": "script_042:0060",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Let’s all three trees make Clickity-Clackities that matchy-matchity togethers♪”{{TAG_01}}",
-  "jp": "〔梢〕「一緒に、３人お揃いのぶちゅぶちゅさん、作ろうね♪」\\p;",
-  "ru": "〔Кодзуэ〕«Давай все трое сделаем одинаковые «Чмок-Чмок-саны» вместе♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 60
- },
- {
-  "id": "script_042:0061",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“And maybe when we’re done... we can... give that traditional Orihara lap pillow another try...”{{TAG_01}}",
-  "jp": "〔拓巳〕「それと……折原家直伝の膝枕も、もう一度よろ」\\p;",
-  "ru": "〔Такуми〕«А потом, может... ещё раз попробуем традиционную подушку на коленях семьи Орихара...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 61
- },
- {
-  "id": "script_042:0062",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“And then Takumi-shan can take Kozupii’s canv-ass and make it look like a potluck.”{{TAG_01}}",
-  "jp": "〔梢〕「ほいじゃ〜、こずぴぃのこと、拓巳しゃん色に染めてね〜」\\p;",
-  "ru": "〔Кодзуэ〕«Тогда пусть Такуми-шаан покрасит Кодзупи в свой цвет~»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 62
- },
- {
-  "id": "script_042:0063",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...Oh god, you remember that?”{{TAG_01}}",
-  "jp": "〔拓巳〕「……覚えてたのか」\\p;",
-  "ru": "〔Такуми〕«...О боже, ты это помнишь?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 63
- },
- {
-  "id": "script_042:0064",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "That was a line from when I got just a <i_block>tad</i_block> carried away...{{TAG_01}}",
-  "jp": "あれはちょっと調子に乗ってただけなんだけど。\\p;",
-  "ru": "Та фраза вырвалась у меня, когда я слегка <i_block>зарвался</i_block>...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 64
- },
- {
-  "id": "script_042:0065",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I don’t need to do that. I’m happy with you the way you are, Kozupii.”{{TAG_01}}",
-  "jp": "〔拓巳〕「こずぴぃは、こずぴぃのままでいいよ」\\p;",
-  "ru": "〔Такуми〕«Не надо этого. Мне и так хорошо — ты такая, какая ты есть, Кодзупи.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 65
- },
- {
-  "id": "script_042:0066",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“For really?”{{TAG_01}}",
-  "jp": "〔梢〕「そ〜なのかな？」\\p;",
-  "ru": "〔Кодзуэ〕«Праавда-праавда?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 66
- },
- {
-  "id": "script_042:0067",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Mhm. For really.”{{TAG_01}}",
-  "jp": "〔拓巳〕「うん。そう」\\p;",
-  "ru": "〔Такуми〕«Ага. Правда.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 67
- },
- {
-  "id": "script_042:0068",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Kozupii... I don’t need someone else... Who you are right now is the girl I fell in love with.”{{TAG_01}}",
-  "jp": "〔拓巳〕「今のままのこずぴぃを、僕は、好きになったんだから……」\\p;",
-  "ru": "〔Такуми〕«Кодзупи... мне не нужна кто-то другая... Я полюбил тебя такой, какая ты сейчас.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 68
- },
- {
-  "id": "script_042:0069",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Hehe...”{{TAG_01}}",
-  "jp": "〔梢〕「…………」\\p;",
-  "ru": "〔Кодзуэ〕«Хи-хи...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 69
- },
- {
-  "id": "script_042:0070",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Kozupii... Kozupii loves Takumi-shan so mulchy-munchy-muuuch♪”{{TAG_01}}",
-  "jp": "〔梢〕「こずぴぃも……拓巳しゃんのこと、だ〜い好きだよ♪」\\p;",
-  "ru": "〔Кодзуэ〕«Кодзупи... Кодзупи любит Такуми-шаана ооочень-преооочень сильно♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 70
- },
- {
-  "id": "script_042:0071",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Quickly growing bashful, Kozupii softly places her lips atop my own.{{TAG_01}}",
-  "jp": "はにかんだこずぴぃが、僕の唇に、そっと口づけをしてくれた。\\p;",
-  "ru": "Застеснявшись, Кодзупи тихонько прижалась губами к моим.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 71
- },
- {
-  "id": "script_042:0072",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "This right here...{{TAG_01}}",
-  "jp": "それが――\\p;",
-  "ru": "Вот это...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 72
- },
- {
-  "id": "script_042:0073",
-  "file": "CHLCC_KO09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...is my and Kozupii’s first kiss—for the second time.{{TAG_01}}",
-  "jp": "僕とこずぴぃの、初めてであり、二度目の、キスだった。\\p;",
-  "ru": "...наш с Кодзупи первый поцелуй — уже во второй раз.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 73
- }
+  {
+    "id": "script_042:0000",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>I</i_block> <i_block>can</i_block> <i_block>hardly</i_block> <i_block>breathe...</i_block>{{TAG_01}}",
+    "jp": "――少し、息苦しかった。\\p;",
+    "ru": "<i_block>Я</i_block> <i_block>едва</i_block> <i_block>могу</i_block> <i_block>дышать...</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 0
+  },
+  {
+    "id": "script_042:0001",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I slowly open my eyes.{{TAG_01}}",
+    "jp": "目を開けてみる。\\p;",
+    "ru": "Я медленно открываю глаза.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 1
+  },
+  {
+    "id": "script_042:0002",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Everything’s pitch-black, so I can’t even tell where I am.{{TAG_01}}",
+    "jp": "真っ暗で、ここがどこだか認識できない。\\p;",
+    "ru": "Всё черным-черно, даже не понять, где я.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 2
+  },
+  {
+    "id": "script_042:0003",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Something’s in front of me blocking my vision.{{TAG_01}}",
+    "jp": "目の前になにかがあって、視界が塞がれている。\\p;",
+    "ru": "Что-то передо мной перекрывает обзор.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 3
+  },
+  {
+    "id": "script_042:0004",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It feels like my entire head is... covered or something.{{TAG_01}}",
+    "jp": "頭全体を、すっぽりと覆われてしまってる感じ。\\p;",
+    "ru": "Кажется, будто вся голова... накрыта чем-то.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 4
+  },
+  {
+    "id": "script_042:0005",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "No, that’s not quite right.{{TAG_01}}",
+    "jp": "いや、違う。\\p;",
+    "ru": "Нет, не то.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 5
+  },
+  {
+    "id": "script_042:0006",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It’s more like someone’s... holding my head in their arms.{{TAG_01}}",
+    "jp": "この感触は、誰かに、頭を抱きしめられているんだ。\\p;",
+    "ru": "Скорее кто-то... держит мою голову в руках.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 6
+  },
+  {
+    "id": "script_042:0007",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It’s so warm...{{TAG_01}}",
+    "jp": "とても温かい。\\p;",
+    "ru": "Так тепло...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 7
+  },
+  {
+    "id": "script_042:0008",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "As cold as everything else around me is, the warmth from their arms puts me completely at ease.{{TAG_01}}",
+    "jp": "その温もりのおかげで、周囲は寒いけど、全然苦にならなかった。\\p;",
+    "ru": "Вокруг холодно, но от их тепла мне совсем не тревожно.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 8
+  },
+  {
+    "id": "script_042:0009",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Good mornies, Takumi-shan.”{{TAG_01}}",
+    "jp": "〔梢〕「おはよ……。拓巳しゃん」\\p;",
+    "ru": "〔Кодзуэ〕«Доброго утречка, Такуми-шааан».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 9
+  },
+  {
+    "id": "script_042:0010",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I know that voice.{{TAG_01}}",
+    "jp": "この声。\\p;",
+    "ru": "Этот голос.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 10
+  },
+  {
+    "id": "script_042:0011",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I’d know it anywhere.{{TAG_01}}",
+    "jp": "聞き間違うはずもない。\\p;",
+    "ru": "Я бы его ни с чем не спутал.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 11
+  },
+  {
+    "id": "script_042:0012",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "For it belongs to the girl I’m madly in love with.{{TAG_01}}",
+    "jp": "僕の大好きな女の子。\\p;",
+    "ru": "Ведь он принадлежит девочке, в которую я безумно влюблён.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 12
+  },
+  {
+    "id": "script_042:0013",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "A quirky, reckless klutz who can’t walk two steps without getting into trouble. A young girl who needs to be protected.{{TAG_01}}",
+    "jp": "放っておけない、暴走癖のあるドジっ娘。\\p;",
+    "ru": "Чудачка, оторва-недотёпа, которая двух шагов не пройдёт без приключений. Девочка, нуждающаяся в защите.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 13
+  },
+  {
+    "id": "script_042:0014",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My classmate.{{TAG_01}}",
+    "jp": "僕のクラスメイト。\\p;",
+    "ru": "Моя одноклассница.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 14
+  },
+  {
+    "id": "script_042:0015",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Kozupii...”{{TAG_01}}",
+    "jp": "〔拓巳〕「こずぴぃ……」\\p;",
+    "ru": "〔Такуми〕«Кодзу-пии...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 15
+  },
+  {
+    "id": "script_042:0016",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Das me.”{{TAG_01}}",
+    "jp": "〔梢〕「うん……」\\p;",
+    "ru": "〔Кодзуэ〕«Эт я...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 16
+  },
+  {
+    "id": "script_042:0017",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Thought so.{{TAG_01}}",
+    "jp": "やっぱり、そうだ。\\p;",
+    "ru": "Так и думал.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 17
+  },
+  {
+    "id": "script_042:0018",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Where are we?”{{TAG_01}}",
+    "jp": "〔拓巳〕「ここは？」\\p;",
+    "ru": "〔Такуми〕«Где мы?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 18
+  },
+  {
+    "id": "script_042:0019",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“The real world.”{{TAG_01}}",
+    "jp": "〔梢〕「“現実”」\\p;",
+    "ru": "〔Кодзуэ〕«В “реальности”».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 19
+  },
+  {
+    "id": "script_042:0020",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>We’re</i_block> <i_block>back,</i_block> <i_block>then.</i_block> <i_block>We’re</i_block> <i_block>really</i_block> <i_block>back.</i_block>{{TAG_01}}",
+    "jp": "戻って、こられたんだ。\\p;",
+    "ru": "<i_block>Значит,</i_block> <i_block>мы</i_block> <i_block>вернулись.</i_block> <i_block>Мы</i_block> <i_block>правда</i_block> <i_block>вернулись.</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 20
+  },
+  {
+    "id": "script_042:0021",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>We</i_block> <i_block>seem</i_block> <i_block>to</i_block> <i_block>be</i_block> <i_block>inside</i_block> <i_block>a</i_block> <i_block>building</i_block> <i_block>somewhere...</i_block> <i_block>Is</i_block> <i_block>this</i_block> <i_block>the</i_block> <i_block>Roft</i_block> <i_block>staircase?</i_block>{{TAG_01}}",
+    "jp": "屋内みたいだけど、もしかしてここも、Ｒｏｆｔの階段？\\p;",
+    "ru": "<i_block>Кажется,</i_block> <i_block>мы</i_block> <i_block>в</i_block> <i_block>каком-то</i_block> <i_block>здании...</i_block> <i_block>Неужели</i_block> <i_block>это</i_block> <i_block>лестница</i_block> <i_block>Roft?</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 21
+  },
+  {
+    "id": "script_042:0022",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Mhm.”{{TAG_01}}",
+    "jp": "〔梢〕「そう」\\p;",
+    "ru": "〔Кодзуэ〕«Угу».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 22
+  },
+  {
+    "id": "script_042:0023",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Kozupii, with her ability to read minds, immediately answers my question.{{TAG_01}}",
+    "jp": "心を読むことのできるこずぴぃは、僕の思考にすぐに答えてくれた。\\p;",
+    "ru": "Кодзу-пии, умеющая читать мысли, сразу отвечает на мой вопрос.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 23
+  },
+  {
+    "id": "script_042:0024",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“It’s Kozupii’s favoritest place!”{{TAG_01}}",
+    "jp": "〔梢〕「こずぴぃのお気に入りの場所だよ〜」\\p;",
+    "ru": "〔Кодзуэ〕«Это любимое местечко Кодзу-пии!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 24
+  },
+  {
+    "id": "script_042:0025",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Somehows, it didn’t break up into itty-bitty piecey-pieces. It’s still here-sies.”{{TAG_01}}",
+    "jp": "〔梢〕「崩れずにね、なんとか残ってるのら」\\p;",
+    "ru": "〔Кодзуэ〕«Оно кое-как не рассыпалось на мелкие кусочки. Всё ещё туточки».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 25
+  },
+  {
+    "id": "script_042:0026",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“It’s gotta be much more warmer in here than it isses out there.”{{TAG_01}}",
+    "jp": "〔梢〕「外よりはね、あったか〜いでしょ？」\\p;",
+    "ru": "〔Кодзуэ〕«Здесь же намного теплее, чем там снаружи, да?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 26
+  },
+  {
+    "id": "script_042:0027",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Is</i_block> <i_block>that</i_block> <i_block>why</i_block> <i_block>we’re</i_block> <i_block>in</i_block> <i_block>here?</i_block>{{TAG_01}}",
+    "jp": "だから僕をここに？\\p;",
+    "ru": "<i_block>Вот</i_block> <i_block>почему</i_block> <i_block>мы</i_block> <i_block>здесь?</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 27
+  },
+  {
+    "id": "script_042:0028",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>How</i_block> <i_block>long</i_block> <i_block>have</i_block> <i_block>we</i_block> <i_block>been</i_block> <i_block>like</i_block> <i_block>this...?</i_block>{{TAG_01}}",
+    "jp": "ずっと、こうしていてくれたの……？\\p;",
+    "ru": "<i_block>Сколько</i_block> <i_block>же</i_block> <i_block>мы</i_block> <i_block>так...</i_block> <i_block>сидели?</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 28
+  },
+  {
+    "id": "script_042:0029",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Y’know-sies... Kozupii would dewey-do aaanything to make Takumi-shan happy...”{{TAG_01}}",
+    "jp": "〔梢〕「こずぴぃはね、拓巳しゃんが喜ぶことなら、なんでもす〜るよ」\\p;",
+    "ru": "〔Кодзуэ〕«Знаешь... Кодзу-пии сделает что угодно, лишь бы Такуми-шааан был счастлив...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 29
+  },
+  {
+    "id": "script_042:0030",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Whatever Takumi-shan wishes for... Kozupii’ll never ever never give up trying to make it hadplen!”{{TAG_01}}",
+    "jp": "〔梢〕「拓巳しゃんが望むならね、諦めたりしないのら」\\p;",
+    "ru": "〔Кодзуэ〕«Если Такуми-шааан чего-то пожелает... Кодзу-пии ни за что не сдастся, пока не исполнит это!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 30
+  },
+  {
+    "id": "script_042:0031",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Heh...</i_block> <i_block>Would</i_block> <i_block>you</i_block> <i_block>now...?</i_block>{{TAG_01}}",
+    "jp": "そうだったね……。\\p;",
+    "ru": "<i_block>Хех...</i_block> <i_block>Неужели...</i_block> <i_block>правда?</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 31
+  },
+  {
+    "id": "script_042:0032",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Thank</i_block> <i_block>you,</i_block> <i_block>Kozupii.</i_block>{{TAG_01}}",
+    "jp": "ありがとう。こずぴぃ。\\p;",
+    "ru": "<i_block>Спасибо</i_block> <i_block>тебе,</i_block> <i_block>Кодзу-пии.</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 32
+  },
+  {
+    "id": "script_042:0033",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Overcome with happiness, I can’t keep myself from wrapping my arms around her and giving her the biggest hug I can muster.{{TAG_01}}",
+    "jp": "嬉しくて、腕をこずぴぃの身体に回して、きつく抱きしめた。\\p;",
+    "ru": "Меня переполняет счастье, и я, не сдержавшись, обнимаю её изо всех сил.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 33
+  },
+  {
+    "id": "script_042:0034",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Thank goodiness...”{{TAG_01}}",
+    "jp": "〔梢〕「よかったね……」\\p;",
+    "ru": "〔Кодзуэ〕«Как хорошо...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 34
+  },
+  {
+    "id": "script_042:0035",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Kozupii’s thanking so much goodiness that Takumi-shan woke up...”{{TAG_01}}",
+    "jp": "〔梢〕「目が覚めてくれて、よかったぁ」\\p;",
+    "ru": "〔Кодзуэ〕«Как хорошо, что Такуми-шааан проснулся...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 35
+  },
+  {
+    "id": "script_042:0036",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“If Takumi-shan didn’t waked up for just a tiny bit longer, Kozupii knew he was gonna totally disappear forevers...”{{TAG_01}}",
+    "jp": "〔梢〕「もう少しで、拓巳しゃんはね、消えちゃうところだったんだよ」\\p;",
+    "ru": "〔Кодзуэ〕«Ещё чуть-чуть, и Такуми-шааан исчез бы насовсем...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 36
+  },
+  {
+    "id": "script_042:0037",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I have no clue if she means that literally or figuratively.{{TAG_01}}",
+    "jp": "消えちゃう、っていうのが比喩なのかそのままの意味なのかは、分からない。\\p;",
+    "ru": "Не знаю, говорит она в переносном смысле или в прямом.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 37
+  },
+  {
+    "id": "script_042:0038",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I’m sure Rimi and the others are still hiding things from me, just so I won’t worry.{{TAG_01}}",
+    "jp": "きっと、梨深たちが僕を不安にさせたくなくて隠していたことが、まだあったんだろう。\\p;",
+    "ru": "Наверняка Рими и остальные всё ещё что-то скрывают от меня, чтобы я не волновался.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 38
+  },
+  {
+    "id": "script_042:0039",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But now that I’m awake, I couldn’t care any less about that anymore.{{TAG_01}}",
+    "jp": "でも、それもこうして目覚めることができた今となっては、どうでもいいことだ。\\p;",
+    "ru": "Но теперь, когда я проснулся, мне на это плевать.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 39
+  },
+  {
+    "id": "script_042:0040",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Here, Takumi-shan—take a little lookie-loo at this!”{{TAG_01}}",
+    "jp": "〔梢〕「拓巳しゃん、ほら。これ見て〜」\\p;",
+    "ru": "〔Кодзуэ〕«Такуми-шааан, глянь-ка сюда~»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 40
+  },
+  {
+    "id": "script_042:0041",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Kozupii slowly scooches backward so she can give me a good look at what’s in her hands.{{TAG_01}}",
+    "jp": "こずぴぃが、わずかに身体を離して、手許を見せてくれる。\\p;",
+    "ru": "Кодзу-пии чуть-чуть отодвигается, чтобы показать мне, что у неё в руках.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 41
+  },
+  {
+    "id": "script_042:0042",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She’s holding a Seira Post-Awakening Version figure.{{TAG_01}}",
+    "jp": "握られていたのは、星来覚醒後バージョンのフィギュア。\\p;",
+    "ru": "В её руках — фигурка Сэйры в версии «после пробуждения».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 42
+  },
+  {
+    "id": "script_042:0043",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Where did you...?”{{TAG_01}}",
+    "jp": "〔拓巳〕「これって……」\\p;",
+    "ru": "〔Такуми〕«Это же...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 43
+  },
+  {
+    "id": "script_042:0044",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Kozupii doesn’t know how she gotsed it...”{{TAG_01}}",
+    "jp": "〔梢〕「いつの間にかね、持ってたのれす」\\p;",
+    "ru": "〔Кодзуэ〕«Кодзу-пии и сама не заметила, как она у неё появилась...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 44
+  },
+  {
+    "id": "script_042:0045",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It’s too dark in here to see it clearly... but I knew.{{TAG_01}}",
+    "jp": "薄暗くて、はっきりとは確認できないけど。\\p;",
+    "ru": "В темноте толком не разглядеть... но я знал.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 45
+  },
+  {
+    "id": "script_042:0046",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It has to be the Seira I dropped at Scramble Crossing before the {{TAG_01}}Third Melt{{TAG_02}} hit.{{TAG_03}}",
+    "jp": "これは、僕が\\c:$W(45);サードメルト\\c:0;の直前に、スクランブル交差点で落とした星来に違いない。\\p;",
+    "ru": "Это наверняка та самая Сэйра, которую я обронил на перекрёстке Сибуя прямо перед {{TAG_01}}Третьим Мелтом{{TAG_02}}.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 46
+  },
+  {
+    "id": "script_042:0047",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>You’re</i_block> <i_block>back</i_block> <i_block>too,</i_block> <i_block>Seira...?</i_block>{{TAG_01}}",
+    "jp": "戻ってきてくれたんだね。星来。\\p;",
+    "ru": "<i_block>Ты</i_block> <i_block>ведь</i_block> <i_block>вернулась,</i_block> <i_block>Сэйра...?</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 47
+  },
+  {
+    "id": "script_042:0048",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I can’t believe it...”{{TAG_01}}",
+    "jp": "〔拓巳〕「不思議だね……」\\p;",
+    "ru": "〔Такуми〕«Не верится...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 48
+  },
+  {
+    "id": "script_042:0049",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Beleeb it, Takumi-shan!”{{TAG_01}}",
+    "jp": "〔梢〕「不思議じゃな〜いよ」\\p;",
+    "ru": "〔Кодзуэ〕«И ничего тут не странного, Такуми-шаан!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 49
+  },
+  {
+    "id": "script_042:0050",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Just an itty-bitty bit ago, Seira-shan and Kozupii kissed-ed Takumi-shan.”{{TAG_01}}",
+    "jp": "〔梢〕「さっき、星来しゃんとこずぴぃで、拓巳しゃんにキスしたばっかりなのら」\\p;",
+    "ru": "〔Кодзуэ〕«Совсем недавно Сэйра-шаан и Кодзупи поцеловали Такуми-шаана.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 50
+  },
+  {
+    "id": "script_042:0051",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Takumi-shan and Seira-shan have been together with Kozupii for a really-billy long time...”{{TAG_01}}",
+    "jp": "〔梢〕「こずぴぃたちはね、ずっと一緒にいたんだよ」\\p;",
+    "ru": "〔Кодзуэ〕«Кодзупи и компания с Такуми-шааном уже ооочень давно вместе...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 51
+  },
+  {
+    "id": "script_042:0052",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...Oh. I see... I understand now...”{{TAG_01}}",
+    "jp": "〔拓巳〕「……ああ、そっか。そうだった」\\p;",
+    "ru": "〔Такуми〕«...А. Точно. Так оно и было...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 52
+  },
+  {
+    "id": "script_042:0053",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Seira was omnipresent in that world.{{TAG_01}}",
+    "jp": "あの世界で、星来オルジェルは、遍在していた。\\p;",
+    "ru": "Сэйра была вездесуща в том мире.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 53
+  },
+  {
+    "id": "script_042:0054",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She has, quite literally, been with us this entire time.{{TAG_01}}",
+    "jp": "僕らは、文字通り、ずっと、一緒にいたんだ。\\p;",
+    "ru": "Она, буквально, всё это время была с нами.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 54
+  },
+  {
+    "id": "script_042:0055",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I’ll bet there’s even a Clickity-Clackity ring painted on this small figure’s pinky—the one Kozupii gifted her.{{TAG_01}}",
+    "jp": "きっと、この小さなフィギュアの小指には、こずぴぃがプレゼントしたぶちゅぶちゅさんが、ちゃんとペイントされているに違いない。\\p;",
+    "ru": "Держу пари, на мизинце этой маленькой фигурки нарисовано «Чмок-Чмок-сан» — колечко, подаренное Кодзупи.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 55
+  },
+  {
+    "id": "script_042:0056",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Just like how there’s a Clickity-Clackity ring on the pinky of my own right hand.{{TAG_01}}",
+    "jp": "今の僕の右手小指に、ぶちゅぶちゅさんがちゃんとはめられているのと同じように。\\p;",
+    "ru": "Совсем как «Чмок-Чмок-сан» на мизинце моей собственной правой руки.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 56
+  },
+  {
+    "id": "script_042:0057",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Kozupii... I... I swear I’ll keep my promise.”{{TAG_01}}",
+    "jp": "〔拓巳〕「こずぴぃ、僕、約束は、守るよ」\\p;",
+    "ru": "〔Такуми〕«Кодзупи... я... я клянусь, я сдержу обещание.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 57
+  },
+  {
+    "id": "script_042:0058",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Huh? Does Takumi-shan means the one about the Clickity-Clackity?”{{TAG_01}}",
+    "jp": "〔梢〕「約束？　ぶちゅぶちゅさんだよね〜？」\\p;",
+    "ru": "〔Кодзуэ〕«А? Такуми-шаан про «Чмок-Чмок-сан», да?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 58
+  },
+  {
+    "id": "script_042:0059",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Yeah. That’s the one.”{{TAG_01}}",
+    "jp": "〔拓巳〕「うん、そう」\\p;",
+    "ru": "〔Такуми〕«Ага. Про него.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 59
+  },
+  {
+    "id": "script_042:0060",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Let’s all three trees make Clickity-Clackities that matchy-matchity togethers♪”{{TAG_01}}",
+    "jp": "〔梢〕「一緒に、３人お揃いのぶちゅぶちゅさん、作ろうね♪」\\p;",
+    "ru": "〔Кодзуэ〕«Давай все трое сделаем одинаковые «Чмок-Чмок-саны» вместе♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 60
+  },
+  {
+    "id": "script_042:0061",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“And maybe when we’re done... we can... give that traditional Orihara lap pillow another try...”{{TAG_01}}",
+    "jp": "〔拓巳〕「それと……折原家直伝の膝枕も、もう一度よろ」\\p;",
+    "ru": "〔Такуми〕«А потом, может... ещё раз попробуем традиционную подушку на коленях семьи Орихара...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 61
+  },
+  {
+    "id": "script_042:0062",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“And then Takumi-shan can take Kozupii’s canv-ass and make it look like a potluck.”{{TAG_01}}",
+    "jp": "〔梢〕「ほいじゃ〜、こずぴぃのこと、拓巳しゃん色に染めてね〜」\\p;",
+    "ru": "〔Кодзуэ〕«Тогда пусть Такуми-шаан покрасит Кодзупи в свой цвет~»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 62
+  },
+  {
+    "id": "script_042:0063",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...Oh god, you remember that?”{{TAG_01}}",
+    "jp": "〔拓巳〕「……覚えてたのか」\\p;",
+    "ru": "〔Такуми〕«...О боже, ты это помнишь?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 63
+  },
+  {
+    "id": "script_042:0064",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "That was a line from when I got just a <i_block>tad</i_block> carried away...{{TAG_01}}",
+    "jp": "あれはちょっと調子に乗ってただけなんだけど。\\p;",
+    "ru": "Та фраза вырвалась у меня, когда я слегка <i_block>зарвался</i_block>...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 64
+  },
+  {
+    "id": "script_042:0065",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I don’t need to do that. I’m happy with you the way you are, Kozupii.”{{TAG_01}}",
+    "jp": "〔拓巳〕「こずぴぃは、こずぴぃのままでいいよ」\\p;",
+    "ru": "〔Такуми〕«Не надо этого. Мне и так хорошо — ты такая, какая ты есть, Кодзупи.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 65
+  },
+  {
+    "id": "script_042:0066",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“For really?”{{TAG_01}}",
+    "jp": "〔梢〕「そ〜なのかな？」\\p;",
+    "ru": "〔Кодзуэ〕«Праавда-праавда?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 66
+  },
+  {
+    "id": "script_042:0067",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Mhm. For really.”{{TAG_01}}",
+    "jp": "〔拓巳〕「うん。そう」\\p;",
+    "ru": "〔Такуми〕«Ага. Правда.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 67
+  },
+  {
+    "id": "script_042:0068",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Kozupii... I don’t need someone else... Who you are right now is the girl I fell in love with.”{{TAG_01}}",
+    "jp": "〔拓巳〕「今のままのこずぴぃを、僕は、好きになったんだから……」\\p;",
+    "ru": "〔Такуми〕«Кодзупи... мне не нужна другая... Я полюбил тебя такой, какая ты сейчас.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 68
+  },
+  {
+    "id": "script_042:0069",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Hehe...”{{TAG_01}}",
+    "jp": "〔梢〕「…………」\\p;",
+    "ru": "〔Кодзуэ〕«Хи-хи...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 69
+  },
+  {
+    "id": "script_042:0070",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Kozupii... Kozupii loves Takumi-shan so mulchy-munchy-muuuch♪”{{TAG_01}}",
+    "jp": "〔梢〕「こずぴぃも……拓巳しゃんのこと、だ〜い好きだよ♪」\\p;",
+    "ru": "〔Кодзуэ〕«Кодзупи... Кодзупи любит Такуми-шаана ооочень-преооочень сильно♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 70
+  },
+  {
+    "id": "script_042:0071",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Quickly growing bashful, Kozupii softly places her lips atop my own.{{TAG_01}}",
+    "jp": "はにかんだこずぴぃが、僕の唇に、そっと口づけをしてくれた。\\p;",
+    "ru": "Застеснявшись, Кодзупи тихонько прижалась губами к моим.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 71
+  },
+  {
+    "id": "script_042:0072",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "This right here...{{TAG_01}}",
+    "jp": "それが――\\p;",
+    "ru": "Вот это...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 72
+  },
+  {
+    "id": "script_042:0073",
+    "file": "CHLCC_KO09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...is my and Kozupii’s first kiss—for the second time.{{TAG_01}}",
+    "jp": "僕とこずぴぃの、初めてであり、二度目の、キスだった。\\p;",
+    "ru": "...наш с Кодзупи первый поцелуй — уже во второй раз.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 73
+  }
 ]

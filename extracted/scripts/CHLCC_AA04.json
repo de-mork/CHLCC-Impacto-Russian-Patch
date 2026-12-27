@@ -1,2853 +1,2853 @@
 [
- {
-  "id": "script_008:0000",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I hurried down the hallway at a brisk pace.{{TAG_01}}",
-  "jp": "あたしは急ぎ足で、廊下を進む。\\p;",
-  "ru": "Я быстрым шагом шла по коридору.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 0
- },
- {
-  "id": "script_008:0001",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I could’ve been running, but I wasn’t—and it wasn’t because of the “No Running in the Halls” posters.{{TAG_01}}",
-  "jp": "“廊下は走らずに”という張り紙に従ったわけじゃない。\\p;",
-  "ru": "Можно было бы и прибавить ходу, но я не стала — и вовсе не из-за табличек «Не бегать по коридорам».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 1
- },
- {
-  "id": "script_008:0002",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Running would only have drawn attention to me.{{TAG_01}}",
-  "jp": "走ったら、目立っちゃうから。\\p;",
-  "ru": "Бег привлёк бы ко мне лишнее внимание.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 2
- },
- {
-  "id": "script_008:0003",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And the last thing I wanted was for Taku to notice me.{{TAG_01}}",
-  "jp": "タクには気付かれたくない。\\p;",
-  "ru": "А меньше всего мне нужно было, чтобы меня заметил Таку.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 3
- },
- {
-  "id": "script_008:0004",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Rimi-shaaan, wait up-pup-pup-puppyyyyy!”{{TAG_01}}",
-  "jp": "〔梢〕「梨深しゃん、待ってってって〜」\\p;",
-  "ru": "〔Кодзуэ〕«Рими-шааан, подожди-и-и-и!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 4
- },
- {
-  "id": "script_008:0005",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Orihara-san, meanwhile, <i_block>was</i_block> outright sprinting, since she was currently chasing after me.{{TAG_01}}",
-  "jp": "折原さんが駆け足で追いかけてくる。\\p;",
-  "ru": "А Орихара-сан, между тем, <i_block>неслась</i_block> во весь дух — она ведь гналась за мной.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 5
- },
- {
-  "id": "script_008:0006",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She’d bitten it pretty bad after tripping on a fire bucket a few moments ago, so her footing was more than a little wobbly.{{TAG_01}}",
-  "jp": "さっき、防火用のバケツに足を引っかけて転んでしまったせいか、その足取りは頼りない。\\p;",
-  "ru": "Недавно она хорошенько приложилась, споткнувшись о пожарное ведро, так что шаг у неё был довольно-таки нетвёрдый.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 6
- },
- {
-  "id": "script_008:0007",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“We have to hurry, Orihara-san!”{{TAG_01}}",
-  "jp": "〔梨深〕「折原さん、急いで」\\p;",
-  "ru": "〔Рими〕«Орихара-сан, быстрее!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 7
- },
- {
-  "id": "script_008:0008",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "We only had ten minutes between classes.{{TAG_01}}",
-  "jp": "休み時間は１０分しかなかった。\\p;",
-  "ru": "Между уроками у нас было всего десять минут.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 8
- },
- {
-  "id": "script_008:0009",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The moment the bell had rung to let us out, I’d booked it straight for the library.{{TAG_01}}",
-  "jp": "チャイムが鳴るなり、あたしは教室を出て図書室に向かっていた。\\p;",
-  "ru": "Как только прозвенел звонок, я вылетела из класса и помчалась в библиотеку.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 9
- },
- {
-  "id": "script_008:0010",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Naturally, I’d made sure Taku hadn’t seen me.{{TAG_01}}",
-  "jp": "もちろん、タクにはナイショ。\\p;",
-  "ru": "Разумеется, я позаботилась, чтобы Таку меня не заметил.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 10
- },
- {
-  "id": "script_008:0011",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The library tended to be locked during break time.{{TAG_01}}",
-  "jp": "普段、休み時間中は図書室の鍵はかけられている。\\p;",
-  "ru": "Обычно на переменах библиотека заперта.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 11
- },
- {
-  "id": "script_008:0012",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But despite that, the door opened without any problem.{{TAG_01}}",
-  "jp": "けれど今は、あっさりとドアが開いた。\\p;",
-  "ru": "Но сейчас дверь открылась без труда.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 12
- },
- {
-  "id": "script_008:0013",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I stepped inside.{{TAG_01}}",
-  "jp": "中に足を踏み入れる。\\p;",
-  "ru": "Я шагнула внутрь.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 13
- },
- {
-  "id": "script_008:0014",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The others were already there waiting for me.{{TAG_01}}",
-  "jp": "すでに先客がいた。\\p;",
-  "ru": "Остальные уже ждали меня.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 14
- },
- {
-  "id": "script_008:0015",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Took you long enough.”{{TAG_01}}",
-  "jp": "〔セナ〕「遅いぞ」\\p;",
-  "ru": "〔Сэна〕«Долго же ты».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 15
- },
- {
-  "id": "script_008:0016",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“...”{{TAG_01}}",
-  "jp": "〔あやせ〕「…………」\\p;",
-  "ru": "〔Аясэ〕«…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 16
- },
- {
-  "id": "script_008:0017",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Oh dear, did you hurt your leg, Orihara-san?”{{TAG_01}}",
-  "jp": "〔優愛〕「あら、折原さん、足、擦りむいてますよ？」\\p;",
-  "ru": "〔Юа〕«Ой, Орихара-сан, вы ногу ссадили?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 17
- },
- {
-  "id": "script_008:0018",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Yeah-sies... Kozupii twipped and felled...”{{TAG_01}}",
-  "jp": "〔梢〕「転んじゃったのれす……」\\p;",
-  "ru": "〔Кодзуэ〕«Да-а-а… Кодзупи споткнулась и упала…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 18
- },
- {
-  "id": "script_008:0019",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“But don’t worry, sirree, it’ll be A-okay!”{{TAG_01}}",
-  "jp": "〔梢〕「でもでーもー、大丈夫だよ」\\p;",
-  "ru": "〔Кодзуэ〕«Но не бойтесь, всё будет тип-топ!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 19
- },
- {
-  "id": "script_008:0020",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Dun-dun-duuuunnnn! With the power of a Gero Froggy banded-aid, Kozupii’s gonna be just totes-ally fine♪”{{TAG_01}}",
-  "jp": "〔梢〕「ぱんぱかぱーん♪　こずぴぃには、『ゲロカエルんバンソーコー』があるのら♪」\\p;",
-  "ru": "〔Кодзуэ〕«Тур-тур-турум! С пластырем “Геро-Лягушонок” Кодзупи будет совсем-совсем в порядке♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 20
- },
- {
-  "id": "script_008:0021",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Raising her band-aid in the air like a victory trophy, Orihara-san took a seat at one of the tables, lifted her knee up in the air, and placed the bandage over the scrape.{{TAG_01}}",
-  "jp": "折原さんは、勝利のトロフィーみたいにバンソーコーを掲げると、テーブルのひとつに腰掛けた。片膝を立ててそこに貼り始める。\\p;",
-  "ru": "Подняв пластырь в воздух, как трофей победителя, Орихара-сан уселась за один из столов, задрала колено и стала приклеивать его на ссадину.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 21
- },
- {
-  "id": "script_008:0022",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Did he see you leave, Rimi-san?”{{TAG_01}}",
-  "jp": "〔七海〕「ねえ梨深さん、おにぃには、気付かれませんでした？」\\p;",
-  "ru": "〔Нанами〕«Рими-сан, он вас не заметил, когда вы выходили?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 22
- },
- {
-  "id": "script_008:0023",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“No, we’re in the clear. ...I hope.”{{TAG_01}}",
-  "jp": "〔梨深〕「うん、大丈夫……の、はず」\\p;",
-  "ru": "〔Рими〕«Нет, всё чисто. …Надеюсь».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 23
- },
- {
-  "id": "script_008:0024",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I took a look at everyone.{{TAG_01}}",
-  "jp": "答えつつ、あたしは他の５人を見回した。\\p;",
-  "ru": "Ответив, я оглядела остальных пятерых.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 24
- },
- {
-  "id": "script_008:0025",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "As for why everyone was gathered here, it was because I’d asked them to.{{TAG_01}}",
-  "jp": "ここにみんなを呼びつけたのはあたしだ。\\p;",
-  "ru": "А собрались они здесь потому, что я их позвала.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 25
- },
- {
-  "id": "script_008:0026",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Okay, I want answers this time: What the heck is going on here?”{{TAG_01}}",
-  "jp": "〔梨深〕「それで、改めて聞くけど、いったいどういうこと？」\\p;",
-  "ru": "〔Рими〕«Ладно, хватит. Что вообще происходит?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 26
- },
- {
-  "id": "script_008:0027",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Why are you guys here in the synchro? I told you I could handle it on my own.”{{TAG_01}}",
-  "jp": "〔梨深〕「どうしてみんなして妄想シンクロを？　あたしだけでなんとかするって言ったのに」\\p;",
-  "ru": "〔Рими〕«Зачем вы все в синхро? Я же сказала, что справлюсь одна».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 27
- },
- {
-  "id": "script_008:0028",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Do you truly believe you can bear this burden and resolve the matter on your lonesome? Do you truly believe yourself capable?”{{TAG_01}}",
-  "jp": "〔あやせ〕「ひとりで背負い込んですべてを解決できるほど、優秀な人間なの？　キミは」\\p;",
-  "ru": "〔Аясэ〕«Ты правда считаешь себя способной взвалить всё это на себя и разрешить одна? Настолько ты хороша?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 28
- },
- {
-  "id": "script_008:0029",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Even if she does, I don’t. Right before the {{TAG_01}}Third Melt{{TAG_02}} hit, you slipped up and fell into {{TAG_03}}Norose{{TAG_04}}’s grasp, Sakihata. We can’t trust you to do this alone.”{{TAG_05}}",
-  "jp": "〔セナ〕「そうだ。\\c:$W(45);サードメルト\\c:0;の前後、\\c:$W(46);野呂瀬\\c:0;に捕まるという失態を犯した咲畑には、任せきれない」\\p;",
-  "ru": "〔Сэна〕«Даже если так, я — нет. Как раз перед {{TAG_01}}Третьим Мелтом{{TAG_02}} ты сплошала и угодила в лапы {{TAG_03}}Норосэ{{TAG_04}}, Сакихата. Доверить тебе всё в одиночку нельзя».{{TAG_05}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\c:$W(46);",
-   "{{TAG_04}}": "\\c:0;",
-   "{{TAG_05}}": "\\p;"
-  },
-  "line": 29
- },
- {
-  "id": "script_008:0030",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Nn...”{{TAG_01}}",
-  "jp": "〔梨深〕「う……」\\p;",
-  "ru": "〔Рими〕«У…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 30
- },
- {
-  "id": "script_008:0031",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“She was only trying to help me back then...”{{TAG_01}}",
-  "jp": "〔七海〕「あのときの梨深さんは、ナナを助けようとして……」\\p;",
-  "ru": "〔Нанами〕«Тогда Рими-сан просто пыталась спасти Нана…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 31
- },
- {
-  "id": "script_008:0032",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“I don’t care why she got captured, what matters is that she did.”{{TAG_01}}",
-  "jp": "〔セナ〕「細かい事情はどうでもいい」\\p;",
-  "ru": "〔Сэна〕«Мне плевать на причины. Важно, что её схватили».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 32
- },
- {
-  "id": "script_008:0033",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“I agree. Right now, I believe our best option is to work together on this. For Nishijou-kun’s sake.”{{TAG_01}}",
-  "jp": "〔優愛〕「そうですよ。今は西條くんのためにも、みんなで協力すべきだと思います」\\p;",
-  "ru": "〔Юа〕«Верно. Думаю, сейчас нам лучше работать сообща. Ради Нисидзё-куна».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 33
- },
- {
-  "id": "script_008:0034",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“...Okay. I understand.”{{TAG_01}}",
-  "jp": "〔梨深〕「……うん。分かった」\\p;",
-  "ru": "〔Рими〕«…Ладно. Поняла».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 34
- },
- {
-  "id": "script_008:0035",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Well, if that’s what we’re doing, then let’s put our heads together. How are we gonna find Seira-chan, guys?”{{TAG_01}}",
-  "jp": "〔梨深〕「じゃあ、星来ちゃんをどうやって捜すかについて、意見をください」\\p;",
-  "ru": "〔Рими〕«Тогда давайте думать вместе. Как нам найти Сэйра-тян?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 35
- },
- {
-  "id": "script_008:0036",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Do you mean to tell me you came into this without any plan at all?”{{TAG_01}}",
-  "jp": "〔セナ〕「お前、なんの策も考えてなかったのか」\\p;",
-  "ru": "〔Сэна〕«То есть ты пришла сюда вообще без плана?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 36
- },
- {
-  "id": "script_008:0037",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Uh... maybe? Tahaha.”{{TAG_01}}",
-  "jp": "〔梨深〕「いやあ……たはは」\\p;",
-  "ru": "〔Рими〕«Э-э… может быть? Та-ха-ха».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 37
- },
- {
-  "id": "script_008:0038",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“In a manner of speaking, such recklessness is worthy of respect.”{{TAG_01}}",
-  "jp": "〔あやせ〕「その点は尊敬に値するわ、ある意味で、ね」\\p;",
-  "ru": "〔Аясэ〕«В некотором смысле такое безрассудство достойно уважения».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 38
- },
- {
-  "id": "script_008:0039",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“...I would come down on you, but I can’t claim to have any effective strategies in mind, either.”{{TAG_01}}",
-  "jp": "〔セナ〕「とは言え、私にも有効な策は今のところない」\\p;",
-  "ru": "〔Сэна〕«…Я бы тебя отчитала, но у меня ведь тоже пока нет толковых идей».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 39
- },
- {
-  "id": "script_008:0040",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“It seems we have no choice but to start with an in-depth patrol of Shibuya.”{{TAG_01}}",
-  "jp": "〔セナ〕「渋谷を地道に歩き回るしかないだろう」\\p;",
-  "ru": "〔Сэна〕«Похоже, нам остаётся лишь методично прочесать Сибуя.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 40
- },
- {
-  "id": "script_008:0041",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“That doesn’t sound terribly efficient.”{{TAG_01}}",
-  "jp": "〔優愛〕「でも、それだと効率が悪すぎます」\\p;",
-  "ru": "〔Юа〕«Но это, боюсь, слишком неэффективно.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 41
- },
- {
-  "id": "script_008:0042",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“I, erm... I’ve actually already been doing my own investigations.”{{TAG_01}}",
-  "jp": "〔優愛〕「あの、わたしの方で、なにか情報がないか調べてみました」\\p;",
-  "ru": "〔Юа〕«Э-э... я вообще-то уже сама попыталась кое-что разузнать.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 42
- },
- {
-  "id": "script_008:0043",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Kusunoki-san opened up the laptop sitting on the table.{{TAG_01}}",
-  "jp": "楠さんは、テーブルに置かれていたノートパソコンを開いた。\\p;",
-  "ru": "Кусуноки-сан открыла ноутбук, лежавший на столе.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 43
- },
- {
-  "id": "script_008:0044",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It must have belonged to her.{{TAG_01}}",
-  "jp": "彼女の私物だったみたい。\\p;",
-  "ru": "Похоже, это была её личная вещь.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 44
- },
- {
-  "id": "script_008:0045",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Over the course of said investigations, I came across something fairly promising.”{{TAG_01}}",
-  "jp": "〔優愛〕「それで、興味深い噂を見つけたんです」\\p;",
-  "ru": "〔Юа〕«И в ходе поисков я наткнулась кое на что любопытное.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 45
- },
- {
-  "id": "script_008:0046",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Oh yeah?”{{TAG_01}}",
-  "jp": "〔梨深〕「噂？」\\p;",
-  "ru": "〔Рими〕«Слух?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 46
- },
- {
-  "id": "script_008:0047",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“My interest was first piqued when I overheard my classmates talking about something.”{{TAG_01}}",
-  "jp": "〔優愛〕「はい。わたしのクラスの人たちが話しているのを聞いて、気になって」\\p;",
-  "ru": "〔Юа〕«Да. Я услышала, как об этом говорили одноклассники, и заинтересовалась.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 47
- },
- {
-  "id": "script_008:0048",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“And when I went and looked it up online, I actually got some hits!”{{TAG_01}}",
-  "jp": "〔優愛〕「ネットで検索してみたら、“当たり”でした」\\p;",
-  "ru": "〔Юа〕«А когда поискала в сети, попала прямо в цель!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 48
- },
- {
-  "id": "script_008:0049",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Get to the point. What did you find?”{{TAG_01}}",
-  "jp": "〔セナ〕「焦らすな。どんな噂だ？」\\p;",
-  "ru": "〔Сэна〕«Не тяни. Что за слух?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 49
- },
- {
-  "id": "script_008:0050",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“I found out... that there are multiple reports of people spotting a female ghost in the Shibuya area.”{{TAG_01}}",
-  "jp": "〔優愛〕「……渋谷に女の子の幽霊が出る、っていう噂です」\\p;",
-  "ru": "〔Юа〕«...Это слух о том, что в Сибуя появляется призрак девушки.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 50
- },
- {
-  "id": "script_008:0051",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“A gh-ghost...?”{{TAG_01}}",
-  "jp": "〔七海〕「ゆ、幽霊……」\\p;",
-  "ru": "〔Нанами〕«П-призрак...?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 51
- },
- {
-  "id": "script_008:0052",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Yes. And what’s more, people say the ghost wears a white costume—just like what a magical girl would wear.”{{TAG_01}}",
-  "jp": "〔優愛〕「はい。しかも、魔法少女のような白いコスチュームを着ている幽霊――」\\p;",
-  "ru": "〔Юа〕«Да. И притом этот призрак одет в белый костюм, как у девочки-волшебницы...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 52
- },
- {
-  "id": "script_008:0053",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“That sounds like Seira-chan!”{{TAG_01}}",
-  "jp": "〔梨深〕「星来ちゃんの特徴とぴったりだね」\\p;",
-  "ru": "〔Рими〕«Всё сходится со Сэйрой-тян!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 53
- },
- {
-  "id": "script_008:0054",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Pardon.”{{TAG_01}}",
-  "jp": "〔あやせ〕「待って」\\p;",
-  "ru": "〔Аясэ〕«Погоди.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 54
- },
- {
-  "id": "script_008:0055",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“How can you say for certain that these findings are not simply illusions?”{{TAG_01}}",
-  "jp": "〔あやせ〕「その噂は、幻影ではないと言えるの？」\\p;",
-  "ru": "〔Аясэ〕«Можешь ли утверждать, что сей слух — не иллюзия?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 55
- },
- {
-  "id": "script_008:0056",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“What do you mean by that?”{{TAG_01}}",
-  "jp": "〔優愛〕「と言いますと？」\\p;",
-  "ru": "〔Юа〕«Что ты имеешь в виду?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 56
- },
- {
-  "id": "script_008:0057",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“We stand in an image world—one crafted by Takumi.”{{TAG_01}}",
-  "jp": "〔あやせ〕「拓巳の心象世界なのよ、ここは」\\p;",
-  "ru": "〔Аясэ〕«Здесь — образный мир Такуми.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 57
- },
- {
-  "id": "script_008:0058",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“You’re saying these reports could just be a delusion controlled by Nishijou?”{{TAG_01}}",
-  "jp": "〔セナ〕「その噂は、西條によって制御されている妄想かもしれない、ということか」\\p;",
-  "ru": "〔Сэна〕«Хочешь сказать, эти слухи могут быть заблуждением, управляемым Нисидзё?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 58
- },
- {
-  "id": "script_008:0059",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“What would we even do if they were?”{{TAG_01}}",
-  "jp": "〔七海〕「制御されていたら、どうなるんです？」\\p;",
-  "ru": "〔Нанами〕«И что будет, если это так?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 59
- },
- {
-  "id": "script_008:0060",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Seira Orgel, a delusion, is currently running free in this image world, seemingly acting of her own volition.”{{TAG_01}}",
-  "jp": "〔セナ〕「星来オルジェルという妄想は、この心象世界の中で独り歩きしている」\\p;",
-  "ru": "〔Сэна〕«Заблуждение по имени Сэйра Орджель разгуливает по этому образному миру само по себе.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 60
- },
- {
-  "id": "script_008:0061",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“In other words, despite it being his image world, Nishijou doesn’t have a grasp on why she acts the way she does, and thus lacks control of her.”{{TAG_01}}",
-  "jp": "〔セナ〕「つまり西條は、自分の心象世界でありながら星来の行動を把握できていない」\\p;",
-  "ru": "〔Сэна〕«Иными словами, Нисидзё, хоть это и его образный мир, не понимает, почему она так поступает, — то есть не властен над ней.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 61
- },
- {
-  "id": "script_008:0062",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“So why, then, do these reports of seeing ghosts exist?”{{TAG_01}}",
-  "jp": "〔セナ〕「それなのに、なぜ幽霊の噂が存在するのか」\\p;",
-  "ru": "〔Сэна〕«Так откуда же тогда взялись эти слухи о призраке?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 62
- },
- {
-  "id": "script_008:0063",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“I mean, isn’t that quite literally <i_block>because</i_block> she’s running free? Like, she’s doing stuff on her own, and people are seeing that.”{{TAG_01}}",
-  "jp": "〔梨深〕「星来ちゃんが独り歩きしているからこそ、じゃないかなー？」\\p;",
-  "ru": "〔Рими〕«Может, как раз <i_block>потому</i_block>, что она гуляет сама по себе? Она ведь действует по-своему, и люди это видят.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 63
- },
- {
-  "id": "script_008:0064",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“I wonder... Perhaps us synchronizing with the image world has shifted it out of Nishijou-kun’s control?”{{TAG_01}}",
-  "jp": "〔優愛〕「あるいは、わたしたちがシンクロしたことで、世界が西條くんの手を離れて動き出したのかもしれませんよ」\\p;",
-  "ru": "〔Юа〕«А может, из-за того, что мы синхронизировались, мир вышел из рук Нисидзё-куна и зажил своей жизнью?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 64
- },
- {
-  "id": "script_008:0065",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Suddenly, my past flashed before my eyes.{{TAG_01}}",
-  "jp": "あたしには、思い当たる節があった。\\p;",
-  "ru": "У меня было кое-что на уме.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 65
- },
- {
-  "id": "script_008:0066",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Memories of myself sunken deep in an abyss of black, repeatedly killing my own self.{{TAG_01}}",
-  "jp": "かつて、あたしが暗闇の中で自分の心を自殺させ続けていたときに。\\p;",
-  "ru": "О том, как я когда-то во тьме раз за разом убивала собственное сердце.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 66
- },
- {
-  "id": "script_008:0067",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Memories of myself longing for the blue sky.{{TAG_01}}",
-  "jp": "青い空に憧れ続けていたときに。\\p;",
-  "ru": "О том, как я продолжала мечтать о голубом небе.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 67
- },
- {
-  "id": "script_008:0068",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It was within those depths... that “he” appeared and broke through my shell.{{TAG_01}}",
-  "jp": "“彼”が、あたしの閉じていた殻を破って、現れた。\\p;",
-  "ru": "“Он” явился, разрушив скорлупу, в которой я замкнулась.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 68
- },
- {
-  "id": "script_008:0069",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And when he finally reached me...{{TAG_01}}",
-  "jp": "その瞬間に――\\p;",
-  "ru": "И в тот миг —{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 69
- },
- {
-  "id": "script_008:0070",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The blackened sky of my world transformed into a brilliant blue.{{TAG_01}}",
-  "jp": "あたしの世界の空は、闇から、澄み切った青へと変化した。\\p;",
-  "ru": "Небо моего мира сменилось с тьмы на ясную лазурь.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 70
- },
- {
-  "id": "script_008:0071",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "“He” taught me of the blue sky that I had never known.{{TAG_01}}",
-  "jp": "“彼”が、あたしの知らない青空を教えてくれた。\\p;",
-  "ru": "“Он” открыл мне голубое небо, которого я не знала.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 71
- },
- {
-  "id": "script_008:0072",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Kusunoki-san, I think you’re right.”{{TAG_01}}",
-  "jp": "〔梨深〕「たぶん、楠さんの言う通りだと思う」\\p;",
-  "ru": "〔Рими〕«Кажется, Кусуноки-сан права.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 72
- },
- {
-  "id": "script_008:0073",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Because I’ve experienced that firsthand.”{{TAG_01}}",
-  "jp": "〔梨深〕「あたしもそういう経験、あるから」\\p;",
-  "ru": "〔Рими〕«У меня ведь тоже был такой опыт.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 73
- },
- {
-  "id": "script_008:0074",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“In other words, you don’t think the reports are a delusion?”{{TAG_01}}",
-  "jp": "〔セナ〕「ということは、その噂は、単なる妄想ではないということだな？」\\p;",
-  "ru": "〔Сэна〕«То есть ты считаешь, что это не простое заблуждение?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 74
- },
- {
-  "id": "script_008:0075",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I nodded.{{TAG_01}}",
-  "jp": "あたしはうなずきを返した。\\p;",
-  "ru": "Я кивнула.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 75
- },
- {
-  "id": "script_008:0076",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“All right, then. I’ll scrape the Internet for more eyewitness accounts.”{{TAG_01}}",
-  "jp": "〔優愛〕「じゃあ、わたしはその目撃情報をネットからもっと集めてみます」\\p;",
-  "ru": "〔Юа〕«Тогда я поищу в сети побольше свидетельств.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 76
- },
- {
-  "id": "script_008:0077",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“By doing that, I may be able to narrow down the number of places where Seira-chan could appear.”{{TAG_01}}",
-  "jp": "〔優愛〕「星来ちゃんがどこに現れるのか、場所を絞り込めるかもしれません」\\p;",
-  "ru": "〔Юа〕«Так я, возможно, сумею сузить круг мест, где может появиться Сэйра-тян.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 77
- },
- {
-  "id": "script_008:0078",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I was more than happy to leave that task to her.{{TAG_01}}",
-  "jp": "それについては楠さんに任せよう。\\p;",
-  "ru": "Пускай этим займётся Кусуноки-сан.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 78
- },
- {
-  "id": "script_008:0079",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The Internet was pretty beyond me.{{TAG_01}}",
-  "jp": "インターネットって、あたしにはよく分からないし。\\p;",
-  "ru": "В интернете я всё равно не разбираюсь.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 79
- },
- {
-  "id": "script_008:0080",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Of course, that wasn’t to say I was gonna just stand around twiddling my thumbs.{{TAG_01}}",
-  "jp": "もちろん、その間、手をこまねいてボーッとしているわけにもいかない。\\p;",
-  "ru": "Конечно, это не значит, что всё это время я собиралась сидеть сложа руки и тупо пялиться в стену.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 80
- },
- {
-  "id": "script_008:0081",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The rest of us would do our part and search on foot, just like Aoi-san said.{{TAG_01}}",
-  "jp": "あたしたちはあたしたちで、蒼井さんが言うように歩いて直接捜すべきだよね。\\p;",
-  "ru": "Остальные должны делать своё дело и искать на своих двоих, как сказала Аои-сан.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 81
- },
- {
-  "id": "script_008:0082",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Hey-hey, everybo-day!”{{TAG_01}}",
-  "jp": "〔梢〕「そいでそいでー」\\p;",
-  "ru": "〔Кодзуэ〕«А во-от, а во-от-во-от!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 82
- },
- {
-  "id": "script_008:0083",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Orihara-san, who hadn’t said a word at all thus far, tilted her head in confusion; she was sitting on top of the table we were gathered around, letting her legs dangle off of it just like a child would. She kicked them back and forth as she spoke.{{TAG_01}}",
-  "jp": "それまで会話にまったく参加してこなかった折原さんが、机の上に腰掛けたまま小首を傾げた。足をブラブラと振っている姿は、まるで子供みたい。\\p;",
-  "ru": "Орихара-сан, до сих пор вообще не участвовавшая в разговоре, сидя на столе, склонила голову набок. Она болтала ногами, как ребёнок.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 83
- },
- {
-  "id": "script_008:0084",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Kozupii reeeally doesn’t get all thistle, but what she super wants to go-go-get is: What’ll happen to Takumi-shan if friends don’t do anything?”{{TAG_01}}",
-  "jp": "〔梢〕「こずぴぃはー、よーく分かんないんだけど、このままだと拓巳しゃんはどうなるの？」\\p;",
-  "ru": "〔Кодзуэ〕«Козупи-и совсе-ем не понимает, но если так и останется, что будет с Такуми-шаном?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 84
- },
- {
-  "id": "script_008:0085",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Oh yeah, I was wondering about that, too.”{{TAG_01}}",
-  "jp": "〔七海〕「あ、それ、ナナも気になってた」\\p;",
-  "ru": "〔Нанами〕«А, и Нана об этом тоже думала».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 85
- },
- {
-  "id": "script_008:0086",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“...”{{TAG_01}}",
-  "jp": "〔梨深〕「…………」\\p;",
-  "ru": "〔Рими〕«…………»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 86
- },
- {
-  "id": "script_008:0087",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The room fell silent.{{TAG_01}}",
-  "jp": "沈黙が訪れる。\\p;",
-  "ru": "В комнате повисло молчание.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 87
- },
- {
-  "id": "script_008:0088",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The question wasn’t exactly an easy one to answer.{{TAG_01}}",
-  "jp": "その質問には、答えにくい。\\p;",
-  "ru": "На такой вопрос непросто ответить.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 88
- },
- {
-  "id": "script_008:0089",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "What would happen to Taku...?{{TAG_01}}",
-  "jp": "タクがどうなるのか。\\p;",
-  "ru": "Что будет с Таку…?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 89
- },
- {
-  "id": "script_008:0090",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My chest tightened just thinking about it.{{TAG_01}}",
-  "jp": "それを考えると、胸の奥が締め付けられる。\\p;",
-  "ru": "От одной мысли об этом грудь сжимается.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 90
- },
- {
-  "id": "script_008:0091",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Disturbing thoughts came to mind, so I frantically shook my head to ward them away.{{TAG_01}}",
-  "jp": "イヤな想像が浮かんで、あたしは慌ててかぶりを振った。\\p;",
-  "ru": "В голову полезли неприятные мысли, и я поспешно затрясла головой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 91
- },
- {
-  "id": "script_008:0092",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Should we fail to slay the wicked-hearted phantom, Seira Orgel...”{{TAG_01}}",
-  "jp": "〔あやせ〕「もし、星来オルジェルという幻影の邪心を、殺すことができなかったら――」\\p;",
-  "ru": "〔Аясэ〕«Коли не суждено нам сразить злую волю фантома Сэйры Оргель…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 92
- },
- {
-  "id": "script_008:0093",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Kishimoto-san, however, broached the topic calmly.{{TAG_01}}",
-  "jp": "岸本さんが、静かに切り出した。\\p;",
-  "ru": "Однако Кисимото-сан заговорила об этом спокойно.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 93
- },
- {
-  "id": "script_008:0094",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“...Takumi... will dissolve.”{{TAG_01}}",
-  "jp": "〔あやせ〕「拓巳は、溶け込んでしまう」\\p;",
-  "ru": "〔Аясэ〕«…Такуми растворится».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 94
- },
- {
-  "id": "script_008:0095",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“What? He’s gonna <i_block>dissolve</i_block>?”{{TAG_01}}",
-  "jp": "〔七海〕「え？　溶け込むって……？」\\p;",
-  "ru": "〔Нанами〕«Что? Он <i_block>растворится</i_block>?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 95
- },
- {
-  "id": "script_008:0096",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“He will lose his form as a person, and his heart will forever be shackled to this world.”{{TAG_01}}",
-  "jp": "〔あやせ〕「人としての形を失うのよ。心が、世界に囚われて」\\p;",
-  "ru": "〔Аясэ〕«Он утратит форму человека, а его сердце навеки будет приковано к этому миру».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 96
- },
- {
-  "id": "script_008:0097",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Oh no...!”{{TAG_01}}",
-  "jp": "〔七海〕「そんな……！」\\p;",
-  "ru": "〔Нанами〕«Как же так…!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 97
- },
- {
-  "id": "script_008:0098",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Should he assume complete identification with his mental world—a world that is but a shell—that is exactly what will come to pass.”{{TAG_01}}",
-  "jp": "〔あやせ〕「それは、心象世界という殻との完全な同一化」\\p;",
-  "ru": "〔Аясэ〕«Сие есть полное отождествление с оболочкой, коей является мир его души».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 98
- },
- {
-  "id": "script_008:0099",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It wasn’t like how I’d continuously killed my own selves a long time ago.{{TAG_01}}",
-  "jp": "昔のあたしみたいに、心を自殺させるわけじゃない。\\p;",
-  "ru": "Это не то же самое, что когда-то давно я непрерывно убивала саму себя.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 99
- },
- {
-  "id": "script_008:0100",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Figuratively speaking, you could say he’ll be instated as the permanent god of this world.”{{TAG_01}}",
-  "jp": "〔セナ〕「例えるなら、この世界の神として固定される、と言ったところか」\\p;",
-  "ru": "〔Сэна〕«Образно говоря, его закрепят как бога этого мира».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 100
- },
- {
-  "id": "script_008:0101",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“He only just figured out what his form as a person should be... Who he <i_block>is</i_block> as a person...”{{TAG_01}}",
-  "jp": "〔梨深〕「……タクはね、まだ人としての存在が固定されたばっかりなんだ」\\p;",
-  "ru": "〔Рими〕«Таку ведь только-только определился, кем ему быть как человеку… Кто он <i_block>есть</i_block> как человек…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 101
- },
- {
-  "id": "script_008:0102",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“In the battle with {{TAG_01}}Norose{{TAG_02}}, his form—his identity—completely collapsed.”{{TAG_03}}",
-  "jp": "〔梨深〕「しかも、\\c:$W(45);野呂瀬\\c:0;との戦いで、一度は人としての形が崩れた」\\p;",
-  "ru": "〔Рими〕«К тому же в битве с {{TAG_01}}Норосэ{{TAG_02}} его форма — его «я» — уже однажды рассыпалась.{{TAG_03}}»",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 102
- },
- {
-  "id": "script_008:0103",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“And because he used up all his power in that battle, his existence is especially unstable right now.”{{TAG_01}}",
-  "jp": "〔梨深〕「あの戦いで力を使い果たしちゃったタクは、今、存在がとても不安定なの」\\p;",
-  "ru": "〔Рими〕«А поскольку в той битве он израсходовал всю силу, сейчас его существование крайне нестабильно».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 103
- },
- {
-  "id": "script_008:0104",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "If he didn’t wake up soon, he wouldn’t be able to return to his human form ever again...{{TAG_01}}",
-  "jp": "だから、このまま目覚めなければ、再び人としての形を保てなくなるということ。\\p;",
-  "ru": "Если он скоро не проснётся, то больше никогда не сможет удержать человеческую форму…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 104
- },
- {
-  "id": "script_008:0105",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“If we fail, his soul will scatter, and any sense of individuality will be terminated.”{{TAG_01}}",
-  "jp": "〔セナ〕「精神は拡散し、個としては完全に消滅する」\\p;",
-  "ru": "〔Сэна〕«Дух рассеется, а личность исчезнет полностью».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 105
- },
- {
-  "id": "script_008:0106",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“But despite what you might think, that won’t free him. No. He’ll be trapped within this image world formed from his own memories.”{{TAG_01}}",
-  "jp": "〔セナ〕「自分の記憶で構成された心象世界に、逆に閉じ込められるんだ」\\p;",
-  "ru": "〔Сэна〕«Но это его не освободит. Напротив — он окажется заперт в мире образов, сотканном из его собственных воспоминаний».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 106
- },
- {
-  "id": "script_008:0107",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“If that happens, he’ll never wake up again.”{{TAG_01}}",
-  "jp": "〔セナ〕「そうなったら、二度と目覚めることはないだろう」\\p;",
-  "ru": "〔Сэна〕«Если так случится, он уже никогда не проснётся».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 107
- },
- {
-  "id": "script_008:0108",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "That was the secret I’d been keeping from Taku.{{TAG_01}}",
-  "jp": "そのことは、タクにはナイショにしてある。\\p;",
-  "ru": "Вот что я скрывала от Таку.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 108
- },
- {
-  "id": "script_008:0109",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "He didn’t need to be any more terrified than he already was.{{TAG_01}}",
-  "jp": "これ以上、怯えさせたくないから。\\p;",
-  "ru": "Не хочу пугать его ещё сильнее.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 109
- },
- {
-  "id": "script_008:0110",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“There’s no way... You’re kidding, right...?”{{TAG_01}}",
-  "jp": "〔七海〕「ウソ……ですよね？」\\p;",
-  "ru": "〔Нанами〕«Не может быть… Ты же шутишь, да?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 110
- },
- {
-  "id": "script_008:0111",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Aoi-san shook her head, a look of pity on her face.{{TAG_01}}",
-  "jp": "ナナちゃんの問いに、蒼井さんは心苦しそうに首を左右に振った。\\p;",
-  "ru": "В ответ на вопрос Нанами Аои-сан с горечью покачала головой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 111
- },
- {
-  "id": "script_008:0112",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“That is the conclusion I’ve come to from my father’s experimental data.”{{TAG_01}}",
-  "jp": "〔セナ〕「これは、私の父の実験データから得られた結論だ」\\p;",
-  "ru": "〔Сэна〕«Это вывод, который я сделала из экспериментальных данных отца».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 112
- },
- {
-  "id": "script_008:0113",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I learned afterward that Aoi-san’s father—Dr. {{TAG_01}}Hatano{{TAG_02}}—had been involved in the {{TAG_03}}Noah II{{TAG_04}} experiments under Nozomi Technology.{{TAG_05}}",
-  "jp": "蒼井さんのお父さん――\\c:$W(45);\\rs;波多野\\rt;はたの\\re;\\c:0;博士は、\\c:$W(46);希テクノロジー\\c:0;で\\c:$W(47);ノアⅡ\\c:0;実験に従事していたことを、あたしは後から知った。\\p;",
-  "ru": "О том, что отец Аои-сан — доктор {{TAG_01}}Хатано{{TAG_02}} — участвовал в экспериментах {{TAG_03}}Ной II{{TAG_04}} в «Нодзоми Технолоджи», я узнала позже.{{TAG_05}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\c:$W(47);",
-   "{{TAG_04}}": "\\c:0;",
-   "{{TAG_05}}": "\\p;"
-  },
-  "line": 113
- },
- {
-  "id": "script_008:0114",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "If it hadn’t been for her doing her own investigations, I wouldn’t have had a clue what was happening to Taku right now.{{TAG_01}}",
-  "jp": "今回のタクの件については、蒼井さんがあれこれ調べてくれなければ、あたしにはなにが起こっているのかさえよく分からなかっただろう。\\p;",
-  "ru": "Если бы не её собственные расследования, я бы вообще не понимала, что сейчас происходит с Таку.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 114
- },
- {
-  "id": "script_008:0115",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "That was fairly new to me—I was someone who had always acted alone... with “him” being the only exception.{{TAG_01}}",
-  "jp": "これまで、“彼”を除いてずっとひとりで行動してきたあたしにとっては、これは大きな違いだった。\\p;",
-  "ru": "Для меня, которая всегда действовала в одиночку — за исключением «его» — это было большой переменой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 115
- },
- {
-  "id": "script_008:0116",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Wh-When is it gonna—”{{TAG_01}}",
-  "jp": "〔七海〕「そ、それって、いつ……！？」\\p;",
-  "ru": "〔Нанами〕«К-когда же это…!?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 116
- },
- {
-  "id": "script_008:0117",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“We don’t know.”{{TAG_01}}",
-  "jp": "〔梨深〕「分からない」\\p;",
-  "ru": "〔Рими〕«Не знаю».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 117
- },
- {
-  "id": "script_008:0118",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“With how time works here, it could be minutes, days, or even years.”{{TAG_01}}",
-  "jp": "〔梨深〕「この世界での時間で数分後か、数日後か、数年後か」\\p;",
-  "ru": "〔Рими〕«Во времени этого мира это может быть и через минуты, и через дни, и даже через годы».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 118
- },
- {
-  "id": "script_008:0119",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“All we know is, the sooner we start, the better.”{{TAG_01}}",
-  "jp": "〔梨深〕「でもね、早い方がいいのは間違いないんだ」\\p;",
-  "ru": "〔Рими〕«Но мы точно знаем: чем раньше начнём, тем лучше».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 119
- },
- {
-  "id": "script_008:0120",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Oh god... Big Bro...”{{TAG_01}}",
-  "jp": "〔七海〕「そんな……おにぃが……」\\p;",
-  "ru": "〔Нанами〕«Не может быть… Они-тян…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 120
- },
- {
-  "id": "script_008:0121",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Aww righty, den Kozupii’s gonna start lickity-looking for Seira-shan later todays☆!”{{TAG_01}}",
-  "jp": "〔梢〕「ほいじゃー、今日からでも星来しゃんを捜すのらー☆」\\p;",
-  "ru": "〔Кодзуэ〕«Ну ш-то, тогда Кодзупи уже ш-сегодня начнёт иш-кать Сэйру-шян☆!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 121
- },
- {
-  "id": "script_008:0122",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Orihara-san didn’t seem particularly bothered by the high stakes.{{TAG_01}}",
-  "jp": "折原さんは緊迫感に欠けるなあ……。\\p;",
-  "ru": "А Орихара-сан, похоже, вовсе не чувствовала напряжённости…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 122
- },
- {
-  "id": "script_008:0123",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Although the sheer optimism she gave off did actually make me feel a little better.{{TAG_01}}",
-  "jp": "でも、その明るさのおかげであたしも少し元気が出た。\\p;",
-  "ru": "Но её простодушный оптимизм всё же немного меня приободрил.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 123
- },
- {
-  "id": "script_008:0124",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I couldn’t let it all get to me.{{TAG_01}}",
-  "jp": "深刻になりすぎてもよくない。\\p;",
-  "ru": "Нельзя было позволять всему этому меня затянуть.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 124
- },
- {
-  "id": "script_008:0125",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I needed to stay positive. And that was what I was gonna do.{{TAG_01}}",
-  "jp": "とにかく前向きに頑張ろう。\\p;",
-  "ru": "Надо мыслить позитивно. И я так и буду.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 125
- },
- {
-  "id": "script_008:0126",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Oh yeah, I almost forgot: Guys, we need to be careful when we talk to Taku.”{{TAG_01}}",
-  "jp": "〔梨深〕「あ、そうそう。みんな、タクと話すときは気を付けて」\\p;",
-  "ru": "〔Рими〕«А, да, чуть не забыла: ребята, будьте осторожны, когда говорите с Таку».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 126
- },
- {
-  "id": "script_008:0127",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“His powers are supposedly gone, but...”{{TAG_01}}",
-  "jp": "〔梨深〕「タクの力は、“もう失われている”はずだけど――」\\p;",
-  "ru": "〔Рими〕«Его силы вроде бы уже исчезли, но…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 127
- },
- {
-  "id": "script_008:0128",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "At one point during the fight with {{TAG_01}}Norose{{TAG_02}}, Taku had discarded his form as a person and became a monster.{{TAG_03}}",
-  "jp": "\\c:$W(45);野呂瀬\\c:0;との戦いで、タクは一度、人としての形を捨てて“バケモノ”になった。\\p;",
-  "ru": "Во время битвы с {{TAG_01}}Норосэ{{TAG_02}} Таку однажды отбросил человеческий облик и стал монстром.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 128
- },
- {
-  "id": "script_008:0129",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Before that happened, “he” had lent power to Taku without his knowledge.{{TAG_01}}",
-  "jp": "それに、元々タクは、“彼”から知らないうちに力を与えられていた。\\p;",
-  "ru": "А ещё раньше «он» незаметно наделил Таку силой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 129
- },
- {
-  "id": "script_008:0130",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But “he” was gone now.{{TAG_01}}",
-  "jp": "“彼”はもういない。\\p;",
-  "ru": "Но «его» больше нет.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 130
- },
- {
-  "id": "script_008:0131",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Because of those two things, Taku no longer had access to his powers.{{TAG_01}}",
-  "jp": "その結果、今のタクには\\c:$W(45);ギガロマニアックス\\c:0;としての力はない。\\p;",
-  "ru": "В итоге сейчас у Таку нет сил гигаломаньяка.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 131
- },
- {
-  "id": "script_008:0132",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "However...{{TAG_01}}",
-  "jp": "ただ――\\p;",
-  "ru": "Однако…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 132
- },
- {
-  "id": "script_008:0133",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Because this is his image world...”{{TAG_01}}",
-  "jp": "〔梨深〕「この心象世界は、タクの世界だから」\\p;",
-  "ru": "〔Рими〕«Потому что этот мир воображения — мир Таку».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 133
- },
- {
-  "id": "script_008:0134",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Whether it’s because he wishes for them to come back... or because he doesn’t even know he lost them...”{{TAG_01}}",
-  "jp": "〔梨深〕「タクが望むなら、……それとも、タクに自覚がないなら」\\p;",
-  "ru": "〔Рими〕«Если Таку этого захочет… или если он даже не осознаёт, что потерял их…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 134
- },
- {
-  "id": "script_008:0135",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“...he might be able to use his powers here.”{{TAG_01}}",
-  "jp": "〔梨深〕「この世界限定で、妄想の力が蘇っているかもしれない」\\p;",
-  "ru": "〔Рими〕«…возможно, здесь его силы вновь ожили».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 135
- },
- {
-  "id": "script_008:0136",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“We don’t know what might happen to us because of this... and it could really agitate him, too.”{{TAG_01}}",
-  "jp": "〔梨深〕「あたしたちがどんな影響を受けるか分からないし、タクを動揺させることになるかもしれないから」\\p;",
-  "ru": "〔Рими〕«Мы не знаем, как это на нас повлияет… да и его это может встревожить».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 136
- },
- {
-  "id": "script_008:0137",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Upuuu... Is Rimi-shan sure she’s not just sasshaying that ’cause she wants Takumi-shan all to herself?”{{TAG_01}}",
-  "jp": "〔梢〕「うぷぅ。それってそれってー、梨深しゃんは拓巳しゃんを独り占めしたーいってことなのかな？」\\p;",
-  "ru": "〔Кодзуэ〕«Упууу. А может, Рими-шян просто хочет Такуми-шяна только себе, вот и говорит так?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 137
- },
- {
-  "id": "script_008:0138",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Heck</i_block> <i_block>yes</i_block> <i_block>I</i_block> <i_block>am!</i_block>{{TAG_01}}",
-  "jp": "もちろんそうに決まってるよ〜。\\p;",
-  "ru": "<i_block>Да</i_block> <i_block>конечно</i_block> <i_block>же,</i_block> <i_block>да!</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 138
- },
- {
-  "id": "script_008:0139",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>I</i_block> <i_block>want</i_block> <i_block>him</i_block> <i_block>and</i_block> <i_block>me</i_block> <i_block>to</i_block> <i_block>find</i_block> <i_block>somewhere</i_block> <i_block>we</i_block> <i_block>can</i_block> <i_block>be</i_block> <i_block>aaaaall</i_block> <i_block>alone,</i_block> <i_block>where</i_block> <i_block>we</i_block> <i_block>can</i_block> <i_block>talk</i_block> <i_block>about</i_block> <i_block>anything</i_block> <i_block>and</i_block> <i_block>everything...</i_block>{{TAG_01}}",
-  "jp": "タクとふたりきりで、いろいろお喋りしたいもんね。\\p;",
-  "ru": "<i_block>Я</i_block> <i_block>хочу</i_block> <i_block>с</i_block> <i_block>ним</i_block> <i_block>вдвоём</i_block> <i_block>найти</i_block> <i_block>местечко,</i_block> <i_block>где</i_block> <i_block>мы</i_block> <i_block>будем</i_block> <i_block>совсем-совсем</i_block> <i_block>одни</i_block> <i_block>и</i_block> <i_block>сможем</i_block> <i_block>болтать</i_block> <i_block>обо</i_block> <i_block>всём,</i_block> <i_block>обо</i_block> <i_block>всём</i_block> <i_block>на</i_block> <i_block>свете</i_block>…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 139
- },
- {
-  "id": "script_008:0140",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>I</i_block> <i_block>want</i_block> <i_block>to</i_block> <i_block>know</i_block> <i_block>so</i_block> <i_block>much</i_block> <i_block>more</i_block> <i_block>about</i_block> <i_block>him...</i_block>{{TAG_01}}",
-  "jp": "あたし、タクのこともっともっと知りたいから――\\p;",
-  "ru": "<i_block>Я</i_block> <i_block>хочу</i_block> <i_block>о</i_block> <i_block>нём</i_block> <i_block>узнать</i_block> <i_block>ещё</i_block> <i_block>и</i_block> <i_block>ещё</i_block> <i_block>больше</i_block>…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 140
- },
- {
-  "id": "script_008:0141",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>AAAAHHHH!</i_block> <i_block>Shut</i_block> <i_block>up,</i_block> <i_block>shut</i_block> <i_block>up,</i_block> <i_block>shut</i_block> <i_block>up!</i_block> <i_block>Don’t</i_block> <i_block>tell</i_block> <i_block>me</i_block> <i_block>I</i_block> <i_block>have</i_block> <i_block>to</i_block> <i_block>worry</i_block> <i_block>about</i_block> my <i_block>delusions</i_block> <i_block>now,</i_block> <i_block>too?!</i_block>{{TAG_01}}",
-  "jp": "って、なに妄想してるのよあたしは！\\p;",
-  "ru": "<i_block>Аааа!</i_block> <i_block>Замолчите,</i_block> <i_block>замолчите,</i_block> <i_block>замолчите!</i_block> <i_block>Не</i_block> <i_block>говорите</i_block> <i_block>мне,</i_block> <i_block>что</i_block> <i_block>я</i_block> <i_block>теперь</i_block> <i_block>должна</i_block> <i_block>волноваться</i_block> <i_block>ещё</i_block> <i_block>и</i_block> <i_block>о</i_block> своих <i_block>галлюцинациях</i_block> <i_block>прямо</i_block> <i_block>сейчас,</i_block> <i_block>да?!</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 141
- },
- {
-  "id": "script_008:0142",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Tahaha, don’t be silly! I just wanted to be extra safe, so you guys just need to—”{{TAG_01}}",
-  "jp": "〔梨深〕「たはは、違うよ、あたしが言いたいのは、タクと話すなら慎重にねってことで――」\\p;",
-  "ru": "〔Рими〕«Таха-ха, да не то! Я хочу сказать: просто будьте осторожны, когда говорите с Таку—»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 142
- },
- {
-  "id": "script_008:0143",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Takumi is mine.”{{TAG_01}}",
-  "jp": "〔あやせ〕「拓巳は私のものよ」\\p;",
-  "ru": "〔Аясэ〕«Такуми — мой».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 143
- },
- {
-  "id": "script_008:0144",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "For some reason, Kishimoto-san was staring straight at me now. She wasn’t even blinking.{{TAG_01}}",
-  "jp": "なぜか岸本さんが、眉ひとつ動かさずにあたしを見た。\\p;",
-  "ru": "Почему-то Кисимото-сан смотрела прямо на меня, не шевельнув даже бровью.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 144
- },
- {
-  "id": "script_008:0145",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Wait, what?”{{TAG_01}}",
-  "jp": "〔梨深〕「“もの”って……」\\p;",
-  "ru": "〔Рими〕«Погоди, «мой» — это как?..»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 145
- },
- {
-  "id": "script_008:0146",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Give it a rest, Kishimoto. He’s going to be too busy enjoying {{TAG_01}}Crunchy-kun{{TAG_02}}s with me to spend any time with you.”{{TAG_03}}",
-  "jp": "〔セナ〕「しつこいぞ岸本。西條と\\c:$W(45);ガルガリ君\\c:0;を食べるのは、私だ」\\p;",
-  "ru": "〔Сэна〕«Хватит уже, Кисимото. Он будет слишком занят поеданием {{TAG_01}}Гаргари-куна{{TAG_02}} со мной, чтобы тратить время на тебя.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 146
- },
- {
-  "id": "script_008:0147",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“I would never allow Takumi to eat such a wretched confection.”{{TAG_01}}",
-  "jp": "〔あやせ〕「そんな穢れたアイスなんて、拓巳に食べさせないで」\\p;",
-  "ru": "〔Аясэ〕«Я ни за что не позволю Такуми есть такую мерзкую сладость».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 147
- },
- {
-  "id": "script_008:0148",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“You dare sully {{TAG_01}}Crunchy-kun{{TAG_02}}’s good name?!”{{TAG_03}}",
-  "jp": "〔セナ〕「\\c:$W(45);ガルガリ君\\c:0;をバカにするのか！」\\p;",
-  "ru": "〔Сэна〕«Ты смеешь порочить доброе имя {{TAG_01}}Гаргари-куна{{TAG_02}}?!{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 148
- },
- {
-  "id": "script_008:0149",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Suddenly, Aoi-san was holding a {{TAG_01}}Crunchy-kun{{TAG_02}}.{{TAG_03}}",
-  "jp": "と、蒼井さんの手許にはいつの間にか\\c:$W(45);ガルガリ君\\c:0;があった。\\p;",
-  "ru": "И тут в руках у Аои-сан откуда ни возьмись оказался {{TAG_01}}Гаргари-кун{{TAG_02}}.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 149
- },
- {
-  "id": "script_008:0150",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I hadn’t even seen her take it out... It was like a magic trick. Must’ve been a delusion of some kind.{{TAG_01}}",
-  "jp": "まるで手品だ。きっと妄想で出したに違いない。\\p;",
-  "ru": "Я даже не заметил, как она его достала… Как фокус. Наверняка это какая-то галлюцинация.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 150
- },
- {
-  "id": "script_008:0151",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Try it. If you still want to blaspheme afterward, fine.”{{TAG_01}}",
-  "jp": "〔セナ〕「食べてみろ。文句はそれから言ってもらおうか」\\p;",
-  "ru": "〔Сэна〕«Попробуй. Если после этого всё ещё захочешь кощунствовать — валяй».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 151
- },
- {
-  "id": "script_008:0152",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Accepting the gesture meekly, Kishimoto-san took a nibble of the blue popsicle.{{TAG_01}}",
-  "jp": "岸本さんは素直に受け取り、水色のアイスを一口かじる。\\p;",
-  "ru": "Кисимото-сан послушно приняла и откусила кусочек от голубого леденца.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 152
- },
- {
-  "id": "script_008:0153",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“*munch, munch*... Exquisite.”{{TAG_01}}",
-  "jp": "〔あやせ〕「…………おいしい」\\p;",
-  "ru": "〔Аясэ〕«*ням, ням*… Восхитительно».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 153
- },
- {
-  "id": "script_008:0154",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Right?”{{TAG_01}}",
-  "jp": "〔セナ〕「そうだろう？」\\p;",
-  "ru": "〔Сэна〕«Правда?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 154
- },
- {
-  "id": "script_008:0155",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Wh-What the heck? What kind of stupid bit was this?{{TAG_01}}",
-  "jp": "な、なにこれ……？　コント？\\p;",
-  "ru": "Ч-что это вообще такое? Что за дурацкий скетч?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 155
- },
- {
-  "id": "script_008:0156",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“I apologize for sullying the good name of {{TAG_01}}Crunchy-kun{{TAG_02}}.”{{TAG_03}}",
-  "jp": "〔あやせ〕「\\c:$W(45);ガルガリ君\\c:0;をバカにしたのは謝るわ」\\p;",
-  "ru": "〔Аясэ〕«Приношу извинения за то, что порочила доброе имя {{TAG_01}}Гаргари-куна{{TAG_02}}.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 156
- },
- {
-  "id": "script_008:0157",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“But I am afraid I will still not relinquish Takumi—for he and I are bound by the black thread of wicked hearts.”{{TAG_01}}",
-  "jp": "〔あやせ〕「けれど拓巳は渡さない。私と拓巳は、邪心の黒い糸で結ばれているのよ」\\p;",
-  "ru": "〔Аясэ〕«Но Такуми я, увы, не уступлю — ибо мы с ним связаны чёрной нитью порочных сердец».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 157
- },
- {
-  "id": "script_008:0158",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...Was that supposed to be like the red string of fate?{{TAG_01}}",
-  "jp": "それってもしかして、“運命の赤い糸”的な意味なのかな？\\p;",
-  "ru": "…Это, часом, не про «красную нить судьбы»?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 158
- },
- {
-  "id": "script_008:0159",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Not one to back down, huh?”{{TAG_01}}",
-  "jp": "〔セナ〕「どうしても引かないつもりか……」\\p;",
-  "ru": "〔Сэна〕«Значит, ни за что не отступится…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 159
- },
- {
-  "id": "script_008:0160",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Whoa... Aoi-san looked like she was borderline about to draw her {{TAG_01}}DI-sword{{TAG_02}}...{{TAG_03}}",
-  "jp": "うわ、蒼井さんが\\c:$W(45);ディソード\\c:0;を出しそうな雰囲気。\\p;",
-  "ru": "Ох... Кажется, Аои-сан вот-вот обнажит свой {{TAG_01}}ДИ-меч{{TAG_02}}...{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 160
- },
- {
-  "id": "script_008:0161",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Then again, it wasn’t like that was especially out of character for her.{{TAG_01}}",
-  "jp": "この人って、とにかくなんでもかんでも\\c:$W(45);ディソード\\c:0;を出したがる傾向にあるなあ……。\\p;",
-  "ru": "Впрочем, для неё это не то чтобы нетипично — она чуть что хватается за ДИ-меч...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 161
- },
- {
-  "id": "script_008:0162",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Hokay, time to bring this to a THE END!”{{TAG_01}}",
-  "jp": "〔梢〕「いい加減にするのらー！」\\p;",
-  "ru": "〔Кодзуэ〕«Хватит уже, пора закругляться нора!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 162
- },
- {
-  "id": "script_008:0163",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Manifesting a {{TAG_01}}DI-sword{{TAG_02}} that cried out for destruction, Orihara-san interjected.{{TAG_03}}",
-  "jp": "叫んだ折原さんの手の中に、強烈な破壊衝動を感じさせる\\c:$W(45);ディソード\\c:0;が姿を現す。\\p;",
-  "ru": "Орихара-сан вклинилась, явив {{TAG_01}}ДИ-меч{{TAG_02}}, от которого так и веяло жаждой разрушения.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 163
- },
- {
-  "id": "script_008:0164",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Aya-shan... you bests be careful... ’cause Kozupii can bing-bang-crash you up aaaaanytimes she wants...”{{TAG_01}}",
-  "jp": "〔梢〕「こずぴぃは、いつでもあやしゃんをドカバキグシャーってできるのら……」\\p;",
-  "ru": "〔Кодзуэ〕«Ая-шан... лучше будь осторожна... потому что Кодзупии может тяп-ляп-хрясь тебя аааабсолютно когда захочет нора...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 164
- },
- {
-  "id": "script_008:0165",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“O-Orihara-san... You’re terrifying...”{{TAG_01}}",
-  "jp": "〔優愛〕「お、折原さん、顔が怖いです……」\\p;",
-  "ru": "〔Юа〕«О-Орихара-сан... у вас страшное лицо...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 165
- },
- {
-  "id": "script_008:0166",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Yua-shan, Kozupii thinks you should maybe stop calling kettles blacks...!”{{TAG_01}}",
-  "jp": "〔梢〕「優愛しゃんに言われたくないのら」\\p;",
-  "ru": "〔Кодзуэ〕«Не хочу слышать такое от Юа-шан нора!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 166
- },
- {
-  "id": "script_008:0167",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Huh? What’s that supposed to mean?”{{TAG_01}}",
-  "jp": "〔優愛〕「え？　なんのことですか？」\\p;",
-  "ru": "〔Юа〕«А? Что вы имеете в виду?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 167
- },
- {
-  "id": "script_008:0168",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Playing dumb is for dumbo babies! Yua-shan has a whole other-nother scary purse-inality, and Kozupii knows it!”{{TAG_01}}",
-  "jp": "〔梢〕「とぼけても無駄なのれす。優愛しゃんの裏人格の怖さーはね、ハンパないのら」\\p;",
-  "ru": "〔Кодзуэ〕«Прикидываться дурочкой — для глупых деток! У Юа-шан есть другая-такая-страшная личность, и Кодзупии это знает нора!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 168
- },
- {
-  "id": "script_008:0169",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Hehe! That’s a pretty funny joke. Good one, Orihara-san.”{{TAG_01}}",
-  "jp": "〔優愛〕「うふふ。面白い冗談ですねー」\\p;",
-  "ru": "〔Юа〕«Уфуфу. Забавная шутка, да.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 169
- },
- {
-  "id": "script_008:0170",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕<i_block>“Uppuuu...!”</i_block>{{TAG_01}}",
-  "jp": "〔梢〕「うっぷぅ……！」\\p;",
-  "ru": "〔Кодзуэ〕<i_block>«Уппууу...!»</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 170
- },
- {
-  "id": "script_008:0171",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“C-Cut it out, guys!”{{TAG_01}}",
-  "jp": "〔七海〕「ケ、ケンカはやめましょうよ……」\\p;",
-  "ru": "〔Нанами〕«П-прекратите, ребята!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 171
- },
- {
-  "id": "script_008:0172",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“You’re his sister. Stay out of it.”{{TAG_01}}",
-  "jp": "〔セナ〕「妹は黙っていろ」\\p;",
-  "ru": "〔Сэна〕«Ты его сестра. Не лезь.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 172
- },
- {
-  "id": "script_008:0173",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Ex<i_block>cuse</i_block> me?!”{{TAG_01}}",
-  "jp": "〔七海〕「むっかー」\\p;",
-  "ru": "〔Нанами〕«Ах <i_block>ты ж</i_block>!..»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 173
- },
- {
-  "id": "script_008:0174",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“I don’t care if you guys are older than me, I have every right to butt in about my brother!”{{TAG_01}}",
-  "jp": "〔七海〕「おにぃのことについては、先輩相手でも、黙ってられないもん！」\\p;",
-  "ru": "〔Нанами〕«Не важно, что вы старше, я всё равно не смолчу, когда речь о братце!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 174
- },
- {
-  "id": "script_008:0175",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Ohhh, geez... now even Nana-chan was joining the fray...{{TAG_01}}",
-  "jp": "あああ、ナナちゃんまで……。\\p;",
-  "ru": "Ааа, боже... теперь даже Нана-тян ввязалась...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 175
- },
- {
-  "id": "script_008:0176",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“I do wonder, though: How is it you all think you can talk such big game when not one of you knows a thing about Nishijou-kun’s interests?”{{TAG_01}}",
-  "jp": "〔優愛〕「でもみなさん、西條くんの趣味をまるっきり理解してないのに、よくそこまで大口叩けますね」\\p;",
-  "ru": "〔Юа〕«И всё же, дамы: как можно так смело рассуждать, когда никто из вас и понятия не имеет об увлечениях Нисидзё-куна?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 176
- },
- {
-  "id": "script_008:0177",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Despite the bombshell she had just dropped, Kusunoki-san gave everyone an elegant smile.{{TAG_01}}",
-  "jp": "楠さんが、上品に笑ったままできつい言葉を言い放つ。\\p;",
-  "ru": "Несмотря на бомбу, которую она только что сбросила, Кусуноки-сан лишь изящно улыбалась.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 177
- },
- {
-  "id": "script_008:0178",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“As it happens, he and I <i_block>share</i_block> the same hobbies, so I’m afraid I have quite the upper hand on all of you.”{{TAG_01}}",
-  "jp": "〔優愛〕「その点、わたしは彼と趣味も共通ですので、皆さんより一歩リードという感じでしょうか」\\p;",
-  "ru": "〔Юа〕«А уж я-то делю с ним <i_block>одни и те же</i_block> увлечения, так что, боюсь, я вас всех сильно обошла.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 178
- },
- {
-  "id": "script_008:0179",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“W-We’re so close that Nishijou gave me a winning {{TAG_01}}Crunchy-kun{{TAG_02}} stick!”{{TAG_03}}",
-  "jp": "〔セナ〕「わ、私は、西條から、\\c:$W(45);ガルガリ君\\c:0;の当たり棒をもらった仲だぞ」\\p;",
-  "ru": "〔Сэна〕«М-мы настолько близки, что Нисидзё подарил мне выигрышную палочку от {{TAG_01}}Гаргари-куна{{TAG_02}}!»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 179
- },
- {
-  "id": "script_008:0180",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Takumi visited me when I was hospitalized; I believe this displays clearly my preeminence over other potential suitors.”{{TAG_01}}",
-  "jp": "〔あやせ〕「入院中にお見舞いに来てもらった私、大勝利」\\p;",
-  "ru": "〔Аясэ〕«Такуми навещал меня в больнице; полагаю, сие ясно являет моё превосходство над прочими претендентками.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 180
- },
- {
-  "id": "script_008:0181",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Kozupii connect-sies with Takumi-shan using her inner voice all the times!”{{TAG_01}}",
-  "jp": "〔梢〕「こずぴぃは拓巳しゃんと心の声で繋がってるのら」\\p;",
-  "ru": "〔Кодзуэ〕«Кодзупии связана с Такуми-шаном голосом своего сердца всегда-всегда нора!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 181
- },
- {
-  "id": "script_008:0182",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Oh, yeah? Well, me and my brother have been together since the day I was born!”{{TAG_01}}",
-  "jp": "〔七海〕「ナナは、おにぃと生まれたときから一緒だったし！」\\p;",
-  "ru": "〔Нанами〕«Ах так? Так вот, мы с братцем вместе с самого дня моего рождения!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 182
- },
- {
-  "id": "script_008:0183",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Were they all in love with him or something...?{{TAG_01}}",
-  "jp": "みんな、タクのこと、好きなのかな……？\\p;",
-  "ru": "Что, они что ли все в него влюблены...?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 183
- },
- {
-  "id": "script_008:0184",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Gosh... Taku was pretty popular, huh?{{TAG_01}}",
-  "jp": "タクって、モテるんだ。\\p;",
-  "ru": "Ого... Таку, оказывается, популярный.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 184
- },
- {
-  "id": "script_008:0185",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "As for me...{{TAG_01}}",
-  "jp": "あたしは……。\\p;",
-  "ru": "А я...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 185
- },
- {
-  "id": "script_008:0186",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I had kissed him.{{TAG_01}}",
-  "jp": "あたしは、タクとキスをした。\\p;",
-  "ru": "А я поцеловалась с Таку.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 186
- },
- {
-  "id": "script_008:0187",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I’d tried to kill him first, but... I hadn’t been able to.{{TAG_01}}",
-  "jp": "殺そうとして、できなくて。\\p;",
-  "ru": "Хотела его убить — и не смогла.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 187
- },
- {
-  "id": "script_008:0188",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I’d been too overwhelmed with love for him.{{TAG_01}}",
-  "jp": "好きっていう感情が溢れて。\\p;",
-  "ru": "Чувство любви переполняло меня.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 188
- },
- {
-  "id": "script_008:0189",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I hadn’t been able to keep it all inside...{{TAG_01}}",
-  "jp": "もう、どうすることもできなくなって。\\p;",
-  "ru": "И я уже ничего не могла с собой поделать.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 189
- },
- {
-  "id": "script_008:0190",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "So I’d told him how I felt.{{TAG_01}}",
-  "jp": "タクに、あたしの気持ちを伝えた。\\p;",
-  "ru": "И я сказала Таку о своих чувствах.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 190
- },
- {
-  "id": "script_008:0191",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And he told me he loved me too.{{TAG_01}}",
-  "jp": "そうしたら、タクも好きですって言ってくれた。\\p;",
-  "ru": "И тогда Таку тоже сказал, что любит меня.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 191
- },
- {
-  "id": "script_008:0192",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It was the first time I’d ever experienced that. The first time I’d ever felt that way.{{TAG_01}}",
-  "jp": "初めての感覚。初めての気持ち。\\p;",
-  "ru": "Первое такое ощущение. Первое такое чувство.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 192
- },
- {
-  "id": "script_008:0193",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But... despite us reuniting here in his image world, he hadn’t said a single word to me about it.{{TAG_01}}",
-  "jp": "この心象世界で再会してから、タクはそのことについて一言も触れてくれない。\\p;",
-  "ru": "Но... с тех пор как мы встретились снова в этом мире его образов, Таку и словом об этом не обмолвился.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 193
- },
- {
-  "id": "script_008:0194",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "What did he really think of me...?{{TAG_01}}",
-  "jp": "タクは、どう思ってくれてるのかな……。\\p;",
-  "ru": "Что же Таку на самом деле обо мне думает...?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 194
- },
- {
-  "id": "script_008:0195",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Riiimiii-shaaan...!”{{TAG_01}}",
-  "jp": "〔梢〕「リーミーしゃーん」\\p;",
-  "ru": "〔Кодзуэ〕«Рииими-шааан...!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 195
- },
- {
-  "id": "script_008:0196",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Huh?”{{TAG_01}}",
-  "jp": "〔梨深〕「え？」\\p;",
-  "ru": "〔Рими〕«А?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 196
- },
- {
-  "id": "script_008:0197",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Kozupii heard eeeeevery single-wingle word of thaaat...!”{{TAG_01}}",
-  "jp": "〔梢〕「全部聞こえちゃったのらー」\\p;",
-  "ru": "〔Кодзуэ〕«Кодзупии слышала аааабсолютно каждое-прекаждое словечко...!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 197
- },
- {
-  "id": "script_008:0198",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“—?! Y-You were eavesdropping on me?!”{{TAG_01}}",
-  "jp": "〔梨深〕「……つ、筒抜け？」\\p;",
-  "ru": "〔Рими〕«—?! В-всё было слышно?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 198
- },
- {
-  "id": "script_008:0199",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Hehe...”{{TAG_01}}",
-  "jp": "〔梢〕「えっへへー」\\p;",
-  "ru": "〔Кодзуэ〕«Хе-хе-хе...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 199
- },
- {
-  "id": "script_008:0200",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Orihara-san smiled innocently, and then...{{TAG_01}}",
-  "jp": "折原さんは無邪気に微笑むと――\\p;",
-  "ru": "Орихара-сан невинно улыбнулась, а затем…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 200
- },
- {
-  "id": "script_008:0201",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“NOOOOOO FAIIIIIRRRRR!”{{TAG_01}}",
-  "jp": "〔梢〕「ずーるーいー！」\\p;",
-  "ru": "〔Кодзуэ〕«Нееечестнооо!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 201
- },
- {
-  "id": "script_008:0202",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...she erupted.{{TAG_01}}",
-  "jp": "いきなり爆発した。\\p;",
-  "ru": "…Она буквально взорвалась.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 202
- },
- {
-  "id": "script_008:0203",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Aaaah!”{{TAG_01}}",
-  "jp": "〔七海〕「きゃあ！」\\p;",
-  "ru": "〔Нанами〕«Кьяа!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 203
- },
- {
-  "id": "script_008:0204",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Kozue! Dispel your {{TAG_01}}DI-sword{{TAG_02}} right now! Calm down!”{{TAG_03}}",
-  "jp": "〔セナ〕「梢！　\\c:$W(45);ディソード\\c:0;を振り回すな！　落ち着け！」\\p;",
-  "ru": "〔Сэна〕«Кодзуэ! Не размахивай {{TAG_01}}Ди-мечом{{TAG_02}}! Успокойся!»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 204
- },
- {
-  "id": "script_008:0205",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“But-but-buttery-BUT...! What’s Kozupii supposed to do when Rimi-shan and Takumi-shan have already chu-chu kissy-poo’d?!”{{TAG_01}}",
-  "jp": "〔梢〕「だってだってだってー！　梨深しゃんは、拓巳しゃんとチューの経験ありだったのらー！」\\p;",
-  "ru": "〔Кодзуэ〕«Да-да-да-а! Что Кодзупии-то делать, если Рими-шян с Такуми-шяном уже чу-чу-чу целовались?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 205
- },
- {
-  "id": "script_008:0206",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The whole room froze.{{TAG_01}}",
-  "jp": "全員の動きが止まった。\\p;",
-  "ru": "Все замерли.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 206
- },
- {
-  "id": "script_008:0207",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Everyone’s gazes shot directly at me.{{TAG_01}}",
-  "jp": "全員の視線が、あたしに注がれた。\\p;",
-  "ru": "Все взгляды устремились прямо на меня.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 207
- },
- {
-  "id": "script_008:0208",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“What... did you just say...?”{{TAG_01}}",
-  "jp": "〔セナ〕「なん……だと？」\\p;",
-  "ru": "〔Сэна〕«Что… ты сейчас сказала…?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 208
- },
- {
-  "id": "script_008:0209",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“A vile, contemptible {{TAG_01}}femme fatale{{TAG_02}}...”{{TAG_03}}",
-  "jp": "〔あやせ〕「……薄汚い\\c:$W(45);ファム・ファタル\\c:0;ね」\\p;",
-  "ru": "〔Аясэ〕«…Гнусная, презренная {{TAG_01}}роковая женщина{{TAG_02}}…»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 209
- },
- {
-  "id": "script_008:0210",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“This is the first I’m hearing of this...!”{{TAG_01}}",
-  "jp": "〔優愛〕「そんなこと、聞いてません……」\\p;",
-  "ru": "〔Юа〕«Я об этом впервые слышу…!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 210
- },
- {
-  "id": "script_008:0211",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Rimi-san’s... gone that far with my brother...?”{{TAG_01}}",
-  "jp": "〔七海〕「梨深さん……おにぃと、そこまで……」\\p;",
-  "ru": "〔Нанами〕«Рими-сан… с моим братом… до такого…?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 211
- },
- {
-  "id": "script_008:0212",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Uhhhh... T-Tahahaha...”{{TAG_01}}",
-  "jp": "〔梨深〕「えーっと……たはは……」\\p;",
-  "ru": "〔Рими〕«Э-э… тахаха…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 212
- },
- {
-  "id": "script_008:0213",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My chances of leaving this library alive were rapidly decreasing...{{TAG_01}}",
-  "jp": "このままじゃ無事に図書室を出られそうにないかも――\\p;",
-  "ru": "Шансы выбраться из библиотеки живым стремительно таяли…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 213
- },
- {
-  "id": "script_008:0214",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I desperately tried to think of a way out of this.{{TAG_01}}",
-  "jp": "どうやってごまかそうかと必死で考え始めたそのとき。\\p;",
-  "ru": "Я отчаянно пытался придумать, как выкрутиться, — и тут…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 214
- },
- {
-  "id": "script_008:0215",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Oh, would you look at the time! Break time’s over, gotta head back to class! Bye!”{{TAG_01}}",
-  "jp": "〔梨深〕「あー！　休み時間終わったよー！　教室に戻らなくっちゃ！」\\p;",
-  "ru": "〔Рими〕«Ой, гляньте-ка на время! Перемена кончилась, пора в класс! Пока!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 215
- },
- {
-  "id": "script_008:0216",
-  "file": "CHLCC_AA04.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And with that, I broke through the circle of girls that had surrounded me and bolted from the library as fast as I could.{{TAG_01}}",
-  "jp": "そう宣言するなり、あたしはみんなの包囲網を突破し、全速力で図書室を飛び出した。\\p;",
-  "ru": "С этими словами я прорвался сквозь кольцо окруживших меня девчонок и что было духу рванул из библиотеки.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 216
- }
+  {
+    "id": "script_008:0000",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I hurried down the hallway at a brisk pace.{{TAG_01}}",
+    "jp": "あたしは急ぎ足で、廊下を進む。\\p;",
+    "ru": "Я быстрым шагом шла по коридору.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 0
+  },
+  {
+    "id": "script_008:0001",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I could’ve been running, but I wasn’t—and it wasn’t because of the “No Running in the Halls” posters.{{TAG_01}}",
+    "jp": "“廊下は走らずに”という張り紙に従ったわけじゃない。\\p;",
+    "ru": "Можно было бы и прибавить ходу, но я не стала — и вовсе не из-за табличек «Не бегать по коридорам».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 1
+  },
+  {
+    "id": "script_008:0002",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Running would only have drawn attention to me.{{TAG_01}}",
+    "jp": "走ったら、目立っちゃうから。\\p;",
+    "ru": "Бег привлёк бы ко мне лишнее внимание.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 2
+  },
+  {
+    "id": "script_008:0003",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And the last thing I wanted was for Taku to notice me.{{TAG_01}}",
+    "jp": "タクには気付かれたくない。\\p;",
+    "ru": "А меньше всего мне нужно было, чтобы меня заметил Таку.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 3
+  },
+  {
+    "id": "script_008:0004",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Rimi-shaaan, wait up-pup-pup-puppyyyyy!”{{TAG_01}}",
+    "jp": "〔梢〕「梨深しゃん、待ってってって〜」\\p;",
+    "ru": "〔Кодзуэ〕«Рими-шааан, подожди-и-и-и!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 4
+  },
+  {
+    "id": "script_008:0005",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Orihara-san, meanwhile, <i_block>was</i_block> outright sprinting, since she was currently chasing after me.{{TAG_01}}",
+    "jp": "折原さんが駆け足で追いかけてくる。\\p;",
+    "ru": "А Орихара-сан, между тем, <i_block>неслась</i_block> во весь дух — она ведь гналась за мной.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 5
+  },
+  {
+    "id": "script_008:0006",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She’d bitten it pretty bad after tripping on a fire bucket a few moments ago, so her footing was more than a little wobbly.{{TAG_01}}",
+    "jp": "さっき、防火用のバケツに足を引っかけて転んでしまったせいか、その足取りは頼りない。\\p;",
+    "ru": "Недавно она хорошенько приложилась, споткнувшись о пожарное ведро, так что шаг у неё был довольно-таки нетвёрдый.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 6
+  },
+  {
+    "id": "script_008:0007",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“We have to hurry, Orihara-san!”{{TAG_01}}",
+    "jp": "〔梨深〕「折原さん、急いで」\\p;",
+    "ru": "〔Рими〕«Орихара-сан, быстрее!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 7
+  },
+  {
+    "id": "script_008:0008",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "We only had ten minutes between classes.{{TAG_01}}",
+    "jp": "休み時間は１０分しかなかった。\\p;",
+    "ru": "Между уроками у нас было всего десять минут.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 8
+  },
+  {
+    "id": "script_008:0009",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The moment the bell had rung to let us out, I’d booked it straight for the library.{{TAG_01}}",
+    "jp": "チャイムが鳴るなり、あたしは教室を出て図書室に向かっていた。\\p;",
+    "ru": "Как только прозвенел звонок, я вылетела из класса и помчалась в библиотеку.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 9
+  },
+  {
+    "id": "script_008:0010",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Naturally, I’d made sure Taku hadn’t seen me.{{TAG_01}}",
+    "jp": "もちろん、タクにはナイショ。\\p;",
+    "ru": "Разумеется, я позаботилась, чтобы Таку меня не заметил.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 10
+  },
+  {
+    "id": "script_008:0011",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The library tended to be locked during break time.{{TAG_01}}",
+    "jp": "普段、休み時間中は図書室の鍵はかけられている。\\p;",
+    "ru": "Обычно на переменах библиотека заперта.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 11
+  },
+  {
+    "id": "script_008:0012",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But despite that, the door opened without any problem.{{TAG_01}}",
+    "jp": "けれど今は、あっさりとドアが開いた。\\p;",
+    "ru": "Но сейчас дверь открылась без труда.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 12
+  },
+  {
+    "id": "script_008:0013",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I stepped inside.{{TAG_01}}",
+    "jp": "中に足を踏み入れる。\\p;",
+    "ru": "Я шагнула внутрь.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 13
+  },
+  {
+    "id": "script_008:0014",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The others were already there waiting for me.{{TAG_01}}",
+    "jp": "すでに先客がいた。\\p;",
+    "ru": "Остальные уже ждали меня.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 14
+  },
+  {
+    "id": "script_008:0015",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Took you long enough.”{{TAG_01}}",
+    "jp": "〔セナ〕「遅いぞ」\\p;",
+    "ru": "〔Сэна〕«Долго же ты».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 15
+  },
+  {
+    "id": "script_008:0016",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“...”{{TAG_01}}",
+    "jp": "〔あやせ〕「…………」\\p;",
+    "ru": "〔Аясэ〕«…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 16
+  },
+  {
+    "id": "script_008:0017",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Oh dear, did you hurt your leg, Orihara-san?”{{TAG_01}}",
+    "jp": "〔優愛〕「あら、折原さん、足、擦りむいてますよ？」\\p;",
+    "ru": "〔Юа〕«Ой, Орихара-сан, вы ногу ссадили?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 17
+  },
+  {
+    "id": "script_008:0018",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Yeah-sies... Kozupii twipped and felled...”{{TAG_01}}",
+    "jp": "〔梢〕「転んじゃったのれす……」\\p;",
+    "ru": "〔Кодзуэ〕«Да-а-а… Кодзу-пии споткнулась и упала…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 18
+  },
+  {
+    "id": "script_008:0019",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“But don’t worry, sirree, it’ll be A-okay!”{{TAG_01}}",
+    "jp": "〔梢〕「でもでーもー、大丈夫だよ」\\p;",
+    "ru": "〔Кодзуэ〕«Но не бойтесь, всё будет тип-топ!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 19
+  },
+  {
+    "id": "script_008:0020",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Dun-dun-duuuunnnn! With the power of a Gero Froggy banded-aid, Kozupii’s gonna be just totes-ally fine♪”{{TAG_01}}",
+    "jp": "〔梢〕「ぱんぱかぱーん♪　こずぴぃには、『ゲロカエルんバンソーコー』があるのら♪」\\p;",
+    "ru": "〔Кодзуэ〕«Тур-тур-турум! С пластырем “Геро-Лягушонок” Кодзу-пии будет совсем-совсем в порядке♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 20
+  },
+  {
+    "id": "script_008:0021",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Raising her band-aid in the air like a victory trophy, Orihara-san took a seat at one of the tables, lifted her knee up in the air, and placed the bandage over the scrape.{{TAG_01}}",
+    "jp": "折原さんは、勝利のトロフィーみたいにバンソーコーを掲げると、テーブルのひとつに腰掛けた。片膝を立ててそこに貼り始める。\\p;",
+    "ru": "Подняв пластырь в воздух, как трофей победителя, Орихара-сан уселась за один из столов, задрала колено и стала приклеивать его на ссадину.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 21
+  },
+  {
+    "id": "script_008:0022",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Did he see you leave, Rimi-san?”{{TAG_01}}",
+    "jp": "〔七海〕「ねえ梨深さん、おにぃには、気付かれませんでした？」\\p;",
+    "ru": "〔Нанами〕«Рими-сан, он вас не заметил, когда вы выходили?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 22
+  },
+  {
+    "id": "script_008:0023",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“No, we’re in the clear. ...I hope.”{{TAG_01}}",
+    "jp": "〔梨深〕「うん、大丈夫……の、はず」\\p;",
+    "ru": "〔Рими〕«Нет, всё чисто. …Надеюсь».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 23
+  },
+  {
+    "id": "script_008:0024",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I took a look at everyone.{{TAG_01}}",
+    "jp": "答えつつ、あたしは他の５人を見回した。\\p;",
+    "ru": "Ответив, я оглядела остальных пятерых.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 24
+  },
+  {
+    "id": "script_008:0025",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "As for why everyone was gathered here, it was because I’d asked them to.{{TAG_01}}",
+    "jp": "ここにみんなを呼びつけたのはあたしだ。\\p;",
+    "ru": "А собрались они здесь потому, что я их позвала.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 25
+  },
+  {
+    "id": "script_008:0026",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Okay, I want answers this time: What the heck is going on here?”{{TAG_01}}",
+    "jp": "〔梨深〕「それで、改めて聞くけど、いったいどういうこと？」\\p;",
+    "ru": "〔Рими〕«Ладно, хватит. Что вообще происходит?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 26
+  },
+  {
+    "id": "script_008:0027",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Why are you guys here in the synchro? I told you I could handle it on my own.”{{TAG_01}}",
+    "jp": "〔梨深〕「どうしてみんなして妄想シンクロを？　あたしだけでなんとかするって言ったのに」\\p;",
+    "ru": "〔Рими〕«Зачем вы все в синхро? Я же сказала, что справлюсь одна».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 27
+  },
+  {
+    "id": "script_008:0028",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Do you truly believe you can bear this burden and resolve the matter on your lonesome? Do you truly believe yourself capable?”{{TAG_01}}",
+    "jp": "〔あやせ〕「ひとりで背負い込んですべてを解決できるほど、優秀な人間なの？　キミは」\\p;",
+    "ru": "〔Аясэ〕«Ты правда считаешь себя способной взвалить всё это на себя и разрешить одна? Настолько ты хороша?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 28
+  },
+  {
+    "id": "script_008:0029",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Even if she does, I don’t. Right before the {{TAG_01}}Third Melt{{TAG_02}} hit, you slipped up and fell into {{TAG_03}}Norose{{TAG_04}}’s grasp, Sakihata. We can’t trust you to do this alone.”{{TAG_05}}",
+    "jp": "〔セナ〕「そうだ。\\c:$W(45);サードメルト\\c:0;の前後、\\c:$W(46);野呂瀬\\c:0;に捕まるという失態を犯した咲畑には、任せきれない」\\p;",
+    "ru": "〔Сэна〕«Даже если так, я — нет. Как раз перед {{TAG_01}}Третьим Мелтом{{TAG_02}} ты сплошала и угодила в лапы {{TAG_03}}Норосэ{{TAG_04}}, Сакихата. Доверить тебе всё в одиночку нельзя».{{TAG_05}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\c:$W(46);",
+      "{{TAG_04}}": "\\c:0;",
+      "{{TAG_05}}": "\\p;"
+    },
+    "line": 29
+  },
+  {
+    "id": "script_008:0030",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Nn...”{{TAG_01}}",
+    "jp": "〔梨深〕「う……」\\p;",
+    "ru": "〔Рими〕«У…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 30
+  },
+  {
+    "id": "script_008:0031",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“She was only trying to help me back then...”{{TAG_01}}",
+    "jp": "〔七海〕「あのときの梨深さんは、ナナを助けようとして……」\\p;",
+    "ru": "〔Нанами〕«Тогда Рими-сан просто пыталась спасти Нана…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 31
+  },
+  {
+    "id": "script_008:0032",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“I don’t care why she got captured, what matters is that she did.”{{TAG_01}}",
+    "jp": "〔セナ〕「細かい事情はどうでもいい」\\p;",
+    "ru": "〔Сэна〕«Мне плевать на причины. Важно, что её схватили».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 32
+  },
+  {
+    "id": "script_008:0033",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“I agree. Right now, I believe our best option is to work together on this. For Nishijou-kun’s sake.”{{TAG_01}}",
+    "jp": "〔優愛〕「そうですよ。今は西條くんのためにも、みんなで協力すべきだと思います」\\p;",
+    "ru": "〔Юа〕«Верно. Думаю, сейчас нам лучше работать сообща. Ради Нисидзё-куна».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 33
+  },
+  {
+    "id": "script_008:0034",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“...Okay. I understand.”{{TAG_01}}",
+    "jp": "〔梨深〕「……うん。分かった」\\p;",
+    "ru": "〔Рими〕«…Ладно. Поняла».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 34
+  },
+  {
+    "id": "script_008:0035",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Well, if that’s what we’re doing, then let’s put our heads together. How are we gonna find Seira-chan, guys?”{{TAG_01}}",
+    "jp": "〔梨深〕「じゃあ、星来ちゃんをどうやって捜すかについて、意見をください」\\p;",
+    "ru": "〔Рими〕«Тогда давайте думать вместе. Как нам найти Сэйру-тян?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 35
+  },
+  {
+    "id": "script_008:0036",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Do you mean to tell me you came into this without any plan at all?”{{TAG_01}}",
+    "jp": "〔セナ〕「お前、なんの策も考えてなかったのか」\\p;",
+    "ru": "〔Сэна〕«То есть ты пришла сюда вообще без плана?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 36
+  },
+  {
+    "id": "script_008:0037",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Uh... maybe? Tahaha.”{{TAG_01}}",
+    "jp": "〔梨深〕「いやあ……たはは」\\p;",
+    "ru": "〔Рими〕«Э-э… может быть? Та-ха-ха».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 37
+  },
+  {
+    "id": "script_008:0038",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“In a manner of speaking, such recklessness is worthy of respect.”{{TAG_01}}",
+    "jp": "〔あやせ〕「その点は尊敬に値するわ、ある意味で、ね」\\p;",
+    "ru": "〔Аясэ〕«В некотором смысле такое безрассудство достойно уважения».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 38
+  },
+  {
+    "id": "script_008:0039",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“...I would come down on you, but I can’t claim to have any effective strategies in mind, either.”{{TAG_01}}",
+    "jp": "〔セナ〕「とは言え、私にも有効な策は今のところない」\\p;",
+    "ru": "〔Сэна〕«…Я бы тебя отчитала, но у меня ведь тоже пока нет толковых идей».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 39
+  },
+  {
+    "id": "script_008:0040",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“It seems we have no choice but to start with an in-depth patrol of Shibuya.”{{TAG_01}}",
+    "jp": "〔セナ〕「渋谷を地道に歩き回るしかないだろう」\\p;",
+    "ru": "〔Сэна〕«Похоже, нам остаётся лишь методично прочесать Сибую».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 40
+  },
+  {
+    "id": "script_008:0041",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“That doesn’t sound terribly efficient.”{{TAG_01}}",
+    "jp": "〔優愛〕「でも、それだと効率が悪すぎます」\\p;",
+    "ru": "〔Юа〕«Но это, боюсь, слишком неэффективно».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 41
+  },
+  {
+    "id": "script_008:0042",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“I, erm... I’ve actually already been doing my own investigations.”{{TAG_01}}",
+    "jp": "〔優愛〕「あの、わたしの方で、なにか情報がないか調べてみました」\\p;",
+    "ru": "〔Юа〕«Э-э... я вообще-то уже сама попыталась кое-что разузнать».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 42
+  },
+  {
+    "id": "script_008:0043",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Kusunoki-san opened up the laptop sitting on the table.{{TAG_01}}",
+    "jp": "楠さんは、テーブルに置かれていたノートパソコンを開いた。\\p;",
+    "ru": "Кусуноки-сан открыла ноутбук, лежавший на столе.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 43
+  },
+  {
+    "id": "script_008:0044",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It must have belonged to her.{{TAG_01}}",
+    "jp": "彼女の私物だったみたい。\\p;",
+    "ru": "Похоже, это была её личная вещь.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 44
+  },
+  {
+    "id": "script_008:0045",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Over the course of said investigations, I came across something fairly promising.”{{TAG_01}}",
+    "jp": "〔優愛〕「それで、興味深い噂を見つけたんです」\\p;",
+    "ru": "〔Юа〕«И в ходе поисков я наткнулась кое на что любопытное.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 45
+  },
+  {
+    "id": "script_008:0046",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Oh yeah?”{{TAG_01}}",
+    "jp": "〔梨深〕「噂？」\\p;",
+    "ru": "〔Рими〕«Да ну?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 46
+  },
+  {
+    "id": "script_008:0047",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“My interest was first piqued when I overheard my classmates talking about something.”{{TAG_01}}",
+    "jp": "〔優愛〕「はい。わたしのクラスの人たちが話しているのを聞いて、気になって」\\p;",
+    "ru": "〔Юа〕«Да. Я услышала, как об этом говорили одноклассники, и заинтересовалась.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 47
+  },
+  {
+    "id": "script_008:0048",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“And when I went and looked it up online, I actually got some hits!”{{TAG_01}}",
+    "jp": "〔優愛〕「ネットで検索してみたら、“当たり”でした」\\p;",
+    "ru": "〔Юа〕«А когда поискала в сети, попала прямо в цель!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 48
+  },
+  {
+    "id": "script_008:0049",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Get to the point. What did you find?”{{TAG_01}}",
+    "jp": "〔セナ〕「焦らすな。どんな噂だ？」\\p;",
+    "ru": "〔Сэна〕«Не тяни. Что за слух?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 49
+  },
+  {
+    "id": "script_008:0050",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“I found out... that there are multiple reports of people spotting a female ghost in the Shibuya area.”{{TAG_01}}",
+    "jp": "〔優愛〕「……渋谷に女の子の幽霊が出る、っていう噂です」\\p;",
+    "ru": "〔Юа〕«...Это слух о том, что в Сибуе появляется призрак девушки.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 50
+  },
+  {
+    "id": "script_008:0051",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“A gh-ghost...?”{{TAG_01}}",
+    "jp": "〔七海〕「ゆ、幽霊……」\\p;",
+    "ru": "〔Нанами〕«П-призрак...?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 51
+  },
+  {
+    "id": "script_008:0052",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Yes. And what’s more, people say the ghost wears a white costume—just like what a magical girl would wear.”{{TAG_01}}",
+    "jp": "〔優愛〕「はい。しかも、魔法少女のような白いコスチュームを着ている幽霊――」\\p;",
+    "ru": "〔Юа〕«Да. И притом этот призрак одет в белый костюм, как у девочки-волшебницы...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 52
+  },
+  {
+    "id": "script_008:0053",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“That sounds like Seira-chan!”{{TAG_01}}",
+    "jp": "〔梨深〕「星来ちゃんの特徴とぴったりだね」\\p;",
+    "ru": "〔Рими〕«Всё сходится со Сэйрой-тан!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 53
+  },
+  {
+    "id": "script_008:0054",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Pardon.”{{TAG_01}}",
+    "jp": "〔あやせ〕「待って」\\p;",
+    "ru": "〔Аясэ〕«Погоди.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 54
+  },
+  {
+    "id": "script_008:0055",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“How can you say for certain that these findings are not simply illusions?”{{TAG_01}}",
+    "jp": "〔あやせ〕「その噂は、幻影ではないと言えるの？」\\p;",
+    "ru": "〔Аясэ〕«Можешь ли утверждать, что сей слух — не иллюзия?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 55
+  },
+  {
+    "id": "script_008:0056",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“What do you mean by that?”{{TAG_01}}",
+    "jp": "〔優愛〕「と言いますと？」\\p;",
+    "ru": "〔Юа〕«Что ты имеешь в виду?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 56
+  },
+  {
+    "id": "script_008:0057",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“We stand in an image world—one crafted by Takumi.”{{TAG_01}}",
+    "jp": "〔あやせ〕「拓巳の心象世界なのよ、ここは」\\p;",
+    "ru": "〔Аясэ〕«Здесь — образный мир Такуми.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 57
+  },
+  {
+    "id": "script_008:0058",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“You’re saying these reports could just be a delusion controlled by Nishijou?”{{TAG_01}}",
+    "jp": "〔セナ〕「その噂は、西條によって制御されている妄想かもしれない、ということか」\\p;",
+    "ru": "〔Сэна〕«Хочешь сказать, эти слухи могут быть заблуждением, управляемым Нисидзё?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 58
+  },
+  {
+    "id": "script_008:0059",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“What would we even do if they were?”{{TAG_01}}",
+    "jp": "〔七海〕「制御されていたら、どうなるんです？」\\p;",
+    "ru": "〔Нанами〕«И что будет, если это так?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 59
+  },
+  {
+    "id": "script_008:0060",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Seira Orgel, a delusion, is currently running free in this image world, seemingly acting of her own volition.”{{TAG_01}}",
+    "jp": "〔セナ〕「星来オルジェルという妄想は、この心象世界の中で独り歩きしている」\\p;",
+    "ru": "〔Сэна〕«Заблуждение по имени Сэйра Оргель разгуливает по этому образному миру само по себе.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 60
+  },
+  {
+    "id": "script_008:0061",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“In other words, despite it being his image world, Nishijou doesn’t have a grasp on why she acts the way she does, and thus lacks control of her.”{{TAG_01}}",
+    "jp": "〔セナ〕「つまり西條は、自分の心象世界でありながら星来の行動を把握できていない」\\p;",
+    "ru": "〔Сэна〕«Иными словами, Нисидзё, хоть это и его образный мир, не понимает, почему она так поступает, — то есть не властен над ней.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 61
+  },
+  {
+    "id": "script_008:0062",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“So why, then, do these reports of seeing ghosts exist?”{{TAG_01}}",
+    "jp": "〔セナ〕「それなのに、なぜ幽霊の噂が存在するのか」\\p;",
+    "ru": "〔Сэна〕«Так откуда же тогда взялись эти слухи о призраке?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 62
+  },
+  {
+    "id": "script_008:0063",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“I mean, isn’t that quite literally <i_block>because</i_block> she’s running free? Like, she’s doing stuff on her own, and people are seeing that.”{{TAG_01}}",
+    "jp": "〔梨深〕「星来ちゃんが独り歩きしているからこそ、じゃないかなー？」\\p;",
+    "ru": "〔Рими〕«Может, как раз <i_block>потому</i_block>, что она гуляет сама по себе? Она ведь действует по-своему, и люди это видят.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 63
+  },
+  {
+    "id": "script_008:0064",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“I wonder... Perhaps us synchronizing with the image world has shifted it out of Nishijou-kun’s control?”{{TAG_01}}",
+    "jp": "〔優愛〕「あるいは、わたしたちがシンクロしたことで、世界が西條くんの手を離れて動き出したのかもしれませんよ」\\p;",
+    "ru": "〔Юа〕«А может, из-за того, что мы синхронизировались, мир вышел из рук Нисидзё-куна и зажил своей жизнью?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 64
+  },
+  {
+    "id": "script_008:0065",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Suddenly, my past flashed before my eyes.{{TAG_01}}",
+    "jp": "あたしには、思い当たる節があった。\\p;",
+    "ru": "Внезапно перед глазами промелькнуло прошлое.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 65
+  },
+  {
+    "id": "script_008:0066",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Memories of myself sunken deep in an abyss of black, repeatedly killing my own self.{{TAG_01}}",
+    "jp": "かつて、あたしが暗闇の中で自分の心を自殺させ続けていたときに。\\p;",
+    "ru": "Воспоминания о том, как я, погружённая в чёрную бездну, раз за разом убивала саму себя.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 66
+  },
+  {
+    "id": "script_008:0067",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Memories of myself longing for the blue sky.{{TAG_01}}",
+    "jp": "青い空に憧れ続けていたときに。\\p;",
+    "ru": "Воспоминания о том, как я тосковала по голубому небу.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 67
+  },
+  {
+    "id": "script_008:0068",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It was within those depths... that “he” appeared and broke through my shell.{{TAG_01}}",
+    "jp": "“彼”が、あたしの閉じていた殻を破って、現れた。\\p;",
+    "ru": "Именно в этих глубинах... появился «он» и пробил мою скорлупу.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 68
+  },
+  {
+    "id": "script_008:0069",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And when he finally reached me...{{TAG_01}}",
+    "jp": "その瞬間に――\\p;",
+    "ru": "И когда он наконец добрался до меня...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 69
+  },
+  {
+    "id": "script_008:0070",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The blackened sky of my world transformed into a brilliant blue.{{TAG_01}}",
+    "jp": "あたしの世界の空は、闇から、澄み切った青へと変化した。\\p;",
+    "ru": "Чёрное небо моего мира превратилось в сияющую лазурь.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 70
+  },
+  {
+    "id": "script_008:0071",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "“He” taught me of the blue sky that I had never known.{{TAG_01}}",
+    "jp": "“彼”が、あたしの知らない青空を教えてくれた。\\p;",
+    "ru": "«Он» открыл мне голубое небо, которого я не знала.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 71
+  },
+  {
+    "id": "script_008:0072",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Kusunoki-san, I think you’re right.”{{TAG_01}}",
+    "jp": "〔梨深〕「たぶん、楠さんの言う通りだと思う」\\p;",
+    "ru": "〔Рими〕«Кажется, Кусуноки-сан права.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 72
+  },
+  {
+    "id": "script_008:0073",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Because I’ve experienced that firsthand.”{{TAG_01}}",
+    "jp": "〔梨深〕「あたしもそういう経験、あるから」\\p;",
+    "ru": "〔Рими〕«У меня ведь тоже был такой опыт.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 73
+  },
+  {
+    "id": "script_008:0074",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“In other words, you don’t think the reports are a delusion?”{{TAG_01}}",
+    "jp": "〔セナ〕「ということは、その噂は、単なる妄想ではないということだな？」\\p;",
+    "ru": "〔Сэна〕«То есть ты считаешь, что это не простое заблуждение?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 74
+  },
+  {
+    "id": "script_008:0075",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I nodded.{{TAG_01}}",
+    "jp": "あたしはうなずきを返した。\\p;",
+    "ru": "Я кивнула.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 75
+  },
+  {
+    "id": "script_008:0076",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“All right, then. I’ll scrape the Internet for more eyewitness accounts.”{{TAG_01}}",
+    "jp": "〔優愛〕「じゃあ、わたしはその目撃情報をネットからもっと集めてみます」\\p;",
+    "ru": "〔Юа〕«Тогда я поищу в сети побольше свидетельств.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 76
+  },
+  {
+    "id": "script_008:0077",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“By doing that, I may be able to narrow down the number of places where Seira-chan could appear.”{{TAG_01}}",
+    "jp": "〔優愛〕「星来ちゃんがどこに現れるのか、場所を絞り込めるかもしれません」\\p;",
+    "ru": "〔Юа〕«Так я, возможно, сумею сузить круг мест, где может появиться Сэйра-тан.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 77
+  },
+  {
+    "id": "script_008:0078",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I was more than happy to leave that task to her.{{TAG_01}}",
+    "jp": "それについては楠さんに任せよう。\\p;",
+    "ru": "Я с радостью оставила эту задачу ей.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 78
+  },
+  {
+    "id": "script_008:0079",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The Internet was pretty beyond me.{{TAG_01}}",
+    "jp": "インターネットって、あたしにはよく分からないし。\\p;",
+    "ru": "В интернете я всё равно не разбираюсь.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 79
+  },
+  {
+    "id": "script_008:0080",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Of course, that wasn’t to say I was gonna just stand around twiddling my thumbs.{{TAG_01}}",
+    "jp": "もちろん、その間、手をこまねいてボーッとしているわけにもいかない。\\p;",
+    "ru": "Конечно, это не значит, что всё это время я собиралась сидеть сложа руки и тупо пялиться в стену.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 80
+  },
+  {
+    "id": "script_008:0081",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The rest of us would do our part and search on foot, just like Aoi-san said.{{TAG_01}}",
+    "jp": "あたしたちはあたしたちで、蒼井さんが言うように歩いて直接捜すべきだよね。\\p;",
+    "ru": "Остальные должны делать своё дело и искать на своих двоих, как сказала Аои-сан.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 81
+  },
+  {
+    "id": "script_008:0082",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Hey-hey, everybo-day!”{{TAG_01}}",
+    "jp": "〔梢〕「そいでそいでー」\\p;",
+    "ru": "〔Кодзуэ〕«А во-от, а во-от-во-от!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 82
+  },
+  {
+    "id": "script_008:0083",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Orihara-san, who hadn’t said a word at all thus far, tilted her head in confusion; she was sitting on top of the table we were gathered around, letting her legs dangle off of it just like a child would. She kicked them back and forth as she spoke.{{TAG_01}}",
+    "jp": "それまで会話にまったく参加してこなかった折原さんが、机の上に腰掛けたまま小首を傾げた。足をブラブラと振っている姿は、まるで子供みたい。\\p;",
+    "ru": "Орихара-сан, до сих пор вообще не участвовавшая в разговоре, сидя на столе, склонила голову набок. Она болтала ногами, как ребёнок.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 83
+  },
+  {
+    "id": "script_008:0084",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Kozupii reeeally doesn’t get all thistle, but what she super wants to go-go-get is: What’ll happen to Takumi-shan if friends don’t do anything?”{{TAG_01}}",
+    "jp": "〔梢〕「こずぴぃはー、よーく分かんないんだけど、このままだと拓巳しゃんはどうなるの？」\\p;",
+    "ru": "〔Кодзуэ〕«Кодзу-пии совсе-ем не понимает, но если так и останется, что будет с Такуми-шаном?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 84
+  },
+  {
+    "id": "script_008:0085",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Oh yeah, I was wondering about that, too.”{{TAG_01}}",
+    "jp": "〔七海〕「あ、それ、ナナも気になってた」\\p;",
+    "ru": "〔Нанами〕«А, и Нанами об этом тоже думала».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 85
+  },
+  {
+    "id": "script_008:0086",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“...”{{TAG_01}}",
+    "jp": "〔梨深〕「…………」\\p;",
+    "ru": "〔Рими〕«…………»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 86
+  },
+  {
+    "id": "script_008:0087",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The room fell silent.{{TAG_01}}",
+    "jp": "沈黙が訪れる。\\p;",
+    "ru": "В комнате повисло молчание.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 87
+  },
+  {
+    "id": "script_008:0088",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The question wasn’t exactly an easy one to answer.{{TAG_01}}",
+    "jp": "その質問には、答えにくい。\\p;",
+    "ru": "На такой вопрос непросто ответить.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 88
+  },
+  {
+    "id": "script_008:0089",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "What would happen to Taku...?{{TAG_01}}",
+    "jp": "タクがどうなるのか。\\p;",
+    "ru": "Что будет с Таку…?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 89
+  },
+  {
+    "id": "script_008:0090",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My chest tightened just thinking about it.{{TAG_01}}",
+    "jp": "それを考えると、胸の奥が締め付けられる。\\p;",
+    "ru": "От одной мысли об этом грудь сжимается.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 90
+  },
+  {
+    "id": "script_008:0091",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Disturbing thoughts came to mind, so I frantically shook my head to ward them away.{{TAG_01}}",
+    "jp": "イヤな想像が浮かんで、あたしは慌ててかぶりを振った。\\p;",
+    "ru": "В голову полезли неприятные мысли, и я поспешно затрясла головой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 91
+  },
+  {
+    "id": "script_008:0092",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Should we fail to slay the wicked-hearted phantom, Seira Orgel...”{{TAG_01}}",
+    "jp": "〔あやせ〕「もし、星来オルジェルという幻影の邪心を、殺すことができなかったら――」\\p;",
+    "ru": "〔Аясэ〕«Коли не суждено нам сразить злую волю фантома Сэйры Оргель…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 92
+  },
+  {
+    "id": "script_008:0093",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Kishimoto-san, however, broached the topic calmly.{{TAG_01}}",
+    "jp": "岸本さんが、静かに切り出した。\\p;",
+    "ru": "Однако Кисимото-сан заговорила об этом спокойно.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 93
+  },
+  {
+    "id": "script_008:0094",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“...Takumi... will dissolve.”{{TAG_01}}",
+    "jp": "〔あやせ〕「拓巳は、溶け込んでしまう」\\p;",
+    "ru": "〔Аясэ〕«…Такуми растворится».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 94
+  },
+  {
+    "id": "script_008:0095",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“What? He’s gonna <i_block>dissolve</i_block>?”{{TAG_01}}",
+    "jp": "〔七海〕「え？　溶け込むって……？」\\p;",
+    "ru": "〔Нанами〕«Что? Он <i_block>растворится</i_block>?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 95
+  },
+  {
+    "id": "script_008:0096",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“He will lose his form as a person, and his heart will forever be shackled to this world.”{{TAG_01}}",
+    "jp": "〔あやせ〕「人としての形を失うのよ。心が、世界に囚われて」\\p;",
+    "ru": "〔Аясэ〕«Он утратит форму человека, а его сердце навеки будет приковано к этому миру».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 96
+  },
+  {
+    "id": "script_008:0097",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Oh no...!”{{TAG_01}}",
+    "jp": "〔七海〕「そんな……！」\\p;",
+    "ru": "〔Нанами〕«Как же так…!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 97
+  },
+  {
+    "id": "script_008:0098",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Should he assume complete identification with his mental world—a world that is but a shell—that is exactly what will come to pass.”{{TAG_01}}",
+    "jp": "〔あやせ〕「それは、心象世界という殻との完全な同一化」\\p;",
+    "ru": "〔Аясэ〕«Сие есть полное отождествление с оболочкой, коей является мир его души».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 98
+  },
+  {
+    "id": "script_008:0099",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It wasn’t like how I’d continuously killed my own selves a long time ago.{{TAG_01}}",
+    "jp": "昔のあたしみたいに、心を自殺させるわけじゃない。\\p;",
+    "ru": "Это не то же самое, что когда-то давно я непрерывно убивала саму себя.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 99
+  },
+  {
+    "id": "script_008:0100",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Figuratively speaking, you could say he’ll be instated as the permanent god of this world.”{{TAG_01}}",
+    "jp": "〔セナ〕「例えるなら、この世界の神として固定される、と言ったところか」\\p;",
+    "ru": "〔Сэна〕«Образно говоря, его закрепят как бога этого мира».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 100
+  },
+  {
+    "id": "script_008:0101",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“He only just figured out what his form as a person should be... Who he <i_block>is</i_block> as a person...”{{TAG_01}}",
+    "jp": "〔梨深〕「……タクはね、まだ人としての存在が固定されたばっかりなんだ」\\p;",
+    "ru": "〔Рими〕«Таку ведь только-только определился, кем ему быть как человеку… Кто он <i_block>есть</i_block> как человек…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 101
+  },
+  {
+    "id": "script_008:0102",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“In the battle with {{TAG_01}}Norose{{TAG_02}}, his form—his identity—completely collapsed.”{{TAG_03}}",
+    "jp": "〔梨深〕「しかも、\\c:$W(45);野呂瀬\\c:0;との戦いで、一度は人としての形が崩れた」\\p;",
+    "ru": "〔Рими〕«К тому же в битве с {{TAG_01}}Норосэ{{TAG_02}} его форма — его «я» — уже однажды рассыпалась.{{TAG_03}}»",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 102
+  },
+  {
+    "id": "script_008:0103",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“And because he used up all his power in that battle, his existence is especially unstable right now.”{{TAG_01}}",
+    "jp": "〔梨深〕「あの戦いで力を使い果たしちゃったタクは、今、存在がとても不安定なの」\\p;",
+    "ru": "〔Рими〕«А поскольку в той битве он израсходовал всю силу, сейчас его существование крайне нестабильно».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 103
+  },
+  {
+    "id": "script_008:0104",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "If he didn’t wake up soon, he wouldn’t be able to return to his human form ever again...{{TAG_01}}",
+    "jp": "だから、このまま目覚めなければ、再び人としての形を保てなくなるということ。\\p;",
+    "ru": "Если он скоро не проснётся, то больше никогда не сможет удержать человеческую форму…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 104
+  },
+  {
+    "id": "script_008:0105",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“If we fail, his soul will scatter, and any sense of individuality will be terminated.”{{TAG_01}}",
+    "jp": "〔セナ〕「精神は拡散し、個としては完全に消滅する」\\p;",
+    "ru": "〔Сэна〕«Дух рассеется, а личность исчезнет полностью».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 105
+  },
+  {
+    "id": "script_008:0106",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“But despite what you might think, that won’t free him. No. He’ll be trapped within this image world formed from his own memories.”{{TAG_01}}",
+    "jp": "〔セナ〕「自分の記憶で構成された心象世界に、逆に閉じ込められるんだ」\\p;",
+    "ru": "〔Сэна〕«Но это его не освободит. Напротив — он окажется заперт в мире образов, сотканном из его собственных воспоминаний».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 106
+  },
+  {
+    "id": "script_008:0107",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“If that happens, he’ll never wake up again.”{{TAG_01}}",
+    "jp": "〔セナ〕「そうなったら、二度と目覚めることはないだろう」\\p;",
+    "ru": "〔Сэна〕«Если так случится, он уже никогда не проснётся».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 107
+  },
+  {
+    "id": "script_008:0108",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "That was the secret I’d been keeping from Taku.{{TAG_01}}",
+    "jp": "そのことは、タクにはナイショにしてある。\\p;",
+    "ru": "Вот что я скрывала от Таку.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 108
+  },
+  {
+    "id": "script_008:0109",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "He didn’t need to be any more terrified than he already was.{{TAG_01}}",
+    "jp": "これ以上、怯えさせたくないから。\\p;",
+    "ru": "Не хочу пугать его ещё сильнее.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 109
+  },
+  {
+    "id": "script_008:0110",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“There’s no way... You’re kidding, right...?”{{TAG_01}}",
+    "jp": "〔七海〕「ウソ……ですよね？」\\p;",
+    "ru": "〔Нанами〕«Не может быть… Ты же шутишь, да?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 110
+  },
+  {
+    "id": "script_008:0111",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Aoi-san shook her head, a look of pity on her face.{{TAG_01}}",
+    "jp": "ナナちゃんの問いに、蒼井さんは心苦しそうに首を左右に振った。\\p;",
+    "ru": "В ответ на вопрос Нанами Аои-сан с горечью покачала головой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 111
+  },
+  {
+    "id": "script_008:0112",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“That is the conclusion I’ve come to from my father’s experimental data.”{{TAG_01}}",
+    "jp": "〔セナ〕「これは、私の父の実験データから得られた結論だ」\\p;",
+    "ru": "〔Сэна〕«Это вывод, который я сделала из экспериментальных данных отца».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 112
+  },
+  {
+    "id": "script_008:0113",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I learned afterward that Aoi-san’s father—Dr. {{TAG_01}}Hatano{{TAG_02}}—had been involved in the {{TAG_03}}Noah II{{TAG_04}} experiments under Nozomi Technology.{{TAG_05}}",
+    "jp": "蒼井さんのお父さん――\\c:$W(45);\\rs;波多野\\rt;はたの\\re;\\c:0;博士は、\\c:$W(46);希テクノロジー\\c:0;で\\c:$W(47);ノアⅡ\\c:0;実験に従事していたことを、あたしは後から知った。\\p;",
+    "ru": "О том, что отец Аои-сан — доктор {{TAG_01}}Хатано{{TAG_02}} — участвовал в экспериментах {{TAG_03}}Ной II{{TAG_04}} в «Нодзоми Технолоджи», я узнала позже.{{TAG_05}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\c:$W(47);",
+      "{{TAG_04}}": "\\c:0;",
+      "{{TAG_05}}": "\\p;"
+    },
+    "line": 113
+  },
+  {
+    "id": "script_008:0114",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "If it hadn’t been for her doing her own investigations, I wouldn’t have had a clue what was happening to Taku right now.{{TAG_01}}",
+    "jp": "今回のタクの件については、蒼井さんがあれこれ調べてくれなければ、あたしにはなにが起こっているのかさえよく分からなかっただろう。\\p;",
+    "ru": "Если бы не её собственные расследования, я бы вообще не понимала, что сейчас происходит с Таку.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 114
+  },
+  {
+    "id": "script_008:0115",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "That was fairly new to me—I was someone who had always acted alone... with “him” being the only exception.{{TAG_01}}",
+    "jp": "これまで、“彼”を除いてずっとひとりで行動してきたあたしにとっては、これは大きな違いだった。\\p;",
+    "ru": "Для меня, которая всегда действовала в одиночку — за исключением «его» — это было большой переменой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 115
+  },
+  {
+    "id": "script_008:0116",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Wh-When is it gonna—”{{TAG_01}}",
+    "jp": "〔七海〕「そ、それって、いつ……！？」\\p;",
+    "ru": "〔Нанами〕«К-когда же это…!?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 116
+  },
+  {
+    "id": "script_008:0117",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“We don’t know.”{{TAG_01}}",
+    "jp": "〔梨深〕「分からない」\\p;",
+    "ru": "〔Рими〕«Не знаю».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 117
+  },
+  {
+    "id": "script_008:0118",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“With how time works here, it could be minutes, days, or even years.”{{TAG_01}}",
+    "jp": "〔梨深〕「この世界での時間で数分後か、数日後か、数年後か」\\p;",
+    "ru": "〔Рими〕«Во времени этого мира это может быть и через минуты, и через дни, и даже через годы».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 118
+  },
+  {
+    "id": "script_008:0119",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“All we know is, the sooner we start, the better.”{{TAG_01}}",
+    "jp": "〔梨深〕「でもね、早い方がいいのは間違いないんだ」\\p;",
+    "ru": "〔Рими〕«Но мы точно знаем: чем раньше начнём, тем лучше».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 119
+  },
+  {
+    "id": "script_008:0120",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Oh god... Big Bro...”{{TAG_01}}",
+    "jp": "〔七海〕「そんな……おにぃが……」\\p;",
+    "ru": "〔Нанами〕«Не может быть… Братик…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 120
+  },
+  {
+    "id": "script_008:0121",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Aww righty, den Kozupii’s gonna start lickity-looking for Seira-shan later todays☆!”{{TAG_01}}",
+    "jp": "〔梢〕「ほいじゃー、今日からでも星来しゃんを捜すのらー☆」\\p;",
+    "ru": "〔Кодзуэ〕«Ну ш-то, тогда Кодзу-пии уже ш-сегодня начнёт иш-кать Сэйру-шян☆!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 121
+  },
+  {
+    "id": "script_008:0122",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Orihara-san didn’t seem particularly bothered by the high stakes.{{TAG_01}}",
+    "jp": "折原さんは緊迫感に欠けるなあ……。\\p;",
+    "ru": "А Орихара-сан, похоже, вовсе не чувствовала напряжённости…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 122
+  },
+  {
+    "id": "script_008:0123",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Although the sheer optimism she gave off did actually make me feel a little better.{{TAG_01}}",
+    "jp": "でも、その明るさのおかげであたしも少し元気が出た。\\p;",
+    "ru": "Но её простодушный оптимизм всё же немного меня приободрил.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 123
+  },
+  {
+    "id": "script_008:0124",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I couldn’t let it all get to me.{{TAG_01}}",
+    "jp": "深刻になりすぎてもよくない。\\p;",
+    "ru": "Нельзя было позволять всему этому меня затянуть.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 124
+  },
+  {
+    "id": "script_008:0125",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I needed to stay positive. And that was what I was gonna do.{{TAG_01}}",
+    "jp": "とにかく前向きに頑張ろう。\\p;",
+    "ru": "Надо мыслить позитивно. И я так и буду.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 125
+  },
+  {
+    "id": "script_008:0126",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Oh yeah, I almost forgot: Guys, we need to be careful when we talk to Taku.”{{TAG_01}}",
+    "jp": "〔梨深〕「あ、そうそう。みんな、タクと話すときは気を付けて」\\p;",
+    "ru": "〔Рими〕«А, да, чуть не забыла: ребята, будьте осторожны, когда говорите с Таку».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 126
+  },
+  {
+    "id": "script_008:0127",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“His powers are supposedly gone, but...”{{TAG_01}}",
+    "jp": "〔梨深〕「タクの力は、“もう失われている”はずだけど――」\\p;",
+    "ru": "〔Рими〕«Его силы вроде бы уже исчезли, но…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 127
+  },
+  {
+    "id": "script_008:0128",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "At one point during the fight with {{TAG_01}}Norose{{TAG_02}}, Taku had discarded his form as a person and became a monster.{{TAG_03}}",
+    "jp": "\\c:$W(45);野呂瀬\\c:0;との戦いで、タクは一度、人としての形を捨てて“バケモノ”になった。\\p;",
+    "ru": "Во время битвы с {{TAG_01}}Норосэ{{TAG_02}} Таку однажды отбросил человеческий облик и стал монстром.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 128
+  },
+  {
+    "id": "script_008:0129",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Before that happened, “he” had lent power to Taku without his knowledge.{{TAG_01}}",
+    "jp": "それに、元々タクは、“彼”から知らないうちに力を与えられていた。\\p;",
+    "ru": "А ещё раньше «он» незаметно наделил Таку силой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 129
+  },
+  {
+    "id": "script_008:0130",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But “he” was gone now.{{TAG_01}}",
+    "jp": "“彼”はもういない。\\p;",
+    "ru": "Но «его» больше нет.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 130
+  },
+  {
+    "id": "script_008:0131",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Because of those two things, Taku no longer had access to his powers.{{TAG_01}}",
+    "jp": "その結果、今のタクには\\c:$W(45);ギガロマニアックス\\c:0;としての力はない。\\p;",
+    "ru": "В итоге сейчас у Таку нет сил гигаломаньяка.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 131
+  },
+  {
+    "id": "script_008:0132",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "However...{{TAG_01}}",
+    "jp": "ただ――\\p;",
+    "ru": "Однако…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 132
+  },
+  {
+    "id": "script_008:0133",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Because this is his image world...”{{TAG_01}}",
+    "jp": "〔梨深〕「この心象世界は、タクの世界だから」\\p;",
+    "ru": "〔Рими〕«Потому что этот мир воображения — мир Таку».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 133
+  },
+  {
+    "id": "script_008:0134",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Whether it’s because he wishes for them to come back... or because he doesn’t even know he lost them...”{{TAG_01}}",
+    "jp": "〔梨深〕「タクが望むなら、……それとも、タクに自覚がないなら」\\p;",
+    "ru": "〔Рими〕«Если Таку этого захочет… или если он даже не осознаёт, что потерял их…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 134
+  },
+  {
+    "id": "script_008:0135",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“...he might be able to use his powers here.”{{TAG_01}}",
+    "jp": "〔梨深〕「この世界限定で、妄想の力が蘇っているかもしれない」\\p;",
+    "ru": "〔Рими〕«…возможно, здесь он сможет воспользоваться своими силами».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 135
+  },
+  {
+    "id": "script_008:0136",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“We don’t know what might happen to us because of this... and it could really agitate him, too.”{{TAG_01}}",
+    "jp": "〔梨深〕「あたしたちがどんな影響を受けるか分からないし、タクを動揺させることになるかもしれないから」\\p;",
+    "ru": "〔Рими〕«Мы не знаем, как это на нас повлияет… да и его это может сильно встревожить».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 136
+  },
+  {
+    "id": "script_008:0137",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Upuuu... Is Rimi-shan sure she’s not just sasshaying that ’cause she wants Takumi-shan all to herself?”{{TAG_01}}",
+    "jp": "〔梢〕「うぷぅ。それってそれってー、梨深しゃんは拓巳しゃんを独り占めしたーいってことなのかな？」\\p;",
+    "ru": "〔Кодзуэ〕«Упууу. А может, Рими-шян просто хочет Такуми-шяна только себе, вот и говорит так?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 137
+  },
+  {
+    "id": "script_008:0138",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Heck</i_block> <i_block>yes</i_block> <i_block>I</i_block> <i_block>am!</i_block>{{TAG_01}}",
+    "jp": "もちろんそうに決まってるよ〜。\\p;",
+    "ru": "<i_block>Да</i_block> <i_block>конечно</i_block> <i_block>же,</i_block> <i_block>да!</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 138
+  },
+  {
+    "id": "script_008:0139",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>I</i_block> <i_block>want</i_block> <i_block>him</i_block> <i_block>and</i_block> <i_block>me</i_block> <i_block>to</i_block> <i_block>find</i_block> <i_block>somewhere</i_block> <i_block>we</i_block> <i_block>can</i_block> <i_block>be</i_block> <i_block>aaaaall</i_block> <i_block>alone,</i_block> <i_block>where</i_block> <i_block>we</i_block> <i_block>can</i_block> <i_block>talk</i_block> <i_block>about</i_block> <i_block>anything</i_block> <i_block>and</i_block> <i_block>everything...</i_block>{{TAG_01}}",
+    "jp": "タクとふたりきりで、いろいろお喋りしたいもんね。\\p;",
+    "ru": "<i_block>Я</i_block> <i_block>хочу</i_block> <i_block>с</i_block> <i_block>ним</i_block> <i_block>вдвоём</i_block> <i_block>найти</i_block> <i_block>местечко,</i_block> <i_block>где</i_block> <i_block>мы</i_block> <i_block>будем</i_block> <i_block>совсем-совсем</i_block> <i_block>одни</i_block> <i_block>и</i_block> <i_block>сможем</i_block> <i_block>болтать</i_block> <i_block>обо</i_block> <i_block>всём,</i_block> <i_block>обо</i_block> <i_block>всём</i_block> <i_block>на</i_block> <i_block>свете</i_block>…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 139
+  },
+  {
+    "id": "script_008:0140",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>I</i_block> <i_block>want</i_block> <i_block>to</i_block> <i_block>know</i_block> <i_block>so</i_block> <i_block>much</i_block> <i_block>more</i_block> <i_block>about</i_block> <i_block>him...</i_block>{{TAG_01}}",
+    "jp": "あたし、タクのこともっともっと知りたいから――\\p;",
+    "ru": "<i_block>Я</i_block> <i_block>хочу</i_block> <i_block>о</i_block> <i_block>нём</i_block> <i_block>узнать</i_block> <i_block>ещё</i_block> <i_block>и</i_block> <i_block>ещё</i_block> <i_block>больше</i_block>…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 140
+  },
+  {
+    "id": "script_008:0141",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>AAAAHHHH!</i_block> <i_block>Shut</i_block> <i_block>up,</i_block> <i_block>shut</i_block> <i_block>up,</i_block> <i_block>shut</i_block> <i_block>up!</i_block> <i_block>Don’t</i_block> <i_block>tell</i_block> <i_block>me</i_block> <i_block>I</i_block> <i_block>have</i_block> <i_block>to</i_block> <i_block>worry</i_block> <i_block>about</i_block> my <i_block>delusions</i_block> <i_block>now,</i_block> <i_block>too?!</i_block>{{TAG_01}}",
+    "jp": "って、なに妄想してるのよあたしは！\\p;",
+    "ru": "<i_block>Аааа!</i_block> <i_block>Замолчите,</i_block> <i_block>замолчите,</i_block> <i_block>замолчите!</i_block> <i_block>Не</i_block> <i_block>говорите</i_block> <i_block>мне,</i_block> <i_block>что</i_block> <i_block>я</i_block> <i_block>теперь</i_block> <i_block>должна</i_block> <i_block>волноваться</i_block> <i_block>ещё</i_block> <i_block>и</i_block> <i_block>о</i_block> своих <i_block>иллюзиях</i_block> <i_block>прямо</i_block> <i_block>сейчас,</i_block> <i_block>да?!</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 141
+  },
+  {
+    "id": "script_008:0142",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Tahaha, don’t be silly! I just wanted to be extra safe, so you guys just need to—”{{TAG_01}}",
+    "jp": "〔梨深〕「たはは、違うよ、あたしが言いたいのは、タクと話すなら慎重にねってことで――」\\p;",
+    "ru": "〔Рими〕«Таха-ха, да не то! Я хочу сказать: просто будьте осторожны, когда говорите с Таку—»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 142
+  },
+  {
+    "id": "script_008:0143",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Takumi is mine.”{{TAG_01}}",
+    "jp": "〔あやせ〕「拓巳は私のものよ」\\p;",
+    "ru": "〔Аясэ〕«Такуми — мой».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 143
+  },
+  {
+    "id": "script_008:0144",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "For some reason, Kishimoto-san was staring straight at me now. She wasn’t even blinking.{{TAG_01}}",
+    "jp": "なぜか岸本さんが、眉ひとつ動かさずにあたしを見た。\\p;",
+    "ru": "Почему-то Кисимото-сан смотрела прямо на меня, даже не моргая.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 144
+  },
+  {
+    "id": "script_008:0145",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Wait, what?”{{TAG_01}}",
+    "jp": "〔梨深〕「“もの”って……」\\p;",
+    "ru": "〔Рими〕«Погоди, «мой» — это как?..»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 145
+  },
+  {
+    "id": "script_008:0146",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Give it a rest, Kishimoto. He’s going to be too busy enjoying {{TAG_01}}Crunchy-kun{{TAG_02}}s with me to spend any time with you.”{{TAG_03}}",
+    "jp": "〔セナ〕「しつこいぞ岸本。西條と\\c:$W(45);ガルガリ君\\c:0;を食べるのは、私だ」\\p;",
+    "ru": "〔Сэна〕«Хватит уже, Кисимото. Он будет слишком занят поеданием {{TAG_01}}Гари-Гари-куна{{TAG_02}} со мной, чтобы тратить время на тебя».{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 146
+  },
+  {
+    "id": "script_008:0147",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“I would never allow Takumi to eat such a wretched confection.”{{TAG_01}}",
+    "jp": "〔あやせ〕「そんな穢れたアイスなんて、拓巳に食べさせないで」\\p;",
+    "ru": "〔Аясэ〕«Я ни за что не позволю Такуми есть такую мерзкую сладость».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 147
+  },
+  {
+    "id": "script_008:0148",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“You dare sully {{TAG_01}}Crunchy-kun{{TAG_02}}’s good name?!”{{TAG_03}}",
+    "jp": "〔セナ〕「\\c:$W(45);ガルガリ君\\c:0;をバカにするのか！」\\p;",
+    "ru": "〔Сэна〕«Ты смеешь порочить доброе имя {{TAG_01}}Гари-Гари-куна{{TAG_02}}?!»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 148
+  },
+  {
+    "id": "script_008:0149",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Suddenly, Aoi-san was holding a {{TAG_01}}Crunchy-kun{{TAG_02}}.{{TAG_03}}",
+    "jp": "と、蒼井さんの手許にはいつの間にか\\c:$W(45);ガルガリ君\\c:0;があった。\\p;",
+    "ru": "И тут в руках у Аои-сан откуда ни возьмись оказался {{TAG_01}}Гари-Гари-кун{{TAG_02}}.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 149
+  },
+  {
+    "id": "script_008:0150",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I hadn’t even seen her take it out... It was like a magic trick. Must’ve been a delusion of some kind.{{TAG_01}}",
+    "jp": "まるで手品だ。きっと妄想で出したに違いない。\\p;",
+    "ru": "Я даже не заметил, как она его достала… Как фокус. Наверняка это какая-то иллюзия.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 150
+  },
+  {
+    "id": "script_008:0151",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Try it. If you still want to blaspheme afterward, fine.”{{TAG_01}}",
+    "jp": "〔セナ〕「食べてみろ。文句はそれから言ってもらおうか」\\p;",
+    "ru": "〔Сэна〕«Попробуй. Если после этого всё ещё захочешь кощунствовать — валяй».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 151
+  },
+  {
+    "id": "script_008:0152",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Accepting the gesture meekly, Kishimoto-san took a nibble of the blue popsicle.{{TAG_01}}",
+    "jp": "岸本さんは素直に受け取り、水色のアイスを一口かじる。\\p;",
+    "ru": "Кисимото-сан послушно приняла и откусила кусочек от голубого леденца.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 152
+  },
+  {
+    "id": "script_008:0153",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“*munch, munch*... Exquisite.”{{TAG_01}}",
+    "jp": "〔あやせ〕「…………おいしい」\\p;",
+    "ru": "〔Аясэ〕«*ням, ням*… Восхитительно».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 153
+  },
+  {
+    "id": "script_008:0154",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Right?”{{TAG_01}}",
+    "jp": "〔セナ〕「そうだろう？」\\p;",
+    "ru": "〔Сэна〕«Правда?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 154
+  },
+  {
+    "id": "script_008:0155",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Wh-What the heck? What kind of stupid bit was this?{{TAG_01}}",
+    "jp": "な、なにこれ……？　コント？\\p;",
+    "ru": "Ч-что это вообще такое? Что за дурацкий скетч?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 155
+  },
+  {
+    "id": "script_008:0156",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“I apologize for sullying the good name of {{TAG_01}}Crunchy-kun{{TAG_02}}.”{{TAG_03}}",
+    "jp": "〔あやせ〕「\\c:$W(45);ガルガリ君\\c:0;をバカにしたのは謝るわ」\\p;",
+    "ru": "〔Аясэ〕«Приношу извинения за то, что порочила доброе имя {{TAG_01}}Гари-Гари-куна{{TAG_02}}».{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 156
+  },
+  {
+    "id": "script_008:0157",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“But I am afraid I will still not relinquish Takumi—for he and I are bound by the black thread of wicked hearts.”{{TAG_01}}",
+    "jp": "〔あやせ〕「けれど拓巳は渡さない。私と拓巳は、邪心の黒い糸で結ばれているのよ」\\p;",
+    "ru": "〔Аясэ〕«Но Такуми я, увы, не уступлю — ибо мы с ним связаны чёрной нитью порочных сердец».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 157
+  },
+  {
+    "id": "script_008:0158",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...Was that supposed to be like the red string of fate?{{TAG_01}}",
+    "jp": "それってもしかして、“運命の赤い糸”的な意味なのかな？\\p;",
+    "ru": "…Это, часом, не про «красную нить судьбы»?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 158
+  },
+  {
+    "id": "script_008:0159",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Not one to back down, huh?”{{TAG_01}}",
+    "jp": "〔セナ〕「どうしても引かないつもりか……」\\p;",
+    "ru": "〔Сэна〕«Значит, ни за что не отступится…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 159
+  },
+  {
+    "id": "script_008:0160",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Whoa... Aoi-san looked like she was borderline about to draw her {{TAG_01}}DI-sword{{TAG_02}}...{{TAG_03}}",
+    "jp": "うわ、蒼井さんが\\c:$W(45);ディソード\\c:0;を出しそうな雰囲気。\\p;",
+    "ru": "Ох... Кажется, Аои-сан вот-вот обнажит свой {{TAG_01}}Ди-меч{{TAG_02}}...{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 160
+  },
+  {
+    "id": "script_008:0161",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Then again, it wasn’t like that was especially out of character for her.{{TAG_01}}",
+    "jp": "この人って、とにかくなんでもかんでも\\c:$W(45);ディソード\\c:0;を出したがる傾向にあるなあ……。\\p;",
+    "ru": "Впрочем, для неё это не то чтобы нетипично — она чуть что хватается за Ди-меч...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 161
+  },
+  {
+    "id": "script_008:0162",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Hokay, time to bring this to a THE END!”{{TAG_01}}",
+    "jp": "〔梢〕「いい加減にするのらー！」\\p;",
+    "ru": "〔Кодзуэ〕«Хватит уже, пора закругляться нора!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 162
+  },
+  {
+    "id": "script_008:0163",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Manifesting a {{TAG_01}}DI-sword{{TAG_02}} that cried out for destruction, Orihara-san interjected.{{TAG_03}}",
+    "jp": "叫んだ折原さんの手の中に、強烈な破壊衝動を感じさせる\\c:$W(45);ディソード\\c:0;が姿を現す。\\p;",
+    "ru": "Орихара-сан вклинилась, явив {{TAG_01}}Ди-меч{{TAG_02}}, от которого так и веяло жаждой разрушения.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 163
+  },
+  {
+    "id": "script_008:0164",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Aya-shan... you bests be careful... ’cause Kozupii can bing-bang-crash you up aaaaanytimes she wants...”{{TAG_01}}",
+    "jp": "〔梢〕「こずぴぃは、いつでもあやしゃんをドカバキグシャーってできるのら……」\\p;",
+    "ru": "〔Кодзуэ〕«Ая-шан... лучше будь осторожна... потому что Кодзу-пии может тяп-ляп-хрясь тебя аааабсолютно когда захочет нора...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 164
+  },
+  {
+    "id": "script_008:0165",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“O-Orihara-san... You’re terrifying...”{{TAG_01}}",
+    "jp": "〔優愛〕「お、折原さん、顔が怖いです……」\\p;",
+    "ru": "〔Юа〕«О-Орихара-сан... вы такая страшная...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 165
+  },
+  {
+    "id": "script_008:0166",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Yua-shan, Kozupii thinks you should maybe stop calling kettles blacks...!”{{TAG_01}}",
+    "jp": "〔梢〕「優愛しゃんに言われたくないのら」\\p;",
+    "ru": "〔Кодзуэ〕«Юа-шан, Кодзу-пии думает, тебе лучше не говорить, что чужие котлы чёрные...!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 166
+  },
+  {
+    "id": "script_008:0167",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Huh? What’s that supposed to mean?”{{TAG_01}}",
+    "jp": "〔優愛〕「え？　なんのことですか？」\\p;",
+    "ru": "〔Юа〕«А? Что вы имеете в виду?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 167
+  },
+  {
+    "id": "script_008:0168",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Playing dumb is for dumbo babies! Yua-shan has a whole other-nother scary purse-inality, and Kozupii knows it!”{{TAG_01}}",
+    "jp": "〔梢〕「とぼけても無駄なのれす。優愛しゃんの裏人格の怖さーはね、ハンパないのら」\\p;",
+    "ru": "〔Кодзуэ〕«Прикидываться дурочкой — для глупых деток! У Юа-шан есть другая-такая-страшная личность, и Кодзу-пии это знает нора!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 168
+  },
+  {
+    "id": "script_008:0169",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Hehe! That’s a pretty funny joke. Good one, Orihara-san.”{{TAG_01}}",
+    "jp": "〔優愛〕「うふふ。面白い冗談ですねー」\\p;",
+    "ru": "〔Юа〕«Уфуфу. Забавная шутка, да».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 169
+  },
+  {
+    "id": "script_008:0170",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕<i_block>“Uppuuu...!”</i_block>{{TAG_01}}",
+    "jp": "〔梢〕「うっぷぅ……！」\\p;",
+    "ru": "〔Кодзуэ〕<i_block>«Уппууу...!»</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 170
+  },
+  {
+    "id": "script_008:0171",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“C-Cut it out, guys!”{{TAG_01}}",
+    "jp": "〔七海〕「ケ、ケンカはやめましょうよ……」\\p;",
+    "ru": "〔Нанами〕«П-прекратите, ребята!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 171
+  },
+  {
+    "id": "script_008:0172",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“You’re his sister. Stay out of it.”{{TAG_01}}",
+    "jp": "〔セナ〕「妹は黙っていろ」\\p;",
+    "ru": "〔Сэна〕«Ты его сестра. Не лезь».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 172
+  },
+  {
+    "id": "script_008:0173",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Ex<i_block>cuse</i_block> me?!”{{TAG_01}}",
+    "jp": "〔七海〕「むっかー」\\p;",
+    "ru": "〔Нанами〕«Ах <i_block>ты ж</i_block>!..»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 173
+  },
+  {
+    "id": "script_008:0174",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“I don’t care if you guys are older than me, I have every right to butt in about my brother!”{{TAG_01}}",
+    "jp": "〔七海〕「おにぃのことについては、先輩相手でも、黙ってられないもん！」\\p;",
+    "ru": "〔Нанами〕«Не важно, что вы старше, я всё равно не смолчу, когда речь о братце!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 174
+  },
+  {
+    "id": "script_008:0175",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Ohhh, geez... now even Nana-chan was joining the fray...{{TAG_01}}",
+    "jp": "あああ、ナナちゃんまで……。\\p;",
+    "ru": "Ааа, боже... теперь даже Нана-тян ввязалась...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 175
+  },
+  {
+    "id": "script_008:0176",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“I do wonder, though: How is it you all think you can talk such big game when not one of you knows a thing about Nishijou-kun’s interests?”{{TAG_01}}",
+    "jp": "〔優愛〕「でもみなさん、西條くんの趣味をまるっきり理解してないのに、よくそこまで大口叩けますね」\\p;",
+    "ru": "〔Юа〕«И всё же, дамы: как можно так смело рассуждать, когда никто из вас и понятия не имеет об увлечениях Нисидзё-куна?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 176
+  },
+  {
+    "id": "script_008:0177",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Despite the bombshell she had just dropped, Kusunoki-san gave everyone an elegant smile.{{TAG_01}}",
+    "jp": "楠さんが、上品に笑ったままできつい言葉を言い放つ。\\p;",
+    "ru": "Несмотря на бомбу, которую она только что сбросила, Кусуноки-сан лишь изящно улыбалась.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 177
+  },
+  {
+    "id": "script_008:0178",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“As it happens, he and I <i_block>share</i_block> the same hobbies, so I’m afraid I have quite the upper hand on all of you.”{{TAG_01}}",
+    "jp": "〔優愛〕「その点、わたしは彼と趣味も共通ですので、皆さんより一歩リードという感じでしょうか」\\p;",
+    "ru": "〔Юа〕«А уж я-то делю с ним <i_block>одни и те же</i_block> увлечения, так что, боюсь, я вас всех сильно обошла».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 178
+  },
+  {
+    "id": "script_008:0179",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“W-We’re so close that Nishijou gave me a winning {{TAG_01}}Crunchy-kun{{TAG_02}} stick!”{{TAG_03}}",
+    "jp": "〔セナ〕「わ、私は、西條から、\\c:$W(45);ガルガリ君\\c:0;の当たり棒をもらった仲だぞ」\\p;",
+    "ru": "〔Сэна〕«М-мы настолько близки, что Нисидзё подарил мне выигрышную палочку от {{TAG_01}}Гари-Гари-куна{{TAG_02}}!»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 179
+  },
+  {
+    "id": "script_008:0180",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Takumi visited me when I was hospitalized; I believe this displays clearly my preeminence over other potential suitors.”{{TAG_01}}",
+    "jp": "〔あやせ〕「入院中にお見舞いに来てもらった私、大勝利」\\p;",
+    "ru": "〔Аясэ〕«Такуми навещал меня в больнице; полагаю, сие ясно являет моё превосходство над прочими претендентками.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 180
+  },
+  {
+    "id": "script_008:0181",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Kozupii connect-sies with Takumi-shan using her inner voice all the times!”{{TAG_01}}",
+    "jp": "〔梢〕「こずぴぃは拓巳しゃんと心の声で繋がってるのら」\\p;",
+    "ru": "〔Кодзуэ〕«Кодзу-пии всегда-всегда связывается с Такуми-шаном голосом своего сердца нора!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 181
+  },
+  {
+    "id": "script_008:0182",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Oh, yeah? Well, me and my brother have been together since the day I was born!”{{TAG_01}}",
+    "jp": "〔七海〕「ナナは、おにぃと生まれたときから一緒だったし！」\\p;",
+    "ru": "〔Нанами〕«Ах так? Так вот, мы с братцем вместе с самого дня моего рождения!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 182
+  },
+  {
+    "id": "script_008:0183",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Were they all in love with him or something...?{{TAG_01}}",
+    "jp": "みんな、タクのこと、好きなのかな……？\\p;",
+    "ru": "Что, они что ли все в него влюблены...?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 183
+  },
+  {
+    "id": "script_008:0184",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Gosh... Taku was pretty popular, huh?{{TAG_01}}",
+    "jp": "タクって、モテるんだ。\\p;",
+    "ru": "Ого... Таку, оказывается, популярный.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 184
+  },
+  {
+    "id": "script_008:0185",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "As for me...{{TAG_01}}",
+    "jp": "あたしは……。\\p;",
+    "ru": "А я...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 185
+  },
+  {
+    "id": "script_008:0186",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I had kissed him.{{TAG_01}}",
+    "jp": "あたしは、タクとキスをした。\\p;",
+    "ru": "А я поцеловалась с Таку.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 186
+  },
+  {
+    "id": "script_008:0187",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I’d tried to kill him first, but... I hadn’t been able to.{{TAG_01}}",
+    "jp": "殺そうとして、できなくて。\\p;",
+    "ru": "Хотела его убить — и не смогла.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 187
+  },
+  {
+    "id": "script_008:0188",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I’d been too overwhelmed with love for him.{{TAG_01}}",
+    "jp": "好きっていう感情が溢れて。\\p;",
+    "ru": "Чувство любви переполняло меня.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 188
+  },
+  {
+    "id": "script_008:0189",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I hadn’t been able to keep it all inside...{{TAG_01}}",
+    "jp": "もう、どうすることもできなくなって。\\p;",
+    "ru": "И я уже ничего не могла с собой поделать.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 189
+  },
+  {
+    "id": "script_008:0190",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "So I’d told him how I felt.{{TAG_01}}",
+    "jp": "タクに、あたしの気持ちを伝えた。\\p;",
+    "ru": "И я сказала Таку о своих чувствах.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 190
+  },
+  {
+    "id": "script_008:0191",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And he told me he loved me too.{{TAG_01}}",
+    "jp": "そうしたら、タクも好きですって言ってくれた。\\p;",
+    "ru": "И тогда Таку тоже сказал, что любит меня.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 191
+  },
+  {
+    "id": "script_008:0192",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It was the first time I’d ever experienced that. The first time I’d ever felt that way.{{TAG_01}}",
+    "jp": "初めての感覚。初めての気持ち。\\p;",
+    "ru": "Первое такое ощущение. Первое такое чувство.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 192
+  },
+  {
+    "id": "script_008:0193",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But... despite us reuniting here in his image world, he hadn’t said a single word to me about it.{{TAG_01}}",
+    "jp": "この心象世界で再会してから、タクはそのことについて一言も触れてくれない。\\p;",
+    "ru": "Но... с тех пор как мы встретились снова в этом мире его образов, Таку и словом об этом не обмолвился.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 193
+  },
+  {
+    "id": "script_008:0194",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "What did he really think of me...?{{TAG_01}}",
+    "jp": "タクは、どう思ってくれてるのかな……。\\p;",
+    "ru": "Что же Таку на самом деле обо мне думает...?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 194
+  },
+  {
+    "id": "script_008:0195",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Riiimiii-shaaan...!”{{TAG_01}}",
+    "jp": "〔梢〕「リーミーしゃーん」\\p;",
+    "ru": "〔Кодзуэ〕«Рииими-шааан...!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 195
+  },
+  {
+    "id": "script_008:0196",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Huh?”{{TAG_01}}",
+    "jp": "〔梨深〕「え？」\\p;",
+    "ru": "〔Рими〕«А?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 196
+  },
+  {
+    "id": "script_008:0197",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Kozupii heard eeeeevery single-wingle word of thaaat...!”{{TAG_01}}",
+    "jp": "〔梢〕「全部聞こえちゃったのらー」\\p;",
+    "ru": "〔Кодзуэ〕«Кодзу-пии слышала аааабсолютно каждое-прекаждое словечко...!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 197
+  },
+  {
+    "id": "script_008:0198",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“—?! Y-You were eavesdropping on me?!”{{TAG_01}}",
+    "jp": "〔梨深〕「……つ、筒抜け？」\\p;",
+    "ru": "〔Рими〕«—?! Т-ты подслушивала?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 198
+  },
+  {
+    "id": "script_008:0199",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Hehe...”{{TAG_01}}",
+    "jp": "〔梢〕「えっへへー」\\p;",
+    "ru": "〔Кодзуэ〕«Хе-хе-хе...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 199
+  },
+  {
+    "id": "script_008:0200",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Orihara-san smiled innocently, and then...{{TAG_01}}",
+    "jp": "折原さんは無邪気に微笑むと――\\p;",
+    "ru": "Орихара-сан невинно улыбнулась, а затем…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 200
+  },
+  {
+    "id": "script_008:0201",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“NOOOOOO FAIIIIIRRRRR!”{{TAG_01}}",
+    "jp": "〔梢〕「ずーるーいー！」\\p;",
+    "ru": "〔Кодзуэ〕«Нееечестнооо!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 201
+  },
+  {
+    "id": "script_008:0202",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...she erupted.{{TAG_01}}",
+    "jp": "いきなり爆発した。\\p;",
+    "ru": "…Она буквально взорвалась.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 202
+  },
+  {
+    "id": "script_008:0203",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Aaaah!”{{TAG_01}}",
+    "jp": "〔七海〕「きゃあ！」\\p;",
+    "ru": "〔Нанами〕«Кьяа!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 203
+  },
+  {
+    "id": "script_008:0204",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Kozue! Dispel your {{TAG_01}}DI-sword{{TAG_02}} right now! Calm down!”{{TAG_03}}",
+    "jp": "〔セナ〕「梢！　\\c:$W(45);ディソード\\c:0;を振り回すな！　落ち着け！」\\p;",
+    "ru": "〔Сэна〕«Кодзуэ! Немедленно убери {{TAG_01}}Ди-меч{{TAG_02}}! Успокойся!»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 204
+  },
+  {
+    "id": "script_008:0205",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“But-but-buttery-BUT...! What’s Kozupii supposed to do when Rimi-shan and Takumi-shan have already chu-chu kissy-poo’d?!”{{TAG_01}}",
+    "jp": "〔梢〕「だってだってだってー！　梨深しゃんは、拓巳しゃんとチューの経験ありだったのらー！」\\p;",
+    "ru": "〔Кодзуэ〕«Да-да-да-а! Что Кодзу-пии-то делать, если Рими-шян с Такуми-шяном уже чу-чу-чу целовались?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 205
+  },
+  {
+    "id": "script_008:0206",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The whole room froze.{{TAG_01}}",
+    "jp": "全員の動きが止まった。\\p;",
+    "ru": "Все замерли.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 206
+  },
+  {
+    "id": "script_008:0207",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Everyone’s gazes shot directly at me.{{TAG_01}}",
+    "jp": "全員の視線が、あたしに注がれた。\\p;",
+    "ru": "Все взгляды устремились прямо на меня.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 207
+  },
+  {
+    "id": "script_008:0208",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“What... did you just say...?”{{TAG_01}}",
+    "jp": "〔セナ〕「なん……だと？」\\p;",
+    "ru": "〔Сэна〕«Что… ты сейчас сказала…?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 208
+  },
+  {
+    "id": "script_008:0209",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“A vile, contemptible {{TAG_01}}femme fatale{{TAG_02}}...”{{TAG_03}}",
+    "jp": "〔あやせ〕「……薄汚い\\c:$W(45);ファム・ファタル\\c:0;ね」\\p;",
+    "ru": "〔Аясэ〕«…Гнусная, презренная {{TAG_01}}роковая женщина{{TAG_02}}…»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 209
+  },
+  {
+    "id": "script_008:0210",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“This is the first I’m hearing of this...!”{{TAG_01}}",
+    "jp": "〔優愛〕「そんなこと、聞いてません……」\\p;",
+    "ru": "〔Юа〕«Я об этом впервые слышу…!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 210
+  },
+  {
+    "id": "script_008:0211",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Rimi-san’s... gone that far with my brother...?”{{TAG_01}}",
+    "jp": "〔七海〕「梨深さん……おにぃと、そこまで……」\\p;",
+    "ru": "〔Нанами〕«Рими-сан… с моим братом… до такого…?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 211
+  },
+  {
+    "id": "script_008:0212",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Uhhhh... T-Tahahaha...”{{TAG_01}}",
+    "jp": "〔梨深〕「えーっと……たはは……」\\p;",
+    "ru": "〔Рими〕«Э-э… тахаха…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 212
+  },
+  {
+    "id": "script_008:0213",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My chances of leaving this library alive were rapidly decreasing...{{TAG_01}}",
+    "jp": "このままじゃ無事に図書室を出られそうにないかも――\\p;",
+    "ru": "Шансы выбраться из библиотеки живым стремительно таяли…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 213
+  },
+  {
+    "id": "script_008:0214",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I desperately tried to think of a way out of this.{{TAG_01}}",
+    "jp": "どうやってごまかそうかと必死で考え始めたそのとき。\\p;",
+    "ru": "Я отчаянно пытался придумать, как выкрутиться.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 214
+  },
+  {
+    "id": "script_008:0215",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Oh, would you look at the time! Break time’s over, gotta head back to class! Bye!”{{TAG_01}}",
+    "jp": "〔梨深〕「あー！　休み時間終わったよー！　教室に戻らなくっちゃ！」\\p;",
+    "ru": "〔Рими〕«Ой, гляньте-ка на время! Перемена кончилась, пора в класс! Пока!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 215
+  },
+  {
+    "id": "script_008:0216",
+    "file": "CHLCC_AA04.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And with that, I broke through the circle of girls that had surrounded me and bolted from the library as fast as I could.{{TAG_01}}",
+    "jp": "そう宣言するなり、あたしはみんなの包囲網を突破し、全速力で図書室を飛び出した。\\p;",
+    "ru": "С этими словами я прорвался сквозь кольцо окруживших меня девчонок и что было духу рванул из библиотеки.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 216
+  }
 ]

@@ -1,2587 +1,2587 @@
 [
- {
-  "id": "script_039:0000",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...”{{TAG_01}}",
-  "jp": "〔拓巳〕「…………」\\p;",
-  "ru": "〔Такуми〕«…………»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 0
- },
- {
-  "id": "script_039:0001",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I was watching the news on my computer.{{TAG_01}}",
-  "jp": "ＰＣモニタが、テレビのニュース映像を映している。\\p;",
-  "ru": "На мониторе ПК крутился телевизионный новостной сюжет.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 1
- },
- {
-  "id": "script_039:0002",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The sound was off, but that didn’t make much of a difference—they were just repeating all the same shit I already knew, so it wasn’t like being able to hear it would’ve deepened my understanding.{{TAG_01}}",
-  "jp": "音声はカットしてあった。どうせさっきから同じ情報の繰り返しだし、聞くだけ無駄だろう。\\p;",
-  "ru": "Звук был выключен, но это мало что меняло — там по кругу гоняли всё то же дерьмо, которое я и так знал, так что вряд ли звук углубил бы моё понимание.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 2
- },
- {
-  "id": "script_039:0003",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Lying sprawled out on the sofa, I continued staring at the screen in a daze. At the very least, I could finally feel the pain starting to subside.{{TAG_01}}",
-  "jp": "ソファに寝そべったまま、ぼんやりとそれを眺めていると、身体の節々の痛みがようやく和らいでくる。\\p;",
-  "ru": "Развалившись на диване, я тупо пялился в экран. По крайней мере, боль в теле наконец начала утихать.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 3
- },
- {
-  "id": "script_039:0004",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Dammit Kozupii, you just <i_block>had</i_block> to go that far...”{{TAG_01}}",
-  "jp": "〔拓巳〕「こずぴぃ、無茶しやがって……」\\p;",
-  "ru": "〔Такуми〕«Кодзупи, ну кто ж <i_block>так</i_block> учудит…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 4
- },
- {
-  "id": "script_039:0005",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The broadcaster girl on TV seemed pretty worked up.{{TAG_01}}",
-  "jp": "女性アナウンサーが、ひどく興奮した様子で話している。映像には、渋谷駅の入り口が映っていた。\\p;",
-  "ru": "Дикторша по телику говорила, страшно возбудившись. На кадрах мелькал вход на станцию Сибуя.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 5
- },
- {
-  "id": "script_039:0006",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "They kept showing the entrance to the station—looked like it was off-limits now.{{TAG_01}}",
-  "jp": "今、駅の地下鉄は立ち入り禁止になっている。\\p;",
-  "ru": "Сейчас вход в метро на станции был закрыт.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 6
- },
- {
-  "id": "script_039:0007",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "A whole load of firefighters marched their way down the staircase one after the other.{{TAG_01}}",
-  "jp": "続々と消防隊員が地下へ続く階段を下りていくところだった。\\p;",
-  "ru": "Пожарные один за другим спускались по лестнице вниз.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 7
- },
- {
-  "id": "script_039:0008",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Why make it off-limits, you might ask?{{TAG_01}}",
-  "jp": "なぜ立ち入り禁止かって？\\p;",
-  "ru": "Почему закрыто, спросите?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 8
- },
- {
-  "id": "script_039:0009",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Well, ’cause <i_block>some</i_block> fucking moeblob used her ultimate finishing move without thinking and collapsed the whole goddamn subway!{{TAG_01}}",
-  "jp": "なのら女が後先考えずに超必殺技を使ったせいで、地下鉄の駅が崩落したからに決まってんだろ！\\p;",
-  "ru": "Да потому что <i_block>одна</i_block> долбанутая няшечка, не подумав, жахнула сверхсекретным приёмом и обрушила к чертям всё метро!{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 9
- },
- {
-  "id": "script_039:0010",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "That fucking “biiing-baaang attaaaaack!” of hers had literally blown a small crater in the platform.{{TAG_01}}",
-  "jp": "あのこずぴぃの“どっかーーーん”攻撃で、ホームに小さなクレーターができたんだぞ。\\p;",
-  "ru": "Её дурацкое “ба-баааах!” и впрямь выбило на платформе небольшую воронку.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 10
- },
- {
-  "id": "script_039:0011",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She’d caused the whole ceiling to cave in, nearly burying me alive in the process.{{TAG_01}}",
-  "jp": "天井も崩れてきて、危うく生き埋めにされるところだった。\\p;",
-  "ru": "Потолок обвалился следом, и меня чуть не похоронило заживо.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 11
- },
- {
-  "id": "script_039:0012",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The three of us—Rimi, Kozupii, and I—had only narrowly escaped with our lives.{{TAG_01}}",
-  "jp": "梨深とこずぴぃの３人でなんとか脱出したけど。\\p;",
-  "ru": "Мы втроём — Рими, Кодзупи и я — едва вырвались живыми.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 12
- },
- {
-  "id": "script_039:0013",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "We’d been the only people on the platform at the time, so thankfully nobody else had gotten hurt.{{TAG_01}}",
-  "jp": "あのホームには僕らの他に誰もいなかったから、犠牲者は出なかったのが幸いだった。\\p;",
-  "ru": "На платформе тогда, кроме нас, никого не было, так что, к счастью, никто больше не пострадал.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 13
- },
- {
-  "id": "script_039:0014",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "About two hours had passed since then.{{TAG_01}}",
-  "jp": "あの戦いから、かれこれ２時間。\\p;",
-  "ru": "С той битвы прошло уже около двух часов.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 14
- },
- {
-  "id": "script_039:0015",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Both the news and the Internet were going completely ballistic.{{TAG_01}}",
-  "jp": "今やテレビもネットも大騒動になっている。\\p;",
-  "ru": "И телевизор, и интернет сейчас просто сходили с ума.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 15
- },
- {
-  "id": "script_039:0016",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Even with this being my image world, I couldn’t help but feel bad about how everything had gone down.{{TAG_01}}",
-  "jp": "僕の心象世界だという認識があるにもかかわらず、すごく申し訳ない気分になる。\\p;",
-  "ru": "Даже понимая, что это мой мир образов, я чувствовал себя ужасно виноватым.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 16
- },
- {
-  "id": "script_039:0017",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "A part of me feared the idea that it could’ve actually been real, but given the state of Shibuya back in reality, the difference would’ve honestly been negligible.{{TAG_01}}",
-  "jp": "これが現実だったらと思うとゾッとしたけど、そもそも現実では渋谷全体が崩壊してるんだから、どっちにしろ同じことか。\\p;",
-  "ru": "От мысли, что это могло быть по-настоящему, меня пробирал холодок, но раз в реальности вся Сибуя уже рухнула, разницы было бы всё равно почти никакой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 17
- },
- {
-  "id": "script_039:0018",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Anyway, all of that was to say—Kozupii’s actions had been completely fucking overkill.{{TAG_01}}",
-  "jp": "とにかく、こずぴぃはやりすぎ。\\p;",
-  "ru": "Короче, Кодзупи переборщила.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 18
- },
- {
-  "id": "script_039:0019",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And even with everything she’d done, she <i_block>still</i_block> hadn’t been able to kill Seira.{{TAG_01}}",
-  "jp": "しかも、結局星来は殺せなかったし。\\p;",
-  "ru": "И ведь даже после всего этого она <i_block>так и</i_block> не смогла убить Сэйру.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 19
- },
- {
-  "id": "script_039:0020",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "That much was evident from the fact that I still existed here in my image world.{{TAG_01}}",
-  "jp": "僕がいまだにこの心象世界にいるのが、その証拠だ。\\p;",
-  "ru": "Доказательство тому — я до сих пор торчу здесь, в своём мире образов.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 20
- },
- {
-  "id": "script_039:0021",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "There hadn’t been any gaps in my memory since that fight, so I was sure I hadn’t returned to the real Shibuya.{{TAG_01}}",
-  "jp": "あの戦いから記憶は途切れていない。自分が現実の渋谷に戻っていないことははっきりしてる。\\p;",
-  "ru": "С той битвы память у меня не прерывалась, так что я точно не вернулся в реальную Сибуя.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 21
- },
- {
-  "id": "script_039:0022",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "God... Seriously, had she <i_block>really</i_block> had to go that far?{{TAG_01}}",
-  "jp": "無茶しやがって……。\\p;",
-  "ru": "Господи… Ну <i_block>неужели</i_block> так обязательно было…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 22
- },
- {
-  "id": "script_039:0023",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She and Rimi were both more than likely taking a shower right about now.{{TAG_01}}",
-  "jp": "そのこずぴぃと梨深は今、２人ともシャワーを浴びてるところだろう。\\p;",
-  "ru": "Они с Рими обе, скорее всего, сейчас в душе.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 23
- },
- {
-  "id": "script_039:0024",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Rimi would’ve been using her own a floor below me, but I’d opted to let Kozupii use mine since her house was kind of far away.{{TAG_01}}",
-  "jp": "梨深は下の階の自室で浴びてるからいいとして、こずぴぃは家まで少し距離があったので、僕の部屋のシャワーを貸してあげることにした。\\p;",
-  "ru": "Рими мылась в своей квартире этажом ниже, а вот Кодзупи пришлось пустить в мой душ — до её дома было далековато.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 24
- },
- {
-  "id": "script_039:0025",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "We all definitely needed one, given how everything collapsing had caked us in dust.{{TAG_01}}",
-  "jp": "なにしろあの崩落で、粉塵まみれになったからな。\\p;",
-  "ru": "Душ не помешал бы всем — после того обвала мы были с ног до головы в пыли.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 25
- },
- {
-  "id": "script_039:0026",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I’d already taken one, for the record. I’d been in and out—it’d only taken me three minutes to clean all the important bits. Being quick to eat and quick to shower was how I rolled.{{TAG_01}}",
-  "jp": "かくいう僕は先にさっと浴びておいた。所要時間３分。早飯と早風呂は得意なんだ。\\p;",
-  "ru": "К слову, я уже успел помыться. Три минуты на всё. Быстро пожрать и быстро помыться — это по моей части.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 26
- },
- {
-  "id": "script_039:0027",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Takumi-shaaan!”{{TAG_01}}",
-  "jp": "〔梢〕「拓巳しゃ〜ん」\\p;",
-  "ru": "〔Кодзуэ〕«Такуми-шааан♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 27
- },
- {
-  "id": "script_039:0028",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Kozupii’s done-zo’d with her shower-flower!”{{TAG_01}}",
-  "jp": "〔梢〕「シャワー浴びてきたよ〜」\\p;",
-  "ru": "〔Кодзуэ〕«Кодзупи уже помылась-помылась!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 28
- },
- {
-  "id": "script_039:0029",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Wh—?! Wh-What the hell are you wearing?!”{{TAG_01}}",
-  "jp": "〔拓巳〕「ちょっ、そ、その格好！」\\p;",
-  "ru": "〔Такуми〕«П-погоди, это ч-что ещё за вид?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 29
- },
- {
-  "id": "script_039:0030",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Upii?”{{TAG_01}}",
-  "jp": "〔梢〕「うぴ？」\\p;",
-  "ru": "〔Кодзуэ〕«Упи?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 30
- },
- {
-  "id": "script_039:0031",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She was practically in her underwear...!{{TAG_01}}",
-  "jp": "下着姿じゃないか！\\p;",
-  "ru": "Да она ж почти в одном нижнем белье!..{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 31
- },
- {
-  "id": "script_039:0032",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The most generous way to describe her outfit would’ve been a one-piece camisole.{{TAG_01}}",
-  "jp": "かろうじてキャミワンピに見えなくもないけどもっ。\\p;",
-  "ru": "Самым мягким определением для её наряда было бы “камисольное платьице”.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 32
- },
- {
-  "id": "script_039:0033",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But even then, it was see-through enough that you could just barely make out her panties.{{TAG_01}}",
-  "jp": "それにしたって下に穿いてるパンツやらが透けて見えそうだしっ。\\p;",
-  "ru": "Но даже так оно просвечивало настолько, что едва угадывались трусики.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 33
- },
- {
-  "id": "script_039:0034",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "*fap, fap*...{{TAG_01}}",
-  "jp": "ハァハァ。\\p;",
-  "ru": "Хаа… хаа…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 34
- },
- {
-  "id": "script_039:0035",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Haha♪ Guess it’s easy for Kozupii to forgetti-spaghetties!”{{TAG_01}}",
-  "jp": "〔梢〕「あは♪　油断だんだ〜んしちゃったのら」\\p;",
-  "ru": "〔Кодзуэ〕«Аха♪ Кодзупи-растяпишка расслабилась-расслабилась!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 35
- },
- {
-  "id": "script_039:0036",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Being here just so felt like being back at home-sies that she forgotted!”{{TAG_01}}",
-  "jp": "〔梢〕「すっかりね、家にいる気分だったよ〜」\\p;",
-  "ru": "〔Кодзуэ〕«Тут так уютно-уютно, что она подумала, будто дома-дома!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 36
- },
- {
-  "id": "script_039:0037",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Oh, sure, just make yourself right at home... No big deal, it’s not like you just caused a massive shitstorm out there...”{{TAG_01}}",
-  "jp": "〔拓巳〕「くつろぎすぎだろ……。あんな大問題を起こした後だって言うのに」\\p;",
-  "ru": "〔Такуми〕«Ну да, расслабься, как у себя дома… Подумаешь, только что устроила грандиозный пиздец…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 37
- },
- {
-  "id": "script_039:0038",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Wh-Whatever, just hurry the hell up and g-get dressed already!”{{TAG_01}}",
-  "jp": "〔拓巳〕「と、とりあえず、早く服を、き、着てくれっ」\\p;",
-  "ru": "〔Такуми〕«Л-ладно, только побыстрее иди и о-оденься уже!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 38
- },
- {
-  "id": "script_039:0039",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Truth</i_block> <i_block>be</i_block> <i_block>told,</i_block> <i_block>I</i_block> <i_block>would’ve</i_block> <i_block>preferred</i_block> <i_block>to</i_block> <i_block>bask</i_block> <i_block>in</i_block> <i_block>the</i_block> <i_block>view</i_block> <i_block>a</i_block> <i_block>little</i_block> <i_block>longer...</i_block>{{TAG_01}}",
-  "jp": "本心としては、もっと見ていたいけど。\\p;",
-  "ru": "<i_block>Честно</i_block> <i_block>говоря,</i_block> <i_block>я</i_block> <i_block>бы</i_block> <i_block>предпочёл</i_block> <i_block>чуточку</i_block> <i_block>ещё</i_block> <i_block>поглазеть</i_block> <i_block>на</i_block> <i_block>эту</i_block> <i_block>красоту</i_block> <i_block>чуть</i_block> <i_block>бы</i_block> <i_block>подольше</i_block>…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 39
- },
- {
-  "id": "script_039:0040",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Mmm... But-but-buttery-but!”{{TAG_01}}",
-  "jp": "〔梢〕「ん〜、でもでも〜」\\p;",
-  "ru": "〔Кодзуэ〕«Ммм… но-но-но же!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 40
- },
- {
-  "id": "script_039:0041",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“If it’s Takumi-shan doing the lookie-looing, Kozupii dozen mind giving more of a view♪”{{TAG_01}}",
-  "jp": "〔梢〕「拓巳しゃんにならね、見られても、い〜よ♪」\\p;",
-  "ru": "〔Кодзуэ〕«Если Такуми-шан смотрит, Кодзупи и показаться не против♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 41
- },
- {
-  "id": "script_039:0042",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“—?!”{{TAG_01}}",
-  "jp": "〔拓巳〕「……！？」\\p;",
-  "ru": "〔Такуми〕«…!?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 42
- },
- {
-  "id": "script_039:0043",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "As speechless as I was at how bold that statement had been, I was equal parts unsettled.{{TAG_01}}",
-  "jp": "大胆発言に度肝を抜かれると同時に、違和感を覚えた。\\p;",
-  "ru": "Я онемел от такой наглости — и одновременно ощутил какой-то подвох.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 43
- },
- {
-  "id": "script_039:0044",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Had she just spoken with her inner voice?{{TAG_01}}",
-  "jp": "今、心の声で語りかけてこなかった？\\p;",
-  "ru": "Неужели она только что говорила голосом сердца?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 44
- },
- {
-  "id": "script_039:0045",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Before all this, Kozupii’s trauma had caused her to lose her voice, forcing her into a state in which she’d lacked any capacity for speech.{{TAG_01}}",
-  "jp": "以前のこずぴぃは、トラウマのせいで声を失っていた。普通に喋ることができなかったんだ。\\p;",
-  "ru": "Раньше Кодзупи из-за травмы потеряла голос — не могла нормально разговаривать.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 45
- },
- {
-  "id": "script_039:0046",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "That had led to the two of us communicating telepathically via our inner voices.{{TAG_01}}",
-  "jp": "だから、心の声を使ってテレパシーのように会話をしていた。\\p;",
-  "ru": "Поэтому мы общались телепатически, голосами сердца.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 46
- },
- {
-  "id": "script_039:0047",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I’d thought she’d healed from her trauma...{{TAG_01}}",
-  "jp": "それは治ったと思ってたけど――\\p;",
-  "ru": "Я думал, что травма прошла...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 47
- },
- {
-  "id": "script_039:0048",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "What had made her suddenly switch to using her inner voice again?{{TAG_01}}",
-  "jp": "なんでいきなり心の声で？\\p;",
-  "ru": "Почему же она вдруг снова заговорила голосом сердца?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 48
- },
- {
-  "id": "script_039:0049",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Kozupii wanted to tell Takumi-shan how she felt from the bottom of the bottom of the bottom of her heart♪”{{TAG_01}}",
-  "jp": "〔梢〕「こずぴぃの気持ち、心の底の底の底から、伝えたいから〜♪」\\p;",
-  "ru": "〔Кодзуэ〕«Кодзупи хочет рассказать Такуми-шану свои чувства — из самого-самого-самого дна сердечка♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 49
- },
- {
-  "id": "script_039:0050",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“And, ums... Kozupii thought it might not be so bad-to-the-bone if you saw her wearing this...”{{TAG_01}}",
-  "jp": "〔梢〕「あのね、この格好、見られてもい〜かな〜って思ったのはね――」\\p;",
-  "ru": "〔Кодзуэ〕«А ещё, эм… Кодзупи подумала, что в таком виде тебе мо-ожно и посмотреть…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 50
- },
- {
-  "id": "script_039:0051",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“’Cause Kozupii reeeally super lovey-doves Takumi-shan!”{{TAG_01}}",
-  "jp": "〔梢〕「こずぴぃは、拓巳しゃんのこと、だ〜い好きだからなの」\\p;",
-  "ru": "〔Кодзуэ〕«Потому что Кодзупи о-о-очень-приочень любит Такуми-шана!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 51
- },
- {
-  "id": "script_039:0052",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...Y-Yeah... so I’ve heard.”{{TAG_01}}",
-  "jp": "〔拓巳〕「……うん。それは前にも、聞いた」\\p;",
-  "ru": "〔Такуми〕«…Ага… я уже слышал.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 52
- },
- {
-  "id": "script_039:0053",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She’d told me that twice already—that she was in love with me.{{TAG_01}}",
-  "jp": "すでに二度、僕はこずぴぃから“大好きだよ”という告白の言葉を聞かされている。\\p;",
-  "ru": "Она уже дважды признавалась мне — говорила, что любит меня.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 53
- },
- {
-  "id": "script_039:0054",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And in the end, I’d never given her a proper response.{{TAG_01}}",
-  "jp": "でも結局、それに対して返答はしていない。\\p;",
-  "ru": "И я так и не дал ей нормального ответа.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 54
- },
- {
-  "id": "script_039:0055",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The reason for that being...{{TAG_01}}",
-  "jp": "なんでかって、それは――\\p;",
-  "ru": "А причина в том...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 55
- },
- {
-  "id": "script_039:0056",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕{{TAG_01}}{{TAG_02}}“You are manipulating their emotions, peasant.”{{TAG_03}}",
-  "jp": "〔エリン〕\\lf:288;\\lc;『おぬしによる“感情”の操作』\\pe;",
-  "ru": "〔Эрин〕{{TAG_01}}{{TAG_02}}«Ты манипулируешь их чувствами, смерд.»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\lf:288;",
-   "{{TAG_02}}": "\\lc;",
-   "{{TAG_03}}": "\\pe;"
-  },
-  "line": 56
- },
- {
-  "id": "script_039:0057",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕{{TAG_01}}{{TAG_02}}“As a being equivalent to God, you are able to interfere with{{TAG_03}}any event whatsoever in this world.”{{TAG_04}}",
-  "jp": "〔エリン〕\\lf:228;\\sp:200;『神に等しい存在であるおぬしは、\\n;\\sp:214;この世界のいかなる事象にも干渉できる』\\pe;",
-  "ru": "〔Эрин〕{{TAG_01}}{{TAG_02}}«Будучи существом, равным Богу, ты способен вмешиваться{{TAG_03}} в любое явление этого мира.»{{TAG_04}}",
-  "tags": {
-   "{{TAG_01}}": "\\lf:288;",
-   "{{TAG_02}}": "\\lc;",
-   "{{TAG_03}}": "\\n;",
-   "{{TAG_04}}": "\\pe;"
-  },
-  "line": 57
- },
- {
-  "id": "script_039:0058",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕{{TAG_01}}{{TAG_02}}“Using the moeblob for instance, even if those harlots <i_block>are</i_block> well and truly real...”{{TAG_03}}",
-  "jp": "〔エリン〕\\lf:288;\\lc;『例え、なのら女をはじめとしたビッチどもが、“本物”だとしても――』\\pe;",
-  "ru": "〔Эрин〕{{TAG_01}}{{TAG_02}}«Взять хоть ту моэ-девицу — даже если эти шлюхи <i_block>и впрямь</i_block> настоящие...»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\lf:288;",
-   "{{TAG_02}}": "\\lc;",
-   "{{TAG_03}}": "\\pe;"
-  },
-  "line": 58
- },
- {
-  "id": "script_039:0059",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕{{TAG_01}}{{TAG_02}}“...the affection they hold for you is quite possibly nothing more than a delusion.”{{TAG_03}}",
-  "jp": "〔エリン〕\\lf:288;\\lc;『おぬしに抱いとる好意は、妄想である可能性が高いわけじゃ』\\pe;",
-  "ru": "〔Эрин〕{{TAG_01}}{{TAG_02}}«...то их нежность к тебе, весьма вероятно, не более чем бред.»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\lf:288;",
-   "{{TAG_02}}": "\\lc;",
-   "{{TAG_03}}": "\\pe;"
-  },
-  "line": 59
- },
- {
-  "id": "script_039:0060",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Erin’s words swirled around inside my head.{{TAG_01}}",
-  "jp": "エリンの言葉が頭の中を駆け巡る。\\p;",
-  "ru": "Слова Эрин крутились у меня в голове.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 60
- },
- {
-  "id": "script_039:0061",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The slightest doubt had taken root inside me; I now knew it was entirely possible that Kozupii’s feelings for me were just a delusion, and that prevented me from feeling comfortable with any affection she gave me.{{TAG_01}}",
-  "jp": "こずぴぃの感情は僕の妄想かもしれない、という疑念を少しでも抱いてしまった以上、今の僕はこずぴぃの好意を素直に受け取ることができない。\\p;",
-  "ru": "Малейшее сомнение уже пустило во мне корни; теперь я знал, что чувства Кодзупи ко мне вполне могут быть просто бредом — и потому не мог спокойно принять её привязанность.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 61
- },
- {
-  "id": "script_039:0062",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I was beyond frustrated with myself.{{TAG_01}}",
-  "jp": "こんな自分がイヤになる。\\p;",
-  "ru": "Я был сам себе противен.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 62
- },
- {
-  "id": "script_039:0063",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It should’ve been fine to believe in Kozupii—to trust her. I <i_block>wanted</i_block> to trust her.{{TAG_01}}",
-  "jp": "信じればいい。信じたい。\\p;",
-  "ru": "Достаточно было просто поверить Кодзупи — довериться ей. Я <i_block>хотел</i_block> ей верить.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 63
- },
- {
-  "id": "script_039:0064",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But wanting to wasn’t enough. Having that level of faith was beyond someone like me.{{TAG_01}}",
-  "jp": "そうは思っても、できないんだ。僕は所詮、そういう人間だから。\\p;",
-  "ru": "Но одного желания мало. Такой веры мне не по силам.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 64
- },
- {
-  "id": "script_039:0065",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>I’m</i_block> <i_block>sorry,</i_block> <i_block>Kozupii.</i_block>{{TAG_01}}",
-  "jp": "ごめん、こずぴぃ。\\p;",
-  "ru": "<i_block>Прости,</i_block> <i_block>Кодзупи.</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 65
- },
- {
-  "id": "script_039:0066",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>I</i_block> <i_block>can’t</i_block> <i_block>respond</i_block> <i_block>to</i_block> <i_block>your</i_block> <i_block>feelings.</i_block>{{TAG_01}}",
-  "jp": "僕は、こずぴぃの気持ちに応えられない。\\p;",
-  "ru": "<i_block>Я</i_block> <i_block>не</i_block> <i_block>могу</i_block> <i_block>ответить</i_block> <i_block>на</i_block> <i_block>твои</i_block> <i_block>чувства.</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 66
- },
- {
-  "id": "script_039:0067",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Besides...</i_block> <i_block>I’m</i_block> <i_block>probably</i_block> <i_block>the</i_block> <i_block>one</i_block> <i_block>making</i_block> <i_block>you</i_block> <i_block>have</i_block> <i_block>those</i_block> <i_block>feelings</i_block> <i_block>to</i_block> <i_block>begin</i_block> <i_block>with...</i_block>{{TAG_01}}",
-  "jp": "むしろ、僕がこずぴぃにそういう想いを抱くよう仕向けているかもしれないんだ……。\\p;",
-  "ru": "<i_block>К</i_block> <i_block>тому</i_block> <i_block>же...</i_block> <i_block>похоже,</i_block> <i_block>это</i_block> <i_block>я</i_block> <i_block>сам</i_block> <i_block>внушил</i_block> <i_block>тебе</i_block> <i_block>эти</i_block> <i_block>чувства...</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 67
- },
- {
-  "id": "script_039:0068",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“That dozen matty-matter!”{{TAG_01}}",
-  "jp": "〔梢〕「そんなの関係ないなーいもん！」\\p;",
-  "ru": "〔Кодзуэ〕«Да какая разница-и-и!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 68
- },
- {
-  "id": "script_039:0069",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Suddenly...{{TAG_01}}",
-  "jp": "いきなり――\\p;",
-  "ru": "Внезапно...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 69
- },
- {
-  "id": "script_039:0070",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...Kozupii wrapped her arms around me.{{TAG_01}}",
-  "jp": "こずぴぃが僕に抱きついてきた。\\p;",
-  "ru": "...Кодзупи обвила меня руками.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 70
- },
- {
-  "id": "script_039:0071",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“K-Kozupii?!”{{TAG_01}}",
-  "jp": "〔拓巳〕「こ、こずぴぃ！？」\\p;",
-  "ru": "〔Такуми〕«Ко-Кодзупи?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 71
- },
- {
-  "id": "script_039:0072",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I could smell the pleasant scent of soap on her body.{{TAG_01}}",
-  "jp": "その身体からは、ボディソープの良い香りがする。\\p;",
-  "ru": "От её тела приятно пахло мылом.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 72
- },
- {
-  "id": "script_039:0073",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The waist of the girl in my arms was so slender—so delicate...{{TAG_01}}",
-  "jp": "抱き留めたこずぴぃの腰は、とても細くて、とても華奢で。\\p;",
-  "ru": "Талия девушки в моих объятиях была такой тонкой, такой хрупкой...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 73
- },
- {
-  "id": "script_039:0074",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I could hardly even believe she’d been fighting as hard as she had only hours prior.{{TAG_01}}",
-  "jp": "さっき、あれだけの戦いを繰り広げた子だとは思えない。\\p;",
-  "ru": "Не верилось, что всего пару часов назад она вела такой яростный бой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 74
- },
- {
-  "id": "script_039:0075",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Y-You can say it doesn’t matter all you want, but this has always been my problem to solve...”{{TAG_01}}",
-  "jp": "〔拓巳〕「か、関係ないって言われても、そもそもこれは僕の方の問題で……」\\p;",
-  "ru": "〔Такуми〕«М-мне всё равно, что ты говоришь, но это изначально моя проблема...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 75
- },
- {
-  "id": "script_039:0076",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Listen to Kozupii! She says: That dozen matter!”{{TAG_01}}",
-  "jp": "〔梢〕「とにかくね、関係な〜いの」\\p;",
-  "ru": "〔Кодзуэ〕«Слушай, что Кодзупи говорит! Говорит: никакой разницы-и!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 76
- },
- {
-  "id": "script_039:0077",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Because Kozupii’s just gonna bing-bang-crash all the icky fee-fees and baddies and sad stuffs and everything until they go away forever, Takumi-shan♪”{{TAG_01}}",
-  "jp": "〔梢〕「だってだって、こずぴぃはただね、拓巳しゃんのイヤなことやイヤな人を、ドカバキグシャーってするだけだもん♪」\\p;",
-  "ru": "〔Кодзуэ〕«Потому что Кодзупи просто все бяки и всех злых для Такуми-шана — раз-два-хрясь! — и готово, навсегда♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 77
- },
- {
-  "id": "script_039:0078",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "That innocent smile again...{{TAG_01}}",
-  "jp": "無邪気な、笑顔。\\p;",
-  "ru": "Снова эта невинная улыбка...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 78
- },
- {
-  "id": "script_039:0079",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "How could Kozupii bear to smile knowing that I might’ve been manipulating her every thought...? Her every emotion...?{{TAG_01}}",
-  "jp": "自分の感情が操作されてるかもしれないっていうのに、どうしてそんな顔ができるんだろう……。\\p;",
-  "ru": "Как Кодзупи может улыбаться, зная, что я, возможно, управляю каждым её порывом... каждой эмоцией?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 79
- },
- {
-  "id": "script_039:0080",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Kozupii wants Takumi-shan to be as cheery and happy-pii as can be, ’kay?”{{TAG_01}}",
-  "jp": "〔梢〕「拓巳しゃんに、ウキウキはっぴっぴーな気持ちになってほし〜のれす」\\p;",
-  "ru": "〔Кодзуэ〕«Кодзупи хочет, штоп у Такуми-шана на душе было весело-хаппи-ппи, ага?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 80
- },
- {
-  "id": "script_039:0081",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Cheery</i_block> <i_block>and</i_block> <i_block>happy-pii...</i_block>{{TAG_01}}",
-  "jp": "ウキウキはっぴっぴー……。\\p;",
-  "ru": "<i_block>Весело</i_block> <i_block>и</i_block> <i_block>хаппи-ппи</i_block>…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 81
- },
- {
-  "id": "script_039:0082",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“So! Soooo! If Takumi-shan shows Kozupii a really big smiley-smile to her...”{{TAG_01}}",
-  "jp": "〔梢〕「ほいでね、ほいで〜、こずぴぃに、ニコニコって、笑ってくれたら――」\\p;",
-  "ru": "〔Кодзуэ〕«Так! Тааак! Если Такуми-шан подарит Кодзупи большу-ущую улыбочку…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 82
- },
- {
-  "id": "script_039:0083",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“...it’d make Kozupii the cheeriest and happy-piiest Kozupii in the world♪”{{TAG_01}}",
-  "jp": "〔梢〕「こずぴぃもウキウキはっぴっぴーにな〜るよ♪」\\p;",
-  "ru": "〔Кодзуэ〕«…то Кодзупи станет самой весело-хаппи-ппи на свете♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 83
- },
- {
-  "id": "script_039:0084",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I-In Japanese, plz.{{TAG_01}}",
-  "jp": "に、日本語でＯＫ。\\p;",
-  "ru": "Н-на японском, пжлст.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 84
- },
- {
-  "id": "script_039:0085",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Well, I could more or less read between the lines of what she was saying, I supposed.{{TAG_01}}",
-  "jp": "いや、なんとなく、ニュアンスは分かるけど。\\p;",
-  "ru": "Ну, я в общем-то понимал, что она имеет в виду.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 85
- },
- {
-  "id": "script_039:0086",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Kozupii dunnos how to desk-scribe it, but... it feels like... in this world, Takumi-shan’s heart... is in a lotta little bit of pain-sies...”{{TAG_01}}",
-  "jp": "〔梢〕「なんかね、拓巳しゃんの心は〜、この世界だと、ちょっと辛そうなのら」\\p;",
-  "ru": "〔Кодзуэ〕«Кодзупи не знает, как это ска-азать, но… кажется… в этом мире… сердечку Такуми-шана… чуточку-чуточку бо-ольно…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 86
- },
- {
-  "id": "script_039:0087",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Huh? My heart’s... in pain?”{{TAG_01}}",
-  "jp": "〔拓巳〕「辛そう……？」\\p;",
-  "ru": "〔Такуми〕«А? Моему сердцу… больно?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 87
- },
- {
-  "id": "script_039:0088",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I mean, everything was perfectly fine before Erin started filling my head with her bullshit... I was all cheery and happy-pii then...”{{TAG_01}}",
-  "jp": "〔拓巳〕「少なくとも、エリンに余計なことを吹き込まれるまでは、すごく、ウキウキはっぴっぴーだったけど」\\p;",
-  "ru": "〔Такуми〕«Ну, до того как Эрин начала забивать мне голову всякой хернёй, всё было прекрасно… Я тогда был весело-хаппи-ппи…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 88
- },
- {
-  "id": "script_039:0089",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I’d been living the life with Kozupii and the others, enjoying {{TAG_01}}normiehood{{TAG_02}} to the fullest... maybe even indulging in a bit of sexytimes here and there...{{TAG_03}}",
-  "jp": "こずぴぃたちとちょっとエロい雰囲気になったりして、\\c:$W(45);リア充\\c:0;ライフを満喫してたぐらいだから。\\p;",
-  "ru": "Я ведь с Кодзупи и остальными {{TAG_01}}нормисной жизнью{{TAG_02}} наслаждался по полной… а порой даже позволял себе кое-какие эро-шалости…{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 89
- },
- {
-  "id": "script_039:0090",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Mm-mm! Takumi-shan’s wrong!”{{TAG_01}}",
-  "jp": "〔梢〕「ん〜ん。違うよ」\\p;",
-  "ru": "〔Кодзуэ〕«М~м! Непра-авильно!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 90
- },
- {
-  "id": "script_039:0091",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Even though Takumi-shan laughed a lot of laughy fuhihis... his heart still seemed so sad...”{{TAG_01}}",
-  "jp": "〔梢〕「拓巳しゃん、ふひひ〜って笑ってても、心は悲しそうだったの」\\p;",
-  "ru": "〔Кодзуэ〕«Такуми-шан хоть и смеётся «фу-хи-хи», сердечко у него всё равно гру-устное…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 91
- },
- {
-  "id": "script_039:0092",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She was trying to say that I’d been sad deep down for a while now, but I hadn’t been aware of any feelings like that at all.{{TAG_01}}",
-  "jp": "心は悲しそうだったって言われても、そんなの全然自覚してないし。\\p;",
-  "ru": "Мне говорят, что сердечко у меня давно грустное, а я вообще ничего такого не замечаю.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 92
- },
- {
-  "id": "script_039:0093",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Was she right...?{{TAG_01}}",
-  "jp": "こずぴぃの言ってることは、ホントなのか？\\p;",
-  "ru": "А слова Кодзупи — правда…?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 93
- },
- {
-  "id": "script_039:0094",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I had no clue.{{TAG_01}}",
-  "jp": "分からない……。\\p;",
-  "ru": "Не знаю…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 94
- },
- {
-  "id": "script_039:0095",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I couldn’t bring myself to fully trust in her words.{{TAG_01}}",
-  "jp": "こずぴぃの言葉を信じ切れない……。\\p;",
-  "ru": "Я не мог до конца поверить её словам.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 95
- },
- {
-  "id": "script_039:0096",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Kozupii’s is gonna bing-bang-crash Seira-shan into little itty-bitty bitsies for sure-sies!”{{TAG_01}}",
-  "jp": "〔梢〕「きっとね、星来しゃんをドカバキグシャーってしちゃえば――」\\p;",
-  "ru": "〔Кодзуэ〕«Кодзупи точно-точно сделает бум-бабах-хрясь с Сэйрой-шан —»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 96
- },
- {
-  "id": "script_039:0097",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“That otter make Takumi-shan’s sad little heart all cheery and happy-pii as can be!”{{TAG_01}}",
-  "jp": "〔梢〕「拓巳しゃんの悲しい心も、ウキウキはっぴっぴーになれると思うよ〜」\\p;",
-  "ru": "〔Кодзуэ〕«Тогда и грустное сердечко Такуми-шана станет весело-хаппи-ппи, вот увидишь!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 97
- },
- {
-  "id": "script_039:0098",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I’m sorry, but that just sounds like a temporary solution... It’s ephemeral...”{{TAG_01}}",
-  "jp": "〔拓巳〕「でもそんなの、刹那的すぎる……」\\p;",
-  "ru": "〔Такуми〕«Прости, но это слишком временно… Это же эфемерно…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 98
- },
- {
-  "id": "script_039:0099",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Sena-shan says stuffs like that to Kozupii all the times.”{{TAG_01}}",
-  "jp": "〔梢〕「セナしゃんからもね、よくそう言われるよ」\\p;",
-  "ru": "〔Кодзуэ〕«Сэна-шан тоже часто так Кодзупи говорит.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 99
- },
- {
-  "id": "script_039:0100",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“But... but-but-buttery-but, Kozupii thinks that even when Kozupii’s at her darknessest, she’s still Kozupii.”{{TAG_01}}",
-  "jp": "〔梢〕「でもで〜も、こずぴぃは、こずぴぃの黒いところも、こずぴぃだと思ってるし――」\\p;",
-  "ru": "〔Кодзуэ〕«Но… но-но-но, Кодзупи думает, что даже её самая тёмная-претёмная сторона — это всё равно Кодзупи…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 100
- },
- {
-  "id": "script_039:0101",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Whenever Kozupii runs into all the things that Kozupii <i_block>HAAATEY-skates</i_block>—all the things that make her reeeally-weally angwy...”{{TAG_01}}",
-  "jp": "〔梢〕「こずぴぃがヤダ〜って思ったこととか、むか〜ってしたこととか――」\\p;",
-  "ru": "〔Кодзуэ〕«Когда Кодзупи сталкивается со всем тем, что она <i_block>НЕНАВИ-И-ИДИТ</i_block> — со всем тем, что бесит её ну о-о-очень-очень…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 101
- },
- {
-  "id": "script_039:0102",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Whenever Kozupii’s awesomazing Takumi-shan that she loves is picked on by meanies... and she thinks about how she wants so badly for them to ‘die the deaaath!’ and stuff...”{{TAG_01}}",
-  "jp": "〔梢〕「こずぴぃの大好きな拓巳しゃんをいじめる人は、死んじゃえーって思うこととか――」\\p;",
-  "ru": "〔Кодзуэ〕«Когда вреднючие обижают её любимого-прелюбимого Такуми-шана… и она думает, что хочет, чтоб они «сдохли-и-и!» и всё такое…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 102
- },
- {
-  "id": "script_039:0103",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Yups! All that! Kozupii’s made a decided—she isn’t gonna hide how she feels any-boar!”{{TAG_01}}",
-  "jp": "〔梢〕「そうゆ〜こずぴぃの気持ち、もう隠したりしないのれす」\\p;",
-  "ru": "〔Кодзуэ〕«Агась! Всё это! Кодзупи решила — она больше не будет прятать свои чуйства, ни-ни!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 103
- },
- {
-  "id": "script_039:0104",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“From nows on, any enemy of Takumi-shan is an enemy of Kozupii, and she’s gonna bing-bang-crash ’em to itty-bitty bits!”{{TAG_01}}",
-  "jp": "〔梢〕「だから、拓巳しゃんの敵は、こずぴぃの敵で、ドカバキグシャーするの」\\p;",
-  "ru": "〔Кодзуэ〕«С этого момента любой враг Такуми-шана — враг Кодзупи, и она сделает с ним бум-бабах-хрясь в ме-елкие кусочки-и!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 104
- },
- {
-  "id": "script_039:0105",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Her way of life was founded upon an innocence that made it all too easy to make enemies.{{TAG_01}}",
-  "jp": "あまりにも無邪気すぎて、敵も作りやすい生き方。\\p;",
-  "ru": "Её образ жизни зиждился на такой наивности, что врагов было проще простого нажить.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 105
- },
- {
-  "id": "script_039:0106",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It was no way to live—the more attention you drew, the more people sought to corrupt you. If you stood out, they’d take you out—for if you couldn’t live by society’s whims, you died by them.{{TAG_01}}",
-  "jp": "長生きなんてできない。出る杭は打たれるし、空気を読めなければ社会から排除される。\\p;",
-  "ru": "Так долго не прожить. Чем больше привлекаешь внимания, тем больше желающих тебя испортить. Высунешься — и тебя же прибьют: не можешь жить по указке общества — умрёшь от него.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 106
- },
- {
-  "id": "script_039:0107",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Believing in and acting solely upon your own sense of justice was the quickest way to hurt others, as well as yourself. The riskiest kind of living imaginable.{{TAG_01}}",
-  "jp": "自分の正義を行使した結果、他人も自分も傷付いていく。そんなリスクの大きい生き方だ。\\p;",
-  "ru": "Верить только в собственную справедливость и действовать по ней — вернейший способ ранить и других, и себя. Самый рискованный образ жизни на свете.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 107
- },
- {
-  "id": "script_039:0108",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And yet...{{TAG_01}}",
-  "jp": "なのに――\\p;",
-  "ru": "И всё же…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 108
- },
- {
-  "id": "script_039:0109",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Kozupii’s gonna try her harderest♪”{{TAG_01}}",
-  "jp": "〔梢〕「こずぴぃ頑張るね〜♪」\\p;",
-  "ru": "〔Кодзуэ〕«Кодзупи постарается изо всех силёнок♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 109
- },
- {
-  "id": "script_039:0110",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Without even a hint of hesitation, she said that to me with a smile.{{TAG_01}}",
-  "jp": "なんら迷いのない笑みを、僕に向けてくるから。\\p;",
-  "ru": "Она сказала это с улыбкой, без тени колебания.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 110
- },
- {
-  "id": "script_039:0111",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Kozupii...”{{TAG_01}}",
-  "jp": "〔拓巳〕「こずぴぃ……」\\p;",
-  "ru": "〔Такуми〕«Кодзупи…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 111
- },
- {
-  "id": "script_039:0112",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Her words came from the heart, without even a shred of falsehood.{{TAG_01}}",
-  "jp": "嘘偽りのない、まっさらな心の声が、ダイレクトに伝わってくるから。\\p;",
-  "ru": "Её слова шли от самого сердца, без единой капли лжи.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 112
- },
- {
-  "id": "script_039:0113",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "A conveyance of feelings meant solely for me.{{TAG_01}}",
-  "jp": "僕にだけ向けられた、まっすぐすぎる想い。\\p;",
-  "ru": "Чувства, обращённые лишь ко мне одному.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 113
- },
- {
-  "id": "script_039:0114",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Feelings spoken not just with words, but with her heart.{{TAG_01}}",
-  "jp": "言葉だけじゃなくて、心でも語ってくれるから。\\p;",
-  "ru": "Она говорила со мной не только словами, но и сердцем.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 114
- },
- {
-  "id": "script_039:0115",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Faced with her pure, unadulterated soul, for some reason... all doubts in my mind had somehow dissipated.{{TAG_01}}",
-  "jp": "そんなこずぴぃの心に触れたら、なんだかあっさりと迷いが吹っ切れたような気がした。\\p;",
-  "ru": "Столкнувшись с её чистой, незамутнённой душой, я почему-то… почувствовал, что все сомнения разом развеялись.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 115
- },
- {
-  "id": "script_039:0116",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Perhaps I’d been overthinking everything.{{TAG_01}}",
-  "jp": "僕は難しく考えすぎてたのかもしれない。\\p;",
-  "ru": "Может, я просто слишком всё усложнял.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 116
- },
- {
-  "id": "script_039:0117",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I envied her ability to be so frank—to be so upfront.{{TAG_01}}",
-  "jp": "こずぴぃみたいに、自分の想いに素直に、まっすぐになれば。\\p;",
-  "ru": "Я завидовал её умению быть такой честной — такой прямой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 117
- },
- {
-  "id": "script_039:0118",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "All I’d ever done was simply bury my feelings deep within my own heart.{{TAG_01}}",
-  "jp": "心の中に残るのは――\\p;",
-  "ru": "Всё, что я делал, — это закапывал свои чувства глубоко в сердце.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 118
- },
- {
-  "id": "script_039:0119",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And one of the feelings I’d buried deepest... was love. Love for this innocent girl with a broken mind.{{TAG_01}}",
-  "jp": "この無邪気で、心が壊れてしまっている女の子のことが、好きだっていう気持ち。\\p;",
-  "ru": "И одно из чувств, закопанных глубже всего… была любовь. Любовь к этой наивной девочке со сломанной душой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 119
- },
- {
-  "id": "script_039:0120",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And one of the others... was how protective I felt. Protective of this pure, pitiful, vulnerable girl.{{TAG_01}}",
-  "jp": "このいたいけで純粋で危なっかしい女の子を、放っておけないっていう気持ち。\\p;",
-  "ru": "А ещё одно... желание защитить. Защитить эту чистую, жалкую, беззащитную девочку.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 120
- },
- {
-  "id": "script_039:0121",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Oh...</i_block> <i_block>I</i_block> <i_block>see</i_block> <i_block>now...</i_block>{{TAG_01}}",
-  "jp": "ああ、そうか。\\p;",
-  "ru": "<i_block>Ах...</i_block> <i_block>вот</i_block> <i_block>оно</i_block> <i_block>как...</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 121
- },
- {
-  "id": "script_039:0122",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>It’s</i_block> <i_block>always</i_block> <i_block>been</i_block> <i_block>this</i_block> <i_block>simple.</i_block>{{TAG_01}}",
-  "jp": "こんなにも単純で簡単なことだったんだ。\\p;",
-  "ru": "<i_block>Всё</i_block> <i_block>всегда</i_block> <i_block>было</i_block> <i_block>так</i_block> <i_block>просто.</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 122
- },
- {
-  "id": "script_039:0123",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>I</i_block> <i_block>don’t</i_block> <i_block>need</i_block> <i_block>to</i_block> <i_block>think.</i_block> <i_block>I</i_block> <i_block>need</i_block> <i_block>only</i_block> <i_block>feel.</i_block>{{TAG_01}}",
-  "jp": "考えるんじゃない。感じるんだ。\\p;",
-  "ru": "<i_block>Не</i_block> <i_block>надо</i_block> <i_block>мне</i_block> <i_block>думать.</i_block> <i_block>Мне</i_block> <i_block>надо</i_block> <i_block>лишь</i_block> <i_block>чувствовать</i_block> <i_block>сердцем.</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 123
- },
- {
-  "id": "script_039:0124",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Hey-bay...”{{TAG_01}}",
-  "jp": "〔梢〕「ね〜ね〜」\\p;",
-  "ru": "〔Кодзуэ〕«Эй-эй...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 124
- },
- {
-  "id": "script_039:0125",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Takumi-shan... Hold me more tighter-er!”{{TAG_01}}",
-  "jp": "〔梢〕「拓巳しゃん、もっとむぎゅ〜ってして」\\p;",
-  "ru": "〔Кодзуэ〕«Такуми-шан, обними меня покрепче-е, мяк-мяк!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 125
- },
- {
-  "id": "script_039:0126",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Oh, uh... s-sure...”{{TAG_01}}",
-  "jp": "〔拓巳〕「あ、うん……」\\p;",
-  "ru": "〔Такуми〕«А, э... а-ага...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 126
- },
- {
-  "id": "script_039:0127",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The things we did were awkward and clumsy, but... there was something strangely comforting about it. Even the awkwardness felt nice.{{TAG_01}}",
-  "jp": "照れくささも、心地良い。\\p;",
-  "ru": "И неловкость, и смущение — всё было приятно.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 127
- },
- {
-  "id": "script_039:0128",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I gently embraced her slender body.{{TAG_01}}",
-  "jp": "こずぴぃの細い身体を、少し力を込めて抱きしめる。\\p;",
-  "ru": "Я обнял её тонкое тело, чуть-чуть сжав покрепче.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 128
- },
- {
-  "id": "script_039:0129",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Hm. Her chest was pretty damn tiny.{{TAG_01}}",
-  "jp": "うむ。実に貧乳だ。\\p;",
-  "ru": "Хм. Грудь у неё и правда совсем плоская.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 129
- },
- {
-  "id": "script_039:0130",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "However, since she’d just had a shower, her long hair was silky and soft, and her body radiated warmth and invitation.{{TAG_01}}",
-  "jp": "でも、柔らかくて、長い髪もフワフワしてて、風呂上がりだから身体がポカポカと温かくて。\\p;",
-  "ru": "Но она была мягкая, длинные волосы пушистые, а после ванны тело так и лучилось теплом.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 130
- },
- {
-  "id": "script_039:0131",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She’d surrendered her body to me.{{TAG_01}}",
-  "jp": "僕の腕の中で、こずぴぃは身を任せてくる。\\p;",
-  "ru": "В моих объятиях Кодзупи отдавалась мне целиком.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 131
- },
- {
-  "id": "script_039:0132",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She had complete confidence in me.{{TAG_01}}",
-  "jp": "僕を、信頼してくれている。\\p;",
-  "ru": "Она мне доверяла.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 132
- },
- {
-  "id": "script_039:0133",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Admittedly, her delicate frame felt so tiny and fragile in my arms that I feared I might break it...{{TAG_01}}",
-  "jp": "折れてしまうんじゃないかって、少し不安になったけど。\\p;",
-  "ru": "Я даже немного боялся, что она сломается...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 133
- },
- {
-  "id": "script_039:0134",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But she seemed genuinely happy.{{TAG_01}}",
-  "jp": "こずぴぃが嬉しそうだから。\\p;",
-  "ru": "Но Кодзупи, кажется, была рада.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 134
- },
- {
-  "id": "script_039:0135",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And as a matter of course, this eased the heavy burden on my own heart.{{TAG_01}}",
-  "jp": "自然と、僕の心も軽くなっていく。\\p;",
-  "ru": "И моё собственное сердце понемногу легчало.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 135
- },
- {
-  "id": "script_039:0136",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Hehe♪”{{TAG_01}}",
-  "jp": "〔梢〕「えへ♪」\\p;",
-  "ru": "〔Кодзуэ〕«Эхе-хе♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 136
- },
- {
-  "id": "script_039:0137",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Takumi-shan holding Kozupii so tighty-whitey feels soooo nice and comfy...”{{TAG_01}}",
-  "jp": "〔梢〕「拓巳しゃんにむぎゅ〜ってされるとね、こずぴぃはぽんわかしちゃうのら……」\\p;",
-  "ru": "〔Кодзуэ〕«Когда Такуми-шан меня мяк-мяк обнимает, Кодзупи вся такая тёпло-пушистая становится, ня...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 137
- },
- {
-  "id": "script_039:0138",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...Honestly, I feel that too.”{{TAG_01}}",
-  "jp": "〔拓巳〕「……僕も、ぽんわかしてきた」\\p;",
-  "ru": "〔Такуми〕«...Честно говоря, я тоже.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 138
- },
- {
-  "id": "script_039:0139",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Really?! That makes Kozupii soooo cheery and happy-pii!”{{TAG_01}}",
-  "jp": "〔梢〕「ホント〜？　ウキウキはっぴっぴ〜なのら」\\p;",
-  "ru": "〔Кодзуэ〕«Правда-а? Тогда Кодзупи такая прыг-прыг-счастливая-счастливая, ня!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 139
- },
- {
-  "id": "script_039:0140",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Then, if Takumi-shan’s doing goods... can Kozupii ask for just one more thingy?”{{TAG_01}}",
-  "jp": "〔梢〕「んじゃ、もひとつね、お願いしてもいいかな〜？」\\p;",
-  "ru": "〔Кодзуэ〕«Тогда, раз Такуми-шан такой добренький... можно Кодзупи ещё одну штучку попросить?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 140
- },
- {
-  "id": "script_039:0141",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Huh? What is it?”{{TAG_01}}",
-  "jp": "〔拓巳〕「え、なに？」\\p;",
-  "ru": "〔Такуми〕«А? Чего?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 141
- },
- {
-  "id": "script_039:0142",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Head-patty cakes, pwease♪”{{TAG_01}}",
-  "jp": "〔梢〕「頭なでなで♪」\\p;",
-  "ru": "〔Кодзуэ〕«Погладь по головке, пожалуйста♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 142
- },
- {
-  "id": "script_039:0143",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“What, you want headpats...?”{{TAG_01}}",
-  "jp": "〔拓巳〕「なで……？」\\p;",
-  "ru": "〔Такуми〕«Погладить...?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 143
- },
- {
-  "id": "script_039:0144",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Yup! Right above the hair of Kozupii’s chinny chin chin♪”{{TAG_01}}",
-  "jp": "〔梢〕「こずぴぃの頭を、なでなで♪」\\p;",
-  "ru": "〔Кодзуэ〕«Ага! Погладь Кодзупи по головке, по макушечке♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 144
- },
- {
-  "id": "script_039:0145",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "God... I was gonna die, I was blushing so hard... She was way too cute... My face was so red it felt like it was on fire.{{TAG_01}}",
-  "jp": "やばい、恥ずかしすぎなのと、こずぴぃかわいすぎなので、顔から火が噴き出しそう。\\p;",
-  "ru": "Ох, пиздец... я сейчас сдохну от смущения, Кодзупи такая милая, что лицо прямо пламенем пышет.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 145
- },
- {
-  "id": "script_039:0146",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Mm...”{{TAG_01}}",
-  "jp": "〔梢〕「ん」\\p;",
-  "ru": "〔Кодзуэ〕«Мн...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 146
- },
- {
-  "id": "script_039:0147",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She carefully tucked her chin to her chest, pointing her head toward me.{{TAG_01}}",
-  "jp": "頭を控えめに突き出してくる。\\p;",
-  "ru": "Она скромно вытянула голову ко мне.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 147
- },
- {
-  "id": "script_039:0148",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And since Kozupii was about a head shorter than me, she was actually perfectly in place for this.{{TAG_01}}",
-  "jp": "こずぴぃは僕より頭ひとつ分くらい背が低いから、ちょうどいい位置に小さな頭が来た。\\p;",
-  "ru": "Кодзупи была ниже меня на голову, так что её маленькая макушка как раз оказалась под рукой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 148
- },
- {
-  "id": "script_039:0149",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Deciding to just put up with the embarrassment, I started patting her head. Indeed, I really did. Glory be to me and mine benevolence.{{TAG_01}}",
-  "jp": "というわけで、恥ずかしさをこらえて、なでなでしてあげました。ええ、してあげましたとも。\\p;",
-  "ru": "Так что я, пересилив смущение, погладил её. Да-да, погладил, не сомневайтесь.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 149
- },
- {
-  "id": "script_039:0150",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Hehe...!”{{TAG_01}}",
-  "jp": "〔梢〕「ん〜……」\\p;",
-  "ru": "〔Кодзуэ〕«М-м...~!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 150
- },
- {
-  "id": "script_039:0151",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She gazed up at me fondly as I stroked her hair.{{TAG_01}}",
-  "jp": "撫でられてこずぴぃは目を細めている。\\p;",
-  "ru": "Пока я гладил её, Кодзупи довольно щурилась.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 151
- },
- {
-  "id": "script_039:0152",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Curling up in my arms, she began nuzzling me with her cheek.{{TAG_01}}",
-  "jp": "僕の腕の中で丸くなって、スリスリと頬をこすりつけてきて。\\p;",
-  "ru": "Она свернулась калачиком в моих руках и стала тереться щекой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 152
- },
- {
-  "id": "script_039:0153",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She was surprisingly cat-like... She’d look great in a pair of cat ears.{{TAG_01}}",
-  "jp": "まるで猫みたいだ。ネコ耳を着けてあげたい気分。\\p;",
-  "ru": "Прямо как кошка... Так и хочется надеть на неё кошачьи ушки.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 153
- },
- {
-  "id": "script_039:0154",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I would’ve never imagined I could come to love this girl so deeply.{{TAG_01}}",
-  "jp": "こずぴぃのことが、こんなに愛おしく感じるなんて。\\p;",
-  "ru": "Не думал, что могу так сильно полюбить Кодзупи.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 154
- },
- {
-  "id": "script_039:0155",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Even if the girl in my arms was simply my delusion...{{TAG_01}}",
-  "jp": "例え、この腕の中の女の子が、僕の妄想でも。\\p;",
-  "ru": "Даже если эта девочка в моих руках — лишь моя иллюзия...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 155
- },
- {
-  "id": "script_039:0156",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Even if the wholehearted confidence she had in me was simply my delusion...{{TAG_01}}",
-  "jp": "例え、僕に全幅の信頼を置いてくれるその想いが、僕の妄想でも。\\p;",
-  "ru": "Даже если её безграничное доверие ко мне — лишь моя иллюзия...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 156
- },
- {
-  "id": "script_039:0157",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Even if the Kozupii here in my arms and the Kozupii in reality were different people...{{TAG_01}}",
-  "jp": "ここにいるこずぴぃと、現実のこずぴぃが別々でも。\\p;",
-  "ru": "Даже если Кодзупи в моих руках и Кодзупи в реальности — разные...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 157
- },
- {
-  "id": "script_039:0158",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "None of those things mattered to me.{{TAG_01}}",
-  "jp": "そんなの関係ないって、素直に思えた。\\p;",
-  "ru": "Мне было плевать на всё это.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 158
- },
- {
-  "id": "script_039:0159",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "What mattered was that I was in love with her.{{TAG_01}}",
-  "jp": "もしそうでも、僕は、こずぴぃが好きだ。\\p;",
-  "ru": "Главное — я люблю её.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 159
- },
- {
-  "id": "script_039:0160",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I was in love with Kozupii.{{TAG_01}}",
-  "jp": "こずぴぃが、好きなんだ。\\p;",
-  "ru": "Я люблю Кодзупи.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 160
- },
- {
-  "id": "script_039:0161",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Maybe the real version of her hated my guts.{{TAG_01}}",
-  "jp": "現実のこずぴぃは僕のことを嫌いかもしれない。\\p;",
-  "ru": "Может, настоящая Кодзупи меня терпеть не может.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 161
- },
- {
-  "id": "script_039:0162",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But that wouldn’t stop me from loving her.{{TAG_01}}",
-  "jp": "それでも、こずぴぃのことを僕は好きでいる。\\p;",
-  "ru": "Но это не мешает мне её любить.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 162
- },
- {
-  "id": "script_039:0163",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I wanted to love her.{{TAG_01}}",
-  "jp": "好きでいたい。\\p;",
-  "ru": "Я хочу любить её.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 163
- },
- {
-  "id": "script_039:0164",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Whether it was reality or delusion didn’t matter.{{TAG_01}}",
-  "jp": "だから、妄想なのか現実かなんて、関係ないんだ。\\p;",
-  "ru": "Так что неважно, бред это или реальность.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 164
- },
- {
-  "id": "script_039:0165",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I knew what I wanted.{{TAG_01}}",
-  "jp": "もう、惑わない。\\p;",
-  "ru": "Я знал, чего хочу.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 165
- },
- {
-  "id": "script_039:0166",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Kozupii feels so, so, soooo taken cared of♪”{{TAG_01}}",
-  "jp": "〔梢〕「大大だ〜い満足♪」\\p;",
-  "ru": "〔Кодзуэ〕«Кодзупи та-а-ак довольна♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 166
- },
- {
-  "id": "script_039:0167",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Thankies, Takumi-shan!”{{TAG_01}}",
-  "jp": "〔梢〕「ありがとね、拓巳しゃん」\\p;",
-  "ru": "〔Кодзуэ〕«Спасибки, Такуми-шян!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 167
- },
- {
-  "id": "script_039:0168",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Once she’d said that, Kozupii got up and started to stretch.{{TAG_01}}",
-  "jp": "そう言うと、こずぴぃは僕から身を離し、大きく伸びをした。\\p;",
-  "ru": "Сказав это, Кодзупи отстранилась от меня и широко потянулась.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 168
- },
- {
-  "id": "script_039:0169",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Now-sie wow-sies, Kozupii’s is gonna make up for her missed-steaks and go look for Seira-shan!”{{TAG_01}}",
-  "jp": "〔梢〕「ほいじゃ〜ね、さっきっきの失敗を挽回するために、こずぴぃは星来しゃんを捜しに行ってきま〜す」\\p;",
-  "ru": "〔Кодзуэ〕«Ну-сё, Кодзупи пойдёт искупать свеженькую ошибочку и поискать Сэйра-шян!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 169
- },
- {
-  "id": "script_039:0170",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Wha—?!”{{TAG_01}}",
-  "jp": "〔拓巳〕「え？」\\p;",
-  "ru": "〔Такуми〕«Э?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 170
- },
- {
-  "id": "script_039:0171",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She was already on her way to leave the room.{{TAG_01}}",
-  "jp": "そのまま部屋を出て行こうとする。\\p;",
-  "ru": "И вот так она уже собралась выходить из комнаты.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 171
- },
- {
-  "id": "script_039:0172",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Wh— Wait! Wait a second!”{{TAG_01}}",
-  "jp": "〔拓巳〕「ちょっ、待った！　待ったー！」\\p;",
-  "ru": "〔Такуми〕«По— Погоди! Погоди секунду!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 172
- },
- {
-  "id": "script_039:0173",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Are you insane?! You can’t go out dressed like that! Hurr durr!”{{TAG_01}}",
-  "jp": "〔拓巳〕「その格好で出て行くなんてヤバすぎでしょ、常識的に考えて！」\\p;",
-  "ru": "〔Такуми〕«Ты сдурела?! В таком виде не выходят, ну элементарно же!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 173
- },
- {
-  "id": "script_039:0174",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Oh!”{{TAG_01}}",
-  "jp": "〔梢〕「あ」\\p;",
-  "ru": "〔Кодзуэ〕«А!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 174
- },
- {
-  "id": "script_039:0175",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Kozupii forgotted.”{{TAG_01}}",
-  "jp": "〔梢〕「忘れてたのら〜」\\p;",
-  "ru": "〔Кодзуэ〕«Кодзупи забыла-а-а~»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 175
- },
- {
-  "id": "script_039:0176",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>God...</i_block>{{TAG_01}}",
-  "jp": "まったく……。\\p;",
-  "ru": "<i_block>Господи...</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 176
- },
- {
-  "id": "script_039:0177",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Leave</i_block> <i_block>the</i_block> <i_block>kid</i_block> <i_block>alone</i_block> <i_block>for</i_block> <i_block>even</i_block> <i_block>a</i_block> <i_block>single</i_block> <i_block>minute...</i_block>{{TAG_01}}",
-  "jp": "ホント、放っておけない子だよな。\\p;",
-  "ru": "<i_block>Ну</i_block> <i_block>нельзя</i_block> <i_block>же</i_block> <i_block>её</i_block> <i_block>ни</i_block> <i_block>на</i_block> <i_block>минуту</i_block> <i_block>одну</i_block> <i_block>оставить...</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 177
- },
- {
-  "id": "script_039:0178",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Whoooosh! ’Kay, let’s do a realbuddha!”{{TAG_01}}",
-  "jp": "〔梢〕「ばびゅーんってリアルブッダしちゃいますね」\\p;",
-  "ru": "〔Кодзуэ〕«Вжух! Ну-сё, делаем риалбудду!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 178
- },
- {
-  "id": "script_039:0179",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“A realboot.”{{TAG_01}}",
-  "jp": "〔拓巳〕「リアルブートね」\\p;",
-  "ru": "〔Такуми〕«Реалбут.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 179
- },
- {
-  "id": "script_039:0180",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Yeah, yeah! That thingy!”{{TAG_01}}",
-  "jp": "〔梢〕「そ〜そ〜。それ〜」\\p;",
-  "ru": "〔Кодзуэ〕«Ага-ага! То-о-о самое!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 180
- },
- {
-  "id": "script_039:0181",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Takumi-shan, Takumi-shan! Look in Kozupii’s eyes!”{{TAG_01}}",
-  "jp": "〔梢〕「拓巳しゃん拓巳しゃん、こずぴぃの目、見て〜」\\p;",
-  "ru": "〔Кодзуэ〕«Такуми-шян, Такуми-шян! Глянь в глазки Кодзупи!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 181
- },
- {
-  "id": "script_039:0182",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "We were establishing mutual recognition.{{TAG_01}}",
-  "jp": "周囲共通認識。\\p;",
-  "ru": "Общее признание вокруг.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 182
- },
- {
-  "id": "script_039:0183",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The space between me and Kozupii filled with our shared delusions in their fight to become reality.{{TAG_01}}",
-  "jp": "僕とこずぴぃの間で、妄想を共有して現実にする。\\p;",
-  "ru": "Мы с Кодзупи делили бред, обращая его в реальность.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 183
- },
- {
-  "id": "script_039:0184",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Our eyes were completely fixated upon one another’s.{{TAG_01}}",
-  "jp": "じっと見つめ合った。\\p;",
-  "ru": "Мы пристально смотрели друг другу в глаза.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 184
- },
- {
-  "id": "script_039:0185",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Staring into them, I couldn’t help but notice her eyes. They were so... carefree. Worriless.{{TAG_01}}",
-  "jp": "こずぴぃの瞳はとても澄んでいる。そんな気がした。\\p;",
-  "ru": "Всматриваясь, я заметил, какие у неё глаза. Такие... беззаботные. Безмятежные.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 185
- },
- {
-  "id": "script_039:0186",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“All done-zo!”{{TAG_01}}",
-  "jp": "〔梢〕「かんりょ〜」\\p;",
-  "ru": "〔Кодзуэ〕«Гото-о-ово!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 186
- },
- {
-  "id": "script_039:0187",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "In the blink of an eye, Kozupii was dressed in her school uniform.{{TAG_01}}",
-  "jp": "一瞬にして、こずぴぃは制服を身に纏っていた。\\p;",
-  "ru": "В одно мгновение Кодзупи уже была в школьной форме.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 187
- },
- {
-  "id": "script_039:0188",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She then spun around on the spot with a smile on her face.{{TAG_01}}",
-  "jp": "微笑んで、くるりとその場で一回転する。\\p;",
-  "ru": "Она улыбнулась и крутнулась на месте.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 188
- },
- {
-  "id": "script_039:0189",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The hem of her skirt fluttered and flitted gently in the face of her twirl.{{TAG_01}}",
-  "jp": "スカートの裾が、軽やかにふわりとなびいた。\\p;",
-  "ru": "Подол юбки легко и воздушно взвился от её поворота.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 189
- },
- {
-  "id": "script_039:0190",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>I</i_block> <i_block>got</i_block> this <i_block>close</i_block> <i_block>to</i_block> <i_block>catching</i_block> <i_block>a</i_block> <i_block>glimpse</i_block> <i_block>of</i_block> <i_block>them...</i_block> <i_block>Feels</i_block> <i_block>bad,</i_block> <i_block>man...</i_block>{{TAG_01}}",
-  "jp": "パンツは見えそうで見えなかった。惜しいっ。\\p;",
-  "ru": "<i_block>Я</i_block> <i_block>был</i_block> <i_block>так</i_block> <i_block>близок</i_block> <i_block>к</i_block> <i_block>тому,</i_block> <i_block>чтобы</i_block> <i_block>увидеть</i_block> <i_block>трусики...</i_block> <i_block>Не</i_block> <i_block>повезло,</i_block> <i_block>обидно,</i_block> <i_block>блин...</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 190
- },
- {
-  "id": "script_039:0191",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Peeerfect-a-mundo♪”{{TAG_01}}",
-  "jp": "〔梢〕「ぱ〜ぺきなのら♪」\\p;",
-  "ru": "〔Кодзуэ〕«Идеа-а-альненько♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 191
- },
- {
-  "id": "script_039:0192",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Okay, let’s get going.”{{TAG_01}}",
-  "jp": "〔拓巳〕「じゃあ、出かけよう」\\p;",
-  "ru": "〔Такуми〕«Ладно, пошли.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 192
- },
- {
-  "id": "script_039:0193",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I’ll come along.”{{TAG_01}}",
-  "jp": "〔拓巳〕「僕も、一緒に行くよ」\\p;",
-  "ru": "〔Такуми〕«Я с тобой пойду.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 193
- },
- {
-  "id": "script_039:0194",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Okey-dokey! Let’s-a-go!”{{TAG_01}}",
-  "jp": "〔梢〕「うん、い〜よ〜」\\p;",
-  "ru": "〔Кодзуэ〕«Агась-агась! Пото-о-опали!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 194
- },
- {
-  "id": "script_039:0195",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "Kozue",
-  "speaker_jp": "梢",
-  "en": "〔Kozue〕“Let’s holding hands as we go♪”{{TAG_01}}",
-  "jp": "〔梢〕「お手々、つなぎましょ〜♪」\\p;",
-  "ru": "〔Кодзуэ〕«Держимся за ручки, пока идём♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 195
- },
- {
-  "id": "script_039:0196",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She really was a kid at heart.{{TAG_01}}",
-  "jp": "子供っぽいなあ。\\p;",
-  "ru": "В душе она и правда ребёнок.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 196
- },
- {
-  "id": "script_039:0197",
-  "file": "CHLCC_KO06.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "With a wry smile on my face, I tenderly accepted her outstretched hand.{{TAG_01}}",
-  "jp": "苦笑しつつ、こずぴぃが差し伸べてきた手を、僕は素直に握りしめた。\\p;",
-  "ru": "С кривой усмешкой я покорно сжал протянутую руку Кодзупи.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 197
- }
+  {
+    "id": "script_039:0000",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...”{{TAG_01}}",
+    "jp": "〔拓巳〕「…………」\\p;",
+    "ru": "〔Такуми〕«…………»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 0
+  },
+  {
+    "id": "script_039:0001",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I was watching the news on my computer.{{TAG_01}}",
+    "jp": "ＰＣモニタが、テレビのニュース映像を映している。\\p;",
+    "ru": "На мониторе ПК крутился телевизионный новостной сюжет.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 1
+  },
+  {
+    "id": "script_039:0002",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The sound was off, but that didn’t make much of a difference—they were just repeating all the same shit I already knew, so it wasn’t like being able to hear it would’ve deepened my understanding.{{TAG_01}}",
+    "jp": "音声はカットしてあった。どうせさっきから同じ情報の繰り返しだし、聞くだけ無駄だろう。\\p;",
+    "ru": "Звук был выключен, но это мало что меняло — там по кругу гоняли всё то же дерьмо, которое я и так знал, так что вряд ли звук углубил бы моё понимание.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 2
+  },
+  {
+    "id": "script_039:0003",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Lying sprawled out on the sofa, I continued staring at the screen in a daze. At the very least, I could finally feel the pain starting to subside.{{TAG_01}}",
+    "jp": "ソファに寝そべったまま、ぼんやりとそれを眺めていると、身体の節々の痛みがようやく和らいでくる。\\p;",
+    "ru": "Развалившись на диване, я тупо пялился в экран. По крайней мере, боль в теле наконец начала утихать.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 3
+  },
+  {
+    "id": "script_039:0004",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Dammit Kozupii, you just <i_block>had</i_block> to go that far...”{{TAG_01}}",
+    "jp": "〔拓巳〕「こずぴぃ、無茶しやがって……」\\p;",
+    "ru": "〔Такуми〕«Кодзу-пии, ну кто ж <i_block>так</i_block> учудит…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 4
+  },
+  {
+    "id": "script_039:0005",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The broadcaster girl on TV seemed pretty worked up.{{TAG_01}}",
+    "jp": "女性アナウンサーが、ひどく興奮した様子で話している。映像には、渋谷駅の入り口が映っていた。\\p;",
+    "ru": "Дикторша по телику говорила, страшно возбудившись. На кадрах мелькал вход на станцию Сибуя.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 5
+  },
+  {
+    "id": "script_039:0006",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "They kept showing the entrance to the station—looked like it was off-limits now.{{TAG_01}}",
+    "jp": "今、駅の地下鉄は立ち入り禁止になっている。\\p;",
+    "ru": "Сейчас вход в метро на станции был закрыт.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 6
+  },
+  {
+    "id": "script_039:0007",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "A whole load of firefighters marched their way down the staircase one after the other.{{TAG_01}}",
+    "jp": "続々と消防隊員が地下へ続く階段を下りていくところだった。\\p;",
+    "ru": "Пожарные один за другим спускались по лестнице вниз.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 7
+  },
+  {
+    "id": "script_039:0008",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Why make it off-limits, you might ask?{{TAG_01}}",
+    "jp": "なぜ立ち入り禁止かって？\\p;",
+    "ru": "Почему закрыто, спросите?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 8
+  },
+  {
+    "id": "script_039:0009",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Well, ’cause <i_block>some</i_block> fucking moeblob used her ultimate finishing move without thinking and collapsed the whole goddamn subway!{{TAG_01}}",
+    "jp": "なのら女が後先考えずに超必殺技を使ったせいで、地下鉄の駅が崩落したからに決まってんだろ！\\p;",
+    "ru": "Да потому что <i_block>одна</i_block> долбанутая няшечка, не подумав, жахнула сверхсекретным приёмом и обрушила к чертям всё метро!{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 9
+  },
+  {
+    "id": "script_039:0010",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "That fucking “biiing-baaang attaaaaack!” of hers had literally blown a small crater in the platform.{{TAG_01}}",
+    "jp": "あのこずぴぃの“どっかーーーん”攻撃で、ホームに小さなクレーターができたんだぞ。\\p;",
+    "ru": "Её дурацкое “ба-баааах!” и впрямь выбило на платформе небольшую воронку.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 10
+  },
+  {
+    "id": "script_039:0011",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She’d caused the whole ceiling to cave in, nearly burying me alive in the process.{{TAG_01}}",
+    "jp": "天井も崩れてきて、危うく生き埋めにされるところだった。\\p;",
+    "ru": "Потолок обвалился следом, и меня чуть не похоронило заживо.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 11
+  },
+  {
+    "id": "script_039:0012",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The three of us—Rimi, Kozupii, and I—had only narrowly escaped with our lives.{{TAG_01}}",
+    "jp": "梨深とこずぴぃの３人でなんとか脱出したけど。\\p;",
+    "ru": "Мы втроём — Рими, Кодзу-пии и я — едва вырвались живыми.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 12
+  },
+  {
+    "id": "script_039:0013",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "We’d been the only people on the platform at the time, so thankfully nobody else had gotten hurt.{{TAG_01}}",
+    "jp": "あのホームには僕らの他に誰もいなかったから、犠牲者は出なかったのが幸いだった。\\p;",
+    "ru": "На платформе тогда, кроме нас, никого не было, так что, к счастью, никто больше не пострадал.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 13
+  },
+  {
+    "id": "script_039:0014",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "About two hours had passed since then.{{TAG_01}}",
+    "jp": "あの戦いから、かれこれ２時間。\\p;",
+    "ru": "С той битвы прошло уже около двух часов.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 14
+  },
+  {
+    "id": "script_039:0015",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Both the news and the Internet were going completely ballistic.{{TAG_01}}",
+    "jp": "今やテレビもネットも大騒動になっている。\\p;",
+    "ru": "И телевизор, и интернет сейчас просто сходили с ума.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 15
+  },
+  {
+    "id": "script_039:0016",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Even with this being my image world, I couldn’t help but feel bad about how everything had gone down.{{TAG_01}}",
+    "jp": "僕の心象世界だという認識があるにもかかわらず、すごく申し訳ない気分になる。\\p;",
+    "ru": "Даже понимая, что это мой мир образов, я чувствовал себя ужасно виноватым.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 16
+  },
+  {
+    "id": "script_039:0017",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "A part of me feared the idea that it could’ve actually been real, but given the state of Shibuya back in reality, the difference would’ve honestly been negligible.{{TAG_01}}",
+    "jp": "これが現実だったらと思うとゾッとしたけど、そもそも現実では渋谷全体が崩壊してるんだから、どっちにしろ同じことか。\\p;",
+    "ru": "От мысли, что это могло быть по-настоящему, меня пробирал холодок, но раз в реальности вся Сибуя уже рухнула, разницы было бы всё равно почти никакой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 17
+  },
+  {
+    "id": "script_039:0018",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Anyway, all of that was to say—Kozupii’s actions had been completely fucking overkill.{{TAG_01}}",
+    "jp": "とにかく、こずぴぃはやりすぎ。\\p;",
+    "ru": "Короче, Кодзу-пии переборщила.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 18
+  },
+  {
+    "id": "script_039:0019",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And even with everything she’d done, she <i_block>still</i_block> hadn’t been able to kill Seira.{{TAG_01}}",
+    "jp": "しかも、結局星来は殺せなかったし。\\p;",
+    "ru": "И ведь даже после всего этого она <i_block>так и</i_block> не смогла убить Сэйру.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 19
+  },
+  {
+    "id": "script_039:0020",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "That much was evident from the fact that I still existed here in my image world.{{TAG_01}}",
+    "jp": "僕がいまだにこの心象世界にいるのが、その証拠だ。\\p;",
+    "ru": "Доказательство тому — я до сих пор торчу здесь, в своём мире образов.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 20
+  },
+  {
+    "id": "script_039:0021",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "There hadn’t been any gaps in my memory since that fight, so I was sure I hadn’t returned to the real Shibuya.{{TAG_01}}",
+    "jp": "あの戦いから記憶は途切れていない。自分が現実の渋谷に戻っていないことははっきりしてる。\\p;",
+    "ru": "С той битвы память у меня не прерывалась, так что я точно не вернулся в реальную Сибую.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 21
+  },
+  {
+    "id": "script_039:0022",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "God... Seriously, had she <i_block>really</i_block> had to go that far?{{TAG_01}}",
+    "jp": "無茶しやがって……。\\p;",
+    "ru": "Господи… Ну <i_block>неужели</i_block> так обязательно было…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 22
+  },
+  {
+    "id": "script_039:0023",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She and Rimi were both more than likely taking a shower right about now.{{TAG_01}}",
+    "jp": "そのこずぴぃと梨深は今、２人ともシャワーを浴びてるところだろう。\\p;",
+    "ru": "Они с Рими обе, скорее всего, сейчас в душе.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 23
+  },
+  {
+    "id": "script_039:0024",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Rimi would’ve been using her own a floor below me, but I’d opted to let Kozupii use mine since her house was kind of far away.{{TAG_01}}",
+    "jp": "梨深は下の階の自室で浴びてるからいいとして、こずぴぃは家まで少し距離があったので、僕の部屋のシャワーを貸してあげることにした。\\p;",
+    "ru": "Рими мылась в своей квартире этажом ниже, а вот Кодзу-пии пришлось пустить в мой душ — до её дома было далековато.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 24
+  },
+  {
+    "id": "script_039:0025",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "We all definitely needed one, given how everything collapsing had caked us in dust.{{TAG_01}}",
+    "jp": "なにしろあの崩落で、粉塵まみれになったからな。\\p;",
+    "ru": "Душ не помешал бы всем — после того обвала мы были с ног до головы в пыли.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 25
+  },
+  {
+    "id": "script_039:0026",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I’d already taken one, for the record. I’d been in and out—it’d only taken me three minutes to clean all the important bits. Being quick to eat and quick to shower was how I rolled.{{TAG_01}}",
+    "jp": "かくいう僕は先にさっと浴びておいた。所要時間３分。早飯と早風呂は得意なんだ。\\p;",
+    "ru": "К слову, я уже успел помыться. Три минуты на всё. Быстро пожрать и быстро помыться — это по моей части.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 26
+  },
+  {
+    "id": "script_039:0027",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Takumi-shaaan!”{{TAG_01}}",
+    "jp": "〔梢〕「拓巳しゃ〜ん」\\p;",
+    "ru": "〔Кодзуэ〕«Такуми-шааан♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 27
+  },
+  {
+    "id": "script_039:0028",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Kozupii’s done-zo’d with her shower-flower!”{{TAG_01}}",
+    "jp": "〔梢〕「シャワー浴びてきたよ〜」\\p;",
+    "ru": "〔Кодзуэ〕«Кодзу-пии уже помылась-помылась!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 28
+  },
+  {
+    "id": "script_039:0029",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Wh—?! Wh-What the hell are you wearing?!”{{TAG_01}}",
+    "jp": "〔拓巳〕「ちょっ、そ、その格好！」\\p;",
+    "ru": "〔Такуми〕«П-погоди, это ч-что ещё за вид?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 29
+  },
+  {
+    "id": "script_039:0030",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Upii?”{{TAG_01}}",
+    "jp": "〔梢〕「うぴ？」\\p;",
+    "ru": "〔Кодзуэ〕«Упи?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 30
+  },
+  {
+    "id": "script_039:0031",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She was practically in her underwear...!{{TAG_01}}",
+    "jp": "下着姿じゃないか！\\p;",
+    "ru": "Да она ж почти в одном нижнем белье!..{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 31
+  },
+  {
+    "id": "script_039:0032",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The most generous way to describe her outfit would’ve been a one-piece camisole.{{TAG_01}}",
+    "jp": "かろうじてキャミワンピに見えなくもないけどもっ。\\p;",
+    "ru": "Самым мягким определением для её наряда было бы “камисольное платьице”.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 32
+  },
+  {
+    "id": "script_039:0033",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But even then, it was see-through enough that you could just barely make out her panties.{{TAG_01}}",
+    "jp": "それにしたって下に穿いてるパンツやらが透けて見えそうだしっ。\\p;",
+    "ru": "Но даже так оно просвечивало настолько, что едва угадывались трусики.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 33
+  },
+  {
+    "id": "script_039:0034",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "*fap, fap*...{{TAG_01}}",
+    "jp": "ハァハァ。\\p;",
+    "ru": "Хаа… хаа…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 34
+  },
+  {
+    "id": "script_039:0035",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Haha♪ Guess it’s easy for Kozupii to forgetti-spaghetties!”{{TAG_01}}",
+    "jp": "〔梢〕「あは♪　油断だんだ〜んしちゃったのら」\\p;",
+    "ru": "〔Кодзуэ〕«Аха♪ Кодзу-пии-растяпишка расслабилась-расслабилась!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 35
+  },
+  {
+    "id": "script_039:0036",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Being here just so felt like being back at home-sies that she forgotted!”{{TAG_01}}",
+    "jp": "〔梢〕「すっかりね、家にいる気分だったよ〜」\\p;",
+    "ru": "〔Кодзуэ〕«Тут так уютно-уютно, что она подумала, будто дома-дома!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 36
+  },
+  {
+    "id": "script_039:0037",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Oh, sure, just make yourself right at home... No big deal, it’s not like you just caused a massive shitstorm out there...”{{TAG_01}}",
+    "jp": "〔拓巳〕「くつろぎすぎだろ……。あんな大問題を起こした後だって言うのに」\\p;",
+    "ru": "〔Такуми〕«Ну да, расслабься, как у себя дома… Подумаешь, только что устроила грандиозный пиздец…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 37
+  },
+  {
+    "id": "script_039:0038",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Wh-Whatever, just hurry the hell up and g-get dressed already!”{{TAG_01}}",
+    "jp": "〔拓巳〕「と、とりあえず、早く服を、き、着てくれっ」\\p;",
+    "ru": "〔Такуми〕«Л-ладно, только побыстрее иди и о-оденься уже!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 38
+  },
+  {
+    "id": "script_039:0039",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Truth</i_block> <i_block>be</i_block> <i_block>told,</i_block> <i_block>I</i_block> <i_block>would’ve</i_block> <i_block>preferred</i_block> <i_block>to</i_block> <i_block>bask</i_block> <i_block>in</i_block> <i_block>the</i_block> <i_block>view</i_block> <i_block>a</i_block> <i_block>little</i_block> <i_block>longer...</i_block>{{TAG_01}}",
+    "jp": "本心としては、もっと見ていたいけど。\\p;",
+    "ru": "<i_block>Честно</i_block> <i_block>говоря,</i_block> <i_block>я</i_block> <i_block>бы</i_block> <i_block>предпочёл</i_block> <i_block>чуточку</i_block> <i_block>ещё</i_block> <i_block>поглазеть</i_block> <i_block>на</i_block> <i_block>эту</i_block> <i_block>красоту</i_block> <i_block>чуть</i_block> <i_block>бы</i_block> <i_block>подольше</i_block>…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 39
+  },
+  {
+    "id": "script_039:0040",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Mmm... But-but-buttery-but!”{{TAG_01}}",
+    "jp": "〔梢〕「ん〜、でもでも〜」\\p;",
+    "ru": "〔Кодзуэ〕«Ммм… но-но-но же!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 40
+  },
+  {
+    "id": "script_039:0041",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“If it’s Takumi-shan doing the lookie-looing, Kozupii dozen mind giving more of a view♪”{{TAG_01}}",
+    "jp": "〔梢〕「拓巳しゃんにならね、見られても、い〜よ♪」\\p;",
+    "ru": "〔Кодзуэ〕«Если Такуми-шан смотрит, Кодзу-пии и показаться не против♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 41
+  },
+  {
+    "id": "script_039:0042",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“—?!”{{TAG_01}}",
+    "jp": "〔拓巳〕「……！？」\\p;",
+    "ru": "〔Такуми〕«…!?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 42
+  },
+  {
+    "id": "script_039:0043",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "As speechless as I was at how bold that statement had been, I was equal parts unsettled.{{TAG_01}}",
+    "jp": "大胆発言に度肝を抜かれると同時に、違和感を覚えた。\\p;",
+    "ru": "Я онемел от такой наглости — и одновременно ощутил какой-то подвох.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 43
+  },
+  {
+    "id": "script_039:0044",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Had she just spoken with her inner voice?{{TAG_01}}",
+    "jp": "今、心の声で語りかけてこなかった？\\p;",
+    "ru": "Неужели она только что говорила голосом сердца?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 44
+  },
+  {
+    "id": "script_039:0045",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Before all this, Kozupii’s trauma had caused her to lose her voice, forcing her into a state in which she’d lacked any capacity for speech.{{TAG_01}}",
+    "jp": "以前のこずぴぃは、トラウマのせいで声を失っていた。普通に喋ることができなかったんだ。\\p;",
+    "ru": "Раньше Кодзу-пии из-за травмы потеряла голос — не могла нормально разговаривать.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 45
+  },
+  {
+    "id": "script_039:0046",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "That had led to the two of us communicating telepathically via our inner voices.{{TAG_01}}",
+    "jp": "だから、心の声を使ってテレパシーのように会話をしていた。\\p;",
+    "ru": "Поэтому мы общались телепатически, голосами сердца.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 46
+  },
+  {
+    "id": "script_039:0047",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I’d thought she’d healed from her trauma...{{TAG_01}}",
+    "jp": "それは治ったと思ってたけど――\\p;",
+    "ru": "Я думал, что травма прошла...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 47
+  },
+  {
+    "id": "script_039:0048",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "What had made her suddenly switch to using her inner voice again?{{TAG_01}}",
+    "jp": "なんでいきなり心の声で？\\p;",
+    "ru": "Почему же она вдруг снова заговорила голосом сердца?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 48
+  },
+  {
+    "id": "script_039:0049",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Kozupii wanted to tell Takumi-shan how she felt from the bottom of the bottom of the bottom of her heart♪”{{TAG_01}}",
+    "jp": "〔梢〕「こずぴぃの気持ち、心の底の底の底から、伝えたいから〜♪」\\p;",
+    "ru": "〔Кодзуэ〕«Кодзу-пии хочет рассказать Такуми-шану свои чувства — из самого-самого-самого дна сердечка♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 49
+  },
+  {
+    "id": "script_039:0050",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“And, ums... Kozupii thought it might not be so bad-to-the-bone if you saw her wearing this...”{{TAG_01}}",
+    "jp": "〔梢〕「あのね、この格好、見られてもい〜かな〜って思ったのはね――」\\p;",
+    "ru": "〔Кодзуэ〕«А ещё, эм… Кодзу-пии подумала, что в таком виде тебе мо-ожно и посмотреть…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 50
+  },
+  {
+    "id": "script_039:0051",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“’Cause Kozupii reeeally super lovey-doves Takumi-shan!”{{TAG_01}}",
+    "jp": "〔梢〕「こずぴぃは、拓巳しゃんのこと、だ〜い好きだからなの」\\p;",
+    "ru": "〔Кодзуэ〕«Потому что Кодзу-пии о-о-очень-приочень любит Такуми-шана!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 51
+  },
+  {
+    "id": "script_039:0052",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...Y-Yeah... so I’ve heard.”{{TAG_01}}",
+    "jp": "〔拓巳〕「……うん。それは前にも、聞いた」\\p;",
+    "ru": "〔Такуми〕«…Ага… я уже слышал.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 52
+  },
+  {
+    "id": "script_039:0053",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She’d told me that twice already—that she was in love with me.{{TAG_01}}",
+    "jp": "すでに二度、僕はこずぴぃから“大好きだよ”という告白の言葉を聞かされている。\\p;",
+    "ru": "Она уже дважды признавалась мне — говорила, что любит меня.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 53
+  },
+  {
+    "id": "script_039:0054",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And in the end, I’d never given her a proper response.{{TAG_01}}",
+    "jp": "でも結局、それに対して返答はしていない。\\p;",
+    "ru": "И я так и не дал ей нормального ответа.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 54
+  },
+  {
+    "id": "script_039:0055",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The reason for that being...{{TAG_01}}",
+    "jp": "なんでかって、それは――\\p;",
+    "ru": "А причина в том...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 55
+  },
+  {
+    "id": "script_039:0056",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕{{TAG_01}}{{TAG_02}}“You are manipulating their emotions, peasant.”{{TAG_03}}",
+    "jp": "〔エリン〕\\lf:288;\\lc;『おぬしによる“感情”の操作』\\pe;",
+    "ru": "〔Эрин〕{{TAG_01}}{{TAG_02}}«Ты манипулируешь их чувствами, плебей.»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\lf:288;",
+      "{{TAG_02}}": "\\lc;",
+      "{{TAG_03}}": "\\pe;"
+    },
+    "line": 56
+  },
+  {
+    "id": "script_039:0057",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕{{TAG_01}}{{TAG_02}}“As a being equivalent to God, you are able to interfere with{{TAG_03}}any event whatsoever in this world.”{{TAG_04}}",
+    "jp": "〔エリン〕\\lf:228;\\sp:200;『神に等しい存在であるおぬしは、\\n;\\sp:214;この世界のいかなる事象にも干渉できる』\\pe;",
+    "ru": "〔Эрин〕{{TAG_01}}{{TAG_02}}«Будучи существом, равным Богу, ты способен вмешиваться{{TAG_03}} в любое явление этого мира.»{{TAG_04}}",
+    "tags": {
+      "{{TAG_01}}": "\\lf:288;",
+      "{{TAG_02}}": "\\lc;",
+      "{{TAG_03}}": "\\n;",
+      "{{TAG_04}}": "\\pe;"
+    },
+    "line": 57
+  },
+  {
+    "id": "script_039:0058",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕{{TAG_01}}{{TAG_02}}“Using the moeblob for instance, even if those harlots <i_block>are</i_block> well and truly real...”{{TAG_03}}",
+    "jp": "〔エリン〕\\lf:288;\\lc;『例え、なのら女をはじめとしたビッチどもが、“本物”だとしても――』\\pe;",
+    "ru": "〔Эрин〕{{TAG_01}}{{TAG_02}}«Взять хоть ту моэ-девицу — даже если эти шлюхи <i_block>и впрямь</i_block> настоящие...»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\lf:288;",
+      "{{TAG_02}}": "\\lc;",
+      "{{TAG_03}}": "\\pe;"
+    },
+    "line": 58
+  },
+  {
+    "id": "script_039:0059",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕{{TAG_01}}{{TAG_02}}“...the affection they hold for you is quite possibly nothing more than a delusion.”{{TAG_03}}",
+    "jp": "〔エリン〕\\lf:288;\\lc;『おぬしに抱いとる好意は、妄想である可能性が高いわけじゃ』\\pe;",
+    "ru": "〔Эрин〕{{TAG_01}}{{TAG_02}}«...то их нежность к тебе, весьма вероятно, не более чем бред.»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\lf:288;",
+      "{{TAG_02}}": "\\lc;",
+      "{{TAG_03}}": "\\pe;"
+    },
+    "line": 59
+  },
+  {
+    "id": "script_039:0060",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Erin’s words swirled around inside my head.{{TAG_01}}",
+    "jp": "エリンの言葉が頭の中を駆け巡る。\\p;",
+    "ru": "Слова Эрин крутились у меня в голове.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 60
+  },
+  {
+    "id": "script_039:0061",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The slightest doubt had taken root inside me; I now knew it was entirely possible that Kozupii’s feelings for me were just a delusion, and that prevented me from feeling comfortable with any affection she gave me.{{TAG_01}}",
+    "jp": "こずぴぃの感情は僕の妄想かもしれない、という疑念を少しでも抱いてしまった以上、今の僕はこずぴぃの好意を素直に受け取ることができない。\\p;",
+    "ru": "Малейшее сомнение уже пустило во мне корни; теперь я знал, что чувства Кодзу-пии ко мне вполне могут быть просто бредом — и потому не мог спокойно принять её привязанность.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 61
+  },
+  {
+    "id": "script_039:0062",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I was beyond frustrated with myself.{{TAG_01}}",
+    "jp": "こんな自分がイヤになる。\\p;",
+    "ru": "Я был сам себе противен.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 62
+  },
+  {
+    "id": "script_039:0063",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It should’ve been fine to believe in Kozupii—to trust her. I <i_block>wanted</i_block> to trust her.{{TAG_01}}",
+    "jp": "信じればいい。信じたい。\\p;",
+    "ru": "Достаточно было просто поверить Кодзу-пии — довериться ей. Я <i_block>хотел</i_block> ей верить.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 63
+  },
+  {
+    "id": "script_039:0064",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But wanting to wasn’t enough. Having that level of faith was beyond someone like me.{{TAG_01}}",
+    "jp": "そうは思っても、できないんだ。僕は所詮、そういう人間だから。\\p;",
+    "ru": "Но одного желания мало. Такой веры мне не по силам.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 64
+  },
+  {
+    "id": "script_039:0065",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>I’m</i_block> <i_block>sorry,</i_block> <i_block>Kozupii.</i_block>{{TAG_01}}",
+    "jp": "ごめん、こずぴぃ。\\p;",
+    "ru": "<i_block>Прости,</i_block> <i_block>Кодзу-пии.</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 65
+  },
+  {
+    "id": "script_039:0066",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>I</i_block> <i_block>can’t</i_block> <i_block>respond</i_block> <i_block>to</i_block> <i_block>your</i_block> <i_block>feelings.</i_block>{{TAG_01}}",
+    "jp": "僕は、こずぴぃの気持ちに応えられない。\\p;",
+    "ru": "<i_block>Я</i_block> <i_block>не</i_block> <i_block>могу</i_block> <i_block>ответить</i_block> <i_block>на</i_block> <i_block>твои</i_block> <i_block>чувства.</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 66
+  },
+  {
+    "id": "script_039:0067",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Besides...</i_block> <i_block>I’m</i_block> <i_block>probably</i_block> <i_block>the</i_block> <i_block>one</i_block> <i_block>making</i_block> <i_block>you</i_block> <i_block>have</i_block> <i_block>those</i_block> <i_block>feelings</i_block> <i_block>to</i_block> <i_block>begin</i_block> <i_block>with...</i_block>{{TAG_01}}",
+    "jp": "むしろ、僕がこずぴぃにそういう想いを抱くよう仕向けているかもしれないんだ……。\\p;",
+    "ru": "<i_block>К</i_block> <i_block>тому</i_block> <i_block>же...</i_block> <i_block>похоже,</i_block> <i_block>это</i_block> <i_block>я</i_block> <i_block>сам</i_block> <i_block>внушил</i_block> <i_block>тебе</i_block> <i_block>эти</i_block> <i_block>чувства...</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 67
+  },
+  {
+    "id": "script_039:0068",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“That dozen matty-matter!”{{TAG_01}}",
+    "jp": "〔梢〕「そんなの関係ないなーいもん！」\\p;",
+    "ru": "〔Кодзуэ〕«Да какая разница-и-и!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 68
+  },
+  {
+    "id": "script_039:0069",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Suddenly...{{TAG_01}}",
+    "jp": "いきなり――\\p;",
+    "ru": "Внезапно...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 69
+  },
+  {
+    "id": "script_039:0070",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...Kozupii wrapped her arms around me.{{TAG_01}}",
+    "jp": "こずぴぃが僕に抱きついてきた。\\p;",
+    "ru": "...Кодзу-пии обвила меня руками.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 70
+  },
+  {
+    "id": "script_039:0071",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“K-Kozupii?!”{{TAG_01}}",
+    "jp": "〔拓巳〕「こ、こずぴぃ！？」\\p;",
+    "ru": "〔Такуми〕«Ко-Кодзу-пии?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 71
+  },
+  {
+    "id": "script_039:0072",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I could smell the pleasant scent of soap on her body.{{TAG_01}}",
+    "jp": "その身体からは、ボディソープの良い香りがする。\\p;",
+    "ru": "От её тела приятно пахло мылом.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 72
+  },
+  {
+    "id": "script_039:0073",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The waist of the girl in my arms was so slender—so delicate...{{TAG_01}}",
+    "jp": "抱き留めたこずぴぃの腰は、とても細くて、とても華奢で。\\p;",
+    "ru": "Талия девушки в моих объятиях была такой тонкой, такой хрупкой...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 73
+  },
+  {
+    "id": "script_039:0074",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I could hardly even believe she’d been fighting as hard as she had only hours prior.{{TAG_01}}",
+    "jp": "さっき、あれだけの戦いを繰り広げた子だとは思えない。\\p;",
+    "ru": "Не верилось, что всего пару часов назад она вела такой яростный бой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 74
+  },
+  {
+    "id": "script_039:0075",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Y-You can say it doesn’t matter all you want, but this has always been my problem to solve...”{{TAG_01}}",
+    "jp": "〔拓巳〕「か、関係ないって言われても、そもそもこれは僕の方の問題で……」\\p;",
+    "ru": "〔Такуми〕«М-мне всё равно, что ты говоришь, но это изначально моя проблема...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 75
+  },
+  {
+    "id": "script_039:0076",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Listen to Kozupii! She says: That dozen matter!”{{TAG_01}}",
+    "jp": "〔梢〕「とにかくね、関係な〜いの」\\p;",
+    "ru": "〔Кодзуэ〕«Слушай, что Кодзу-пии говорит! Говорит: никакой разницы-и!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 76
+  },
+  {
+    "id": "script_039:0077",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Because Kozupii’s just gonna bing-bang-crash all the icky fee-fees and baddies and sad stuffs and everything until they go away forever, Takumi-shan♪”{{TAG_01}}",
+    "jp": "〔梢〕「だってだって、こずぴぃはただね、拓巳しゃんのイヤなことやイヤな人を、ドカバキグシャーってするだけだもん♪」\\p;",
+    "ru": "〔Кодзуэ〕«Потому что Кодзу-пии просто все бяки и всех злых для Такуми-шана — раз-два-хрясь! — и готово, навсегда♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 77
+  },
+  {
+    "id": "script_039:0078",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "That innocent smile again...{{TAG_01}}",
+    "jp": "無邪気な、笑顔。\\p;",
+    "ru": "Снова эта невинная улыбка...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 78
+  },
+  {
+    "id": "script_039:0079",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "How could Kozupii bear to smile knowing that I might’ve been manipulating her every thought...? Her every emotion...?{{TAG_01}}",
+    "jp": "自分の感情が操作されてるかもしれないっていうのに、どうしてそんな顔ができるんだろう……。\\p;",
+    "ru": "Как Кодзу-пии может улыбаться, зная, что я, возможно, управляю каждым её порывом... каждой эмоцией?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 79
+  },
+  {
+    "id": "script_039:0080",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Kozupii wants Takumi-shan to be as cheery and happy-pii as can be, ’kay?”{{TAG_01}}",
+    "jp": "〔梢〕「拓巳しゃんに、ウキウキはっぴっぴーな気持ちになってほし〜のれす」\\p;",
+    "ru": "〔Кодзуэ〕«Кодзу-пии хочет, штоп у Такуми-шана на душе было весело-хаппи-ппи, ага?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 80
+  },
+  {
+    "id": "script_039:0081",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Cheery</i_block> <i_block>and</i_block> <i_block>happy-pii...</i_block>{{TAG_01}}",
+    "jp": "ウキウキはっぴっぴー……。\\p;",
+    "ru": "<i_block>Весело</i_block> <i_block>и</i_block> <i_block>хаппи-ппи</i_block>…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 81
+  },
+  {
+    "id": "script_039:0082",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“So! Soooo! If Takumi-shan shows Kozupii a really big smiley-smile to her...”{{TAG_01}}",
+    "jp": "〔梢〕「ほいでね、ほいで〜、こずぴぃに、ニコニコって、笑ってくれたら――」\\p;",
+    "ru": "〔Кодзуэ〕«Так! Тааак! Если Такуми-шан подарит Кодзу-пии большу-ущую улыбочку…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 82
+  },
+  {
+    "id": "script_039:0083",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“...it’d make Kozupii the cheeriest and happy-piiest Kozupii in the world♪”{{TAG_01}}",
+    "jp": "〔梢〕「こずぴぃもウキウキはっぴっぴーにな〜るよ♪」\\p;",
+    "ru": "〔Кодзуэ〕«…то Кодзу-пии станет самой весело-хаппи-ппи на свете♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 83
+  },
+  {
+    "id": "script_039:0084",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I-In Japanese, plz.{{TAG_01}}",
+    "jp": "に、日本語でＯＫ。\\p;",
+    "ru": "Н-на японском, пжлст.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 84
+  },
+  {
+    "id": "script_039:0085",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Well, I could more or less read between the lines of what she was saying, I supposed.{{TAG_01}}",
+    "jp": "いや、なんとなく、ニュアンスは分かるけど。\\p;",
+    "ru": "Ну, я в общем-то понимал, что она имеет в виду.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 85
+  },
+  {
+    "id": "script_039:0086",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Kozupii dunnos how to desk-scribe it, but... it feels like... in this world, Takumi-shan’s heart... is in a lotta little bit of pain-sies...”{{TAG_01}}",
+    "jp": "〔梢〕「なんかね、拓巳しゃんの心は〜、この世界だと、ちょっと辛そうなのら」\\p;",
+    "ru": "〔Кодзуэ〕«Кодзу-пии не знает, как это ска-азать, но… кажется… в этом мире… сердечку Такуми-шана… чуточку-чуточку бо-ольно…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 86
+  },
+  {
+    "id": "script_039:0087",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Huh? My heart’s... in pain?”{{TAG_01}}",
+    "jp": "〔拓巳〕「辛そう……？」\\p;",
+    "ru": "〔Такуми〕«А? Моему сердцу… больно?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 87
+  },
+  {
+    "id": "script_039:0088",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I mean, everything was perfectly fine before Erin started filling my head with her bullshit... I was all cheery and happy-pii then...”{{TAG_01}}",
+    "jp": "〔拓巳〕「少なくとも、エリンに余計なことを吹き込まれるまでは、すごく、ウキウキはっぴっぴーだったけど」\\p;",
+    "ru": "〔Такуми〕«Ну, до того как Эрин начала забивать мне голову всякой хернёй, всё было прекрасно… Я тогда был весело-хаппи-ппи…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 88
+  },
+  {
+    "id": "script_039:0089",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I’d been living the life with Kozupii and the others, enjoying {{TAG_01}}normiehood{{TAG_02}} to the fullest... maybe even indulging in a bit of sexytimes here and there...{{TAG_03}}",
+    "jp": "こずぴぃたちとちょっとエロい雰囲気になったりして、\\c:$W(45);リア充\\c:0;ライフを満喫してたぐらいだから。\\p;",
+    "ru": "Я ведь с Кодзу-пии и остальными {{TAG_01}}нормисной жизнью{{TAG_02}} наслаждался по полной… а порой даже позволял себе кое-какие эро-шалости…{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 89
+  },
+  {
+    "id": "script_039:0090",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Mm-mm! Takumi-shan’s wrong!”{{TAG_01}}",
+    "jp": "〔梢〕「ん〜ん。違うよ」\\p;",
+    "ru": "〔Кодзуэ〕«М~м! Непра-авильно!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 90
+  },
+  {
+    "id": "script_039:0091",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Even though Takumi-shan laughed a lot of laughy fuhihis... his heart still seemed so sad...”{{TAG_01}}",
+    "jp": "〔梢〕「拓巳しゃん、ふひひ〜って笑ってても、心は悲しそうだったの」\\p;",
+    "ru": "〔Кодзуэ〕«Такуми-шан хоть и смеётся «фу-хи-хи», сердечко у него всё равно гру-устное…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 91
+  },
+  {
+    "id": "script_039:0092",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She was trying to say that I’d been sad deep down for a while now, but I hadn’t been aware of any feelings like that at all.{{TAG_01}}",
+    "jp": "心は悲しそうだったって言われても、そんなの全然自覚してないし。\\p;",
+    "ru": "Мне говорят, что сердечко у меня давно грустное, а я вообще ничего такого не замечаю.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 92
+  },
+  {
+    "id": "script_039:0093",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Was she right...?{{TAG_01}}",
+    "jp": "こずぴぃの言ってることは、ホントなのか？\\p;",
+    "ru": "А слова Кодзупи — правда…?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 93
+  },
+  {
+    "id": "script_039:0094",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I had no clue.{{TAG_01}}",
+    "jp": "分からない……。\\p;",
+    "ru": "Не знаю…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 94
+  },
+  {
+    "id": "script_039:0095",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I couldn’t bring myself to fully trust in her words.{{TAG_01}}",
+    "jp": "こずぴぃの言葉を信じ切れない……。\\p;",
+    "ru": "Я не мог до конца поверить её словам.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 95
+  },
+  {
+    "id": "script_039:0096",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Kozupii’s is gonna bing-bang-crash Seira-shan into little itty-bitty bitsies for sure-sies!”{{TAG_01}}",
+    "jp": "〔梢〕「きっとね、星来しゃんをドカバキグシャーってしちゃえば――」\\p;",
+    "ru": "〔Кодзуэ〕«Кодзупи точно-точно сделает бум-бабах-хрясь с Сэйрой-шан —»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 96
+  },
+  {
+    "id": "script_039:0097",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“That otter make Takumi-shan’s sad little heart all cheery and happy-pii as can be!”{{TAG_01}}",
+    "jp": "〔梢〕「拓巳しゃんの悲しい心も、ウキウキはっぴっぴーになれると思うよ〜」\\p;",
+    "ru": "〔Кодзуэ〕«Тогда и грустное сердечко Такуми-шана станет весело-хаппи-ппи, вот увидишь!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 97
+  },
+  {
+    "id": "script_039:0098",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I’m sorry, but that just sounds like a temporary solution... It’s ephemeral...”{{TAG_01}}",
+    "jp": "〔拓巳〕「でもそんなの、刹那的すぎる……」\\p;",
+    "ru": "〔Такуми〕«Прости, но это слишком временно… Это же эфемерно…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 98
+  },
+  {
+    "id": "script_039:0099",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Sena-shan says stuffs like that to Kozupii all the times.”{{TAG_01}}",
+    "jp": "〔梢〕「セナしゃんからもね、よくそう言われるよ」\\p;",
+    "ru": "〔Кодзуэ〕«Сэна-шан тоже часто так Кодзупи говорит.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 99
+  },
+  {
+    "id": "script_039:0100",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“But... but-but-buttery-but, Kozupii thinks that even when Kozupii’s at her darknessest, she’s still Kozupii.”{{TAG_01}}",
+    "jp": "〔梢〕「でもで〜も、こずぴぃは、こずぴぃの黒いところも、こずぴぃだと思ってるし――」\\p;",
+    "ru": "〔Кодзуэ〕«Но… но-но-но, Кодзупи думает, что даже её самая тёмная-претёмная сторона — это всё равно Кодзупи…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 100
+  },
+  {
+    "id": "script_039:0101",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Whenever Kozupii runs into all the things that Kozupii <i_block>HAAATEY-skates</i_block>—all the things that make her reeeally-weally angwy...”{{TAG_01}}",
+    "jp": "〔梢〕「こずぴぃがヤダ〜って思ったこととか、むか〜ってしたこととか――」\\p;",
+    "ru": "〔Кодзуэ〕«Когда Кодзупи сталкивается со всем тем, что она <i_block>НЕНАВИ-И-ИДИТ</i_block> — со всем тем, что бесит её ну о-о-очень-очень…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 101
+  },
+  {
+    "id": "script_039:0102",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Whenever Kozupii’s awesomazing Takumi-shan that she loves is picked on by meanies... and she thinks about how she wants so badly for them to ‘die the deaaath!’ and stuff...”{{TAG_01}}",
+    "jp": "〔梢〕「こずぴぃの大好きな拓巳しゃんをいじめる人は、死んじゃえーって思うこととか――」\\p;",
+    "ru": "〔Кодзуэ〕«Когда вреднючие обижают её любимого-прелюбимого Такуми-шана… и она думает, что хочет, чтоб они «сдохли-и-и!» и всё такое…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 102
+  },
+  {
+    "id": "script_039:0103",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Yups! All that! Kozupii’s made a decided—she isn’t gonna hide how she feels any-boar!”{{TAG_01}}",
+    "jp": "〔梢〕「そうゆ〜こずぴぃの気持ち、もう隠したりしないのれす」\\p;",
+    "ru": "〔Кодзуэ〕«Агась! Всё это! Кодзупи решила — она больше не будет прятать свои чуйства, ни-ни!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 103
+  },
+  {
+    "id": "script_039:0104",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“From nows on, any enemy of Takumi-shan is an enemy of Kozupii, and she’s gonna bing-bang-crash ’em to itty-bitty bits!”{{TAG_01}}",
+    "jp": "〔梢〕「だから、拓巳しゃんの敵は、こずぴぃの敵で、ドカバキグシャーするの」\\p;",
+    "ru": "〔Кодзуэ〕«С этого момента любой враг Такуми-шана — враг Кодзупи, и она сделает с ним бум-бабах-хрясь в ме-елкие кусочки-и!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 104
+  },
+  {
+    "id": "script_039:0105",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Her way of life was founded upon an innocence that made it all too easy to make enemies.{{TAG_01}}",
+    "jp": "あまりにも無邪気すぎて、敵も作りやすい生き方。\\p;",
+    "ru": "Её образ жизни зиждился на такой наивности, что врагов было проще простого нажить.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 105
+  },
+  {
+    "id": "script_039:0106",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It was no way to live—the more attention you drew, the more people sought to corrupt you. If you stood out, they’d take you out—for if you couldn’t live by society’s whims, you died by them.{{TAG_01}}",
+    "jp": "長生きなんてできない。出る杭は打たれるし、空気を読めなければ社会から排除される。\\p;",
+    "ru": "Так долго не прожить. Чем больше привлекаешь внимания, тем больше желающих тебя испортить. Высунешься — и тебя же прибьют: не можешь жить по указке общества — умрёшь от него.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 106
+  },
+  {
+    "id": "script_039:0107",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Believing in and acting solely upon your own sense of justice was the quickest way to hurt others, as well as yourself. The riskiest kind of living imaginable.{{TAG_01}}",
+    "jp": "自分の正義を行使した結果、他人も自分も傷付いていく。そんなリスクの大きい生き方だ。\\p;",
+    "ru": "Верить только в собственную справедливость и действовать по ней — вернейший способ ранить и других, и себя. Самый рискованный образ жизни на свете.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 107
+  },
+  {
+    "id": "script_039:0108",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And yet...{{TAG_01}}",
+    "jp": "なのに――\\p;",
+    "ru": "И всё же…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 108
+  },
+  {
+    "id": "script_039:0109",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Kozupii’s gonna try her harderest♪”{{TAG_01}}",
+    "jp": "〔梢〕「こずぴぃ頑張るね〜♪」\\p;",
+    "ru": "〔Кодзуэ〕«Кодзупи постарается изо всех силёнок♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 109
+  },
+  {
+    "id": "script_039:0110",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Without even a hint of hesitation, she said that to me with a smile.{{TAG_01}}",
+    "jp": "なんら迷いのない笑みを、僕に向けてくるから。\\p;",
+    "ru": "Она сказала это с улыбкой, без тени колебания.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 110
+  },
+  {
+    "id": "script_039:0111",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Kozupii...”{{TAG_01}}",
+    "jp": "〔拓巳〕「こずぴぃ……」\\p;",
+    "ru": "〔Такуми〕«Кодзупи…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 111
+  },
+  {
+    "id": "script_039:0112",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Her words came from the heart, without even a shred of falsehood.{{TAG_01}}",
+    "jp": "嘘偽りのない、まっさらな心の声が、ダイレクトに伝わってくるから。\\p;",
+    "ru": "Её слова шли от самого сердца, без единой капли лжи.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 112
+  },
+  {
+    "id": "script_039:0113",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "A conveyance of feelings meant solely for me.{{TAG_01}}",
+    "jp": "僕にだけ向けられた、まっすぐすぎる想い。\\p;",
+    "ru": "Чувства, обращённые лишь ко мне одному.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 113
+  },
+  {
+    "id": "script_039:0114",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Feelings spoken not just with words, but with her heart.{{TAG_01}}",
+    "jp": "言葉だけじゃなくて、心でも語ってくれるから。\\p;",
+    "ru": "Она говорила со мной не только словами, но и сердцем.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 114
+  },
+  {
+    "id": "script_039:0115",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Faced with her pure, unadulterated soul, for some reason... all doubts in my mind had somehow dissipated.{{TAG_01}}",
+    "jp": "そんなこずぴぃの心に触れたら、なんだかあっさりと迷いが吹っ切れたような気がした。\\p;",
+    "ru": "Столкнувшись с её чистой, незамутнённой душой, я почему-то… почувствовал, что все сомнения разом развеялись.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 115
+  },
+  {
+    "id": "script_039:0116",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Perhaps I’d been overthinking everything.{{TAG_01}}",
+    "jp": "僕は難しく考えすぎてたのかもしれない。\\p;",
+    "ru": "Может, я просто слишком всё усложнял.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 116
+  },
+  {
+    "id": "script_039:0117",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I envied her ability to be so frank—to be so upfront.{{TAG_01}}",
+    "jp": "こずぴぃみたいに、自分の想いに素直に、まっすぐになれば。\\p;",
+    "ru": "Я завидовал её умению быть такой честной — такой прямой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 117
+  },
+  {
+    "id": "script_039:0118",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "All I’d ever done was simply bury my feelings deep within my own heart.{{TAG_01}}",
+    "jp": "心の中に残るのは――\\p;",
+    "ru": "Всё, что я делал, — это закапывал свои чувства глубоко в сердце.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 118
+  },
+  {
+    "id": "script_039:0119",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And one of the feelings I’d buried deepest... was love. Love for this innocent girl with a broken mind.{{TAG_01}}",
+    "jp": "この無邪気で、心が壊れてしまっている女の子のことが、好きだっていう気持ち。\\p;",
+    "ru": "И одно из чувств, закопанных глубже всего… была любовь. Любовь к этой наивной девочке со сломанной душой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 119
+  },
+  {
+    "id": "script_039:0120",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And one of the others... was how protective I felt. Protective of this pure, pitiful, vulnerable girl.{{TAG_01}}",
+    "jp": "このいたいけで純粋で危なっかしい女の子を、放っておけないっていう気持ち。\\p;",
+    "ru": "А ещё одно... желание защитить. Защитить эту чистую, жалкую, беззащитную девочку.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 120
+  },
+  {
+    "id": "script_039:0121",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Oh...</i_block> <i_block>I</i_block> <i_block>see</i_block> <i_block>now...</i_block>{{TAG_01}}",
+    "jp": "ああ、そうか。\\p;",
+    "ru": "<i_block>Ах...</i_block> <i_block>вот</i_block> <i_block>оно</i_block> <i_block>как...</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 121
+  },
+  {
+    "id": "script_039:0122",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>It’s</i_block> <i_block>always</i_block> <i_block>been</i_block> <i_block>this</i_block> <i_block>simple.</i_block>{{TAG_01}}",
+    "jp": "こんなにも単純で簡単なことだったんだ。\\p;",
+    "ru": "<i_block>Всё</i_block> <i_block>всегда</i_block> <i_block>было</i_block> <i_block>так</i_block> <i_block>просто.</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 122
+  },
+  {
+    "id": "script_039:0123",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>I</i_block> <i_block>don’t</i_block> <i_block>need</i_block> <i_block>to</i_block> <i_block>think.</i_block> <i_block>I</i_block> <i_block>need</i_block> <i_block>only</i_block> <i_block>feel.</i_block>{{TAG_01}}",
+    "jp": "考えるんじゃない。感じるんだ。\\p;",
+    "ru": "<i_block>Не</i_block> <i_block>надо</i_block> <i_block>мне</i_block> <i_block>думать.</i_block> <i_block>Мне</i_block> <i_block>надо</i_block> <i_block>лишь</i_block> <i_block>чувствовать</i_block> <i_block>сердцем.</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 123
+  },
+  {
+    "id": "script_039:0124",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Hey-bay...”{{TAG_01}}",
+    "jp": "〔梢〕「ね〜ね〜」\\p;",
+    "ru": "〔Кодзуэ〕«Эй-эй...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 124
+  },
+  {
+    "id": "script_039:0125",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Takumi-shan... Hold me more tighter-er!”{{TAG_01}}",
+    "jp": "〔梢〕「拓巳しゃん、もっとむぎゅ〜ってして」\\p;",
+    "ru": "〔Кодзуэ〕«Такуми-шан, обними меня покрепче-е, мяк-мяк!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 125
+  },
+  {
+    "id": "script_039:0126",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Oh, uh... s-sure...”{{TAG_01}}",
+    "jp": "〔拓巳〕「あ、うん……」\\p;",
+    "ru": "〔Такуми〕«А, э... а-ага...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 126
+  },
+  {
+    "id": "script_039:0127",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The things we did were awkward and clumsy, but... there was something strangely comforting about it. Even the awkwardness felt nice.{{TAG_01}}",
+    "jp": "照れくささも、心地良い。\\p;",
+    "ru": "И неловкость, и смущение — всё было приятно.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 127
+  },
+  {
+    "id": "script_039:0128",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I gently embraced her slender body.{{TAG_01}}",
+    "jp": "こずぴぃの細い身体を、少し力を込めて抱きしめる。\\p;",
+    "ru": "Я обнял её тонкое тело, чуть-чуть сжав покрепче.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 128
+  },
+  {
+    "id": "script_039:0129",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Hm. Her chest was pretty damn tiny.{{TAG_01}}",
+    "jp": "うむ。実に貧乳だ。\\p;",
+    "ru": "Хм. Грудь у неё и правда совсем плоская.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 129
+  },
+  {
+    "id": "script_039:0130",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "However, since she’d just had a shower, her long hair was silky and soft, and her body radiated warmth and invitation.{{TAG_01}}",
+    "jp": "でも、柔らかくて、長い髪もフワフワしてて、風呂上がりだから身体がポカポカと温かくて。\\p;",
+    "ru": "Но она была мягкая, длинные волосы пушистые, а после ванны тело так и лучилось теплом.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 130
+  },
+  {
+    "id": "script_039:0131",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She’d surrendered her body to me.{{TAG_01}}",
+    "jp": "僕の腕の中で、こずぴぃは身を任せてくる。\\p;",
+    "ru": "В моих объятиях Кодзупи отдавалась мне целиком.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 131
+  },
+  {
+    "id": "script_039:0132",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She had complete confidence in me.{{TAG_01}}",
+    "jp": "僕を、信頼してくれている。\\p;",
+    "ru": "Она мне доверяла.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 132
+  },
+  {
+    "id": "script_039:0133",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Admittedly, her delicate frame felt so tiny and fragile in my arms that I feared I might break it...{{TAG_01}}",
+    "jp": "折れてしまうんじゃないかって、少し不安になったけど。\\p;",
+    "ru": "Я даже немного боялся, что она сломается...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 133
+  },
+  {
+    "id": "script_039:0134",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But she seemed genuinely happy.{{TAG_01}}",
+    "jp": "こずぴぃが嬉しそうだから。\\p;",
+    "ru": "Но Кодзупи, кажется, была рада.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 134
+  },
+  {
+    "id": "script_039:0135",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And as a matter of course, this eased the heavy burden on my own heart.{{TAG_01}}",
+    "jp": "自然と、僕の心も軽くなっていく。\\p;",
+    "ru": "И моё собственное сердце понемногу легчало.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 135
+  },
+  {
+    "id": "script_039:0136",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Hehe♪”{{TAG_01}}",
+    "jp": "〔梢〕「えへ♪」\\p;",
+    "ru": "〔Кодзуэ〕«Эхе-хе♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 136
+  },
+  {
+    "id": "script_039:0137",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Takumi-shan holding Kozupii so tighty-whitey feels soooo nice and comfy...”{{TAG_01}}",
+    "jp": "〔梢〕「拓巳しゃんにむぎゅ〜ってされるとね、こずぴぃはぽんわかしちゃうのら……」\\p;",
+    "ru": "〔Кодзуэ〕«Когда Такуми-шан меня мяк-мяк обнимает, Кодзу-пии вся такая тёпло-пушистая становится, ня...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 137
+  },
+  {
+    "id": "script_039:0138",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...Honestly, I feel that too.”{{TAG_01}}",
+    "jp": "〔拓巳〕「……僕も、ぽんわかしてきた」\\p;",
+    "ru": "〔Такуми〕«...Честно говоря, я тоже.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 138
+  },
+  {
+    "id": "script_039:0139",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Really?! That makes Kozupii soooo cheery and happy-pii!”{{TAG_01}}",
+    "jp": "〔梢〕「ホント〜？　ウキウキはっぴっぴ〜なのら」\\p;",
+    "ru": "〔Кодзуэ〕«Правда-а? Тогда Кодзу-пии такая прыг-прыг-счастливая-счастливая, ня!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 139
+  },
+  {
+    "id": "script_039:0140",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Then, if Takumi-shan’s doing goods... can Kozupii ask for just one more thingy?”{{TAG_01}}",
+    "jp": "〔梢〕「んじゃ、もひとつね、お願いしてもいいかな〜？」\\p;",
+    "ru": "〔Кодзуэ〕«Тогда, раз Такуми-шан такой добренький... можно Кодзу-пии ещё одну штучку попросить?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 140
+  },
+  {
+    "id": "script_039:0141",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Huh? What is it?”{{TAG_01}}",
+    "jp": "〔拓巳〕「え、なに？」\\p;",
+    "ru": "〔Такуми〕«А? Чего?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 141
+  },
+  {
+    "id": "script_039:0142",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Head-patty cakes, pwease♪”{{TAG_01}}",
+    "jp": "〔梢〕「頭なでなで♪」\\p;",
+    "ru": "〔Кодзуэ〕«Погладь по головке, пожалуйста♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 142
+  },
+  {
+    "id": "script_039:0143",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“What, you want headpats...?”{{TAG_01}}",
+    "jp": "〔拓巳〕「なで……？」\\p;",
+    "ru": "〔Такуми〕«Погладить...?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 143
+  },
+  {
+    "id": "script_039:0144",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Yup! Right above the hair of Kozupii’s chinny chin chin♪”{{TAG_01}}",
+    "jp": "〔梢〕「こずぴぃの頭を、なでなで♪」\\p;",
+    "ru": "〔Кодзуэ〕«Ага! Погладь Кодзу-пии по головке, по макушечке♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 144
+  },
+  {
+    "id": "script_039:0145",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "God... I was gonna die, I was blushing so hard... She was way too cute... My face was so red it felt like it was on fire.{{TAG_01}}",
+    "jp": "やばい、恥ずかしすぎなのと、こずぴぃかわいすぎなので、顔から火が噴き出しそう。\\p;",
+    "ru": "Ох, пиздец... я сейчас сдохну от смущения, Кодзу-пии такая милая, что лицо прямо пламенем пышет.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 145
+  },
+  {
+    "id": "script_039:0146",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Mm...”{{TAG_01}}",
+    "jp": "〔梢〕「ん」\\p;",
+    "ru": "〔Кодзуэ〕«Мн...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 146
+  },
+  {
+    "id": "script_039:0147",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She carefully tucked her chin to her chest, pointing her head toward me.{{TAG_01}}",
+    "jp": "頭を控えめに突き出してくる。\\p;",
+    "ru": "Она скромно вытянула голову ко мне.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 147
+  },
+  {
+    "id": "script_039:0148",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And since Kozupii was about a head shorter than me, she was actually perfectly in place for this.{{TAG_01}}",
+    "jp": "こずぴぃは僕より頭ひとつ分くらい背が低いから、ちょうどいい位置に小さな頭が来た。\\p;",
+    "ru": "Кодзу-пии была ниже меня на голову, так что её маленькая макушка как раз оказалась под рукой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 148
+  },
+  {
+    "id": "script_039:0149",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Deciding to just put up with the embarrassment, I started patting her head. Indeed, I really did. Glory be to me and mine benevolence.{{TAG_01}}",
+    "jp": "というわけで、恥ずかしさをこらえて、なでなでしてあげました。ええ、してあげましたとも。\\p;",
+    "ru": "Так что я, пересилив смущение, погладил её. Да-да, погладил, не сомневайтесь.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 149
+  },
+  {
+    "id": "script_039:0150",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Hehe...!”{{TAG_01}}",
+    "jp": "〔梢〕「ん〜……」\\p;",
+    "ru": "〔Кодзуэ〕«М-м...~!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 150
+  },
+  {
+    "id": "script_039:0151",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She gazed up at me fondly as I stroked her hair.{{TAG_01}}",
+    "jp": "撫でられてこずぴぃは目を細めている。\\p;",
+    "ru": "Пока я гладил её, Кодзу-пии довольно щурилась.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 151
+  },
+  {
+    "id": "script_039:0152",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Curling up in my arms, she began nuzzling me with her cheek.{{TAG_01}}",
+    "jp": "僕の腕の中で丸くなって、スリスリと頬をこすりつけてきて。\\p;",
+    "ru": "Она свернулась калачиком в моих руках и стала тереться щекой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 152
+  },
+  {
+    "id": "script_039:0153",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She was surprisingly cat-like... She’d look great in a pair of cat ears.{{TAG_01}}",
+    "jp": "まるで猫みたいだ。ネコ耳を着けてあげたい気分。\\p;",
+    "ru": "Прямо как кошка... Так и хочется надеть на неё кошачьи ушки.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 153
+  },
+  {
+    "id": "script_039:0154",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I would’ve never imagined I could come to love this girl so deeply.{{TAG_01}}",
+    "jp": "こずぴぃのことが、こんなに愛おしく感じるなんて。\\p;",
+    "ru": "Не думал, что могу так сильно полюбить Кодзу-пии.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 154
+  },
+  {
+    "id": "script_039:0155",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Even if the girl in my arms was simply my delusion...{{TAG_01}}",
+    "jp": "例え、この腕の中の女の子が、僕の妄想でも。\\p;",
+    "ru": "Даже если эта девочка в моих руках — лишь моя иллюзия...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 155
+  },
+  {
+    "id": "script_039:0156",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Even if the wholehearted confidence she had in me was simply my delusion...{{TAG_01}}",
+    "jp": "例え、僕に全幅の信頼を置いてくれるその想いが、僕の妄想でも。\\p;",
+    "ru": "Даже если её безграничное доверие ко мне — лишь моя иллюзия...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 156
+  },
+  {
+    "id": "script_039:0157",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Even if the Kozupii here in my arms and the Kozupii in reality were different people...{{TAG_01}}",
+    "jp": "ここにいるこずぴぃと、現実のこずぴぃが別々でも。\\p;",
+    "ru": "Даже если Кодзу-пии в моих руках и Кодзу-пии в реальности — разные...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 157
+  },
+  {
+    "id": "script_039:0158",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "None of those things mattered to me.{{TAG_01}}",
+    "jp": "そんなの関係ないって、素直に思えた。\\p;",
+    "ru": "Мне было плевать на всё это.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 158
+  },
+  {
+    "id": "script_039:0159",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "What mattered was that I was in love with her.{{TAG_01}}",
+    "jp": "もしそうでも、僕は、こずぴぃが好きだ。\\p;",
+    "ru": "Главное — я люблю её.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 159
+  },
+  {
+    "id": "script_039:0160",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I was in love with Kozupii.{{TAG_01}}",
+    "jp": "こずぴぃが、好きなんだ。\\p;",
+    "ru": "Я люблю Кодзу-пии.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 160
+  },
+  {
+    "id": "script_039:0161",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Maybe the real version of her hated my guts.{{TAG_01}}",
+    "jp": "現実のこずぴぃは僕のことを嫌いかもしれない。\\p;",
+    "ru": "Может, настоящая Кодзу-пии меня терпеть не может.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 161
+  },
+  {
+    "id": "script_039:0162",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But that wouldn’t stop me from loving her.{{TAG_01}}",
+    "jp": "それでも、こずぴぃのことを僕は好きでいる。\\p;",
+    "ru": "Но это не мешает мне её любить.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 162
+  },
+  {
+    "id": "script_039:0163",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I wanted to love her.{{TAG_01}}",
+    "jp": "好きでいたい。\\p;",
+    "ru": "Я хочу любить её.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 163
+  },
+  {
+    "id": "script_039:0164",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Whether it was reality or delusion didn’t matter.{{TAG_01}}",
+    "jp": "だから、妄想なのか現実かなんて、関係ないんだ。\\p;",
+    "ru": "Так что неважно, бред это или реальность.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 164
+  },
+  {
+    "id": "script_039:0165",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I knew what I wanted.{{TAG_01}}",
+    "jp": "もう、惑わない。\\p;",
+    "ru": "Я знал, чего хочу.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 165
+  },
+  {
+    "id": "script_039:0166",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Kozupii feels so, so, soooo taken cared of♪”{{TAG_01}}",
+    "jp": "〔梢〕「大大だ〜い満足♪」\\p;",
+    "ru": "〔Кодзуэ〕«Кодзу-пии та-а-ак довольна♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 166
+  },
+  {
+    "id": "script_039:0167",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Thankies, Takumi-shan!”{{TAG_01}}",
+    "jp": "〔梢〕「ありがとね、拓巳しゃん」\\p;",
+    "ru": "〔Кодзуэ〕«Спасибки, Такуми-шян!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 167
+  },
+  {
+    "id": "script_039:0168",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Once she’d said that, Kozupii got up and started to stretch.{{TAG_01}}",
+    "jp": "そう言うと、こずぴぃは僕から身を離し、大きく伸びをした。\\p;",
+    "ru": "Сказав это, Кодзу-пии отстранилась от меня и широко потянулась.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 168
+  },
+  {
+    "id": "script_039:0169",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Now-sie wow-sies, Kozupii’s is gonna make up for her missed-steaks and go look for Seira-shan!”{{TAG_01}}",
+    "jp": "〔梢〕「ほいじゃ〜ね、さっきっきの失敗を挽回するために、こずぴぃは星来しゃんを捜しに行ってきま〜す」\\p;",
+    "ru": "〔Кодзуэ〕«Ну-сё, Кодзу-пии пойдёт искупать свеженькую ошибочку и поискать Сэйра-шян!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 169
+  },
+  {
+    "id": "script_039:0170",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Wha—?!”{{TAG_01}}",
+    "jp": "〔拓巳〕「え？」\\p;",
+    "ru": "〔Такуми〕«Э?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 170
+  },
+  {
+    "id": "script_039:0171",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She was already on her way to leave the room.{{TAG_01}}",
+    "jp": "そのまま部屋を出て行こうとする。\\p;",
+    "ru": "И вот так она уже собралась выходить из комнаты.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 171
+  },
+  {
+    "id": "script_039:0172",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Wh— Wait! Wait a second!”{{TAG_01}}",
+    "jp": "〔拓巳〕「ちょっ、待った！　待ったー！」\\p;",
+    "ru": "〔Такуми〕«По— Погоди! Погоди секунду!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 172
+  },
+  {
+    "id": "script_039:0173",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Are you insane?! You can’t go out dressed like that! Hurr durr!”{{TAG_01}}",
+    "jp": "〔拓巳〕「その格好で出て行くなんてヤバすぎでしょ、常識的に考えて！」\\p;",
+    "ru": "〔Такуми〕«Ты сдурела?! В таком виде не выходят, ну элементарно же!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 173
+  },
+  {
+    "id": "script_039:0174",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Oh!”{{TAG_01}}",
+    "jp": "〔梢〕「あ」\\p;",
+    "ru": "〔Кодзуэ〕«А!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 174
+  },
+  {
+    "id": "script_039:0175",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Kozupii forgotted.”{{TAG_01}}",
+    "jp": "〔梢〕「忘れてたのら〜」\\p;",
+    "ru": "〔Кодзуэ〕«Кодзу-пии забыла-а-а~»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 175
+  },
+  {
+    "id": "script_039:0176",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>God...</i_block>{{TAG_01}}",
+    "jp": "まったく……。\\p;",
+    "ru": "<i_block>Господи...</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 176
+  },
+  {
+    "id": "script_039:0177",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Leave</i_block> <i_block>the</i_block> <i_block>kid</i_block> <i_block>alone</i_block> <i_block>for</i_block> <i_block>even</i_block> <i_block>a</i_block> <i_block>single</i_block> <i_block>minute...</i_block>{{TAG_01}}",
+    "jp": "ホント、放っておけない子だよな。\\p;",
+    "ru": "<i_block>Ну</i_block> <i_block>нельзя</i_block> <i_block>же</i_block> <i_block>её</i_block> <i_block>ни</i_block> <i_block>на</i_block> <i_block>минуту</i_block> <i_block>одну</i_block> <i_block>оставить...</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 177
+  },
+  {
+    "id": "script_039:0178",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Whoooosh! ’Kay, let’s do a realbuddha!”{{TAG_01}}",
+    "jp": "〔梢〕「ばびゅーんってリアルブッダしちゃいますね」\\p;",
+    "ru": "〔Кодзуэ〕«Вжух! Ну-сё, делаем риалбудду!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 178
+  },
+  {
+    "id": "script_039:0179",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“A realboot.”{{TAG_01}}",
+    "jp": "〔拓巳〕「リアルブートね」\\p;",
+    "ru": "〔Такуми〕«Реалбут.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 179
+  },
+  {
+    "id": "script_039:0180",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Yeah, yeah! That thingy!”{{TAG_01}}",
+    "jp": "〔梢〕「そ〜そ〜。それ〜」\\p;",
+    "ru": "〔Кодзуэ〕«Ага-ага! То-о-о самое!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 180
+  },
+  {
+    "id": "script_039:0181",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Takumi-shan, Takumi-shan! Look in Kozupii’s eyes!”{{TAG_01}}",
+    "jp": "〔梢〕「拓巳しゃん拓巳しゃん、こずぴぃの目、見て〜」\\p;",
+    "ru": "〔Кодзуэ〕«Такуми-шян, Такуми-шян! Глянь в глазки Кодзу-пии!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 181
+  },
+  {
+    "id": "script_039:0182",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "We were establishing mutual recognition.{{TAG_01}}",
+    "jp": "周囲共通認識。\\p;",
+    "ru": "Мы устанавливали взаимное признание.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 182
+  },
+  {
+    "id": "script_039:0183",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The space between me and Kozupii filled with our shared delusions in their fight to become reality.{{TAG_01}}",
+    "jp": "僕とこずぴぃの間で、妄想を共有して現実にする。\\p;",
+    "ru": "Пространство между мной и Кодзу-пии наполнилось нашими общими иллюзиями, рвущимися стать реальностью.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 183
+  },
+  {
+    "id": "script_039:0184",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Our eyes were completely fixated upon one another’s.{{TAG_01}}",
+    "jp": "じっと見つめ合った。\\p;",
+    "ru": "Мы пристально смотрели друг другу в глаза.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 184
+  },
+  {
+    "id": "script_039:0185",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Staring into them, I couldn’t help but notice her eyes. They were so... carefree. Worriless.{{TAG_01}}",
+    "jp": "こずぴぃの瞳はとても澄んでいる。そんな気がした。\\p;",
+    "ru": "Всматриваясь, я заметил, какие у неё глаза. Такие... беззаботные. Безмятежные.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 185
+  },
+  {
+    "id": "script_039:0186",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“All done-zo!”{{TAG_01}}",
+    "jp": "〔梢〕「かんりょ〜」\\p;",
+    "ru": "〔Кодзуэ〕«Гото-о-ово!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 186
+  },
+  {
+    "id": "script_039:0187",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "In the blink of an eye, Kozupii was dressed in her school uniform.{{TAG_01}}",
+    "jp": "一瞬にして、こずぴぃは制服を身に纏っていた。\\p;",
+    "ru": "В одно мгновение Кодзу-пии уже была в школьной форме.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 187
+  },
+  {
+    "id": "script_039:0188",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She then spun around on the spot with a smile on her face.{{TAG_01}}",
+    "jp": "微笑んで、くるりとその場で一回転する。\\p;",
+    "ru": "Она улыбнулась и крутнулась на месте.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 188
+  },
+  {
+    "id": "script_039:0189",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The hem of her skirt fluttered and flitted gently in the face of her twirl.{{TAG_01}}",
+    "jp": "スカートの裾が、軽やかにふわりとなびいた。\\p;",
+    "ru": "Подол юбки легко и воздушно взвился от её поворота.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 189
+  },
+  {
+    "id": "script_039:0190",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>I</i_block> <i_block>got</i_block> this <i_block>close</i_block> <i_block>to</i_block> <i_block>catching</i_block> <i_block>a</i_block> <i_block>glimpse</i_block> <i_block>of</i_block> <i_block>them...</i_block> <i_block>Feels</i_block> <i_block>bad,</i_block> <i_block>man...</i_block>{{TAG_01}}",
+    "jp": "パンツは見えそうで見えなかった。惜しいっ。\\p;",
+    "ru": "<i_block>Я</i_block> <i_block>был</i_block> <i_block>так</i_block> <i_block>близок</i_block> <i_block>к</i_block> <i_block>тому,</i_block> <i_block>чтобы</i_block> <i_block>увидеть</i_block> <i_block>трусики...</i_block> <i_block>Не</i_block> <i_block>повезло,</i_block> <i_block>обидно,</i_block> <i_block>блин...</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 190
+  },
+  {
+    "id": "script_039:0191",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Peeerfect-a-mundo♪”{{TAG_01}}",
+    "jp": "〔梢〕「ぱ〜ぺきなのら♪」\\p;",
+    "ru": "〔Кодзуэ〕«Идеа-а-альненько♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 191
+  },
+  {
+    "id": "script_039:0192",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Okay, let’s get going.”{{TAG_01}}",
+    "jp": "〔拓巳〕「じゃあ、出かけよう」\\p;",
+    "ru": "〔Такуми〕«Ладно, пошли.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 192
+  },
+  {
+    "id": "script_039:0193",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I’ll come along.”{{TAG_01}}",
+    "jp": "〔拓巳〕「僕も、一緒に行くよ」\\p;",
+    "ru": "〔Такуми〕«Я с тобой пойду.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 193
+  },
+  {
+    "id": "script_039:0194",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Okey-dokey! Let’s-a-go!”{{TAG_01}}",
+    "jp": "〔梢〕「うん、い〜よ〜」\\p;",
+    "ru": "〔Кодзуэ〕«Агась-агась! Пото-о-опали!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 194
+  },
+  {
+    "id": "script_039:0195",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "Kozue",
+    "speaker_jp": "梢",
+    "en": "〔Kozue〕“Let’s holding hands as we go♪”{{TAG_01}}",
+    "jp": "〔梢〕「お手々、つなぎましょ〜♪」\\p;",
+    "ru": "〔Кодзуэ〕«Держимся за ручки, пока идём♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 195
+  },
+  {
+    "id": "script_039:0196",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She really was a kid at heart.{{TAG_01}}",
+    "jp": "子供っぽいなあ。\\p;",
+    "ru": "В душе она и правда ребёнок.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 196
+  },
+  {
+    "id": "script_039:0197",
+    "file": "CHLCC_KO06.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "With a wry smile on my face, I tenderly accepted her outstretched hand.{{TAG_01}}",
+    "jp": "苦笑しつつ、こずぴぃが差し伸べてきた手を、僕は素直に握りしめた。\\p;",
+    "ru": "С кривой усмешкой я покорно сжал протянутую руку Кодзу-пии.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 197
+  }
 ]

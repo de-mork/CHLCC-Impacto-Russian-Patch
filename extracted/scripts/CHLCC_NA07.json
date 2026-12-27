@@ -1,1862 +1,1862 @@
 [
- {
-  "id": "script_050:0000",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "With that, we left my room.{{TAG_01}}",
-  "jp": "部屋の外に出る。\\p;",
-  "ru": "С этими словами мы вышли из моей комнаты.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 0
- },
- {
-  "id": "script_050:0001",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The moon shone brightly in the night sky.{{TAG_01}}",
-  "jp": "空には煌々と月が輝いていた。\\p;",
-  "ru": "В ночном небе ярко сияла луна.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 1
- },
- {
-  "id": "script_050:0002",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“So, where we heading?”{{TAG_01}}",
-  "jp": "〔七海〕「んで、どこに行くの？」\\p;",
-  "ru": "〔Нанами〕«Так куда мы идём?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 2
- },
- {
-  "id": "script_050:0003",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Nowhere. Here’s fine.”{{TAG_01}}",
-  "jp": "〔拓巳〕「どこにも行かないよ。ここでいい」\\p;",
-  "ru": "〔Такуми〕«Никуда. Здесь нормально.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 3
- },
- {
-  "id": "script_050:0004",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“What? Here?”{{TAG_01}}",
-  "jp": "〔七海〕「え？　ここ？」\\p;",
-  "ru": "〔Нанами〕«А? Здесь?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 4
- },
- {
-  "id": "script_050:0005",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Nanami cased out our surroundings.{{TAG_01}}",
-  "jp": "七海はキョロキョロと周囲を見回した。\\p;",
-  "ru": "Нанами завертела головой, озираясь по сторонам.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 5
- },
- {
-  "id": "script_050:0006",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Does that mean that she was right under our noses?”{{TAG_01}}",
-  "jp": "〔七海〕「こんな目と鼻の先にいたってこと？」\\p;",
-  "ru": "〔Нанами〕«То есть она была у нас прямо под носом?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 6
- },
- {
-  "id": "script_050:0007",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I already told you. Seira is everywhere.”{{TAG_01}}",
-  "jp": "〔拓巳〕「言っただろ。星来は、どこにでもいる」\\p;",
-  "ru": "〔Такуми〕«Я же говорил. Сэйра есть везде.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 7
- },
- {
-  "id": "script_050:0008",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Now that I had found the answer, the omnipresent 2D girl of my dreams should finally answer my call.{{TAG_01}}",
-  "jp": "今なら、遍在している星来は、呼べば応えるはず。\\p;",
-  "ru": "Теперь, когда я нашёл ответ, вездесущая 2D-девушка моей мечты наконец должна отозваться на мой зов.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 8
- },
- {
-  "id": "script_050:0009",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "After all, this was my image world.{{TAG_01}}",
-  "jp": "だって、ここは僕の心象世界。\\p;",
-  "ru": "Ведь это мой мир образов.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 9
- },
- {
-  "id": "script_050:0010",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "A world forged from my very memories.{{TAG_01}}",
-  "jp": "僕の記憶が具現化した世界。\\p;",
-  "ru": "Мир, воплощённый из моих собственных воспоминаний.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 10
- },
- {
-  "id": "script_050:0011",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Here, Seira was my delusion.{{TAG_01}}",
-  "jp": "そして星来は、僕の妄想で。\\p;",
-  "ru": "Здесь Сэйра была моей галлюцинацией.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 11
- },
- {
-  "id": "script_050:0012",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And I wasn’t planning on killing her anymore.{{TAG_01}}",
-  "jp": "僕はもう、星来を殺すつもりはないから。\\p;",
-  "ru": "И я больше не собирался её убивать.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 12
- },
- {
-  "id": "script_050:0013",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I closed my eyes.{{TAG_01}}",
-  "jp": "目を閉じる。\\p;",
-  "ru": "Я закрыл глаза.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 13
- },
- {
-  "id": "script_050:0014",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I could feel a lukewarm breeze blowing past.{{TAG_01}}",
-  "jp": "感じるのは、吹き抜けていく生ぬるい風。\\p;",
-  "ru": "Я чувствовал, как мимо пролетает тёплый ветерок.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 14
- },
- {
-  "id": "script_050:0015",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And I could feel the warmth of Nanami’s hand grasping my own.{{TAG_01}}",
-  "jp": "それと、握りしめた七海の手の温かさ。\\p;",
-  "ru": "И чувствовал тепло руки Нанами, сжимающей мою.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 15
- },
- {
-  "id": "script_050:0016",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I had to face myself.{{TAG_01}}",
-  "jp": "自分の心と向き合うんだ。\\p;",
-  "ru": "Надо встретиться лицом к лицу с самим собой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 16
- },
- {
-  "id": "script_050:0017",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Seira...</i_block>{{TAG_01}}",
-  "jp": "――星来。\\p;",
-  "ru": "<i_block>Сэйра...</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 17
- },
- {
-  "id": "script_050:0018",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>I</i_block> <i_block>want</i_block> <i_block>to</i_block> <i_block>see</i_block> <i_block>you.</i_block>{{TAG_01}}",
-  "jp": "僕は、君に会いたい。\\p;",
-  "ru": "<i_block>Я</i_block> <i_block>хочу</i_block> <i_block>увидеть</i_block> <i_block>тебя.</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 18
- },
- {
-  "id": "script_050:0019",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>I</i_block> <i_block>want</i_block> <i_block>to</i_block> <i_block>talk</i_block> <i_block>to</i_block> <i_block>you</i_block> <i_block>again.</i_block>{{TAG_01}}",
-  "jp": "君と、もう一度話したい。\\p;",
-  "ru": "<i_block>Я</i_block> <i_block>хочу</i_block> <i_block>снова</i_block> <i_block>поговорить</i_block> <i_block>с</i_block> <i_block>тобой.</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 19
- },
- {
-  "id": "script_050:0020",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>I</i_block> <i_block>won’t</i_block> <i_block>kill</i_block> <i_block>you.</i_block> <i_block>I</i_block> <i_block>don’t</i_block> want <i_block>to</i_block> <i_block>kill</i_block> <i_block>you.</i_block>{{TAG_01}}",
-  "jp": "僕は、君を殺さない。殺したくない。\\p;",
-  "ru": "<i_block>Я</i_block> <i_block>не</i_block> <i_block>убью</i_block> <i_block>тебя.</i_block> <i_block>Я</i_block> <i_block>не</i_block> хочу <i_block>убивать</i_block> <i_block>тебя.</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 20
- },
- {
-  "id": "script_050:0021",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>So</i_block> <i_block>please,</i_block> <i_block>from</i_block> <i_block>the</i_block> <i_block>bottom</i_block> <i_block>of</i_block> <i_block>my</i_block> <i_block>heart,</i_block> <i_block>come</i_block> <i_block>on</i_block> <i_block>out...</i_block>{{TAG_01}}",
-  "jp": "だから、頼むよ。どうか、出てきてくれ。\\p;",
-  "ru": "<i_block>Так</i_block> <i_block>что,</i_block> <i_block>пожалуйста,</i_block> <i_block>от</i_block> <i_block>всего</i_block> <i_block>сердца,</i_block> <i_block>выйди</i_block> <i_block>ко</i_block> <i_block>мне...</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 21
- },
- {
-  "id": "script_050:0022",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>...Seira,</i_block> <i_block>my</i_block> <i_block>beloved.</i_block>{{TAG_01}}",
-  "jp": "僕の、大好きな、星来。\\p;",
-  "ru": "<i_block>...Сэйра,</i_block> <i_block>моя</i_block> <i_block>любимая.</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 22
- },
- {
-  "id": "script_050:0023",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Seira...”{{TAG_01}}",
-  "jp": "〔拓巳〕「星来……」\\p;",
-  "ru": "〔Такуми〕«Сэйра...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 23
- },
- {
-  "id": "script_050:0024",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Seira!”{{TAG_01}}",
-  "jp": "〔拓巳〕「星来！」\\p;",
-  "ru": "〔Такуми〕«Сэйра!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 24
- },
- {
-  "id": "script_050:0025",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Seira... MY NUMBER-ONE WAIFU!”{{TAG_01}}",
-  "jp": "〔拓巳〕「星来は……僕の嫁だーっ！」\\p;",
-  "ru": "〔Такуми〕«Сэйра... МОЯ ВАЙФУ НОМЕР ОДИН!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 25
- },
- {
-  "id": "script_050:0026",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Oh, Takki... Thank you, ya big dum-dum☆”{{TAG_01}}",
-  "jp": "〔星来〕「ありがと、ぼけなす☆」\\p;",
-  "ru": "〔Сэйра〕«Спасибо, дуралей☆»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 26
- },
- {
-  "id": "script_050:0027",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...!”{{TAG_01}}",
-  "jp": "〔拓巳〕「……！」\\p;",
-  "ru": "〔Такуми〕«...!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 27
- },
- {
-  "id": "script_050:0028",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Seira...”{{TAG_01}}",
-  "jp": "〔拓巳〕「星来……」\\p;",
-  "ru": "〔Такуми〕«Сэйра...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 28
- },
- {
-  "id": "script_050:0029",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "There she was, right before my eyes. Seira.{{TAG_01}}",
-  "jp": "目の前に、星来がいた。\\p;",
-  "ru": "Вот она, прямо передо мной. Сэйра.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 29
- },
- {
-  "id": "script_050:0030",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It’d been a long time since I’d last heard that voice.{{TAG_01}}",
-  "jp": "久々に、その声を聞くことができた。\\p;",
-  "ru": "Я давно не слышал этого голоса.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 30
- },
- {
-  "id": "script_050:0031",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Her sad, melancholic expression was gone; now, she beamed at me with that same gentle smile I knew so well.{{TAG_01}}",
-  "jp": "悲しげな表情ではなく、僕がよく知る優しい笑顔で、微笑みかけてくれていた。\\p;",
-  "ru": "Печальное, меланхоличное выражение исчезло; теперь она сияла той самой нежной улыбкой, которую я так хорошо знал.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 31
- },
- {
-  "id": "script_050:0032",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I’m sorry, Seira...”{{TAG_01}}",
-  "jp": "〔拓巳〕「ゴメン、星来……」\\p;",
-  "ru": "〔Такуми〕«Прости, Сэйра...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 32
- },
- {
-  "id": "script_050:0033",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I’m sorry I tried to abandon you...”{{TAG_01}}",
-  "jp": "〔拓巳〕「僕は、君を、捨てようとしてた……」\\p;",
-  "ru": "〔Такуми〕«Прости, что пытался тебя бросить...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 33
- },
- {
-  "id": "script_050:0034",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...No. I already abandoned you once...”{{TAG_01}}",
-  "jp": "〔拓巳〕「いや、すでに１回、捨てたんだよね……」\\p;",
-  "ru": "〔Такуми〕«...Нет. Я ведь уже однажды тебя бросил...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 34
- },
- {
-  "id": "script_050:0035",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "In the Shibuya that had been destroyed by the earthquake...{{TAG_01}}",
-  "jp": "地震で崩壊した、あの渋谷で。\\p;",
-  "ru": "В той Сибуе, разрушенной землетрясением...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 35
- },
- {
-  "id": "script_050:0036",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...I’d dropped the Post-Awakening Version figure I had been holding onto.{{TAG_01}}",
-  "jp": "僕は、持っていた覚醒後バージョンのフィギュアを落としてしまった。\\p;",
-  "ru": "...я уронил фигурку версии «после пробуждения», которую держал в руках.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 36
- },
- {
-  "id": "script_050:0037",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I’d then gone on to fight multiple copies of Seira in the subway, all while they’d continued to multiply and multiply...{{TAG_01}}",
-  "jp": "それに、地下鉄のトンネルで、無数に増殖した星来と戦った。\\p;",
-  "ru": "А ещё я сражался с бесчисленными копиями Сэйры в туннелях метро.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 37
- },
- {
-  "id": "script_050:0038",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I can’t believe I did that... After all, I genuinely believe...”{{TAG_01}}",
-  "jp": "〔拓巳〕「だけど、やっぱり僕は……」\\p;",
-  "ru": "〔Такуми〕«Не верится, что я так поступил... Но всё же я искренне верю...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 38
- },
- {
-  "id": "script_050:0039",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...you’re the sole reason why I’ve even stayed alive this long.”{{TAG_01}}",
-  "jp": "〔拓巳〕「星来がいたから、ここまで生きてこられたんだと思う」\\p;",
-  "ru": "〔Такуми〕«...что только благодаря тебе я прожил так долго.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 39
- },
- {
-  "id": "script_050:0040",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“You’re my rock, Seira.”{{TAG_01}}",
-  "jp": "〔拓巳〕「星来が、僕の心の支えだったんだ」\\p;",
-  "ru": "〔Такуми〕«Ты — моя опора, Сэйра.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 40
- },
- {
-  "id": "script_050:0041",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I can’t abandon you. Not my precious, precious waifu...”{{TAG_01}}",
-  "jp": "〔拓巳〕「そんな大事な“嫁”を、捨てることなんて、できないよ……」\\p;",
-  "ru": "〔Такуми〕«Я не могу тебя бросить. Такую драгоценную, драгоценную вайфу...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 41
- },
- {
-  "id": "script_050:0042",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Ever since I was born, I’ve been an {{TAG_01}}otaku freak{{TAG_02}}. I love 2D with all my heart.”{{TAG_03}}",
-  "jp": "〔拓巳〕「僕は、生まれながらの\\c:$W(45);キモオタ\\c:0;で、二次元が大好きな男だ」\\p;",
-  "ru": "〔Такуми〕«Я с рождения {{TAG_01}}кимо-отаку{{TAG_02}}, мужик, влюблённый в 2D всей душой.{{TAG_03}}»",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 42
- },
- {
-  "id": "script_050:0043",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“So I won’t kill you, Seira. And I never will.”{{TAG_01}}",
-  "jp": "〔拓巳〕「だから、僕は星来を殺さない」\\p;",
-  "ru": "〔Такуми〕«Поэтому я не убью тебя, Сэйра. И никогда не убью.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 43
- },
- {
-  "id": "script_050:0044",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I want you home with me, where you belong.”{{TAG_01}}",
-  "jp": "〔拓巳〕「一緒に、帰ろう、星来……！」\\p;",
-  "ru": "〔Такуми〕«Я хочу, чтобы ты была дома. Со мной, где твоё место.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 44
- },
- {
-  "id": "script_050:0045",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Now... let’s go home together, Seira...!”{{TAG_01}}",
-  "jp": "〔拓巳〕「僕と一緒に、帰ってほしい……！」\\p;",
-  "ru": "〔Такуми〕«А теперь... я хочу, чтобы ты пошла домой... вместе со мной...!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 45
- },
- {
-  "id": "script_050:0046",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I extended my hand toward her.{{TAG_01}}",
-  "jp": "星来へと、手を差し出す。\\p;",
-  "ru": "Я протянул ей руку.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 46
- },
- {
-  "id": "script_050:0047",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And when I did...{{TAG_01}}",
-  "jp": "その手を、星来は――\\p;",
-  "ru": "И когда я это сделал...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 47
- },
- {
-  "id": "script_050:0048",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“...Of course, pumpkin. Nothin’ would make me happier!”{{TAG_01}}",
-  "jp": "〔星来〕「……うん。喜んで」\\p;",
-  "ru": "〔Сэйра〕«...Конечно, лапушка. Для меня нет ничего радостнее!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 48
- },
- {
-  "id": "script_050:0049",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...she took it in both of hers and squeezed it.{{TAG_01}}",
-  "jp": "両手で包み込むようにして、握ってくれた。\\p;",
-  "ru": "...она взяла её обеими руками и сжала.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 49
- },
- {
-  "id": "script_050:0050",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Seira...”{{TAG_01}}",
-  "jp": "〔拓巳〕「星来……」\\p;",
-  "ru": "〔Такуми〕«Сэйра...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 50
- },
- {
-  "id": "script_050:0051",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Gosh, I’ve wanted to talk to ya for what feels like forever, Takki.”{{TAG_01}}",
-  "jp": "〔星来〕「やっと、タッキーとお話できた」\\p;",
-  "ru": "〔Сэйра〕«Ох, Такки... Кажется, я целую вечность ждала, чтобы с тобой поболтать.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 51
- },
- {
-  "id": "script_050:0052",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“You’ve got no idea how darn lonely I’ve been!”{{TAG_01}}",
-  "jp": "〔星来〕「寂しかったんだから」\\p;",
-  "ru": "〔Сэйра〕«Ты даже не представляешь, как мне было тоскливо!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 52
- },
- {
-  "id": "script_050:0053",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“But thank you so much, Takki... For not rejecting me, I mean.”{{TAG_01}}",
-  "jp": "〔星来〕「ありがとね。あたしのこと、否定しないでくれて」\\p;",
-  "ru": "〔Сэйра〕«Но спасибо тебе огромное, Такки... За то, что не отверг меня.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 53
- },
- {
-  "id": "script_050:0054",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“I always believed in ya, snookums.”{{TAG_01}}",
-  "jp": "〔星来〕「あたしさ、ずっとタッキーのこと信じてた」\\p;",
-  "ru": "〔Сэйра〕«Я всегда в тебя верила, лапушка.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 54
- },
- {
-  "id": "script_050:0055",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“I never stopped believin’ that one day you’d let me come back to ya!”{{TAG_01}}",
-  "jp": "〔星来〕「きっと、タッキーのところに戻れるって、信じてた」\\p;",
-  "ru": "〔Сэйра〕«Я никогда не переставала верить, что однажды ты позволишь мне вернуться к тебе!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 55
- },
- {
-  "id": "script_050:0056",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Still holding my hand, Seira suddenly moved her face in close.{{TAG_01}}",
-  "jp": "と、星来は僕の手をつかんだまま、顔を寄せてきた。\\p;",
-  "ru": "Всё ещё сжимая мою руку, Сэйра вдруг придвинула лицо вплотную.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 56
- },
- {
-  "id": "script_050:0057",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Hey, Takki? I think... it’s right about time for a kiss...”{{TAG_01}}",
-  "jp": "〔星来〕「ねえ、タッキー……キスして」\\p;",
-  "ru": "〔Сэйра〕«Эй, Такки? Кажется... самое время для поцелуя...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 57
- },
- {
-  "id": "script_050:0058",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Wha— Wait, we—”{{TAG_01}}",
-  "jp": "〔拓巳〕「え、ちょっ……」\\p;",
-  "ru": "〔Такуми〕«Э-э... Погоди, мы же...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 58
- },
- {
-  "id": "script_050:0059",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“S-Stop!”{{TAG_01}}",
-  "jp": "〔七海〕「ダ、ダメー！」\\p;",
-  "ru": "〔Нанами〕«Н-нельзя!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 59
- },
- {
-  "id": "script_050:0060",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Nanami immediately intervened.{{TAG_01}}",
-  "jp": "七海が慌てて割って入ってくる。\\p;",
-  "ru": "Нанами тут же вмешалась.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 60
- },
- {
-  "id": "script_050:0061",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“That’s a huge no from me!”{{TAG_01}}",
-  "jp": "〔七海〕「そんなの、ダメだよっ」\\p;",
-  "ru": "〔Нанами〕«Я категорически против!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 61
- },
- {
-  "id": "script_050:0062",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Whaaat? Why can’t I smooch my snookums, you party pooper?”{{TAG_01}}",
-  "jp": "〔星来〕「えー？　なんで？」\\p;",
-  "ru": "〔Сэйра〕«Чего-о? И почему это я не могу чмокнуть моего лапушку, а, вредина?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 62
- },
- {
-  "id": "script_050:0063",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“B-Because he’s <i_block>my</i_block> big bro, that’s why!”{{TAG_01}}",
-  "jp": "〔七海〕「だ、だって、おにぃは、ナナのおにぃだもんっ」\\p;",
-  "ru": "〔Нанами〕«П-потому что он <i_block>мой</i_block> братец, вот почему!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 63
- },
- {
-  "id": "script_050:0064",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“I know he loves you too, but...”{{TAG_01}}",
-  "jp": "〔七海〕「おにぃが星来さんのことを好きなのは、認めるけど――」\\p;",
-  "ru": "〔Нанами〕«Я знаю, что он тебя тоже любит, но...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 64
- },
- {
-  "id": "script_050:0065",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“I wanna stay his favorite!”{{TAG_01}}",
-  "jp": "〔七海〕「おにぃの一番は、ナナでいてほしいんだもんっ」\\p;",
-  "ru": "〔Нанами〕«Я хочу быть у него на первом месте!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 65
- },
- {
-  "id": "script_050:0066",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“So I’m sorry, but kissing is off-limits!”{{TAG_01}}",
-  "jp": "〔七海〕「だから、キスはダメ！」\\p;",
-  "ru": "〔Нанами〕«Так что извини, но поцелуи — нельзя!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 66
- },
- {
-  "id": "script_050:0067",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Nanami...”{{TAG_01}}",
-  "jp": "〔拓巳〕「七海……」\\p;",
-  "ru": "〔Такуми〕«Нанами...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 67
- },
- {
-  "id": "script_050:0068",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Big Bro...”{{TAG_01}}",
-  "jp": "〔七海〕「おにぃ……」\\p;",
-  "ru": "〔Нанами〕«Братец...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 68
- },
- {
-  "id": "script_050:0069",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Nice. Greatest Freakout Ever: Little Sister Edition.”{{TAG_01}}",
-  "jp": "〔拓巳〕「それにしてもこの妹、必死すぎである」\\p;",
-  "ru": "〔Такуми〕«Класс. Величайшая истерика всех времён: версия “младшая сестра”.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 69
- },
- {
-  "id": "script_050:0070",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“...Huh?”{{TAG_01}}",
-  "jp": "〔七海〕「え……」\\p;",
-  "ru": "〔Нанами〕«...А?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 70
- },
- {
-  "id": "script_050:0071",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“If you wanna smooch so badly, I’ll give you as many as you want.”{{TAG_01}}",
-  "jp": "〔拓巳〕「そんなにチュッチュしたいなら、いくらでもしてやるのに」\\p;",
-  "ru": "〔Такуми〕«Если уж тебе так сильно хочется чмокаться, я тебе сколько угодно дам.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 71
- },
- {
-  "id": "script_050:0072",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“It’s not like kisses run out or anything. I promise you, I am <i_block>very</i_block> okay with making out with both of you.”{{TAG_01}}",
-  "jp": "〔拓巳〕「減るもんじゃないしね。僕は、ふたりとも受け入れＯＫですよー」\\p;",
-  "ru": "〔Такуми〕«Их не убудет. Уверяю тебя, я <i_block>совершенно</i_block> не против целоваться с вами обеими.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 72
- },
- {
-  "id": "script_050:0073",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“As long as I give you both an equal number of kisses, there’s no problem, right?”{{TAG_01}}",
-  "jp": "〔拓巳〕「星来にも七海にも、同じ回数だけすれば問題なくね？」\\p;",
-  "ru": "〔Такуми〕«Если я буду целовать вас обеих одинаковое число раз, то никаких проблем, да?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 73
- },
- {
-  "id": "script_050:0074",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“So yeah, don’t be jealous, Nanami.”{{TAG_01}}",
-  "jp": "〔拓巳〕「だから、妬くなよ七海」\\p;",
-  "ru": "〔Такуми〕«Так что давай, не ревнуй, Нанами.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 74
- },
- {
-  "id": "script_050:0075",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Just come to me and say, ‘Please, Big Bro, I’m desperate—just smooch me already!’ and I’ll give you as many kisses as your heart desires, fuhihi.”{{TAG_01}}",
-  "jp": "〔拓巳〕「“おにぃのチュッチュがほしいよぅ”とおねだりすれば、いくらでもキスしてやるよ、ふひひ」\\p;",
-  "ru": "〔Такуми〕«Просто скажи: “Братец, ну поцелуй же меня, я не выдержу!” — и получишь столько поцелуев, сколько пожелает твоё сердечко, фухихи.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 75
- },
- {
-  "id": "script_050:0076",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Grrr...!”{{TAG_01}}",
-  "jp": "〔七海〕「んむぅ……！」\\p;",
-  "ru": "〔Нанами〕«Р-р-р...!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 76
- },
- {
-  "id": "script_050:0077",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“You big jerk! I hope you die! I hope you get kissed so hard that you can’t breathe and you suffocate and die!”{{TAG_01}}",
-  "jp": "〔七海〕「おにぃのバカ！　死んじゃえ！　鼻を塞がれながらキスされて、窒息死しちゃえー！」\\p;",
-  "ru": "〔Нанами〕«Дурак! Чтоб ты сдох! Чтоб тебя зацеловали до удушья, и ты задохнулся и сдох!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 77
- },
- {
-  "id": "script_050:0078",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“O-Okay, who’s the one kissing me, though?”{{TAG_01}}",
-  "jp": "〔拓巳〕「キ、キスの相手は誰ですか？」\\p;",
-  "ru": "〔Такуми〕«Л-ладно, а целовать-то меня кто будет?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 78
- },
- {
-  "id": "script_050:0079",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“...Seira-san.”{{TAG_01}}",
-  "jp": "〔七海〕「……星来さん」\\p;",
-  "ru": "〔Нанами〕«...Сэйра-сан.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 79
- },
- {
-  "id": "script_050:0080",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“I’d be right happy to☆”{{TAG_01}}",
-  "jp": "〔星来〕「あたしはＯＫだよ☆」\\p;",
-  "ru": "〔Сэйра〕«Да мне-то без проблем☆»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 80
- },
- {
-  "id": "script_050:0081",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Ah...! Ugh, no, that still sucks! Fine, I’ll do it myself!”{{TAG_01}}",
-  "jp": "〔七海〕「あ、やっぱダメ……。ナナが、キスする……」\\p;",
-  "ru": "〔Нанами〕«Ах...! Нет, так тоже не пойдёт! Ладно, Нана сама его поцелует!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 81
- },
- {
-  "id": "script_050:0082",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“So you’re gonna suffocate me to death?”{{TAG_01}}",
-  "jp": "〔拓巳〕「そして僕を窒息死させるのか？」\\p;",
-  "ru": "〔Такуми〕«То есть ты меня удушишь до смерти?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 82
- },
- {
-  "id": "script_050:0083",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Nnnnn...!”{{TAG_01}}",
-  "jp": "〔七海〕「……むぅ〜〜」\\p;",
-  "ru": "〔Нанами〕«Мм-м-м...!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 83
- },
- {
-  "id": "script_050:0084",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Nanami’s face turned beet red in both embarrassment and a slight tinge of frustration.{{TAG_01}}",
-  "jp": "七海は顔を真っ赤にして、悔しそうにしている。\\p;",
-  "ru": "Нанами покраснела до ушей — от смущения и лёгкой досады.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 84
- },
- {
-  "id": "script_050:0085",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>O</i_block> <i_block>little</i_block> <i_block>sister</i_block> <i_block>mine...</i_block> <i_block>How</i_block> <i_block>adorable</i_block> <i_block>you</i_block> <i_block>are...</i_block>{{TAG_01}}",
-  "jp": "……かわいいなあ、我が妹は。\\p;",
-  "ru": "<i_block>О</i_block> <i_block>младшая</i_block> <i_block>сестрёнка</i_block> <i_block>моя...</i_block> <i_block>До</i_block> <i_block>чего</i_block> <i_block>же</i_block> <i_block>ты мила...</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 85
- },
- {
-  "id": "script_050:0086",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Nanamicchi! Nanamicchi!”{{TAG_01}}",
-  "jp": "〔星来〕「七海っち七海っち」\\p;",
-  "ru": "〔Сэйра〕«Нанамиччи! Нанамиччи!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 86
- },
- {
-  "id": "script_050:0087",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“What wouldja do if I told ya... that Takki and I kissing is exactly the thing that’s gonna break him free?”{{TAG_01}}",
-  "jp": "〔星来〕「あのね、あたしとタッキーがキスすることで、この世界から抜け出せるんだよって言ったら、どうする？」\\p;",
-  "ru": "〔Сэйра〕«А что бы ты сделала, если б я сказала... что поцелуй Такки со мной — это как раз то, что его отсюда вытащит?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 87
- },
- {
-  "id": "script_050:0088",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi/Nanami",
-  "speaker_jp": "拓巳・七海",
-  "en": "〔Takumi/Nanami〕“What?!”{{TAG_01}}{{TAG_02}}“What?!”{{TAG_03}}",
-  "jp": "〔拓巳・七海〕「えっ？」\\n;\\ls;「えっ？」\\p;",
-  "ru": "〔Такуми・Нанами〕«А?»{{TAG_01}}{{TAG_02}}«А?»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\n;",
-   "{{TAG_02}}": "\\ls;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 88
- },
- {
-  "id": "script_050:0089",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Is that true?”{{TAG_01}}",
-  "jp": "〔七海〕「それ、ホント？」\\p;",
-  "ru": "〔Нанами〕«Это правда?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 89
- },
- {
-  "id": "script_050:0090",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“So true love’s kiss is the only thing that can break the curse, huh? Seems legit.”{{TAG_01}}",
-  "jp": "〔拓巳〕「それが、呪いを解くための方法なんですね、分かります」\\p;",
-  "ru": "〔Такуми〕«Значит, поцелуй истинной любви — единственный способ снять проклятие? Звучит правдоподобно.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 90
- },
- {
-  "id": "script_050:0091",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“You got it, hot stuff!”{{TAG_01}}",
-  "jp": "〔星来〕「そういうこと」\\p;",
-  "ru": "〔Сэйра〕«Угадал, красавчик!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 91
- },
- {
-  "id": "script_050:0092",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Wait,</i_block> <i_block>I</i_block> <i_block>was</i_block> <i_block>joking!</i_block> <i_block>Is</i_block> <i_block>that</i_block> <i_block>actually</i_block> <i_block>how</i_block> <i_block>it</i_block> <i_block>works?!</i_block>{{TAG_01}}",
-  "jp": "ちょ、そういうことなのかよ！　ただの冗談だと思ったのに。\\p;",
-  "ru": "<i_block>Погоди,</i_block> <i_block>я</i_block> <i_block>же</i_block> <i_block>шутил!</i_block> <i_block>Оно</i_block> <i_block>правда</i_block> <i_block>так</i_block> <i_block>и</i_block> <i_block>работает</i_block> <i_block>?!</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 92
- },
- {
-  "id": "script_050:0093",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>W-Well,</i_block> <i_block>that</i_block> <i_block>definitely</i_block> <i_block>tracks,</i_block> <i_block>considering</i_block> <i_block>it’s</i_block> <i_block>my</i_block> <i_block>image</i_block> <i_block>world</i_block> <i_block>and</i_block> <i_block>all.</i_block> <i_block>Everything</i_block> <i_block>runs</i_block> <i_block>on</i_block> <i_block>porn</i_block> <i_block>and</i_block> <i_block>fantasy</i_block> <i_block>logic...</i_block> {{TAG_01}}<i_block>but</i_block> <i_block>that’s</i_block> <i_block>what’s</i_block> <i_block>so</i_block> <i_block>good</i_block> <i_block>about</i_block> <i_block>it</i_block>{{TAG_02}}<i_block>!</i_block> <i_block>It</i_block> <i_block>was</i_block> <i_block>totally,</i_block> <i_block>authentically</i_block> <i_block>me—the</i_block> <i_block>best</i_block> {{TAG_03}}<i_block>otaku</i_block> <i_block>freak</i_block>{{TAG_04}} <i_block>who</i_block> <i_block>ever</i_block> {{TAG_05}}<i_block>otaku</i_block> <i_block>freak</i_block>{{TAG_06}}<i_block>ed.</i_block>{{TAG_07}}",
-  "jp": "さ、さすが、僕の心象世界と言うべきか……。なにもかも、変態だ。だがそれがいい。それでこそ僕。まさに\\c:$W(45);キモオタ\\c:0;の中の\\c:$W(45);キモオタ\\c:0;。\\p;",
-  "ru": "<i_block>Н-ну,</i_block> <i_block>оно</i_block> <i_block>и</i_block> <i_block>верно,</i_block> <i_block>если</i_block> <i_block>это</i_block> <i_block>мир</i_block> <i_block>моего</i_block> <i_block>воображения</i_block> <i_block>и</i_block> <i_block>всякое.</i_block> <i_block>Всё</i_block> <i_block>работает</i_block> <i_block>на</i_block> <i_block>порно</i_block> <i_block>и</i_block> <i_block>фантазийной</i_block> <i_block>логике...</i_block>{{TAG_01}}<i_block>но</i_block> <i_block>именно</i_block> <i_block>это</i_block> <i_block>так</i_block> <i_block>хорошо</i_block> <i_block>в</i_block> <i_block>ней</i_block>{{TAG_02}}<i_block>!</i_block> <i_block>Это</i_block> <i_block>был</i_block> <i_block>абсолютно,</i_block> <i_block>подлинно</i_block> <i_block>я—</i_block> <i_block>лучший</i_block> {{TAG_03}}<i_block>отаку</i_block> <i_block>задрот</i_block>{{TAG_04}} <i_block>который</i_block> <i_block>когда-либо</i_block> {{TAG_05}}<i_block>отаку</i_block> <i_block>задрот</i_block>{{TAG_06}}<i_block>ил.</i_block>{{TAG_07}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\c:$W(46);",
-   "{{TAG_04}}": "\\c:0;",
-   "{{TAG_05}}": "\\c:$W(45);",
-   "{{TAG_06}}": "\\c:0;",
-   "{{TAG_07}}": "\\p;"
-  },
-  "line": 93
- },
- {
-  "id": "script_050:0094",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Nanamicchi, you want Takki to break outta this world too, don’tcha?”{{TAG_01}}",
-  "jp": "〔星来〕「七海っちも、タッキーにこの世界から脱出してほしいっしょ？」\\p;",
-  "ru": "〔Сэйра〕«Нанамиччи тоже ведь хочет, чтобы Такки вырвался из этого мира, да?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 94
- },
- {
-  "id": "script_050:0095",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“’Cause if we don’t do nothin’ soon, Takki’s gonna be in danger.”{{TAG_01}}",
-  "jp": "〔星来〕「このままじゃ、タッキーは危ないわけだし」\\p;",
-  "ru": "〔Сэйра〕«А то, если ничего не делать, Такки ведь окажется в опасности.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 95
- },
- {
-  "id": "script_050:0096",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I was? What was she talking about?{{TAG_01}}",
-  "jp": "危ない？　なんのことだ？\\p;",
-  "ru": "В опасности? О чём это она?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 96
- },
- {
-  "id": "script_050:0097",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“The kiss... Is it on the lips?”{{TAG_01}}",
-  "jp": "〔七海〕「それって……唇へのキス？」\\p;",
-  "ru": "〔Нанами〕«Тот поцелуй... в губы?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 97
- },
- {
-  "id": "script_050:0098",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Nope! On the cheek is A-okay☆”{{TAG_01}}",
-  "jp": "〔星来〕「ほっぺでも大丈夫だよ☆」\\p;",
-  "ru": "〔Сэйра〕«Не-а! По щеке тоже можно☆»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 98
- },
- {
-  "id": "script_050:0099",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“...”{{TAG_01}}",
-  "jp": "〔七海〕「…………」\\p;",
-  "ru": "〔Нанами〕«...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 99
- },
- {
-  "id": "script_050:0100",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Okay, fine... Seira-san, you can kiss the brother.”{{TAG_01}}",
-  "jp": "〔七海〕「分かったよ……。星来さん、おにぃと、キスしてあげて」\\p;",
-  "ru": "〔Нанами〕«Ладно, хорошо... Сэйра-сан, поцелуй братца.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 100
- },
- {
-  "id": "script_050:0101",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I’m gonna get a kiss from Seira? Aah, is this how it feels to have won at life...?”{{TAG_01}}",
-  "jp": "〔拓巳〕「星来とキスできるなんて、幸せだなあ」\\p;",
-  "ru": "〔Такуми〕«Меня поцелует Сэйра? Ах, вот как это — выиграть в жизни...?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 101
- },
- {
-  "id": "script_050:0102",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“<i_block>You</i_block> shut up, you big jerk! And stop smiling like an idiot!”{{TAG_01}}",
-  "jp": "〔七海〕「バカおにぃ！　ヘラヘラしてる場合じゃないでしょ！」\\p;",
-  "ru": "〔Нанами〕«<i_block>Ты</i_block> заткнись, дурак! И хватит лыбиться как идиот!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 102
- },
- {
-  "id": "script_050:0103",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“{{TAG_01}}Soz{{TAG_02}}, fuhihi.”{{TAG_03}}",
-  "jp": "〔拓巳〕「サーセン、ふひひ」\\p;",
-  "ru": "〔Такуми〕«{{TAG_01}}Сорян{{TAG_02}}, фухихи.{{TAG_03}}»",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 103
- },
- {
-  "id": "script_050:0104",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“All righty then, it’s settled♪”{{TAG_01}}",
-  "jp": "〔星来〕「じゃあ、決まりだね♪」\\p;",
-  "ru": "〔Сэйра〕«Ну что ж, решено♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 104
- },
- {
-  "id": "script_050:0105",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“W-Wait!”{{TAG_01}}",
-  "jp": "〔七海〕「あ、待って」\\p;",
-  "ru": "〔Нанами〕«П-погоди!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 105
- },
- {
-  "id": "script_050:0106",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“I’ll... kiss him too...”{{TAG_01}}",
-  "jp": "〔七海〕「ナナも、一緒にキスする……」\\p;",
-  "ru": "〔Нанами〕«Нана... тоже поцелует...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 106
- },
- {
-  "id": "script_050:0107",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...!”{{TAG_01}}",
-  "jp": "〔拓巳〕「……！」\\p;",
-  "ru": "〔Такуми〕«...!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 107
- },
- {
-  "id": "script_050:0108",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Wh-Whoa, was she really <i_block>that</i_block> into me?{{TAG_01}}",
-  "jp": "こ、こいつ、デレすぎじゃね……？\\p;",
-  "ru": "Э-это она что, <i_block>настолько</i_block> по мне растаяла?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 108
- },
- {
-  "id": "script_050:0109",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“If it’s on the cheek, we can time it and kiss him at the same time, right?”{{TAG_01}}",
-  "jp": "〔七海〕「ほっぺなら、同時にキスできるでしょ？」\\p;",
-  "ru": "〔Нанами〕«По щеке ведь можно поцеловать одновременно, да?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 109
- },
- {
-  "id": "script_050:0110",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Sure! That sound good to you, Takki-poo?”{{TAG_01}}",
-  "jp": "〔星来〕「タッキー、こう言ってるけど、どうする？」\\p;",
-  "ru": "〔Сэйра〕«Конечно! Такки, она дело говорит, как ты?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 110
- },
- {
-  "id": "script_050:0111",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“DO YOU EVEN NEED TO ASK?! Just shut up and do it already—we only have five minutes till this planet explodes!”{{TAG_01}}",
-  "jp": "〔拓巳〕「早くしろ！　間に合わなくなっても知らんぞー！」\\p;",
-  "ru": "〔Такуми〕«ДА ТЕБЕ ЧТО, СПРАШИВАТЬ НУЖНО?! Молчи и давай уже — у нас всего пять минут, пока эта планета не взорвалась!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 111
- },
- {
-  "id": "script_050:0112",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Haha! Look at my pumpkin so full of energy☆”{{TAG_01}}",
-  "jp": "〔星来〕「あは☆　やる気満々だね」\\p;",
-  "ru": "〔Сэйра〕«Ахаха! Смотри, мой тыковка так и пышет энергией☆»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 112
- },
- {
-  "id": "script_050:0113",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“You big jerk...!”{{TAG_01}}",
-  "jp": "〔七海〕「おにぃのバカ……」\\p;",
-  "ru": "〔Нанами〕«Братец-дурак...!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 113
- },
- {
-  "id": "script_050:0114",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Nanami came up to me and clung to my arm.{{TAG_01}}",
-  "jp": "七海は僕の腕にしがみついてくる。\\p;",
-  "ru": "Нанами подошла ко мне и вцепилась в мою руку.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 114
- },
- {
-  "id": "script_050:0115",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Seira slid right up next to me and wrapped herself around the arm Nanami wasn’t attached to.{{TAG_01}}",
-  "jp": "星来もふわりと身を軽やかに滑らせ、七海とは逆の手に絡み付いてきた。\\p;",
-  "ru": "Сэйра тоже легко скользнула рядом и обвила мою вторую руку.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 115
- },
- {
-  "id": "script_050:0116",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "A bird in the hand might’ve been worth two in the bush... but look who already had two sexy birds right here. And I sure loved bush.{{TAG_01}}",
-  "jp": "まさに両手に華。\\p;",
-  "ru": "И впрямь — цветок в каждой руке.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 116
- },
- {
-  "id": "script_050:0117",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "To be loved on by both mai 2D waifu and my 3D waifu, who was also my sister... I’d finally reached true happiness.{{TAG_01}}",
-  "jp": "二次元の嫁と、三次元の嫁であり妹、ふたりに言い寄られるなんて、僕は今、最高に幸せだ。\\p;",
-  "ru": "Быть любимым своей 2D-вайфу и 3D-вайфу, которая к тому же сестра... вот она, вершина счастья.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 117
- },
- {
-  "id": "script_050:0118",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Takki... Once ya wake up in reality, don’t forget to come and get me, okay?”{{TAG_01}}",
-  "jp": "〔星来〕「タッキー、現実に目が覚めても、きっとあたしのこと、迎えに来てね」\\p;",
-  "ru": "〔Сэйра〕«Такки... Когда проснёшься в реальности, обязательно приходи за мной, ладно?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 118
- },
- {
-  "id": "script_050:0119",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“How else am I gonna keep watchin’ over my happy li’l Takki and Nanamicchi?”{{TAG_01}}",
-  "jp": "〔星来〕「あたしは、幸せそうなタッキーと七海っちを、ずっと見守っていたいんさ」\\p;",
-  "ru": "〔Сэйра〕«Как ещё мне приглядывать за моими счастливыми Такки и Нанамиччи?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 119
- },
- {
-  "id": "script_050:0120",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Seira-san...”{{TAG_01}}",
-  "jp": "〔七海〕「星来さん……」\\p;",
-  "ru": "〔Нанами〕«Сэйра-сан…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 120
- },
- {
-  "id": "script_050:0121",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I won’t forget.”{{TAG_01}}",
-  "jp": "〔拓巳〕「分かったよ」\\p;",
-  "ru": "〔Такуми〕«Я не забуду.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 121
- },
- {
-  "id": "script_050:0122",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Seira was most likely waiting for me inside my destroyed room in the collapsed Shibuya.{{TAG_01}}",
-  "jp": "きっと、崩壊した渋谷の、めちゃくちゃになった僕の部屋で、星来が僕を待っているはずだ。\\p;",
-  "ru": "Наверное, Сэйра ждёт меня в разрушенной комнате в обвалившейся Сибуе.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 122
- },
- {
-  "id": "script_050:0123",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“It’ll be one of the first things I do. You have my word.”{{TAG_01}}",
-  "jp": "〔拓巳〕「必ず、迎えに行く」\\p;",
-  "ru": "〔Такуми〕«Это будет первым, что я сделаю. Обещаю.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 123
- },
- {
-  "id": "script_050:0124",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Yippee☆”{{TAG_01}}",
-  "jp": "〔星来〕「うん☆」\\p;",
-  "ru": "〔Сэйра〕«Ура☆»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 124
- },
- {
-  "id": "script_050:0125",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Okay, Big Bro. Don’t move.”{{TAG_01}}",
-  "jp": "〔七海〕「おにぃ、じっとして」\\p;",
-  "ru": "〔Нанами〕«Ладно, братец. Не двигайся.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 125
- },
- {
-  "id": "script_050:0126",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>All</i_block> <i_block>right.</i_block> <i_block>It’s</i_block> <i_block>time</i_block> <i_block>to</i_block> <i_block>go</i_block> <i_block>home.</i_block>{{TAG_01}}",
-  "jp": "さあ、帰ろう。\\p;",
-  "ru": "<i_block>Ну</i_block> <i_block>всё.</i_block> <i_block>Пора</i_block> <i_block>домой.</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 126
- },
- {
-  "id": "script_050:0127",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Back</i_block> <i_block>to</i_block> <i_block>the</i_block> <i_block>collapsed</i_block> <i_block>Shibuya.</i_block>{{TAG_01}}",
-  "jp": "あの、崩壊した渋谷へ。\\p;",
-  "ru": "<i_block>Назад,</i_block> <i_block>в</i_block> <i_block>обвалившуюся</i_block> <i_block>Сибуя.</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 127
- },
- {
-  "id": "script_050:0128",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Back</i_block> <i_block>to</i_block> <i_block>the</i_block> <i_block>Shibuya</i_block> <i_block>we</i_block> <i_block>live</i_block> <i_block>in.</i_block>{{TAG_01}}",
-  "jp": "僕らが生きている、あの渋谷へ。\\p;",
-  "ru": "<i_block>Туда,</i_block> <i_block>в</i_block> <i_block>Сибуя,</i_block> <i_block>где</i_block> <i_block>мы</i_block> <i_block>живём.</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 128
- },
- {
-  "id": "script_050:0129",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Seira and Nanami got up on their tiptoes and drew close to me.{{TAG_01}}",
-  "jp": "星来と七海が、背伸びして顔を寄せてきた。\\p;",
-  "ru": "Сэйра и Нанами приподнялись на цыпочки и приблизили лица ко мне.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 129
- },
- {
-  "id": "script_050:0130",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira",
-  "speaker_jp": "星来",
-  "en": "〔Seira〕“Takki...”{{TAG_01}}",
-  "jp": "〔星来〕「タッキー……」\\p;",
-  "ru": "〔Сэйра〕«Такки…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 130
- },
- {
-  "id": "script_050:0131",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Nanami",
-  "speaker_jp": "七海",
-  "en": "〔Nanami〕“Big Bro...”{{TAG_01}}",
-  "jp": "〔七海〕「おにぃ……」\\p;",
-  "ru": "〔Нанами〕«Братец…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 131
- },
- {
-  "id": "script_050:0132",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "Seira/Nanami",
-  "speaker_jp": "星来・七海",
-  "en": "〔Seira/Nanami〕“I love you...”{{TAG_01}}{{TAG_02}}“I love you...”{{TAG_03}}",
-  "jp": "〔星来・七海〕「大好き……」\\n;\\ls;「大好き……」\\p;",
-  "ru": "〔Сэйра/Нанами〕«Люблю тебя…»{{TAG_01}}{{TAG_02}}«Люблю тебя…»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\n;",
-   "{{TAG_02}}": "\\ls;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 132
- },
- {
-  "id": "script_050:0133",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And with those three words from each of them, I received two kisses from my two most precious and irreplaceable girls.{{TAG_01}}",
-  "jp": "僕の、大切でかけがえのない、ふたりの女の子からの祝福の口づけ。\\p;",
-  "ru": "И с этими тремя словами от каждой я получил два поцелуя от двух самых дорогих и незаменимых девушек.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 133
- },
- {
-  "id": "script_050:0134",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "One was mai 2D waifu.{{TAG_01}}",
-  "jp": "ひとりは、二次元の嫁。\\p;",
-  "ru": "Одна — моя 2D-вайфу.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 134
- },
- {
-  "id": "script_050:0135",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The other was my 3D waifu, and my sister.{{TAG_01}}",
-  "jp": "ひとりは、三次元の嫁であり、妹。\\p;",
-  "ru": "Другая — моя 3D-вайфу и моя сестра.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 135
- },
- {
-  "id": "script_050:0136",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I felt both of their lips on my cheeks.{{TAG_01}}",
-  "jp": "左右の頬に、感じる。\\p;",
-  "ru": "Я чувствовал их губы на обеих щеках.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 136
- },
- {
-  "id": "script_050:0137",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "They were soft.{{TAG_01}}",
-  "jp": "柔らかで。\\p;",
-  "ru": "Мягкие.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 137
- },
- {
-  "id": "script_050:0138",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "They were warm.{{TAG_01}}",
-  "jp": "温かで。\\p;",
-  "ru": "Тёплые.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 138
- },
- {
-  "id": "script_050:0139",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It tickled.{{TAG_01}}",
-  "jp": "くすぐったい。\\p;",
-  "ru": "Щекотно.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 139
- },
- {
-  "id": "script_050:0140",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And with all those feelings burned into my memory eternal...{{TAG_01}}",
-  "jp": "その感触とともに――\\p;",
-  "ru": "И с этим ощущением, навеки врезанным в память…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 140
- },
- {
-  "id": "script_050:0141",
-  "file": "CHLCC_NA07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...the world was dyed a brilliant white as it gently collapsed around me.{{TAG_01}}",
-  "jp": "世界は、白く染まり、優しく崩壊した。\\p;",
-  "ru": "…мир окрасился в белый и мягко рассыпался вокруг меня.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 141
- }
+  {
+    "id": "script_050:0000",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "With that, we left my room.{{TAG_01}}",
+    "jp": "部屋の外に出る。\\p;",
+    "ru": "С этими словами мы вышли из моей комнаты.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 0
+  },
+  {
+    "id": "script_050:0001",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The moon shone brightly in the night sky.{{TAG_01}}",
+    "jp": "空には煌々と月が輝いていた。\\p;",
+    "ru": "В ночном небе ярко сияла луна.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 1
+  },
+  {
+    "id": "script_050:0002",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“So, where we heading?”{{TAG_01}}",
+    "jp": "〔七海〕「んで、どこに行くの？」\\p;",
+    "ru": "〔Нанами〕«Так куда мы идём?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 2
+  },
+  {
+    "id": "script_050:0003",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Nowhere. Here’s fine.”{{TAG_01}}",
+    "jp": "〔拓巳〕「どこにも行かないよ。ここでいい」\\p;",
+    "ru": "〔Такуми〕«Никуда. Здесь нормально.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 3
+  },
+  {
+    "id": "script_050:0004",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“What? Here?”{{TAG_01}}",
+    "jp": "〔七海〕「え？　ここ？」\\p;",
+    "ru": "〔Нанами〕«А? Здесь?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 4
+  },
+  {
+    "id": "script_050:0005",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Nanami cased out our surroundings.{{TAG_01}}",
+    "jp": "七海はキョロキョロと周囲を見回した。\\p;",
+    "ru": "Нанами завертела головой, озираясь по сторонам.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 5
+  },
+  {
+    "id": "script_050:0006",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Does that mean that she was right under our noses?”{{TAG_01}}",
+    "jp": "〔七海〕「こんな目と鼻の先にいたってこと？」\\p;",
+    "ru": "〔Нанами〕«То есть она была у нас прямо под носом?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 6
+  },
+  {
+    "id": "script_050:0007",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I already told you. Seira is everywhere.”{{TAG_01}}",
+    "jp": "〔拓巳〕「言っただろ。星来は、どこにでもいる」\\p;",
+    "ru": "〔Такуми〕«Я же говорил. Сэйра есть везде.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 7
+  },
+  {
+    "id": "script_050:0008",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Now that I had found the answer, the omnipresent 2D girl of my dreams should finally answer my call.{{TAG_01}}",
+    "jp": "今なら、遍在している星来は、呼べば応えるはず。\\p;",
+    "ru": "Теперь, когда я нашёл ответ, вездесущая 2D-девушка моей мечты наконец должна отозваться на мой зов.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 8
+  },
+  {
+    "id": "script_050:0009",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "After all, this was my image world.{{TAG_01}}",
+    "jp": "だって、ここは僕の心象世界。\\p;",
+    "ru": "Ведь это мой мир образов.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 9
+  },
+  {
+    "id": "script_050:0010",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "A world forged from my very memories.{{TAG_01}}",
+    "jp": "僕の記憶が具現化した世界。\\p;",
+    "ru": "Мир, воплощённый из моих собственных воспоминаний.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 10
+  },
+  {
+    "id": "script_050:0011",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Here, Seira was my delusion.{{TAG_01}}",
+    "jp": "そして星来は、僕の妄想で。\\p;",
+    "ru": "Здесь Сэйра была моей иллюзией.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 11
+  },
+  {
+    "id": "script_050:0012",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And I wasn’t planning on killing her anymore.{{TAG_01}}",
+    "jp": "僕はもう、星来を殺すつもりはないから。\\p;",
+    "ru": "И я больше не собирался её убивать.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 12
+  },
+  {
+    "id": "script_050:0013",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I closed my eyes.{{TAG_01}}",
+    "jp": "目を閉じる。\\p;",
+    "ru": "Я закрыл глаза.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 13
+  },
+  {
+    "id": "script_050:0014",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I could feel a lukewarm breeze blowing past.{{TAG_01}}",
+    "jp": "感じるのは、吹き抜けていく生ぬるい風。\\p;",
+    "ru": "Я чувствовал, как мимо пролетает тёплый ветерок.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 14
+  },
+  {
+    "id": "script_050:0015",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And I could feel the warmth of Nanami’s hand grasping my own.{{TAG_01}}",
+    "jp": "それと、握りしめた七海の手の温かさ。\\p;",
+    "ru": "И чувствовал тепло руки Нанами, сжимающей мою.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 15
+  },
+  {
+    "id": "script_050:0016",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I had to face myself.{{TAG_01}}",
+    "jp": "自分の心と向き合うんだ。\\p;",
+    "ru": "Надо встретиться лицом к лицу с самим собой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 16
+  },
+  {
+    "id": "script_050:0017",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Seira...</i_block>{{TAG_01}}",
+    "jp": "――星来。\\p;",
+    "ru": "<i_block>Сэйра...</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 17
+  },
+  {
+    "id": "script_050:0018",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>I</i_block> <i_block>want</i_block> <i_block>to</i_block> <i_block>see</i_block> <i_block>you.</i_block>{{TAG_01}}",
+    "jp": "僕は、君に会いたい。\\p;",
+    "ru": "<i_block>Я</i_block> <i_block>хочу</i_block> <i_block>увидеть</i_block> <i_block>тебя.</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 18
+  },
+  {
+    "id": "script_050:0019",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>I</i_block> <i_block>want</i_block> <i_block>to</i_block> <i_block>talk</i_block> <i_block>to</i_block> <i_block>you</i_block> <i_block>again.</i_block>{{TAG_01}}",
+    "jp": "君と、もう一度話したい。\\p;",
+    "ru": "<i_block>Я</i_block> <i_block>хочу</i_block> <i_block>снова</i_block> <i_block>поговорить</i_block> <i_block>с</i_block> <i_block>тобой.</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 19
+  },
+  {
+    "id": "script_050:0020",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>I</i_block> <i_block>won’t</i_block> <i_block>kill</i_block> <i_block>you.</i_block> <i_block>I</i_block> <i_block>don’t</i_block> want <i_block>to</i_block> <i_block>kill</i_block> <i_block>you.</i_block>{{TAG_01}}",
+    "jp": "僕は、君を殺さない。殺したくない。\\p;",
+    "ru": "<i_block>Я</i_block> <i_block>не</i_block> <i_block>убью</i_block> <i_block>тебя.</i_block> <i_block>Я</i_block> <i_block>не</i_block> хочу <i_block>убивать</i_block> <i_block>тебя.</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 20
+  },
+  {
+    "id": "script_050:0021",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>So</i_block> <i_block>please,</i_block> <i_block>from</i_block> <i_block>the</i_block> <i_block>bottom</i_block> <i_block>of</i_block> <i_block>my</i_block> <i_block>heart,</i_block> <i_block>come</i_block> <i_block>on</i_block> <i_block>out...</i_block>{{TAG_01}}",
+    "jp": "だから、頼むよ。どうか、出てきてくれ。\\p;",
+    "ru": "<i_block>Так</i_block> <i_block>что,</i_block> <i_block>пожалуйста,</i_block> <i_block>от</i_block> <i_block>всего</i_block> <i_block>сердца,</i_block> <i_block>выйди</i_block> <i_block>ко</i_block> <i_block>мне...</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 21
+  },
+  {
+    "id": "script_050:0022",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>...Seira,</i_block> <i_block>my</i_block> <i_block>beloved.</i_block>{{TAG_01}}",
+    "jp": "僕の、大好きな、星来。\\p;",
+    "ru": "<i_block>...Сэйра,</i_block> <i_block>моя</i_block> <i_block>любимая.</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 22
+  },
+  {
+    "id": "script_050:0023",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Seira...”{{TAG_01}}",
+    "jp": "〔拓巳〕「星来……」\\p;",
+    "ru": "〔Такуми〕«Сэйра...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 23
+  },
+  {
+    "id": "script_050:0024",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Seira!”{{TAG_01}}",
+    "jp": "〔拓巳〕「星来！」\\p;",
+    "ru": "〔Такуми〕«Сэйра!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 24
+  },
+  {
+    "id": "script_050:0025",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Seira... MY NUMBER-ONE WAIFU!”{{TAG_01}}",
+    "jp": "〔拓巳〕「星来は……僕の嫁だーっ！」\\p;",
+    "ru": "〔Такуми〕«Сэйра... МОЯ ВАЙФУ НОМЕР ОДИН!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 25
+  },
+  {
+    "id": "script_050:0026",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Oh, Takki... Thank you, ya big dum-dum☆”{{TAG_01}}",
+    "jp": "〔星来〕「ありがと、ぼけなす☆」\\p;",
+    "ru": "〔Сэйра〕«Ох, Таку... Спасибо, большой дурачок☆»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 26
+  },
+  {
+    "id": "script_050:0027",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...!”{{TAG_01}}",
+    "jp": "〔拓巳〕「……！」\\p;",
+    "ru": "〔Такуми〕«...!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 27
+  },
+  {
+    "id": "script_050:0028",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Seira...”{{TAG_01}}",
+    "jp": "〔拓巳〕「星来……」\\p;",
+    "ru": "〔Такуми〕«Сэйра...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 28
+  },
+  {
+    "id": "script_050:0029",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "There she was, right before my eyes. Seira.{{TAG_01}}",
+    "jp": "目の前に、星来がいた。\\p;",
+    "ru": "Вот она, прямо передо мной. Сэйра.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 29
+  },
+  {
+    "id": "script_050:0030",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It’d been a long time since I’d last heard that voice.{{TAG_01}}",
+    "jp": "久々に、その声を聞くことができた。\\p;",
+    "ru": "Я давно не слышал этого голоса.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 30
+  },
+  {
+    "id": "script_050:0031",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Her sad, melancholic expression was gone; now, she beamed at me with that same gentle smile I knew so well.{{TAG_01}}",
+    "jp": "悲しげな表情ではなく、僕がよく知る優しい笑顔で、微笑みかけてくれていた。\\p;",
+    "ru": "Печальное, меланхоличное выражение исчезло; теперь она сияла той самой нежной улыбкой, которую я так хорошо знал.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 31
+  },
+  {
+    "id": "script_050:0032",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I’m sorry, Seira...”{{TAG_01}}",
+    "jp": "〔拓巳〕「ゴメン、星来……」\\p;",
+    "ru": "〔Такуми〕«Прости, Сэйра...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 32
+  },
+  {
+    "id": "script_050:0033",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I’m sorry I tried to abandon you...”{{TAG_01}}",
+    "jp": "〔拓巳〕「僕は、君を、捨てようとしてた……」\\p;",
+    "ru": "〔Такуми〕«Прости, что пытался тебя бросить...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 33
+  },
+  {
+    "id": "script_050:0034",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...No. I already abandoned you once...”{{TAG_01}}",
+    "jp": "〔拓巳〕「いや、すでに１回、捨てたんだよね……」\\p;",
+    "ru": "〔Такуми〕«...Нет. Я ведь уже однажды тебя бросил...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 34
+  },
+  {
+    "id": "script_050:0035",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "In the Shibuya that had been destroyed by the earthquake...{{TAG_01}}",
+    "jp": "地震で崩壊した、あの渋谷で。\\p;",
+    "ru": "В той Сибуе, разрушенной землетрясением...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 35
+  },
+  {
+    "id": "script_050:0036",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...I’d dropped the Post-Awakening Version figure I had been holding onto.{{TAG_01}}",
+    "jp": "僕は、持っていた覚醒後バージョンのフィギュアを落としてしまった。\\p;",
+    "ru": "...я уронил фигурку версии «после пробуждения», которую держал в руках.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 36
+  },
+  {
+    "id": "script_050:0037",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I’d then gone on to fight multiple copies of Seira in the subway, all while they’d continued to multiply and multiply...{{TAG_01}}",
+    "jp": "それに、地下鉄のトンネルで、無数に増殖した星来と戦った。\\p;",
+    "ru": "А ещё я сражался с бесчисленными копиями Сэйры в туннелях метро.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 37
+  },
+  {
+    "id": "script_050:0038",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I can’t believe I did that... After all, I genuinely believe...”{{TAG_01}}",
+    "jp": "〔拓巳〕「だけど、やっぱり僕は……」\\p;",
+    "ru": "〔Такуми〕«Не верится, что я так поступил... Но всё же я искренне верю...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 38
+  },
+  {
+    "id": "script_050:0039",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...you’re the sole reason why I’ve even stayed alive this long.”{{TAG_01}}",
+    "jp": "〔拓巳〕「星来がいたから、ここまで生きてこられたんだと思う」\\p;",
+    "ru": "〔Такуми〕«...что только благодаря тебе я прожил так долго.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 39
+  },
+  {
+    "id": "script_050:0040",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“You’re my rock, Seira.”{{TAG_01}}",
+    "jp": "〔拓巳〕「星来が、僕の心の支えだったんだ」\\p;",
+    "ru": "〔Такуми〕«Ты — моя опора, Сэйра.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 40
+  },
+  {
+    "id": "script_050:0041",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I can’t abandon you. Not my precious, precious waifu...”{{TAG_01}}",
+    "jp": "〔拓巳〕「そんな大事な“嫁”を、捨てることなんて、できないよ……」\\p;",
+    "ru": "〔Такуми〕«Я не могу тебя бросить. Такую драгоценную, драгоценную вайфу...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 41
+  },
+  {
+    "id": "script_050:0042",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Ever since I was born, I’ve been an {{TAG_01}}otaku freak{{TAG_02}}. I love 2D with all my heart.”{{TAG_03}}",
+    "jp": "〔拓巳〕「僕は、生まれながらの\\c:$W(45);キモオタ\\c:0;で、二次元が大好きな男だ」\\p;",
+    "ru": "〔Такуми〕«Я с рождения {{TAG_01}}мерзкий отаку{{TAG_02}}. Люблю 2D всей душой.{{TAG_03}}»",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 42
+  },
+  {
+    "id": "script_050:0043",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“So I won’t kill you, Seira. And I never will.”{{TAG_01}}",
+    "jp": "〔拓巳〕「だから、僕は星来を殺さない」\\p;",
+    "ru": "〔Такуми〕«Поэтому я не убью тебя, Сэйра. И никогда не убью.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 43
+  },
+  {
+    "id": "script_050:0044",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I want you home with me, where you belong.”{{TAG_01}}",
+    "jp": "〔拓巳〕「一緒に、帰ろう、星来……！」\\p;",
+    "ru": "〔Такуми〕«Я хочу, чтобы ты была дома. Со мной, где твоё место.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 44
+  },
+  {
+    "id": "script_050:0045",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Now... let’s go home together, Seira...!”{{TAG_01}}",
+    "jp": "〔拓巳〕「僕と一緒に、帰ってほしい……！」\\p;",
+    "ru": "〔Такуми〕«А теперь... пойдём домой вместе, Сэйра...!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 45
+  },
+  {
+    "id": "script_050:0046",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I extended my hand toward her.{{TAG_01}}",
+    "jp": "星来へと、手を差し出す。\\p;",
+    "ru": "Я протянул ей руку.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 46
+  },
+  {
+    "id": "script_050:0047",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And when I did...{{TAG_01}}",
+    "jp": "その手を、星来は――\\p;",
+    "ru": "И когда я это сделал...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 47
+  },
+  {
+    "id": "script_050:0048",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“...Of course, pumpkin. Nothin’ would make me happier!”{{TAG_01}}",
+    "jp": "〔星来〕「……うん。喜んで」\\p;",
+    "ru": "〔Сэйра〕«...Конечно, лапушка. Для меня нет ничего радостнее!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 48
+  },
+  {
+    "id": "script_050:0049",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...she took it in both of hers and squeezed it.{{TAG_01}}",
+    "jp": "両手で包み込むようにして、握ってくれた。\\p;",
+    "ru": "...она взяла её обеими руками и сжала.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 49
+  },
+  {
+    "id": "script_050:0050",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Seira...”{{TAG_01}}",
+    "jp": "〔拓巳〕「星来……」\\p;",
+    "ru": "〔Такуми〕«Сэйра...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 50
+  },
+  {
+    "id": "script_050:0051",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Gosh, I’ve wanted to talk to ya for what feels like forever, Takki.”{{TAG_01}}",
+    "jp": "〔星来〕「やっと、タッキーとお話できた」\\p;",
+    "ru": "〔Сэйра〕«Ох, Такки... Кажется, я целую вечность ждала, чтобы с тобой поболтать.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 51
+  },
+  {
+    "id": "script_050:0052",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“You’ve got no idea how darn lonely I’ve been!”{{TAG_01}}",
+    "jp": "〔星来〕「寂しかったんだから」\\p;",
+    "ru": "〔Сэйра〕«Ты даже не представляешь, как мне было тоскливо!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 52
+  },
+  {
+    "id": "script_050:0053",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“But thank you so much, Takki... For not rejecting me, I mean.”{{TAG_01}}",
+    "jp": "〔星来〕「ありがとね。あたしのこと、否定しないでくれて」\\p;",
+    "ru": "〔Сэйра〕«Но спасибо тебе огромное, Такки... За то, что не отверг меня.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 53
+  },
+  {
+    "id": "script_050:0054",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“I always believed in ya, snookums.”{{TAG_01}}",
+    "jp": "〔星来〕「あたしさ、ずっとタッキーのこと信じてた」\\p;",
+    "ru": "〔Сэйра〕«Я всегда в тебя верила, лапушка.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 54
+  },
+  {
+    "id": "script_050:0055",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“I never stopped believin’ that one day you’d let me come back to ya!”{{TAG_01}}",
+    "jp": "〔星来〕「きっと、タッキーのところに戻れるって、信じてた」\\p;",
+    "ru": "〔Сэйра〕«Я никогда не переставала верить, что однажды ты позволишь мне вернуться к тебе!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 55
+  },
+  {
+    "id": "script_050:0056",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Still holding my hand, Seira suddenly moved her face in close.{{TAG_01}}",
+    "jp": "と、星来は僕の手をつかんだまま、顔を寄せてきた。\\p;",
+    "ru": "Всё ещё сжимая мою руку, Сэйра вдруг придвинула лицо вплотную.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 56
+  },
+  {
+    "id": "script_050:0057",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Hey, Takki? I think... it’s right about time for a kiss...”{{TAG_01}}",
+    "jp": "〔星来〕「ねえ、タッキー……キスして」\\p;",
+    "ru": "〔Сэйра〕«Эй, Такки? Кажется... самое время для поцелуя...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 57
+  },
+  {
+    "id": "script_050:0058",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Wha— Wait, we—”{{TAG_01}}",
+    "jp": "〔拓巳〕「え、ちょっ……」\\p;",
+    "ru": "〔Такуми〕«Э-э... Погоди, мы же...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 58
+  },
+  {
+    "id": "script_050:0059",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“S-Stop!”{{TAG_01}}",
+    "jp": "〔七海〕「ダ、ダメー！」\\p;",
+    "ru": "〔Нанами〕«С-стой!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 59
+  },
+  {
+    "id": "script_050:0060",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Nanami immediately intervened.{{TAG_01}}",
+    "jp": "七海が慌てて割って入ってくる。\\p;",
+    "ru": "Нанами тут же вмешалась.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 60
+  },
+  {
+    "id": "script_050:0061",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“That’s a huge no from me!”{{TAG_01}}",
+    "jp": "〔七海〕「そんなの、ダメだよっ」\\p;",
+    "ru": "〔Нанами〕«Я категорически против!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 61
+  },
+  {
+    "id": "script_050:0062",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Whaaat? Why can’t I smooch my snookums, you party pooper?”{{TAG_01}}",
+    "jp": "〔星来〕「えー？　なんで？」\\p;",
+    "ru": "〔Сэйра〕«Чего-о? И почему это я не могу чмокнуть моего лапушку, а, вредина?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 62
+  },
+  {
+    "id": "script_050:0063",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“B-Because he’s <i_block>my</i_block> big bro, that’s why!”{{TAG_01}}",
+    "jp": "〔七海〕「だ、だって、おにぃは、ナナのおにぃだもんっ」\\p;",
+    "ru": "〔Нанами〕«П-потому что он <i_block>мой</i_block> братец, вот почему!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 63
+  },
+  {
+    "id": "script_050:0064",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“I know he loves you too, but...”{{TAG_01}}",
+    "jp": "〔七海〕「おにぃが星来さんのことを好きなのは、認めるけど――」\\p;",
+    "ru": "〔Нанами〕«Я знаю, что он тебя тоже любит, но...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 64
+  },
+  {
+    "id": "script_050:0065",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“I wanna stay his favorite!”{{TAG_01}}",
+    "jp": "〔七海〕「おにぃの一番は、ナナでいてほしいんだもんっ」\\p;",
+    "ru": "〔Нанами〕«Я хочу быть у него на первом месте!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 65
+  },
+  {
+    "id": "script_050:0066",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“So I’m sorry, but kissing is off-limits!”{{TAG_01}}",
+    "jp": "〔七海〕「だから、キスはダメ！」\\p;",
+    "ru": "〔Нанами〕«Так что извини, но поцелуи — нельзя!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 66
+  },
+  {
+    "id": "script_050:0067",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Nanami...”{{TAG_01}}",
+    "jp": "〔拓巳〕「七海……」\\p;",
+    "ru": "〔Такуми〕«Нанами...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 67
+  },
+  {
+    "id": "script_050:0068",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Big Bro...”{{TAG_01}}",
+    "jp": "〔七海〕「おにぃ……」\\p;",
+    "ru": "〔Нанами〕«Братец...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 68
+  },
+  {
+    "id": "script_050:0069",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Nice. Greatest Freakout Ever: Little Sister Edition.”{{TAG_01}}",
+    "jp": "〔拓巳〕「それにしてもこの妹、必死すぎである」\\p;",
+    "ru": "〔Такуми〕«Класс. Величайшая истерика всех времён: версия “младшая сестра”.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 69
+  },
+  {
+    "id": "script_050:0070",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“...Huh?”{{TAG_01}}",
+    "jp": "〔七海〕「え……」\\p;",
+    "ru": "〔Нанами〕«...А?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 70
+  },
+  {
+    "id": "script_050:0071",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“If you wanna smooch so badly, I’ll give you as many as you want.”{{TAG_01}}",
+    "jp": "〔拓巳〕「そんなにチュッチュしたいなら、いくらでもしてやるのに」\\p;",
+    "ru": "〔Такуми〕«Если уж тебе так сильно хочется чмокаться, я тебе сколько угодно дам.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 71
+  },
+  {
+    "id": "script_050:0072",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“It’s not like kisses run out or anything. I promise you, I am <i_block>very</i_block> okay with making out with both of you.”{{TAG_01}}",
+    "jp": "〔拓巳〕「減るもんじゃないしね。僕は、ふたりとも受け入れＯＫですよー」\\p;",
+    "ru": "〔Такуми〕«Их не убудет. Уверяю тебя, я <i_block>совершенно</i_block> не против целоваться с вами обеими.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 72
+  },
+  {
+    "id": "script_050:0073",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“As long as I give you both an equal number of kisses, there’s no problem, right?”{{TAG_01}}",
+    "jp": "〔拓巳〕「星来にも七海にも、同じ回数だけすれば問題なくね？」\\p;",
+    "ru": "〔Такуми〕«Если я буду целовать вас обеих одинаковое число раз, то никаких проблем, да?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 73
+  },
+  {
+    "id": "script_050:0074",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“So yeah, don’t be jealous, Nanami.”{{TAG_01}}",
+    "jp": "〔拓巳〕「だから、妬くなよ七海」\\p;",
+    "ru": "〔Такуми〕«Так что давай, не ревнуй, Нанами.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 74
+  },
+  {
+    "id": "script_050:0075",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Just come to me and say, ‘Please, Big Bro, I’m desperate—just smooch me already!’ and I’ll give you as many kisses as your heart desires, fuhihi.”{{TAG_01}}",
+    "jp": "〔拓巳〕「“おにぃのチュッチュがほしいよぅ”とおねだりすれば、いくらでもキスしてやるよ、ふひひ」\\p;",
+    "ru": "〔Такуми〕«Просто скажи: “Братец, ну поцелуй же меня, я не выдержу!” — и получишь столько поцелуев, сколько пожелает твоё сердечко, фухихи.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 75
+  },
+  {
+    "id": "script_050:0076",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Grrr...!”{{TAG_01}}",
+    "jp": "〔七海〕「んむぅ……！」\\p;",
+    "ru": "〔Нанами〕«Р-р-р...!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 76
+  },
+  {
+    "id": "script_050:0077",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“You big jerk! I hope you die! I hope you get kissed so hard that you can’t breathe and you suffocate and die!”{{TAG_01}}",
+    "jp": "〔七海〕「おにぃのバカ！　死んじゃえ！　鼻を塞がれながらキスされて、窒息死しちゃえー！」\\p;",
+    "ru": "〔Нанами〕«Дурак! Чтоб ты сдох! Чтоб тебя зацеловали до удушья, и ты задохнулся и сдох!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 77
+  },
+  {
+    "id": "script_050:0078",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“O-Okay, who’s the one kissing me, though?”{{TAG_01}}",
+    "jp": "〔拓巳〕「キ、キスの相手は誰ですか？」\\p;",
+    "ru": "〔Такуми〕«Л-ладно, а целовать-то меня кто будет?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 78
+  },
+  {
+    "id": "script_050:0079",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“...Seira-san.”{{TAG_01}}",
+    "jp": "〔七海〕「……星来さん」\\p;",
+    "ru": "〔Нанами〕«...Сэйра-сан.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 79
+  },
+  {
+    "id": "script_050:0080",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“I’d be right happy to☆”{{TAG_01}}",
+    "jp": "〔星来〕「あたしはＯＫだよ☆」\\p;",
+    "ru": "〔Сэйра〕«Да мне-то без проблем☆»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 80
+  },
+  {
+    "id": "script_050:0081",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Ah...! Ugh, no, that still sucks! Fine, I’ll do it myself!”{{TAG_01}}",
+    "jp": "〔七海〕「あ、やっぱダメ……。ナナが、キスする……」\\p;",
+    "ru": "〔Нанами〕«Ах...! Нет, так тоже не пойдёт! Ладно, я сама его поцелую!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 81
+  },
+  {
+    "id": "script_050:0082",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“So you’re gonna suffocate me to death?”{{TAG_01}}",
+    "jp": "〔拓巳〕「そして僕を窒息死させるのか？」\\p;",
+    "ru": "〔Такуми〕«То есть ты меня удушишь до смерти?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 82
+  },
+  {
+    "id": "script_050:0083",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Nnnnn...!”{{TAG_01}}",
+    "jp": "〔七海〕「……むぅ〜〜」\\p;",
+    "ru": "〔Нанами〕«Мм-м-м...!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 83
+  },
+  {
+    "id": "script_050:0084",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Nanami’s face turned beet red in both embarrassment and a slight tinge of frustration.{{TAG_01}}",
+    "jp": "七海は顔を真っ赤にして、悔しそうにしている。\\p;",
+    "ru": "Нанами покраснела до ушей — от смущения и лёгкой досады.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 84
+  },
+  {
+    "id": "script_050:0085",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>O</i_block> <i_block>little</i_block> <i_block>sister</i_block> <i_block>mine...</i_block> <i_block>How</i_block> <i_block>adorable</i_block> <i_block>you</i_block> <i_block>are...</i_block>{{TAG_01}}",
+    "jp": "……かわいいなあ、我が妹は。\\p;",
+    "ru": "<i_block>О</i_block> <i_block>младшая</i_block> <i_block>сестрёнка</i_block> <i_block>моя...</i_block> <i_block>До</i_block> <i_block>чего</i_block> <i_block>же</i_block> <i_block>ты мила...</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 85
+  },
+  {
+    "id": "script_050:0086",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Nanamicchi! Nanamicchi!”{{TAG_01}}",
+    "jp": "〔星来〕「七海っち七海っち」\\p;",
+    "ru": "〔Сэйра〕«Нанамиччи! Нанамиччи!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 86
+  },
+  {
+    "id": "script_050:0087",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“What wouldja do if I told ya... that Takki and I kissing is exactly the thing that’s gonna break him free?”{{TAG_01}}",
+    "jp": "〔星来〕「あのね、あたしとタッキーがキスすることで、この世界から抜け出せるんだよって言ったら、どうする？」\\p;",
+    "ru": "〔Сэйра〕«А что бы ты сделала, если б я сказала... что поцелуй Такки со мной — это как раз то, что его отсюда вытащит?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 87
+  },
+  {
+    "id": "script_050:0088",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi/Nanami",
+    "speaker_jp": "拓巳・七海",
+    "en": "〔Takumi/Nanami〕“What?!”{{TAG_01}}{{TAG_02}}“What?!”{{TAG_03}}",
+    "jp": "〔拓巳・七海〕「えっ？」\\n;\\ls;「えっ？」\\p;",
+    "ru": "〔Такуми・Нанами〕«Что?!»{{TAG_01}}{{TAG_02}}«Что?!»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\n;",
+      "{{TAG_02}}": "\\ls;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 88
+  },
+  {
+    "id": "script_050:0089",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Is that true?”{{TAG_01}}",
+    "jp": "〔七海〕「それ、ホント？」\\p;",
+    "ru": "〔Нанами〕«Это правда?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 89
+  },
+  {
+    "id": "script_050:0090",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“So true love’s kiss is the only thing that can break the curse, huh? Seems legit.”{{TAG_01}}",
+    "jp": "〔拓巳〕「それが、呪いを解くための方法なんですね、分かります」\\p;",
+    "ru": "〔Такуми〕«Значит, поцелуй истинной любви — единственный способ снять проклятие? Звучит правдоподобно.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 90
+  },
+  {
+    "id": "script_050:0091",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“You got it, hot stuff!”{{TAG_01}}",
+    "jp": "〔星来〕「そういうこと」\\p;",
+    "ru": "〔Сэйра〕«Угадал, красавчик!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 91
+  },
+  {
+    "id": "script_050:0092",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Wait,</i_block> <i_block>I</i_block> <i_block>was</i_block> <i_block>joking!</i_block> <i_block>Is</i_block> <i_block>that</i_block> <i_block>actually</i_block> <i_block>how</i_block> <i_block>it</i_block> <i_block>works?!</i_block>{{TAG_01}}",
+    "jp": "ちょ、そういうことなのかよ！　ただの冗談だと思ったのに。\\p;",
+    "ru": "<i_block>Погоди,</i_block> <i_block>я</i_block> <i_block>же</i_block> <i_block>шутил!</i_block> <i_block>Оно</i_block> <i_block>правда</i_block> <i_block>так</i_block> <i_block>и</i_block> <i_block>работает</i_block> <i_block>?!</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 92
+  },
+  {
+    "id": "script_050:0093",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>W-Well,</i_block> <i_block>that</i_block> <i_block>definitely</i_block> <i_block>tracks,</i_block> <i_block>considering</i_block> <i_block>it’s</i_block> <i_block>my</i_block> <i_block>image</i_block> <i_block>world</i_block> <i_block>and</i_block> <i_block>all.</i_block> <i_block>Everything</i_block> <i_block>runs</i_block> <i_block>on</i_block> <i_block>porn</i_block> <i_block>and</i_block> <i_block>fantasy</i_block> <i_block>logic...</i_block> {{TAG_01}}<i_block>but</i_block> <i_block>that’s</i_block> <i_block>what’s</i_block> <i_block>so</i_block> <i_block>good</i_block> <i_block>about</i_block> <i_block>it</i_block>{{TAG_02}}<i_block>!</i_block> <i_block>It</i_block> <i_block>was</i_block> <i_block>totally,</i_block> <i_block>authentically</i_block> <i_block>me—the</i_block> <i_block>best</i_block> {{TAG_03}}<i_block>otaku</i_block> <i_block>freak</i_block>{{TAG_04}} <i_block>who</i_block> <i_block>ever</i_block> {{TAG_05}}<i_block>otaku</i_block> <i_block>freak</i_block>{{TAG_06}}<i_block>ed.</i_block>{{TAG_07}}",
+    "jp": "さ、さすが、僕の心象世界と言うべきか……。なにもかも、変態だ。だがそれがいい。それでこそ僕。まさに\\c:$W(45);キモオタ\\c:0;の中の\\c:$W(45);キモオタ\\c:0;。\\p;",
+    "ru": "<i_block>Н-ну,</i_block> <i_block>оно</i_block> <i_block>и</i_block> <i_block>верно,</i_block> <i_block>если</i_block> <i_block>это</i_block> <i_block>мир</i_block> <i_block>моего</i_block> <i_block>воображения</i_block> <i_block>и</i_block> <i_block>всякое.</i_block> <i_block>Всё</i_block> <i_block>работает</i_block> <i_block>на</i_block> <i_block>порно</i_block> <i_block>и</i_block> <i_block>фантазийной</i_block> <i_block>логике...</i_block>{{TAG_01}}<i_block>но</i_block> <i_block>именно</i_block> <i_block>это</i_block> <i_block>так</i_block> <i_block>хорошо</i_block> <i_block>в</i_block> <i_block>ней</i_block>{{TAG_02}}<i_block>!</i_block> <i_block>Это</i_block> <i_block>был</i_block> <i_block>абсолютно,</i_block> <i_block>подлинно</i_block> <i_block>я—</i_block> <i_block>лучший</i_block> {{TAG_03}}<i_block>отаку</i_block> <i_block>задрот</i_block>{{TAG_04}} <i_block>который</i_block> <i_block>когда-либо</i_block> {{TAG_05}}<i_block>отаку</i_block> <i_block>задрот</i_block>{{TAG_06}}<i_block>ил.</i_block>{{TAG_07}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\c:$W(46);",
+      "{{TAG_04}}": "\\c:0;",
+      "{{TAG_05}}": "\\c:$W(45);",
+      "{{TAG_06}}": "\\c:0;",
+      "{{TAG_07}}": "\\p;"
+    },
+    "line": 93
+  },
+  {
+    "id": "script_050:0094",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Nanamicchi, you want Takki to break outta this world too, don’tcha?”{{TAG_01}}",
+    "jp": "〔星来〕「七海っちも、タッキーにこの世界から脱出してほしいっしょ？」\\p;",
+    "ru": "〔Сэйра〕«Нанамиччи тоже ведь хочет, чтобы Такки вырвался из этого мира, да?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 94
+  },
+  {
+    "id": "script_050:0095",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“’Cause if we don’t do nothin’ soon, Takki’s gonna be in danger.”{{TAG_01}}",
+    "jp": "〔星来〕「このままじゃ、タッキーは危ないわけだし」\\p;",
+    "ru": "〔Сэйра〕«А то, если ничего не делать, Такки ведь окажется в опасности.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 95
+  },
+  {
+    "id": "script_050:0096",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I was? What was she talking about?{{TAG_01}}",
+    "jp": "危ない？　なんのことだ？\\p;",
+    "ru": "В опасности? О чём это она?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 96
+  },
+  {
+    "id": "script_050:0097",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“The kiss... Is it on the lips?”{{TAG_01}}",
+    "jp": "〔七海〕「それって……唇へのキス？」\\p;",
+    "ru": "〔Нанами〕«Тот поцелуй... в губы?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 97
+  },
+  {
+    "id": "script_050:0098",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Nope! On the cheek is A-okay☆”{{TAG_01}}",
+    "jp": "〔星来〕「ほっぺでも大丈夫だよ☆」\\p;",
+    "ru": "〔Сэйра〕«Не-а! По щеке тоже можно☆»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 98
+  },
+  {
+    "id": "script_050:0099",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“...”{{TAG_01}}",
+    "jp": "〔七海〕「…………」\\p;",
+    "ru": "〔Нанами〕«...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 99
+  },
+  {
+    "id": "script_050:0100",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Okay, fine... Seira-san, you can kiss the brother.”{{TAG_01}}",
+    "jp": "〔七海〕「分かったよ……。星来さん、おにぃと、キスしてあげて」\\p;",
+    "ru": "〔Нанами〕«Ладно, хорошо... Сэйра-сан, поцелуй братца.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 100
+  },
+  {
+    "id": "script_050:0101",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I’m gonna get a kiss from Seira? Aah, is this how it feels to have won at life...?”{{TAG_01}}",
+    "jp": "〔拓巳〕「星来とキスできるなんて、幸せだなあ」\\p;",
+    "ru": "〔Такуми〕«Меня поцелует Сэйра? Ах, вот как это — выиграть в жизни...?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 101
+  },
+  {
+    "id": "script_050:0102",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“<i_block>You</i_block> shut up, you big jerk! And stop smiling like an idiot!”{{TAG_01}}",
+    "jp": "〔七海〕「バカおにぃ！　ヘラヘラしてる場合じゃないでしょ！」\\p;",
+    "ru": "〔Нанами〕«<i_block>Ты</i_block> заткнись, дурак! И хватит лыбиться как идиот!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 102
+  },
+  {
+    "id": "script_050:0103",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“{{TAG_01}}Soz{{TAG_02}}, fuhihi.”{{TAG_03}}",
+    "jp": "〔拓巳〕「サーセン、ふひひ」\\p;",
+    "ru": "〔Такуми〕«{{TAG_01}}Сорян{{TAG_02}}, фухихи.{{TAG_03}}»",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 103
+  },
+  {
+    "id": "script_050:0104",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“All righty then, it’s settled♪”{{TAG_01}}",
+    "jp": "〔星来〕「じゃあ、決まりだね♪」\\p;",
+    "ru": "〔Сэйра〕«Ну что ж, решено♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 104
+  },
+  {
+    "id": "script_050:0105",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“W-Wait!”{{TAG_01}}",
+    "jp": "〔七海〕「あ、待って」\\p;",
+    "ru": "〔Нанами〕«П-погоди!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 105
+  },
+  {
+    "id": "script_050:0106",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“I’ll... kiss him too...”{{TAG_01}}",
+    "jp": "〔七海〕「ナナも、一緒にキスする……」\\p;",
+    "ru": "〔Нанами〕«Я... тоже его поцелую...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 106
+  },
+  {
+    "id": "script_050:0107",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...!”{{TAG_01}}",
+    "jp": "〔拓巳〕「……！」\\p;",
+    "ru": "〔Такуми〕«...!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 107
+  },
+  {
+    "id": "script_050:0108",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Wh-Whoa, was she really <i_block>that</i_block> into me?{{TAG_01}}",
+    "jp": "こ、こいつ、デレすぎじゃね……？\\p;",
+    "ru": "Э-это она что, <i_block>настолько</i_block> по мне растаяла?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 108
+  },
+  {
+    "id": "script_050:0109",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“If it’s on the cheek, we can time it and kiss him at the same time, right?”{{TAG_01}}",
+    "jp": "〔七海〕「ほっぺなら、同時にキスできるでしょ？」\\p;",
+    "ru": "〔Нанами〕«По щеке ведь можно поцеловать одновременно, да?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 109
+  },
+  {
+    "id": "script_050:0110",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Sure! That sound good to you, Takki-poo?”{{TAG_01}}",
+    "jp": "〔星来〕「タッキー、こう言ってるけど、どうする？」\\p;",
+    "ru": "〔Сэйра〕«Конечно! Такки-пу, тебе такой вариант подходит?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 110
+  },
+  {
+    "id": "script_050:0111",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“DO YOU EVEN NEED TO ASK?! Just shut up and do it already—we only have five minutes till this planet explodes!”{{TAG_01}}",
+    "jp": "〔拓巳〕「早くしろ！　間に合わなくなっても知らんぞー！」\\p;",
+    "ru": "〔Такуми〕«ДА ТЕБЕ ЧТО, СПРАШИВАТЬ НУЖНО?! Молчи и давай уже — у нас всего пять минут, пока эта планета не взорвалась!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 111
+  },
+  {
+    "id": "script_050:0112",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Haha! Look at my pumpkin so full of energy☆”{{TAG_01}}",
+    "jp": "〔星来〕「あは☆　やる気満々だね」\\p;",
+    "ru": "〔Сэйра〕«Ахаха! Смотри, мой тыковка так и пышет энергией☆»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 112
+  },
+  {
+    "id": "script_050:0113",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“You big jerk...!”{{TAG_01}}",
+    "jp": "〔七海〕「おにぃのバカ……」\\p;",
+    "ru": "〔Нанами〕«Братец-дурак...!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 113
+  },
+  {
+    "id": "script_050:0114",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Nanami came up to me and clung to my arm.{{TAG_01}}",
+    "jp": "七海は僕の腕にしがみついてくる。\\p;",
+    "ru": "Нанами подошла ко мне и вцепилась в мою руку.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 114
+  },
+  {
+    "id": "script_050:0115",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Seira slid right up next to me and wrapped herself around the arm Nanami wasn’t attached to.{{TAG_01}}",
+    "jp": "星来もふわりと身を軽やかに滑らせ、七海とは逆の手に絡み付いてきた。\\p;",
+    "ru": "Сэйра тоже легко скользнула рядом и обвила мою вторую руку.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 115
+  },
+  {
+    "id": "script_050:0116",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "A bird in the hand might’ve been worth two in the bush... but look who already had two sexy birds right here. And I sure loved bush.{{TAG_01}}",
+    "jp": "まさに両手に華。\\p;",
+    "ru": "Синица в руках, может, и стоила двух в кустах... но гляньте, кто уже держал двух сексуальных птичек прямо здесь. А кусты я всегда любил.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 116
+  },
+  {
+    "id": "script_050:0117",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "To be loved on by both mai 2D waifu and my 3D waifu, who was also my sister... I’d finally reached true happiness.{{TAG_01}}",
+    "jp": "二次元の嫁と、三次元の嫁であり妹、ふたりに言い寄られるなんて、僕は今、最高に幸せだ。\\p;",
+    "ru": "Быть любимым своей 2D-вайфу и 3D-вайфу, которая к тому же сестра... вот она, вершина счастья.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 117
+  },
+  {
+    "id": "script_050:0118",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Takki... Once ya wake up in reality, don’t forget to come and get me, okay?”{{TAG_01}}",
+    "jp": "〔星来〕「タッキー、現実に目が覚めても、きっとあたしのこと、迎えに来てね」\\p;",
+    "ru": "〔Сэйра〕«Такки... Когда проснёшься в реальности, обязательно приходи за мной, ладно?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 118
+  },
+  {
+    "id": "script_050:0119",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“How else am I gonna keep watchin’ over my happy li’l Takki and Nanamicchi?”{{TAG_01}}",
+    "jp": "〔星来〕「あたしは、幸せそうなタッキーと七海っちを、ずっと見守っていたいんさ」\\p;",
+    "ru": "〔Сэйра〕«Как ещё мне приглядывать за моими счастливыми Такки и Нанамиччи?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 119
+  },
+  {
+    "id": "script_050:0120",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Seira-san...”{{TAG_01}}",
+    "jp": "〔七海〕「星来さん……」\\p;",
+    "ru": "〔Нанами〕«Сэйра-сан…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 120
+  },
+  {
+    "id": "script_050:0121",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I won’t forget.”{{TAG_01}}",
+    "jp": "〔拓巳〕「分かったよ」\\p;",
+    "ru": "〔Такуми〕«Я не забуду.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 121
+  },
+  {
+    "id": "script_050:0122",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Seira was most likely waiting for me inside my destroyed room in the collapsed Shibuya.{{TAG_01}}",
+    "jp": "きっと、崩壊した渋谷の、めちゃくちゃになった僕の部屋で、星来が僕を待っているはずだ。\\p;",
+    "ru": "Наверное, Сэйра ждёт меня в разрушенной комнате в обвалившейся Сибуе.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 122
+  },
+  {
+    "id": "script_050:0123",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“It’ll be one of the first things I do. You have my word.”{{TAG_01}}",
+    "jp": "〔拓巳〕「必ず、迎えに行く」\\p;",
+    "ru": "〔Такуми〕«Это будет первым, что я сделаю. Обещаю.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 123
+  },
+  {
+    "id": "script_050:0124",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Yippee☆”{{TAG_01}}",
+    "jp": "〔星来〕「うん☆」\\p;",
+    "ru": "〔Сэйра〕«Ура☆»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 124
+  },
+  {
+    "id": "script_050:0125",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Okay, Big Bro. Don’t move.”{{TAG_01}}",
+    "jp": "〔七海〕「おにぃ、じっとして」\\p;",
+    "ru": "〔Нанами〕«Ладно, братец. Не двигайся.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 125
+  },
+  {
+    "id": "script_050:0126",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>All</i_block> <i_block>right.</i_block> <i_block>It’s</i_block> <i_block>time</i_block> <i_block>to</i_block> <i_block>go</i_block> <i_block>home.</i_block>{{TAG_01}}",
+    "jp": "さあ、帰ろう。\\p;",
+    "ru": "<i_block>Ну</i_block> <i_block>всё.</i_block> <i_block>Пора</i_block> <i_block>домой.</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 126
+  },
+  {
+    "id": "script_050:0127",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Back</i_block> <i_block>to</i_block> <i_block>the</i_block> <i_block>collapsed</i_block> <i_block>Shibuya.</i_block>{{TAG_01}}",
+    "jp": "あの、崩壊した渋谷へ。\\p;",
+    "ru": "<i_block>Назад,</i_block> <i_block>в</i_block> <i_block>обвалившуюся</i_block> <i_block>Сибую.</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 127
+  },
+  {
+    "id": "script_050:0128",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Back</i_block> <i_block>to</i_block> <i_block>the</i_block> <i_block>Shibuya</i_block> <i_block>we</i_block> <i_block>live</i_block> <i_block>in.</i_block>{{TAG_01}}",
+    "jp": "僕らが生きている、あの渋谷へ。\\p;",
+    "ru": "<i_block>Туда,</i_block> <i_block>в</i_block> <i_block>Сибую,</i_block> <i_block>где</i_block> <i_block>мы</i_block> <i_block>живём.</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 128
+  },
+  {
+    "id": "script_050:0129",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Seira and Nanami got up on their tiptoes and drew close to me.{{TAG_01}}",
+    "jp": "星来と七海が、背伸びして顔を寄せてきた。\\p;",
+    "ru": "Сэйра и Нанами приподнялись на цыпочки и приблизили лица ко мне.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 129
+  },
+  {
+    "id": "script_050:0130",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira",
+    "speaker_jp": "星来",
+    "en": "〔Seira〕“Takki...”{{TAG_01}}",
+    "jp": "〔星来〕「タッキー……」\\p;",
+    "ru": "〔Сэйра〕«Такки…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 130
+  },
+  {
+    "id": "script_050:0131",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Nanami",
+    "speaker_jp": "七海",
+    "en": "〔Nanami〕“Big Bro...”{{TAG_01}}",
+    "jp": "〔七海〕「おにぃ……」\\p;",
+    "ru": "〔Нанами〕«Братец…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 131
+  },
+  {
+    "id": "script_050:0132",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "Seira/Nanami",
+    "speaker_jp": "星来・七海",
+    "en": "〔Seira/Nanami〕“I love you...”{{TAG_01}}{{TAG_02}}“I love you...”{{TAG_03}}",
+    "jp": "〔星来・七海〕「大好き……」\\n;\\ls;「大好き……」\\p;",
+    "ru": "〔Сэйра/Нанами〕«Люблю тебя…»{{TAG_01}}{{TAG_02}}«Люблю тебя…»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\n;",
+      "{{TAG_02}}": "\\ls;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 132
+  },
+  {
+    "id": "script_050:0133",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And with those three words from each of them, I received two kisses from my two most precious and irreplaceable girls.{{TAG_01}}",
+    "jp": "僕の、大切でかけがえのない、ふたりの女の子からの祝福の口づけ。\\p;",
+    "ru": "И с этими тремя словами от каждой я получил два поцелуя от двух самых дорогих и незаменимых девушек.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 133
+  },
+  {
+    "id": "script_050:0134",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "One was mai 2D waifu.{{TAG_01}}",
+    "jp": "ひとりは、二次元の嫁。\\p;",
+    "ru": "Одна — моя 2D-вайфу.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 134
+  },
+  {
+    "id": "script_050:0135",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The other was my 3D waifu, and my sister.{{TAG_01}}",
+    "jp": "ひとりは、三次元の嫁であり、妹。\\p;",
+    "ru": "Другая — моя 3D-вайфу и моя сестра.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 135
+  },
+  {
+    "id": "script_050:0136",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I felt both of their lips on my cheeks.{{TAG_01}}",
+    "jp": "左右の頬に、感じる。\\p;",
+    "ru": "Я чувствовал их губы на обеих щеках.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 136
+  },
+  {
+    "id": "script_050:0137",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "They were soft.{{TAG_01}}",
+    "jp": "柔らかで。\\p;",
+    "ru": "Мягкие.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 137
+  },
+  {
+    "id": "script_050:0138",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "They were warm.{{TAG_01}}",
+    "jp": "温かで。\\p;",
+    "ru": "Тёплые.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 138
+  },
+  {
+    "id": "script_050:0139",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It tickled.{{TAG_01}}",
+    "jp": "くすぐったい。\\p;",
+    "ru": "Щекотно.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 139
+  },
+  {
+    "id": "script_050:0140",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And with all those feelings burned into my memory eternal...{{TAG_01}}",
+    "jp": "その感触とともに――\\p;",
+    "ru": "И с этим ощущением, навеки врезанным в память…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 140
+  },
+  {
+    "id": "script_050:0141",
+    "file": "CHLCC_NA07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...the world was dyed a brilliant white as it gently collapsed around me.{{TAG_01}}",
+    "jp": "世界は、白く染まり、優しく崩壊した。\\p;",
+    "ru": "…мир окрасился в белый и мягко рассыпался вокруг меня.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 141
+  }
 ]

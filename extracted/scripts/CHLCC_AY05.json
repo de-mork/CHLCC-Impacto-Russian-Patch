@@ -1,2757 +1,2757 @@
 [
- {
-  "id": "script_029:0000",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "After everything that’d happened that day, Ayase had started visiting my base pretty much daily.{{TAG_01}}",
-  "jp": "それ以来、あやせは毎日のように\\c:$W(45);ベース\\c:0;にやって来るようになった。\\p;",
-  "ru": "После всего, что случилось в тот день, Аясэ стала заходить на мою базу чуть ли не каждый день.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 0
- },
- {
-  "id": "script_029:0001",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And they weren’t just short little visits, either—she would always come before I would’ve normally gone to school, and then she would only leave at around 10 PM.{{TAG_01}}",
-  "jp": "しかも、朝、僕が登校するより早くやって来て、夜の１０時を回ったぐらいに帰っていく。\\p;",
-  "ru": "И это были вовсе не короткие визиты — она всегда приходила ещё до того, как я обычно уходил в школу, и уходила только часов в десять вечера.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 1
- },
- {
-  "id": "script_029:0002",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "If I tried to go to school, she would always just tell me to skip it and stay with her.{{TAG_01}}",
-  "jp": "僕が学校に行こうとすると“一緒にいて”と言ってくる。\\p;",
-  "ru": "Когда я собирался в школу, она просто говорила, чтобы я остался с ней.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 2
- },
- {
-  "id": "script_029:0003",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Thanks to that, I’d been living the life of a shut-in for the past several days.{{TAG_01}}",
-  "jp": "おかげでここ何日か、引きこもり状態になってしまっていた。\\p;",
-  "ru": "Из-за этого последние несколько дней я жил жизнью затворника.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 3
- },
- {
-  "id": "script_029:0004",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But despite what one might think, even though we’d been spending a lot of time together recently, it wasn’t like we’d been having any particularly deep conversations or anything.{{TAG_01}}",
-  "jp": "かと言って、一緒にいる間、特に踏み込んだ会話をしてくるわけでもない。\\p;",
-  "ru": "Но как бы там ни было, хоть мы в последнее время и проводили много времени вместе, глубоких разговоров у нас не было.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 4
- },
- {
-  "id": "script_029:0005",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She’d murmur a couple things here and there whenever something came to mind, but even if a convo did spark from there, it only ever lasted a couple minutes max.{{TAG_01}}",
-  "jp": "たまに思い出したかのようにボソボソと話しかけてくるけど、それも数分もしないうちに途切れてしまう。\\p;",
-  "ru": "Иногда она что-то бормотала, если ей что-то приходило в голову, но даже если разговор и завязывался, он затухал минут через пару.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 5
- },
- {
-  "id": "script_029:0006",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "As for what she did the rest of the time...{{TAG_01}}",
-  "jp": "それ以外の時間、あやせがなにをやってるかと言うと――\\p;",
-  "ru": "А чем она занималась всё остальное время…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 6
- },
- {
-  "id": "script_029:0007",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She would gaze out toward the far-off sky...{{TAG_01}}",
-  "jp": "遠くの空を眺めたり。\\p;",
-  "ru": "Глядела в далёкое небо…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 7
- },
- {
-  "id": "script_029:0008",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Enjoy the draft of the outside wind blowing through...{{TAG_01}}",
-  "jp": "風の息吹を感じてみたり。\\p;",
-  "ru": "Вслушивалась в дыхание ветра…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 8
- },
- {
-  "id": "script_029:0009",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Take in the song of the cicadas...{{TAG_01}}",
-  "jp": "セミの大合唱に耳を澄ませてみたり。\\p;",
-  "ru": "Ловила хор цикад…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 9
- },
- {
-  "id": "script_029:0010",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Or in other words, she just sat there and spaced out all day.{{TAG_01}}",
-  "jp": "要するにボーッとしてるんだ。\\p;",
-  "ru": "Короче говоря, просто сидела и пялилась в пустоту.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 10
- },
- {
-  "id": "script_029:0011",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I thought she was insane, personally. As far as I was concerned, continually doing nothing while suffering under this godforsaken heat wasn’t anything but torture.{{TAG_01}}",
-  "jp": "くそ暑い中、なにもせずに延々と過ごすのは、僕にとっては拷問に近かった。\\p;",
-  "ru": "По-моему, это чистое безумие. Лично для меня торчать без дела в такую адскую жару — почти пытка.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 11
- },
- {
-  "id": "script_029:0012",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Having said that, when I’d tried taking refuge in my base to get some of that sweet, sweet A/C, Ayase had followed me in and taken up a spot in front of my PC.{{TAG_01}}",
-  "jp": "かと言って、エアコンの涼しい風を求めて僕が\\c:$W(45);ベース\\c:0;に逃げ込むと、あやせも付いてきて、今度はＰＣの前に陣取ってしまう。\\p;",
-  "ru": "Но с другой стороны, когда я сбегал на базу к спасительному кондиционеру, Аясэ шла следом и занимала место перед компом.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 12
- },
- {
-  "id": "script_029:0013",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I’d figured she wouldn’t really know anything, let alone care about computers, but apparently not...{{TAG_01}}",
-  "jp": "ＰＣには興味がないかと思ったけど、意外にもそうじゃなかったようで――\\p;",
-  "ru": "Я думал, ей на компы плевать, а оказалось — не так…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 13
- },
- {
-  "id": "script_029:0014",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“{{TAG_01}}Cocytus{{TAG_02}}.”{{TAG_03}}",
-  "jp": "〔あやせ〕「\\c:$W(45);コキュートス\\c:0;」\\p;",
-  "ru": "〔Аясэ〕«{{TAG_01}}Коцит{{TAG_02}}».{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 14
- },
- {
-  "id": "script_029:0015",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Coctopus.”{{TAG_01}}",
-  "jp": "〔エリン〕「こきゅーどすえ」\\p;",
-  "ru": "〔Эрин〕«Коктопус».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 15
- },
- {
-  "id": "script_029:0016",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“No. Try anew. {{TAG_01}}Cocytus{{TAG_02}}.”{{TAG_03}}",
-  "jp": "〔あやせ〕「そうじゃないわ。\\c:$W(45);コキュートス\\c:0;」\\p;",
-  "ru": "〔Аясэ〕«Нет. Ещё раз. {{TAG_01}}Коцит{{TAG_02}}».{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 16
- },
- {
-  "id": "script_029:0017",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Coctuple.”{{TAG_01}}",
-  "jp": "〔エリン〕「こきゅーだす」\\p;",
-  "ru": "〔Эрин〕«Коктюдус».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 17
- },
- {
-  "id": "script_029:0018",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“It is {{TAG_01}}Cocytus{{TAG_02}}.”{{TAG_03}}",
-  "jp": "〔あやせ〕「\\c:$W(45);コキュートス\\c:0;よ」\\p;",
-  "ru": "〔Аясэ〕«{{TAG_01}}Коцит{{TAG_02}}».{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 18
- },
- {
-  "id": "script_029:0019",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Cockroach.”{{TAG_01}}",
-  "jp": "〔エリン〕「こっくろーち」\\p;",
-  "ru": "〔Эрин〕«Кокроач».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 19
- },
- {
-  "id": "script_029:0020",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“{{TAG_01}}Cocytus{{TAG_02}}.”{{TAG_03}}",
-  "jp": "〔あやせ〕「\\c:$W(45);コキュートス\\c:0;」\\p;",
-  "ru": "〔Аясэ〕«{{TAG_01}}Коцит{{TAG_02}}».{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 20
- },
- {
-  "id": "script_029:0021",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Cockerel.”{{TAG_01}}",
-  "jp": "〔エリン〕「こけこっこー」\\p;",
-  "ru": "〔Эрин〕«Ко-ко-коцит».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 21
- },
- {
-  "id": "script_029:0022",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“{{TAG_01}}Cocytus{{TAG_02}}.”{{TAG_03}}",
-  "jp": "〔あやせ〕「\\c:$W(45);コキュートス\\c:0;」\\p;",
-  "ru": "〔Аясэ〕«{{TAG_01}}Коцит{{TAG_02}}».{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 22
- },
- {
-  "id": "script_029:0023",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“A cocker spaniel.”{{TAG_01}}",
-  "jp": "〔エリン〕「うこっけー」\\p;",
-  "ru": "〔Эрин〕«Кокер-спаниель».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 23
- },
- {
-  "id": "script_029:0024",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“...”{{TAG_01}}",
-  "jp": "〔あやせ〕「…………」\\p;",
-  "ru": "〔Аясэ〕«…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 24
- },
- {
-  "id": "script_029:0025",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Erin",
-  "speaker_jp": "エリン",
-  "en": "〔Erin〕“Heh heh.”{{TAG_01}}",
-  "jp": "〔エリン〕「フッフ」\\p;",
-  "ru": "〔Эрин〕«Хе-хе».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 25
- },
- {
-  "id": "script_029:0026",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Ayase was currently engaged in an incredibly bizarre conversation with the girl living inside the monitor, Erin.{{TAG_01}}",
-  "jp": "今、あやせはモニタに映ったエリンと、謎の会話を繰り広げている。\\p;",
-  "ru": "Аясэ сейчас вела совершенно невообразимый разговор с девочкой, живущей в мониторе — Эрин.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 26
- },
- {
-  "id": "script_029:0027",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I wanted some screen time too...{{TAG_01}}",
-  "jp": "僕も、ＰＣを使いたいんだけどな……。\\p;",
-  "ru": "Я тоже хочу за компом посидеть…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 27
- },
- {
-  "id": "script_029:0028",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I couldn’t play {{TAG_01}}ESO{{TAG_02}} or lurk on {{TAG_03}}@channel{{TAG_04}} like this...{{TAG_05}}",
-  "jp": "これじゃ、\\c:$W(45);エンスー\\c:0;もできないし\\c:$W(46);＠ちゃんねる\\c:0;も見られない。\\p;",
-  "ru": "Так мне ни в {{TAG_01}}ESO{{TAG_02}} не поиграть, ни на {{TAG_03}}@channel{{TAG_04}} не полазить…{{TAG_05}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\c:$W(46);",
-   "{{TAG_04}}": "\\c:0;",
-   "{{TAG_05}}": "\\p;"
-  },
-  "line": 28
- },
- {
-  "id": "script_029:0029",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Didn’t she have a song to write?{{TAG_01}}",
-  "jp": "というか、曲作りは進んでるんだろうか？\\p;",
-  "ru": "И вообще, она же должна песню писать?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 29
- },
- {
-  "id": "script_029:0030",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Takumi. Tell this child of {{TAG_01}}Cocytus{{TAG_02}}.”{{TAG_03}}",
-  "jp": "〔あやせ〕「拓巳……。この子に、\\c:$W(45);コキュートス\\c:0;のことを教えてあげて」\\p;",
-  "ru": "〔Аясэ〕«Такуми… Расскажи этой девочке о {{TAG_01}}Коците{{TAG_02}}».{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 30
- },
- {
-  "id": "script_029:0031",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Why am I telling her that...?”{{TAG_01}}",
-  "jp": "〔拓巳〕「教えて、どうするわけ？」\\p;",
-  "ru": "〔Такуми〕«И зачем мне ей это рассказывать…?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 31
- },
- {
-  "id": "script_029:0032",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“There is no particularly compelling reason.”{{TAG_01}}",
-  "jp": "〔あやせ〕「どうもしないわ」\\p;",
-  "ru": "〔Аясэ〕«Да ни за чем».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 32
- },
- {
-  "id": "script_029:0033",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“’Tis merely my avocation.”{{TAG_01}}",
-  "jp": "〔あやせ〕「趣味よ。私の」\\p;",
-  "ru": "〔Аясэ〕«Просто моё хобби».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 33
- },
- {
-  "id": "script_029:0034",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "What, teaching anime lolis about Greek mythology?{{TAG_01}}",
-  "jp": "ロリっ娘アニメキャラに、\\c:$W(45);コキュートス\\c:0;のことを教えるのが？\\p;",
-  "ru": "Чего — рассказывать аниме-лоли про греческую мифологию?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 34
- },
- {
-  "id": "script_029:0035",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“I have decided upon the importance of keeping legacies alive.”{{TAG_01}}",
-  "jp": "〔あやせ〕「語り継いでいくことにしたのよ」\\p;",
-  "ru": "〔Аясэ〕«Я решила, что важно передавать наследие».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 35
- },
- {
-  "id": "script_029:0036",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Wh-What legacy?”{{TAG_01}}",
-  "jp": "〔拓巳〕「な、なにを？」\\p;",
-  "ru": "〔Такуми〕«К-какое наследие?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 36
- },
- {
-  "id": "script_029:0037",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“I bore witness to it myself—the war between the Black Knights and {{TAG_01}}Gladioul{{TAG_02}}.”{{TAG_03}}",
-  "jp": "〔あやせ〕「私が見た、７人の黒騎士と\\c:$W(45);グラジオール\\c:0;との戦いを」\\p;",
-  "ru": "〔Аясэ〕«То, чему я сама была свидетельницей — войну семи Чёрных рыцарей с {{TAG_01}}Гладиолом{{TAG_02}}».{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 37
- },
- {
-  "id": "script_029:0038",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“It was a holy war of mythical proportion.”{{TAG_01}}",
-  "jp": "〔あやせ〕「神話にも匹敵する、聖戦」\\p;",
-  "ru": "〔Аясэ〕«Священную войну, достойную мифов».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 38
- },
- {
-  "id": "script_029:0039",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“As one of the Black Knights, my role was that of the Guide.”{{TAG_01}}",
-  "jp": "〔あやせ〕「私は、黒騎士のひとりであり、導き手としての役目を担っていた」\\p;",
-  "ru": "〔Аясэ〕«Я — одна из Чёрных рыцарей, и моя роль — быть Проводником».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 39
- },
- {
-  "id": "script_029:0040",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“With {{TAG_01}}Gladioul{{TAG_02}} now felled, a new role has been bestowed to me.”{{TAG_03}}",
-  "jp": "〔あやせ〕「\\c:$W(45);グラジオール\\c:0;を倒した今、私は新たな役目を得たわ」\\p;",
-  "ru": "〔Аясэ〕«Теперь, когда {{TAG_01}}Гладиоул{{TAG_02}} повержен, мне дарована новая роль».{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 40
- },
- {
-  "id": "script_029:0041",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“I am to be the Balladeer.”{{TAG_01}}",
-  "jp": "〔あやせ〕「それが、語り部」\\p;",
-  "ru": "〔Аясэ〕«Я стану сказительницей».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 41
- },
- {
-  "id": "script_029:0042",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Since time immemorial, tales of the gods’ adventures have been passed down through verse.”{{TAG_01}}",
-  "jp": "〔あやせ〕「古来、神々の冒険譚は、\\rs;詩\\rt;うた\\re;によって語り継がれてきたのよ」\\p;",
-  "ru": "〔Аясэ〕«С незапамятных времён сказания о деяниях богов передавались в стихах».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 42
- },
- {
-  "id": "script_029:0043",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“I shall follow in this.”{{TAG_01}}",
-  "jp": "〔あやせ〕「だから、私も」\\p;",
-  "ru": "〔Аясэ〕«Стало быть, и я последую сему».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 43
- },
- {
-  "id": "script_029:0044",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Apparently, Ayase had added an even deeper meaning to her singing beyond just loving to do it.{{TAG_01}}",
-  "jp": "どうやらあやせは、歌に対して“好きだ”ということだけじゃなくて、さらなる意味を付け加えたらしい。\\p;",
-  "ru": "Похоже, Аясэ вкладывала в своё пение не только любовь к нему, но и нечто куда более глубокое.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 44
- },
- {
-  "id": "script_029:0045",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "That said, I couldn’t help but think she didn’t have the best audience here.{{TAG_01}}",
-  "jp": "それにしても、語る相手を間違えている気がする。\\p;",
-  "ru": "И всё же, по-моему, слушателя она себе выбрала не самого подходящего.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 45
- },
- {
-  "id": "script_029:0046",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Incidentally, Takumi...”{{TAG_01}}",
-  "jp": "〔あやせ〕「ところで拓巳」\\p;",
-  "ru": "〔Аясэ〕«Кстати, Такуми...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 46
- },
- {
-  "id": "script_029:0047",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Suddenly, Ayase went for the fridge situated beside my figure shelves and opened it.{{TAG_01}}",
-  "jp": "あやせはおもむろに、フィギュアの棚の横にある冷蔵庫を開けた。\\p;",
-  "ru": "Аясэ вдруг открыла холодильник, стоящий рядом с полками с фигурками.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 47
- },
- {
-  "id": "script_029:0048",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Have you any chocolate?”{{TAG_01}}",
-  "jp": "〔あやせ〕「チョコレートはないの？」\\p;",
-  "ru": "〔Аясэ〕«У тебя нет шоколада?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 48
- },
- {
-  "id": "script_029:0049",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Huh? You want <i_block>more</i_block> chocolate?”{{TAG_01}}",
-  "jp": "〔拓巳〕「は？　またチョコレート？」\\p;",
-  "ru": "〔Такуми〕«А? Опять <i_block>шоколад</i_block>?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 49
- },
- {
-  "id": "script_029:0050",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“I have a craving I wish to sate.”{{TAG_01}}",
-  "jp": "〔あやせ〕「食べたいのよ」\\p;",
-  "ru": "〔Аясэ〕«Хочется полакомиться».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 50
- },
- {
-  "id": "script_029:0051",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I mean, I could go grab some from the convenience store, I guess.”{{TAG_01}}",
-  "jp": "〔拓巳〕「じゃあ、コンビニで買ってくればいい」\\p;",
-  "ru": "〔Такуми〕«Ну так сгоняю в магазин, куплю».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 51
- },
- {
-  "id": "script_029:0052",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“If you have none, that is quite all right—I will simply acquire some myself.”{{TAG_01}}",
-  "jp": "〔あやせ〕「ないなら、いいわ。自分で出すから」\\p;",
-  "ru": "〔Аясэ〕«Нет — и ладно. Я сама себя обеспечу».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 52
- },
- {
-  "id": "script_029:0053",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The second she said that, a bunch of chocolate bars had already appeared on top of the desk in front of her.{{TAG_01}}",
-  "jp": "そう言ったときには、すでにＰＣデスクの上に、板チョコが数枚出現していた。\\p;",
-  "ru": "Не успела она это сказать, как на столе перед ней уже возникло несколько плиток шоколада.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 53
- },
- {
-  "id": "script_029:0054",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I didn’t have a damn clue when she’d put them there...{{TAG_01}}",
-  "jp": "いつそこに置かれたのか、まったく気付かなかった……。\\p;",
-  "ru": "Я и понятия не имел, когда она их туда подложила...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 54
- },
- {
-  "id": "script_029:0055",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I was completely dumbfounded by how quickly she’d done that.{{TAG_01}}",
-  "jp": "あまりの早業に、一瞬、あ然としてしまう。\\p;",
-  "ru": "От такой скорости я на миг просто остолбенел.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 55
- },
- {
-  "id": "script_029:0056",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I couldn’t call it anything less than magic. That was the power of being a Gigalomaniac for you.{{TAG_01}}",
-  "jp": "まるでマジックだ。超誇大妄想力で出したな。\\p;",
-  "ru": "Настоящая магия. Ну да, сверх-бредовое воображение в деле.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 56
- },
- {
-  "id": "script_029:0057",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“You should partake as well.”{{TAG_01}}",
-  "jp": "〔あやせ〕「拓巳も食べて」\\p;",
-  "ru": "〔Аясэ〕«Ты тоже ешь».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 57
- },
- {
-  "id": "script_029:0058",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Ayase handed me one of her chocolate bars.{{TAG_01}}",
-  "jp": "一枚を僕の方に差し出してきた。\\p;",
-  "ru": "Аясэ протянула мне одну плитку.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 58
- },
- {
-  "id": "script_029:0059",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I took it and looked it over.{{TAG_01}}",
-  "jp": "受け取って、眺めてみる。\\p;",
-  "ru": "Я взял и принялся разглядывать.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 59
- },
- {
-  "id": "script_029:0060",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It didn’t seem particularly out of the ordinary.{{TAG_01}}",
-  "jp": "特におかしなところは見受けられない。\\p;",
-  "ru": "Ничего особенного вроде бы.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 60
- },
- {
-  "id": "script_029:0061",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I unwrapped it and gave it a sniff.{{TAG_01}}",
-  "jp": "銀紙を剥いで、匂いを嗅いでみた。\\p;",
-  "ru": "Я развернул фольгу и понюхал.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 61
- },
- {
-  "id": "script_029:0062",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Definitely <i_block>smelled</i_block> like chocolate...{{TAG_01}}",
-  "jp": "チョコレートの甘い香り。\\p;",
-  "ru": "Определённо <i_block>пахло</i_block> шоколадом...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 62
- },
- {
-  "id": "script_029:0063",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Come to think of it, ever since Ayase had started stopping by, she had pretty consistently smelled like either chocolate or vanilla.{{TAG_01}}",
-  "jp": "っていうか、こうしてあやせが入り浸るようになってから気付いたけど、あやせの身体からは、バニラっぽいというか、チョコレートっぽい匂いがするんだよな。\\p;",
-  "ru": "Кстати, с тех пор как Аясэ стала сюда захаживать, я заметил: от неё всегда пахнет то ли ванилью, то ли шоколадом.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 63
- },
- {
-  "id": "script_029:0064",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I’d just assumed she’d been wearing perfume or whatever.{{TAG_01}}",
-  "jp": "てっきり、香水かなにかを付けているのかと思ったけど。\\p;",
-  "ru": "Я-то думал, она духами какими-нибудь пользуется.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 64
- },
- {
-  "id": "script_029:0065",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Had it literally been chocolate the entire time? Really?{{TAG_01}}",
-  "jp": "まさか、ガチでチョコレートの匂いだったりして。\\p;",
-  "ru": "Неужели это и впрямь был шоколад? Да ну.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 65
- },
- {
-  "id": "script_029:0066",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "A coolheaded kuudere that ate so much chocolate, she literally <i_block>smelled</i_block> sweet...{{TAG_01}}",
-  "jp": "チョコレートの食べ過ぎで、常に甘い匂いを漂わせているクール系女子高生か……。\\p;",
-  "ru": "Хладнокровная куу-тян, жрущая столько шоколада, что буквально <i_block>пахнет</i_block> сладким...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 66
- },
- {
-  "id": "script_029:0067",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Dayum, {{TAG_01}}lol{{TAG_02}}. Talk about moe, fuhihi.{{TAG_03}}",
-  "jp": "やべえ\\c:$W(45);ｗ\\c:0;萌えるんですけど\\c:$W(45);ｗ\\c:0;ふひひ\\c:$W(45);ｗｗｗ\\c:0;\\p;",
-  "ru": "Ну ваще {{TAG_01}}лол{{TAG_02}}. Это же моэ, фухихи.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 67
- },
- {
-  "id": "script_029:0068",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "As I sat there thinking about Ayase’s scent, she had already unwrapped one of the bars and started gnawing on it.{{TAG_01}}",
-  "jp": "あやせはすでに、板チョコをカリカリと囓っていた。\\p;",
-  "ru": "Пока я размышлял над запахом Аясэ, она уже развернула плитку и грызла её.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 68
- },
- {
-  "id": "script_029:0069",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The way she held it with both hands, chipping away at it bit by bit with her front teeth... it kind of reminded me of a chipmunk or a beaver or something.{{TAG_01}}",
-  "jp": "両手でチョコを持ち、前歯で少しずつ囓っていく様は、リスなどの小動物を連想させる。\\p;",
-  "ru": "Держит двумя руками и откусывает по чуть-чуть передними зубами... вылитый бурундук или бобр.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 69
- },
- {
-  "id": "script_029:0070",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It was unexpectedly cute... Never would’ve expected her to eat like that.{{TAG_01}}",
-  "jp": "意外とかわいい食べ方をするんだなあ……。\\p;",
-  "ru": "Неожиданно мило... не думал, что она так ест.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 70
- },
- {
-  "id": "script_029:0071",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Mm... Will you not indulge?”{{TAG_01}}",
-  "jp": "〔あやせ〕「食べないの？」\\p;",
-  "ru": "〔Аясэ〕«Не будешь?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 71
- },
- {
-  "id": "script_029:0072",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Oh, uh, I guess I can...”{{TAG_01}}",
-  "jp": "〔拓巳〕「あ、いただきます……」\\p;",
-  "ru": "〔Такуми〕«А, ну... угощусь...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 72
- },
- {
-  "id": "script_029:0073",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "With just one bite, the bittersweet taste spread throughout my mouth, coating my taste buds.{{TAG_01}}",
-  "jp": "一口囓ってみると、口の中にほろ苦い甘さが広がった。\\p;",
-  "ru": "От одного укуса во рту разлилась горько-сладкая волна, заполнившая всё нёбо.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 73
- },
- {
-  "id": "script_029:0074",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Ayase had deluded this flavor into existence...?{{TAG_01}}",
-  "jp": "これがあやせの妄想した味か……。\\p;",
-  "ru": "Неужто Аясэ выдумала этот вкус из воздуха...?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 74
- },
- {
-  "id": "script_029:0075",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It was such an awesome-sauce dupe that I couldn’t even deny it was actual chocolate. It was nice and bitter, too. A very... adult chocolate.{{TAG_01}}",
-  "jp": "再現度高すぎ。間違いなくチョコレートだ。しかもビター。\\p;",
-  "ru": "Слишком уж точно воспроизведено. Настоящий шоколад, без дураков. К тому же горький.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 75
- },
- {
-  "id": "script_029:0076",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“The flavor you gave it... I dunno why, but it’s kinda sexy. Fuhihi.”{{TAG_01}}",
-  "jp": "〔拓巳〕「あやせの妄想した味、って、なんかエロス。ふひひ」\\p;",
-  "ru": "〔Такуми〕«Вкус, который ты себе выдумала... не знаю почему, но как-то даже эротично. Фухихи».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 76
- },
- {
-  "id": "script_029:0077",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“To whom are you speaking?”{{TAG_01}}",
-  "jp": "〔あやせ〕「誰と話しているの？」\\p;",
-  "ru": "〔Аясэ〕«С кем ты разговариваешь?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 77
- },
- {
-  "id": "script_029:0078",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“J-Just talking to myself!”{{TAG_01}}",
-  "jp": "〔拓巳〕「ひ、独り言」\\p;",
-  "ru": "〔Такуми〕«П-просто сам с собой!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 78
- },
- {
-  "id": "script_029:0079",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The two of us then just sat there in silence for a bit as we ate our chocolate.{{TAG_01}}",
-  "jp": "しばらくふたりで無言のままチョコを食べた。\\p;",
-  "ru": "Некоторое время мы просто молча ели шоколад.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 79
- },
- {
-  "id": "script_029:0080",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“So, uh... When do you think you’ll get around to making that song?”{{TAG_01}}",
-  "jp": "〔拓巳〕「あのさ……。曲は、いつ作るの？」\\p;",
-  "ru": "〔Такуми〕«Слушай, эм... А когда ты собираешься ту песню сделать?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 80
- },
- {
-  "id": "script_029:0081",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“I am making it as we speak.”{{TAG_01}}",
-  "jp": "〔あやせ〕「今も、作っているわ」\\p;",
-  "ru": "〔Аясэ〕«Я пишу её прямо сейчас».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 81
- },
- {
-  "id": "script_029:0082",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“You are?”{{TAG_01}}",
-  "jp": "〔拓巳〕「今も……？」\\p;",
-  "ru": "〔Такуми〕«Прямо сейчас...?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 82
- },
- {
-  "id": "script_029:0083",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Could’ve fooled me. All she was doing was sitting here gorging herself on chocolate after failing miserably to get Erin to say literally a single word.{{TAG_01}}",
-  "jp": "とてもそうは見えない。って言うか、エリンに\\c:$W(45);コキュートス\\c:0;と言わせようとして失敗した後、チョコを食べただけだぞ。\\p;",
-  "ru": "Да уж, не скажешь. Точнее, это было после того, как она безуспешно пыталась заставить Эрин сказать «Кокит», а потом просто уплетала шоколад.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 83
- },
- {
-  "id": "script_029:0084",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“I am pondering its words.”{{TAG_01}}",
-  "jp": "〔あやせ〕「詞を考えているのよ」\\p;",
-  "ru": "〔Аясэ〕«Я обдумываю её слова».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 84
- },
- {
-  "id": "script_029:0085",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“O-Oh...”{{TAG_01}}",
-  "jp": "〔拓巳〕「そ、そう……」\\p;",
-  "ru": "〔Такуми〕«А-ага...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 85
- },
- {
-  "id": "script_029:0086",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“A great deal of its inspiration is derived from you, Takumi.”{{TAG_01}}",
-  "jp": "〔あやせ〕「拓巳から、たくさんのインスピレーションをもらったわ」\\p;",
-  "ru": "〔Аясэ〕«Немало вдохновения я почерпнула из тебя, Такуми».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 86
- },
- {
-  "id": "script_029:0087",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Do look forward to its advent.”{{TAG_01}}",
-  "jp": "〔あやせ〕「期待していて」\\p;",
-  "ru": "〔Аясэ〕«Жди же её явления».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 87
- },
- {
-  "id": "script_029:0088",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Sure...”{{TAG_01}}",
-  "jp": "〔拓巳〕「うん……」\\p;",
-  "ru": "〔Такуми〕«Ага...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 88
- },
- {
-  "id": "script_029:0089",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Upon completing the song, I shall hold a {{TAG_01}}Black Mass{{TAG_02}} for the ages.”{{TAG_03}}",
-  "jp": "〔あやせ〕「\\c:$W(45);黒ミサ\\c:0;を開くわ。曲ができたら」\\p;",
-  "ru": "〔Аясэ〕«По завершении песни я проведу {{TAG_01}}Чёрную мессу{{TAG_02}}.{{TAG_03}}»",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 89
- },
- {
-  "id": "script_029:0090",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“A {{TAG_01}}Black Mass{{TAG_02}}?!”{{TAG_03}}",
-  "jp": "〔拓巳〕「\\c:$W(45);黒ミサ\\c:0;……！？」\\p;",
-  "ru": "〔Такуми〕«{{TAG_01}}Чёрную мессу{{TAG_02}}?!{{TAG_03}}»",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 90
- },
- {
-  "id": "script_029:0091",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“A ritual.”{{TAG_01}}",
-  "jp": "〔あやせ〕「儀式」\\p;",
-  "ru": "〔Аясэ〕«Ритуал».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 91
- },
- {
-  "id": "script_029:0092",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“A live performance.”{{TAG_01}}",
-  "jp": "〔あやせ〕「ライブ」\\p;",
-  "ru": "〔Аясэ〕«Живое выступление».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 92
- },
- {
-  "id": "script_029:0093",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“A concert.”{{TAG_01}}",
-  "jp": "〔あやせ〕「コンサート」\\p;",
-  "ru": "〔Аясэ〕«Концерт».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 93
- },
- {
-  "id": "script_029:0094",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“A recital.”{{TAG_01}}",
-  "jp": "〔あやせ〕「リサイタル」\\p;",
-  "ru": "〔Аясэ〕«Сольный концерт».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 94
- },
- {
-  "id": "script_029:0095",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“A dinner theater.”{{TAG_01}}",
-  "jp": "〔あやせ〕「ディナーショー」\\p;",
-  "ru": "〔Аясэ〕«Ужин-шоу».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 95
- },
- {
-  "id": "script_029:0096",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“A singing contest.”{{TAG_01}}",
-  "jp": "〔あやせ〕「歌合戦」\\p;",
-  "ru": "〔Аясэ〕«Певческий поединок».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 96
- },
- {
-  "id": "script_029:0097",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“The ways to describe it are many.”{{TAG_01}}",
-  "jp": "〔あやせ〕「言い方はそれぞれ」\\p;",
-  "ru": "〔Аясэ〕«Способов описать это множество».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 97
- },
- {
-  "id": "script_029:0098",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Oh, that was all she was talking about?{{TAG_01}}",
-  "jp": "なんだ、そういう意味か。\\p;",
-  "ru": "А, так вот она о чём.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 98
- },
- {
-  "id": "script_029:0099",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Her saying she was gonna hold a literal demonic Black Mass had nearly made me shit myself. But she just meant a concert.{{TAG_01}}",
-  "jp": "\\c:$W(45);黒ミサ\\c:0;なんて物騒なことを言うから、ゾッとしたじゃないか。\\p;",
-  "ru": "Она такую жуть сказала — «Чёрная месса», я аж вздрогнул. А это всего лишь концерт.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 99
- },
- {
-  "id": "script_029:0100",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Also, for the record, I was pretty sure dinner theaters and singing contests weren’t proper synonyms there.{{TAG_01}}",
-  "jp": "それと、“歌合戦”や“ディナーショー”はちょっと違うと思う。\\p;",
-  "ru": "И ещё: ужин-шоу и певческий поединок — не совсем синонимы.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 100
- },
- {
-  "id": "script_029:0101",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Takumi. When that moment at last arrives, there is a favor I would ask of you.”{{TAG_01}}",
-  "jp": "〔あやせ〕「そのときに、拓巳にお願いしたいことがあるのよ」\\p;",
-  "ru": "〔Аясэ〕«Такуми. Когда придёт тот миг, у меня будет к тебе просьба».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 101
- },
- {
-  "id": "script_029:0102",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“What is it?”{{TAG_01}}",
-  "jp": "〔拓巳〕「お願い？」\\p;",
-  "ru": "〔Такуми〕«Просьба?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 102
- },
- {
-  "id": "script_029:0103",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Hehe...”{{TAG_01}}",
-  "jp": "〔あやせ〕「ふふふ」\\p;",
-  "ru": "〔Аясэ〕«Хе-хе-хе...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 103
- },
- {
-  "id": "script_029:0104",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Ayase’s lips curled into a smile, and she leaned in close to my face.{{TAG_01}}",
-  "jp": "口をつぼめて笑うと、あやせは身を乗り出して、僕に顔を寄せてきた。\\p;",
-  "ru": "Аясэ сложила губы в улыбке и подалась вперёд, приблизив своё лицо к моему.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 104
- },
- {
-  "id": "script_029:0105",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Let that be an enigma... for the time is not yet ripe...”{{TAG_01}}",
-  "jp": "〔あやせ〕「内緒よ。今はまだ」\\p;",
-  "ru": "〔Аясэ〕«Пусть это останется тайной... ибо время ещё не приспело...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 105
- },
- {
-  "id": "script_029:0106",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...”{{TAG_01}}",
-  "jp": "〔拓巳〕「…………」\\p;",
-  "ru": "〔Такуми〕«…………»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 106
- },
- {
-  "id": "script_029:0107",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Her playful murmur led the air to smell like chocolate.{{TAG_01}}",
-  "jp": "あやせが囁くことで、チョコレートの甘い香りが漂う。\\p;",
-  "ru": "От её игривого шёпота в воздухе запахло шоколадом.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 107
- },
- {
-  "id": "script_029:0108",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "If we were to kiss, surely her lips would’ve tasted like chocolate too...{{TAG_01}}",
-  "jp": "きっと、今キスをしたらチョコの味がするだろう。\\p;",
-  "ru": "Поцелуй мы сейчас — её губы наверняка были бы на вкус как шоколад...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 108
- },
- {
-  "id": "script_029:0109",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "After that, Ayase took another chocolate bar and broke it into several smaller pieces.{{TAG_01}}",
-  "jp": "と、あやせは板チョコを小さく割って、差し出してきた。\\p;",
-  "ru": "Тут Аясэ разломила плитку на мелкие кусочки и протянула мне.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 109
- },
- {
-  "id": "script_029:0110",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Then, holding one of those pieces toward me, she gently slid it across my lips.{{TAG_01}}",
-  "jp": "僕の唇を、その欠片でそっと撫でる。\\p;",
-  "ru": "Потом поднесла один кусочек к моим губам и осторожно провела им по ним.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 110
- },
- {
-  "id": "script_029:0111",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "My body heat made short work of it; the chocolate began to melt, coating my lips in darkness.{{TAG_01}}",
-  "jp": "僕の体温で、欠片はすぐに溶け出して――\\p;",
-  "ru": "От моего тепла кусочек тут же начал таять —{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 111
- },
- {
-  "id": "script_029:0112",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“A-Ayase...”{{TAG_01}}",
-  "jp": "〔拓巳〕「あ、あやせ……」\\p;",
-  "ru": "〔Такуми〕«А-Аясэ...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 112
- },
- {
-  "id": "script_029:0113",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Takumi...”{{TAG_01}}",
-  "jp": "〔あやせ〕「拓巳……」\\p;",
-  "ru": "〔Аясэ〕«Такуми...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 113
- },
- {
-  "id": "script_029:0114",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“WHAAAAAT?!”{{TAG_01}}",
-  "jp": "〔梨深〕「あーっ！」\\p;",
-  "ru": "〔Рими〕«ЧЕГО-О-О?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 114
- },
- {
-  "id": "script_029:0115",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“—?!”{{TAG_01}}",
-  "jp": "〔拓巳〕「！？」\\p;",
-  "ru": "〔Такуми〕«—?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 115
- },
- {
-  "id": "script_029:0116",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Startled, my eyes snapped over to the door, where for whatever reason, Rimi was just standing there.{{TAG_01}}",
-  "jp": "ギクリとして扉の方を振り向くと、なぜか梨深がそこに立っていた。\\p;",
-  "ru": "Вздрогнув, я обернулся к двери — там, непонятно зачем, стояла Рими.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 116
- },
- {
-  "id": "script_029:0117",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She was pointing at me and Ayase and practically foaming at the mouth.{{TAG_01}}",
-  "jp": "口をあわあわとさせつつ、僕とあやせを指差してくる。\\p;",
-  "ru": "Она тыкала пальцем в меня и Аясэ, беззвучно открывая рот.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 117
- },
- {
-  "id": "script_029:0118",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Catfight incoming! So much win...!{{TAG_01}}",
-  "jp": "修羅場キター！\\p;",
-  "ru": "Разборка намечается! Вот это вин!..{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 118
- },
- {
-  "id": "script_029:0119",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But also, how long had she been standing there?!{{TAG_01}}",
-  "jp": "いつ入ってきたんだ！？\\p;",
-  "ru": "И вообще, давно она там стоит?!{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 119
- },
- {
-  "id": "script_029:0120",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“D-Did you tw—?! Did you two just... k-k-kiss?!”{{TAG_01}}",
-  "jp": "〔梨深〕「今！　ふたりで、キ、キ、キスをっ！？」\\p;",
-  "ru": "〔Рими〕«Т-Ты...?! Вы двое только что... п-п-поцеловались?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 120
- },
- {
-  "id": "script_029:0121",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I shoved Ayase away as quickly as possible, licking off the chocolate stuck to my lips in the process.{{TAG_01}}",
-  "jp": "とっさにあやせを押しのけ、自分の唇にこびりついたチョコを舐め取った。\\p;",
-  "ru": "Я поскорее отпихнул Аясэ и слизнул с губ прилипший шоколад.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 121
- },
- {
-  "id": "script_029:0122",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Um... Um, um, um...! What exactly am I supposed to do here?!”{{TAG_01}}",
-  "jp": "〔梨深〕「ええと、ええと、こういうときって、どうすればいいのかな！？」\\p;",
-  "ru": "〔Рими〕«Эм... эм, эм, эм...! И что мне тут вообще полагается делать?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 122
- },
- {
-  "id": "script_029:0123",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Should I just say, ‘Oh, am I interrupting something? Sorry!’ and go home?!”{{TAG_01}}",
-  "jp": "〔梨深〕「お邪魔しました〜、とか言って帰った方がいい！？」\\p;",
-  "ru": "〔Рими〕«Мне просто сказать: “Ой, я что, помешала? Извините!” — и уйти домой?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 123
- },
- {
-  "id": "script_029:0124",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Or should I be like, ‘What the heck is going on here?!’ and freak out and stuff?!”{{TAG_01}}",
-  "jp": "〔梨深〕「それとも、“いったいどういうこと！”って、追及した方がいい！？」\\p;",
-  "ru": "〔Рими〕«Или лучше мне возмутиться: “Да что тут вообще происходит?!” — и устроить истерику?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 124
- },
- {
-  "id": "script_029:0125",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“I’m soooo loooost!”{{TAG_01}}",
-  "jp": "〔梨深〕「どうしよー！」\\p;",
-  "ru": "〔Рими〕«Я тааак растеряяялась!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 125
- },
- {
-  "id": "script_029:0126",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“S-Start by calming down!”{{TAG_01}}",
-  "jp": "〔拓巳〕「お、落ち着けよぅ！」\\p;",
-  "ru": "〔Такуми〕«Д-Для начала успокойся!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 126
- },
- {
-  "id": "script_029:0127",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Did she genuinely expect a serious answer to such insane questions?{{TAG_01}}",
-  "jp": "そんなこと質問してくる時点で、論外だろ。\\p;",
-  "ru": "Она что, всерьёз ждёт внятного ответа на такие безумные вопросы?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 127
- },
- {
-  "id": "script_029:0128",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Classic Rimi. Her ability to not know how to read the room worth shit was truly unparalleled. Talk about {{TAG_01}}OP{{TAG_02}}.{{TAG_03}}",
-  "jp": "さすが梨深。空気の読めなさは\\c:$W(45);パネェ\\c:0;っす。\\p;",
-  "ru": "Классика Рими. В умении совершенно не читать атмосферу ей поистине нет равных. Вот это {{TAG_01}}имба{{TAG_02}}.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 128
- },
- {
-  "id": "script_029:0129",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Y-You can’t just barge in to someone’s place like that... Why’d you even...?”{{TAG_01}}",
-  "jp": "〔拓巳〕「な、なんで、勝手に入ってきてるんだ……」\\p;",
-  "ru": "〔Такуми〕«Н-Нельзя же так врываться к человеку... Ты вообще зачем...?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 129
- },
- {
-  "id": "script_029:0130",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“I mean, it was unlocked, so...”{{TAG_01}}",
-  "jp": "〔梨深〕「だって、鍵、開いてたし」\\p;",
-  "ru": "〔Рими〕«Ну, дверь же была не заперта...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 130
- },
- {
-  "id": "script_029:0131",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Do me a favor and at least knock then, woman...”{{TAG_01}}",
-  "jp": "〔拓巳〕「ノックぐらい、してくれ」\\p;",
-  "ru": "〔Такуми〕«Будь добра, хоть стучаться для начала...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 131
- },
- {
-  "id": "script_029:0132",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“I did knock! Nobody answered!”{{TAG_01}}",
-  "jp": "〔梨深〕「したよ。でも返事はなかった」\\p;",
-  "ru": "〔Рими〕«Я стучала! Никто не ответил!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 132
- },
- {
-  "id": "script_029:0133",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I hadn’t heard any knocking at all.{{TAG_01}}",
-  "jp": "全然気付かなかった。\\p;",
-  "ru": "Стука я вообще не слышал.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 133
- },
- {
-  "id": "script_029:0134",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“I was aware of her attempts to sound her arrival.”{{TAG_01}}",
-  "jp": "〔あやせ〕「私は気付いていたわ」\\p;",
-  "ru": "〔Аясэ〕«Я внимала её попыткам возвестить о приходе.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 134
- },
- {
-  "id": "script_029:0135",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>And</i_block> <i_block>you</i_block> <i_block>didn’t</i_block> <i_block>think</i_block> <i_block>to</i_block> <i_block>tell</i_block> <i_block>me...?</i_block>{{TAG_01}}",
-  "jp": "だったら教えろよ……。\\p;",
-  "ru": "<i_block>И</i_block> <i_block>ты</i_block> <i_block>не</i_block> <i_block>сочла</i_block> <i_block>нужным</i_block> <i_block>сказать</i_block> <i_block>мне...?</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 135
- },
- {
-  "id": "script_029:0136",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“*sigh*... Everyone’s worried about you two, y’know?”{{TAG_01}}",
-  "jp": "〔梨深〕「はあ……。みんな、心配してたよ〜？」\\p;",
-  "ru": "〔Рими〕«Эх... Все же за вас двоих волнуются, знаешь?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 136
- },
- {
-  "id": "script_029:0137",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“You haven’t been to school in forever, so we were all wondering what the heck was going on...”{{TAG_01}}",
-  "jp": "〔梨深〕「最近、ふたりとも学校に来てないでしょ？　いったいなにしてるのかな〜って、みんなで話してたの」\\p;",
-  "ru": "〔Рими〕«Вы же оба в последнее время в школу не ходите? Вот все и гадают, чем это вы там занимаетесь...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 137
- },
- {
-  "id": "script_029:0138",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“And well, since I live a floor below you, I figured I could just come and check in on you myself.”{{TAG_01}}",
-  "jp": "〔梨深〕「で、下に住んでるあたしがさ、偵察に来たってわけ」\\p;",
-  "ru": "〔Рими〕«А раз я живу этажом ниже, то и напросилась в разведку.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 138
- },
- {
-  "id": "script_029:0139",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“I am penning a song.”{{TAG_01}}",
-  "jp": "〔あやせ〕「曲を作っているのよ」\\p;",
-  "ru": "〔Аясэ〕«Я слагаю песнь.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 139
- },
- {
-  "id": "script_029:0140",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“You’re what? Oh, you’re writing a new Phantasm song?”{{TAG_01}}",
-  "jp": "〔梨深〕「曲……？　ファンタズムの？」\\p;",
-  "ru": "〔Рими〕«Песнь? А, это для Фантазм?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 140
- },
- {
-  "id": "script_029:0141",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Yes.”{{TAG_01}}",
-  "jp": "〔あやせ〕「ええ」\\p;",
-  "ru": "〔Аясэ〕«Да.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 141
- },
- {
-  "id": "script_029:0142",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“What about Taku?”{{TAG_01}}",
-  "jp": "〔梨深〕「タクは？」\\p;",
-  "ru": "〔Рими〕«А Таку при чём?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 142
- },
- {
-  "id": "script_029:0143",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I just shrugged.{{TAG_01}}",
-  "jp": "聞かれて、僕は肩をすくめた。\\p;",
-  "ru": "Я просто пожал плечами.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 143
- },
- {
-  "id": "script_029:0144",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I’m just along for the ride, I guess. Not by choice, and I sure as hell couldn’t tell you why.”{{TAG_01}}",
-  "jp": "〔拓巳〕「あやせに、付き合わされてる。理由は、分かんない」\\p;",
-  "ru": "〔Такуми〕«Меня Аясэ с собой таскает. А причины я не знаю.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 144
- },
- {
-  "id": "script_029:0145",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Such is necessary to preserve the balance within my wicked heart.”{{TAG_01}}",
-  "jp": "〔あやせ〕「私の邪心を、平衡に保つために必要なのよ」\\p;",
-  "ru": "〔Аясэ〕«Сие надобно, дабы блюсти равновесие в моей нечестивой душе.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 145
- },
- {
-  "id": "script_029:0146",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Wha...?”{{TAG_01}}",
-  "jp": "〔梨深〕「？？？」\\p;",
-  "ru": "〔Рими〕«Чего...?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 146
- },
- {
-  "id": "script_029:0147",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“In Japanese, plz.”{{TAG_01}}",
-  "jp": "〔拓巳〕「日本語でＯＫ」\\p;",
-  "ru": "〔Такуми〕«На японском, плиз.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 147
- },
- {
-  "id": "script_029:0148",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Ayase hadn’t been letting me search for Seira or even go to school.{{TAG_01}}",
-  "jp": "あやせは僕が星来を捜しに行くのも、学校に行くのも許してくれない。\\p;",
-  "ru": "Аясэ не давала мне ни искать Сэйру, ни даже ходить в школу.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 148
- },
- {
-  "id": "script_029:0149",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She’d always look at me with these puppy dog eyes, so I couldn’t turn her down no matter how badly I wanted to.{{TAG_01}}",
-  "jp": "すがるような目で懇願してくるから、断ることができなくて、結局、付き合ってしまっている。\\p;",
-  "ru": "Она смотрела на меня такими щенячьими глазами, что я не мог ей отказать, как бы ни хотел.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 149
- },
- {
-  "id": "script_029:0150",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I didn’t mind it, exactly... but honestly, I wasn’t helping Ayase with anything, so I couldn’t help feeling a little guilty.{{TAG_01}}",
-  "jp": "イヤだというわけじゃないんだけど、はっきり言って僕はあやせになんの協力もしてあげられていないから、申し訳ない気分になるんだ。\\p;",
-  "ru": "Не то чтобы меня это тяготило... но, честно говоря, я Аясэ ничем не помогаю, и от этого немного совестно.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 150
- },
- {
-  "id": "script_029:0151",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Kishimoto-san.”{{TAG_01}}",
-  "jp": "〔梨深〕「岸本さん」\\p;",
-  "ru": "〔Рими〕«Кисимото-сан.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 151
- },
- {
-  "id": "script_029:0152",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Rimi stared straight at Ayase with an intense expression.{{TAG_01}}",
-  "jp": "と、梨深が表情を険しくして、あやせをまっすぐに見据えた。\\p;",
-  "ru": "Тут лицо Рими стало серьёзным, и она в упор посмотрела на Аясэ.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 152
- },
- {
-  "id": "script_029:0153",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Seira’s our priority right now, so save the songwriting for—”{{TAG_01}}{{TAG_02}}{{TAG_03}}",
-  "jp": "〔梨深〕「今は、曲よりも、星来ちゃんを――」\\a:0;",
-  "ru": "〔Рими〕«Сейчас важнее Сэйра, так что песню отложи на...»{{TAG_01}}{{TAG_02}}{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\a:0;",
-   "{{TAG_02}}": "\\n;",
-   "{{TAG_03}}": "\\n;"
-  },
-  "line": 153
- },
- {
-  "id": "script_029:0154",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“We need not kill her.”{{TAG_01}}",
-  "jp": "〔あやせ〕「殺す必要はないわ」\\p;",
-  "ru": "〔Аясэ〕«Убивать её нужды нет.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 154
- },
- {
-  "id": "script_029:0155",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Huh?”{{TAG_01}}",
-  "jp": "〔梨深〕「えっ？」\\p;",
-  "ru": "〔Рими〕«Э?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 155
- },
- {
-  "id": "script_029:0156",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“We need not kill Seira.”{{TAG_01}}",
-  "jp": "〔あやせ〕「星来を殺す必要は、ない」\\p;",
-  "ru": "〔Аясэ〕«Убивать Сэйру нужды нет.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 156
- },
- {
-  "id": "script_029:0157",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“There is no meaning in killing her.”{{TAG_01}}",
-  "jp": "〔あやせ〕「殺す意味もない」\\p;",
-  "ru": "〔Аясэ〕«И смысла убивать её нет.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 157
- },
- {
-  "id": "script_029:0158",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Nor a method by which to do so.”{{TAG_01}}",
-  "jp": "〔あやせ〕「殺す手段もない」\\p;",
-  "ru": "〔Аясэ〕«И средства убить её тоже нет.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 158
- },
- {
-  "id": "script_029:0159",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“...”{{TAG_01}}",
-  "jp": "〔梨深〕「…………」\\p;",
-  "ru": "〔Рими〕«…………»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 159
- },
- {
-  "id": "script_029:0160",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Do you... know something I don’t?”{{TAG_01}}",
-  "jp": "〔梨深〕「なにか、分かったの？」\\p;",
-  "ru": "〔Рими〕«Ты… что-то знаешь, чего не знаю я?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 160
- },
- {
-  "id": "script_029:0161",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Did you find a way to awaken Taku?”{{TAG_01}}",
-  "jp": "〔梨深〕「タクを目覚めさせる方法を、知ってるの？」\\p;",
-  "ru": "〔Рими〕«Ты нашла способ разбудить Таку?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 161
- },
- {
-  "id": "script_029:0162",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“It is by the wicked heart’s guidance. All of it.”{{TAG_01}}",
-  "jp": "〔あやせ〕「……邪心の導きよ。すべて」\\p;",
-  "ru": "〔Аясэ〕«То — водительство нечистого сердца. Всё».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 162
- },
- {
-  "id": "script_029:0163",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Trust in me, Rimi.”{{TAG_01}}",
-  "jp": "〔あやせ〕「信じて。梨深」\\p;",
-  "ru": "〔Аясэ〕«Доверься мне, Рими».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 163
- },
- {
-  "id": "script_029:0164",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“...”{{TAG_01}}",
-  "jp": "〔梨深〕「…………」\\p;",
-  "ru": "〔Рими〕«…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 164
- },
- {
-  "id": "script_029:0165",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Okay.”{{TAG_01}}",
-  "jp": "〔梨深〕「分かった」\\p;",
-  "ru": "〔Рими〕«Ладно».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 165
- },
- {
-  "id": "script_029:0166",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Not that I know what to do either way... I’m totally spinning my wheels here...”{{TAG_01}}",
-  "jp": "〔梨深〕「どっちにしろ、あたしの方は完全に手詰まりで……」\\p;",
-  "ru": "〔Рими〕«Не то чтобы я знала, что делать… Я вообще в полном тупике…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 166
- },
- {
-  "id": "script_029:0167",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Things have been pretty bad...”{{TAG_01}}",
-  "jp": "〔梨深〕「困ってたんだ……」\\p;",
-  "ru": "〔Рими〕«Всё было совсем плохо…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 167
- },
- {
-  "id": "script_029:0168",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Taking a closer look, I could see bags beneath Rimi’s eyes.{{TAG_01}}",
-  "jp": "よく見ると、梨深の目の下には、隈ができている。\\p;",
-  "ru": "Приглядевшись, я заметил под глазами Рими тёмные круги.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 168
- },
- {
-  "id": "script_029:0169",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Had she not slept? Had she spent the entire night searching for Seira?{{TAG_01}}",
-  "jp": "もしかして、寝ずに星来を捜し回っていたんだろうか。\\p;",
-  "ru": "Неужели она не спала? Всю ночь искала Сэйру?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 169
- },
- {
-  "id": "script_029:0170",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Kishimoto-san... please look after Taku.”{{TAG_01}}",
-  "jp": "〔梨深〕「岸本さん、タクのこと、お願い」\\p;",
-  "ru": "〔Рими〕«Кисимото-сан… присмотри, пожалуйста, за Таку».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 170
- },
- {
-  "id": "script_029:0171",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“And if you ever need any help, I’m always around to lend a hand.”{{TAG_01}}",
-  "jp": "〔梨深〕「協力が必要ならさ、いつでも手を貸すから」\\p;",
-  "ru": "〔Рими〕«А если понадобится помощь — я всегда рядом, помогу».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 171
- },
- {
-  "id": "script_029:0172",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“It’s just... we’re running out of time...”{{TAG_01}}",
-  "jp": "〔梨深〕「もう、時間がないの……」\\p;",
-  "ru": "〔Рими〕«Просто… у нас кончается время…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 172
- },
- {
-  "id": "script_029:0173",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“We’re running out of time? What’s that supp—”{{TAG_01}}{{TAG_02}}{{TAG_03}}",
-  "jp": "〔拓巳〕「時間がないって、どういう――」\\a:0;",
-  "ru": "〔Такуми〕«Кончается время — что это значит…»{{TAG_01}}{{TAG_02}}{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\a:0;",
-   "{{TAG_02}}": "\\n;",
-   "{{TAG_03}}": "\\n;"
-  },
-  "line": 173
- },
- {
-  "id": "script_029:0174",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“O-Oh, uh, it’s nothing! Just dumb girl stuff, you know how it is!”{{TAG_01}}",
-  "jp": "〔梨深〕「あ、ううんっ！　こっちの話！」\\p;",
-  "ru": "〔Рими〕«А-ах, да нет! Это так, девчачьи глупости, ты же знаешь!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 174
- },
- {
-  "id": "script_029:0175",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Well, anyway! I’m gonna go tell everyone they can stop searching for Seira-chan.”{{TAG_01}}",
-  "jp": "〔梨深〕「じゃあ、あたし、星来ちゃん捜しは中止ってみんなに伝えておくからっ」\\p;",
-  "ru": "〔Рими〕«Ну, в общем! Я пойду скажу всем, что поиски Сэйры-тян можно прекращать».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 175
- },
- {
-  "id": "script_029:0176",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Taku, you be good and listen to what Kishimoto-san says!”{{TAG_01}}",
-  "jp": "〔梨深〕「タク、岸本さんの言うこと、ちゃんと聞くんだよ」\\p;",
-  "ru": "〔Рими〕«Таку, слушайся Кисимото-сан, будь умницей!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 176
- },
- {
-  "id": "script_029:0177",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“You’re acting like I’m her slave or child or some shit.”{{TAG_01}}",
-  "jp": "〔拓巳〕「僕は、あやせの奴隷でも子供でもないわけだが」\\p;",
-  "ru": "〔Такуми〕«Ты так говоришь, будто я её раб или ребёнок, блин».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 177
- },
- {
-  "id": "script_029:0178",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Not that I couldn’t get behind a little roleplay to that effect, lol.{{TAG_01}}",
-  "jp": "まあ、言うことを聞かされるのがイヤってわけじゃないけどね、プレイ的な意味で\\c:$W(45);ｗ\\c:0;\\p;",
-  "ru": "Не то чтобы я был против немного ролевой игры в этом духе, лол.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 178
- },
- {
-  "id": "script_029:0179",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“Okey-dokey! If you need me, I’m just a phone call away!”{{TAG_01}}",
-  "jp": "〔梨深〕「それじゃ。なんかあったらいつでも呼んで」\\p;",
-  "ru": "〔Рими〕«Ладушки! Если понадоблюсь — просто позвони!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 179
- },
- {
-  "id": "script_029:0180",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“As for you, Kishimoto-san...”{{TAG_01}}",
-  "jp": "〔梨深〕「それと岸本さん」\\p;",
-  "ru": "〔Рими〕«А что до тебя, Кисимото-сан…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 180
- },
- {
-  "id": "script_029:0181",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Rimi",
-  "speaker_jp": "梨深",
-  "en": "〔Rimi〕“If I find out you stayed the night here... I’m gonna be so freaking jealous! Bishi!”{{TAG_01}}",
-  "jp": "〔梨深〕「もしタクの部屋に泊まるつもりなら、あたし、妬いちゃうから。ビシィ！」\\p;",
-  "ru": "〔Рими〕«Если узнаю, что ты тут осталась ночевать… я так жутко ревновать буду! Биси!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 181
- },
- {
-  "id": "script_029:0182",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "After tossing out her usual salute, Rimi left my base.{{TAG_01}}",
-  "jp": "梨深はいつもの敬礼のようなポーズをして、出て行った。\\p;",
-  "ru": "Отсалютовав привычным жестом, Рими покинула мою базу.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 182
- },
- {
-  "id": "script_029:0183",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Had she really just said that?{{TAG_01}}",
-  "jp": "妬いちゃうから、だってさ。\\p;",
-  "ru": "Неужели она правда это сказала?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 183
- },
- {
-  "id": "script_029:0184",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "How presumptuous could someone get?{{TAG_01}}",
-  "jp": "憶測でものを言うにも程がある。\\p;",
-  "ru": "Есть же предел пустым домыслам.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 184
- },
- {
-  "id": "script_029:0185",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Besides, it wasn’t like Ayase had ever stayed the night before.{{TAG_01}}",
-  "jp": "そもそもあやせは、一度もここに泊まったことなんてないのに。\\p;",
-  "ru": "Тем более Аясэ и ночевать тут никогда не оставалась.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 185
- },
- {
-  "id": "script_029:0186",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Did she... <i_block>want</i_block> to stay the night?{{TAG_01}}",
-  "jp": "……もしかして、あやせは泊まっていきたいのかな。\\p;",
-  "ru": "Неужели она… <i_block>хочет</i_block> остаться на ночь?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 186
- },
- {
-  "id": "script_029:0187",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Shit... there was no way I could get that stupid question out of my head now. Goddammit, Rimi...{{TAG_01}}",
-  "jp": "まずい、梨深が変なことを言い残したせいで、意識せずにはいられない。\\p;",
-  "ru": "Блин… теперь этот дурацкий вопрос не выходит у меня из головы. Чёрт, Рими…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 187
- },
- {
-  "id": "script_029:0188",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "In an attempt to throw Ayase off my trail, I opted to throw out a couple actual questions to see if they stuck.{{TAG_01}}",
-  "jp": "それをごまかすために、あえて真面目な質問をした。\\p;",
-  "ru": "Чтобы сбить Аясэ со следа, я решил задать пару серьёзных вопросов — вдруг прокатит.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 188
- },
- {
-  "id": "script_029:0189",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“So what are you actually up to, Ayase?”{{TAG_01}}",
-  "jp": "〔拓巳〕「あやせは、なにをしようとしてるんだ？」\\p;",
-  "ru": "〔Такуми〕«Так что ты на самом деле задумала, Аясэ?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 189
- },
- {
-  "id": "script_029:0190",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Is this some kinda concert thing?”{{TAG_01}}",
-  "jp": "〔拓巳〕「ライブと関係あることなの？」\\p;",
-  "ru": "〔Такуми〕«Это как-то связано с концертом?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 190
- },
- {
-  "id": "script_029:0191",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Takumi. Listen well.”{{TAG_01}}",
-  "jp": "〔あやせ〕「拓巳。よく聞いて」\\p;",
-  "ru": "〔Аясэ〕«Такуми. Слушай внимательно».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 191
- },
- {
-  "id": "script_029:0192",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Taking her final bite of her chocolate bar, she crumpled up the foil wrapper into a ball and gently set it atop the table.{{TAG_01}}",
-  "jp": "あやせは食べ終わったチョコの銀紙をくしゃくしゃと丸めて、テーブルの上にそっと置いた。\\p;",
-  "ru": "Дожевав последний кусок шоколадки, она скомкала фольгу в шарик и аккуратно положила на стол.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 192
- },
- {
-  "id": "script_029:0193",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She was gazing toward me, but it didn’t take me long to realize it wasn’t me she was looking at, but the {{TAG_01}}Blood Tune{{TAG_02}} poster situated above my monitor.{{TAG_03}}",
-  "jp": "あやせの視線は、僕ではなく、ＰＣモニタの上に貼ってある、\\c:$W(45);ブラチュー\\c:0;ポスターへと向けられている。\\p;",
-  "ru": "Она смотрела в мою сторону, но я быстро понял, что взгляд её обращён не ко мне, а к плакату {{TAG_01}}Blood Tune{{TAG_02}} над монитором.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 193
- },
- {
-  "id": "script_029:0194",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Phantasm shall perform a summoning at their Black Mass.”{{TAG_01}}",
-  "jp": "〔あやせ〕「ファンタズムの\\c:$W(45);黒ミサ\\c:0;に、召喚するわ」\\p;",
-  "ru": "〔Аясэ〕«Фантазм на своей Чёрной мессе совершит призыв».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 194
- },
- {
-  "id": "script_029:0195",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“The summoning of Seira Orgel.”{{TAG_01}}",
-  "jp": "〔あやせ〕「星来オルジェルを」\\p;",
-  "ru": "〔Аясэ〕«Призыв Сэйры Оргель».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 195
- },
- {
-  "id": "script_029:0196",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...!”{{TAG_01}}",
-  "jp": "〔拓巳〕「……！」\\p;",
-  "ru": "〔Такуми〕«…!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 196
- },
- {
-  "id": "script_029:0197",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Was that related to us finding a way to break out of this world? Because it sure as hell didn’t seem like it.{{TAG_01}}",
-  "jp": "それが、僕がこの世界から抜け出すこととどう関係があるって言うんだ……。\\p;",
-  "ru": "И какое это имеет отношение к тому, чтобы выбраться из этого мира…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 197
- },
- {
-  "id": "script_029:0198",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Further, Takumi... I will henceforth be staying the night.”{{TAG_01}}",
-  "jp": "〔あやせ〕「それと拓巳。今日から、泊まるわ」\\p;",
-  "ru": "〔Аясэ〕«И ещё, Такуми… с сегодняшнего дня я буду ночевать тут».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 198
- },
- {
-  "id": "script_029:0199",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“S-Sure thing...”{{TAG_01}}",
-  "jp": "〔拓巳〕「そ、そう……」\\p;",
-  "ru": "〔Такуми〕«А-ага…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 199
- },
- {
-  "id": "script_029:0200",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Didn’t she know that it didn’t matter how many times I called out to Seira, she’d never show up?{{TAG_01}}",
-  "jp": "そもそも、僕がこれまでどれだけ呼んだって、星来は現れてくれなかったんだぞ？\\p;",
-  "ru": "Она что, не знает, что сколько бы я ни звал Сэйру, она всё равно не явится?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 200
- },
- {
-  "id": "script_029:0201",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...Wait, what?”{{TAG_01}}",
-  "jp": "〔拓巳〕「……は？」\\p;",
-  "ru": "〔Такуми〕«…А?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 201
- },
- {
-  "id": "script_029:0202",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Wait a second. What had she just said?{{TAG_01}}",
-  "jp": "待て。今、なんて言った？\\p;",
-  "ru": "Погоди. Что она сейчас сказала?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 202
- },
- {
-  "id": "script_029:0203",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Y-You’re gonna stay the night?!”{{TAG_01}}",
-  "jp": "〔拓巳〕「と、と、泊まる！？」\\p;",
-  "ru": "〔Такуми〕«Н-н-ночевать?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 203
- },
- {
-  "id": "script_029:0204",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Until the song has been penned in full, yes.”{{TAG_01}}",
-  "jp": "〔あやせ〕「曲ができるまで」\\p;",
-  "ru": "〔Аясэ〕«Пока песнь не будет дописана целиком, да.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 204
- },
- {
-  "id": "script_029:0205",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And how long would <i_block>that</i_block> take?!{{TAG_01}}",
-  "jp": "それっていつになるんだよ！？\\p;",
-  "ru": "И сколько же <i_block>это</i_block> продлится?!{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 205
- },
- {
-  "id": "script_029:0206",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Had Rimi’s dumbass sperging flipped a switch in her head or something?!{{TAG_01}}",
-  "jp": "梨深が余計なことを言ったせいで、あやせの心に火がついたんじゃないか！？\\p;",
-  "ru": "Неужели из-за того, что Рими ляпнула лишнее, в душе Аясэ вспыхнул огонь?!{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 206
- },
- {
-  "id": "script_029:0207",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Son</i_block> <i_block>of</i_block> <i_block>a</i_block> <i_block>bitch...!</i_block> <i_block>She</i_block> <i_block>just</i_block> had <i_block>to</i_block> <i_block>have</i_block> <i_block>the</i_block> <i_block>last</i_block> <i_block>word,</i_block> <i_block>huh?!</i_block> <i_block>And</i_block> <i_block>it</i_block> <i_block>wasn’t</i_block> <i_block>even</i_block> <i_block>witty</i_block> <i_block>or</i_block> <i_block>clever</i_block> <i_block>or</i_block> <i_block>anything!</i_block> <i_block>God,</i_block> <i_block>was</i_block> <i_block>it</i_block> <i_block>really</i_block> <i_block>so</i_block> <i_block>hard</i_block> <i_block>to</i_block> {{TAG_01}}<i_block>read</i_block> <i_block>the</i_block> <i_block>goddamn</i_block> <i_block>room</i_block>{{TAG_02}}<i_block>?!</i_block> <i_block>If</i_block> <i_block>it</i_block> <i_block>weren’t</i_block> <i_block>for</i_block> <i_block>her,</i_block> <i_block>Ayase</i_block> <i_block>wouldn’t</i_block> <i_block>have</i_block> <i_block>even</i_block> <i_block>thought</i_block> <i_block>of</i_block> <i_block>staying</i_block> <i_block>the</i_block> <i_block>night!</i_block> <i_block>...Okay,</i_block> <i_block>on</i_block> <i_block>second</i_block> <i_block>thought,</i_block> <i_block>carry</i_block> <i_block>on,</i_block> <i_block>Rimi,</i_block> {{TAG_03}}<i_block>lol</i_block>{{TAG_04}}<i_block>.</i_block> <i_block>So</i_block> <i_block>much</i_block> <i_block>win...!</i_block>{{TAG_05}}",
-  "jp": "チクショウ、なんで梨深はああいう捨てゼリフ（？）を吐いていくんだよ、煽りやがって、あの\\c:$W(45);空気嫁\\c:0;！　いいぞもっとやれ\\c:$W(46);ｗ\\c:0;\\p;",
-  "ru": "<i_block>Сука...!</i_block> <i_block>Вечно</i_block> <i_block>ей</i_block> <i_block>надо</i_block> <i_block>последнее</i_block> <i_block>слово</i_block> <i_block>оставить,</i_block> <i_block>а?!</i_block> <i_block>И</i_block> <i_block>ни</i_block> <i_block>остроты,</i_block> <i_block>ни</i_block> <i_block>ума</i_block> <i_block>—</i_block> <i_block>вообще</i_block> <i_block>ничего!</i_block> <i_block>Господи,</i_block> <i_block>неужели</i_block> <i_block>так</i_block> <i_block>трудно</i_block> {{TAG_01}}<i_block>читать</i_block> <i_block>эту</i_block> <i_block>чёртову</i_block> <i_block>атмосферу</i_block>{{TAG_02}}<i_block>?!</i_block> <i_block>Не</i_block> <i_block>будь</i_block> <i_block>её,</i_block> <i_block>Аясэ</i_block> <i_block>и</i_block> <i_block>ночевать</i_block> <i_block>бы</i_block> <i_block>не</i_block> <i_block>осталась!</i_block> <i_block>...Ладно,</i_block> <i_block>передумал,</i_block> <i_block>продолжай,</i_block> <i_block>Рими,</i_block> {{TAG_03}}<i_block>лол</i_block>{{TAG_04}}<i_block>.</i_block> <i_block>Столько</i_block> <i_block>выигрыша...!</i_block>{{TAG_05}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\c:$W(46);",
-   "{{TAG_04}}": "\\c:0;",
-   "{{TAG_05}}": "\\p;"
-  },
-  "line": 207
- },
- {
-  "id": "script_029:0208",
-  "file": "CHLCC_AY05.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>...Welp,</i_block> <i_block>better</i_block> <i_block>go</i_block> <i_block>take</i_block> <i_block>a</i_block> <i_block>shower,</i_block> <i_block>fuhihi.</i_block>{{TAG_01}}",
-  "jp": "さてシャワー浴びてこようっと。ふひひ。\\p;",
-  "ru": "<i_block>...Ну что ж, пойду схожу в душ, фухихи.</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 208
- }
+  {
+    "id": "script_029:0000",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "After everything that’d happened that day, Ayase had started visiting my base pretty much daily.{{TAG_01}}",
+    "jp": "それ以来、あやせは毎日のように\\c:$W(45);ベース\\c:0;にやって来るようになった。\\p;",
+    "ru": "После всего, что случилось в тот день, Аясэ стала заходить на мою базу чуть ли не каждый день.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 0
+  },
+  {
+    "id": "script_029:0001",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And they weren’t just short little visits, either—she would always come before I would’ve normally gone to school, and then she would only leave at around 10 PM.{{TAG_01}}",
+    "jp": "しかも、朝、僕が登校するより早くやって来て、夜の１０時を回ったぐらいに帰っていく。\\p;",
+    "ru": "И это были вовсе не короткие визиты — она всегда приходила ещё до того, как я обычно уходил в школу, и уходила только часов в десять вечера.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 1
+  },
+  {
+    "id": "script_029:0002",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "If I tried to go to school, she would always just tell me to skip it and stay with her.{{TAG_01}}",
+    "jp": "僕が学校に行こうとすると“一緒にいて”と言ってくる。\\p;",
+    "ru": "Когда я собирался в школу, она просто говорила, чтобы я остался с ней.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 2
+  },
+  {
+    "id": "script_029:0003",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Thanks to that, I’d been living the life of a shut-in for the past several days.{{TAG_01}}",
+    "jp": "おかげでここ何日か、引きこもり状態になってしまっていた。\\p;",
+    "ru": "Из-за этого последние несколько дней я жил жизнью затворника.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 3
+  },
+  {
+    "id": "script_029:0004",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But despite what one might think, even though we’d been spending a lot of time together recently, it wasn’t like we’d been having any particularly deep conversations or anything.{{TAG_01}}",
+    "jp": "かと言って、一緒にいる間、特に踏み込んだ会話をしてくるわけでもない。\\p;",
+    "ru": "Но как бы там ни было, хоть мы в последнее время и проводили много времени вместе, глубоких разговоров у нас не было.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 4
+  },
+  {
+    "id": "script_029:0005",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She’d murmur a couple things here and there whenever something came to mind, but even if a convo did spark from there, it only ever lasted a couple minutes max.{{TAG_01}}",
+    "jp": "たまに思い出したかのようにボソボソと話しかけてくるけど、それも数分もしないうちに途切れてしまう。\\p;",
+    "ru": "Иногда она что-то бормотала, если ей что-то приходило в голову, но даже если разговор и завязывался, он затухал минут через пару.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 5
+  },
+  {
+    "id": "script_029:0006",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "As for what she did the rest of the time...{{TAG_01}}",
+    "jp": "それ以外の時間、あやせがなにをやってるかと言うと――\\p;",
+    "ru": "А чем она занималась всё остальное время…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 6
+  },
+  {
+    "id": "script_029:0007",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She would gaze out toward the far-off sky...{{TAG_01}}",
+    "jp": "遠くの空を眺めたり。\\p;",
+    "ru": "Глядела в далёкое небо…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 7
+  },
+  {
+    "id": "script_029:0008",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Enjoy the draft of the outside wind blowing through...{{TAG_01}}",
+    "jp": "風の息吹を感じてみたり。\\p;",
+    "ru": "Вслушивалась в дыхание ветра…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 8
+  },
+  {
+    "id": "script_029:0009",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Take in the song of the cicadas...{{TAG_01}}",
+    "jp": "セミの大合唱に耳を澄ませてみたり。\\p;",
+    "ru": "Ловила хор цикад…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 9
+  },
+  {
+    "id": "script_029:0010",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Or in other words, she just sat there and spaced out all day.{{TAG_01}}",
+    "jp": "要するにボーッとしてるんだ。\\p;",
+    "ru": "Короче говоря, просто сидела и пялилась в пустоту.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 10
+  },
+  {
+    "id": "script_029:0011",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I thought she was insane, personally. As far as I was concerned, continually doing nothing while suffering under this godforsaken heat wasn’t anything but torture.{{TAG_01}}",
+    "jp": "くそ暑い中、なにもせずに延々と過ごすのは、僕にとっては拷問に近かった。\\p;",
+    "ru": "По-моему, это чистое безумие. Лично для меня торчать без дела в такую адскую жару — почти пытка.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 11
+  },
+  {
+    "id": "script_029:0012",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Having said that, when I’d tried taking refuge in my base to get some of that sweet, sweet A/C, Ayase had followed me in and taken up a spot in front of my PC.{{TAG_01}}",
+    "jp": "かと言って、エアコンの涼しい風を求めて僕が\\c:$W(45);ベース\\c:0;に逃げ込むと、あやせも付いてきて、今度はＰＣの前に陣取ってしまう。\\p;",
+    "ru": "Но с другой стороны, когда я сбегал на базу к спасительному кондиционеру, Аясэ шла следом и занимала место перед компом.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 12
+  },
+  {
+    "id": "script_029:0013",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I’d figured she wouldn’t really know anything, let alone care about computers, but apparently not...{{TAG_01}}",
+    "jp": "ＰＣには興味がないかと思ったけど、意外にもそうじゃなかったようで――\\p;",
+    "ru": "Я думал, ей на компы плевать, а оказалось — не так…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 13
+  },
+  {
+    "id": "script_029:0014",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“{{TAG_01}}Cocytus{{TAG_02}}.”{{TAG_03}}",
+    "jp": "〔あやせ〕「\\c:$W(45);コキュートス\\c:0;」\\p;",
+    "ru": "〔Аясэ〕«{{TAG_01}}Коцит{{TAG_02}}».{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 14
+  },
+  {
+    "id": "script_029:0015",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Coctopus.”{{TAG_01}}",
+    "jp": "〔エリン〕「こきゅーどすえ」\\p;",
+    "ru": "〔Эрин〕«Коктопус».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 15
+  },
+  {
+    "id": "script_029:0016",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“No. Try anew. {{TAG_01}}Cocytus{{TAG_02}}.”{{TAG_03}}",
+    "jp": "〔あやせ〕「そうじゃないわ。\\c:$W(45);コキュートス\\c:0;」\\p;",
+    "ru": "〔Аясэ〕«Нет. Ещё раз. {{TAG_01}}Коцит{{TAG_02}}».{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 16
+  },
+  {
+    "id": "script_029:0017",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Coctuple.”{{TAG_01}}",
+    "jp": "〔エリン〕「こきゅーだす」\\p;",
+    "ru": "〔Эрин〕«Коктюдус».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 17
+  },
+  {
+    "id": "script_029:0018",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“It is {{TAG_01}}Cocytus{{TAG_02}}.”{{TAG_03}}",
+    "jp": "〔あやせ〕「\\c:$W(45);コキュートス\\c:0;よ」\\p;",
+    "ru": "〔Аясэ〕«{{TAG_01}}Коцит{{TAG_02}}».{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 18
+  },
+  {
+    "id": "script_029:0019",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Cockroach.”{{TAG_01}}",
+    "jp": "〔エリン〕「こっくろーち」\\p;",
+    "ru": "〔Эрин〕«Кокроач».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 19
+  },
+  {
+    "id": "script_029:0020",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“{{TAG_01}}Cocytus{{TAG_02}}.”{{TAG_03}}",
+    "jp": "〔あやせ〕「\\c:$W(45);コキュートス\\c:0;」\\p;",
+    "ru": "〔Аясэ〕«{{TAG_01}}Коцит{{TAG_02}}».{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 20
+  },
+  {
+    "id": "script_029:0021",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Cockerel.”{{TAG_01}}",
+    "jp": "〔エリン〕「こけこっこー」\\p;",
+    "ru": "〔Эрин〕«Ко-ко-коцит».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 21
+  },
+  {
+    "id": "script_029:0022",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“{{TAG_01}}Cocytus{{TAG_02}}.”{{TAG_03}}",
+    "jp": "〔あやせ〕「\\c:$W(45);コキュートス\\c:0;」\\p;",
+    "ru": "〔Аясэ〕«{{TAG_01}}Коцит{{TAG_02}}».{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 22
+  },
+  {
+    "id": "script_029:0023",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“A cocker spaniel.”{{TAG_01}}",
+    "jp": "〔エリン〕「うこっけー」\\p;",
+    "ru": "〔Эрин〕«Кокер-спаниель».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 23
+  },
+  {
+    "id": "script_029:0024",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“...”{{TAG_01}}",
+    "jp": "〔あやせ〕「…………」\\p;",
+    "ru": "〔Аясэ〕«…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 24
+  },
+  {
+    "id": "script_029:0025",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Erin",
+    "speaker_jp": "エリン",
+    "en": "〔Erin〕“Heh heh.”{{TAG_01}}",
+    "jp": "〔エリン〕「フッフ」\\p;",
+    "ru": "〔Эрин〕«Хе-хе».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 25
+  },
+  {
+    "id": "script_029:0026",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Ayase was currently engaged in an incredibly bizarre conversation with the girl living inside the monitor, Erin.{{TAG_01}}",
+    "jp": "今、あやせはモニタに映ったエリンと、謎の会話を繰り広げている。\\p;",
+    "ru": "Аясэ сейчас вела совершенно невообразимый разговор с девочкой, живущей в мониторе — Эрин.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 26
+  },
+  {
+    "id": "script_029:0027",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I wanted some screen time too...{{TAG_01}}",
+    "jp": "僕も、ＰＣを使いたいんだけどな……。\\p;",
+    "ru": "Я тоже хочу за компом посидеть…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 27
+  },
+  {
+    "id": "script_029:0028",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I couldn’t play {{TAG_01}}ESO{{TAG_02}} or lurk on {{TAG_03}}@channel{{TAG_04}} like this...{{TAG_05}}",
+    "jp": "これじゃ、\\c:$W(45);エンスー\\c:0;もできないし\\c:$W(46);＠ちゃんねる\\c:0;も見られない。\\p;",
+    "ru": "Так мне ни в {{TAG_01}}ESO{{TAG_02}} не поиграть, ни на {{TAG_03}}@channel{{TAG_04}} не полазить…{{TAG_05}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\c:$W(46);",
+      "{{TAG_04}}": "\\c:0;",
+      "{{TAG_05}}": "\\p;"
+    },
+    "line": 28
+  },
+  {
+    "id": "script_029:0029",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Didn’t she have a song to write?{{TAG_01}}",
+    "jp": "というか、曲作りは進んでるんだろうか？\\p;",
+    "ru": "И вообще, она же должна песню писать?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 29
+  },
+  {
+    "id": "script_029:0030",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Takumi. Tell this child of {{TAG_01}}Cocytus{{TAG_02}}.”{{TAG_03}}",
+    "jp": "〔あやせ〕「拓巳……。この子に、\\c:$W(45);コキュートス\\c:0;のことを教えてあげて」\\p;",
+    "ru": "〔Аясэ〕«Такуми… Расскажи этой девочке о {{TAG_01}}Коците{{TAG_02}}».{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 30
+  },
+  {
+    "id": "script_029:0031",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Why am I telling her that...?”{{TAG_01}}",
+    "jp": "〔拓巳〕「教えて、どうするわけ？」\\p;",
+    "ru": "〔Такуми〕«И зачем мне ей это рассказывать…?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 31
+  },
+  {
+    "id": "script_029:0032",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“There is no particularly compelling reason.”{{TAG_01}}",
+    "jp": "〔あやせ〕「どうもしないわ」\\p;",
+    "ru": "〔Аясэ〕«Да ни за чем».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 32
+  },
+  {
+    "id": "script_029:0033",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“’Tis merely my avocation.”{{TAG_01}}",
+    "jp": "〔あやせ〕「趣味よ。私の」\\p;",
+    "ru": "〔Аясэ〕«Просто моё хобби».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 33
+  },
+  {
+    "id": "script_029:0034",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "What, teaching anime lolis about Greek mythology?{{TAG_01}}",
+    "jp": "ロリっ娘アニメキャラに、\\c:$W(45);コキュートス\\c:0;のことを教えるのが？\\p;",
+    "ru": "Чего — рассказывать аниме-лоли про греческую мифологию?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 34
+  },
+  {
+    "id": "script_029:0035",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“I have decided upon the importance of keeping legacies alive.”{{TAG_01}}",
+    "jp": "〔あやせ〕「語り継いでいくことにしたのよ」\\p;",
+    "ru": "〔Аясэ〕«Я решила, что важно передавать наследие».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 35
+  },
+  {
+    "id": "script_029:0036",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Wh-What legacy?”{{TAG_01}}",
+    "jp": "〔拓巳〕「な、なにを？」\\p;",
+    "ru": "〔Такуми〕«К-какое наследие?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 36
+  },
+  {
+    "id": "script_029:0037",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“I bore witness to it myself—the war between the Black Knights and {{TAG_01}}Gladioul{{TAG_02}}.”{{TAG_03}}",
+    "jp": "〔あやせ〕「私が見た、７人の黒騎士と\\c:$W(45);グラジオール\\c:0;との戦いを」\\p;",
+    "ru": "〔Аясэ〕«То, чему я сама была свидетельницей — войну Чёрных рыцарей с {{TAG_01}}Гладиолом{{TAG_02}}».{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 37
+  },
+  {
+    "id": "script_029:0038",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“It was a holy war of mythical proportion.”{{TAG_01}}",
+    "jp": "〔あやせ〕「神話にも匹敵する、聖戦」\\p;",
+    "ru": "〔Аясэ〕«Священную войну, достойную мифов».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 38
+  },
+  {
+    "id": "script_029:0039",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“As one of the Black Knights, my role was that of the Guide.”{{TAG_01}}",
+    "jp": "〔あやせ〕「私は、黒騎士のひとりであり、導き手としての役目を担っていた」\\p;",
+    "ru": "〔Аясэ〕«Я — одна из Чёрных рыцарей, и моя роль — быть Проводником».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 39
+  },
+  {
+    "id": "script_029:0040",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“With {{TAG_01}}Gladioul{{TAG_02}} now felled, a new role has been bestowed to me.”{{TAG_03}}",
+    "jp": "〔あやせ〕「\\c:$W(45);グラジオール\\c:0;を倒した今、私は新たな役目を得たわ」\\p;",
+    "ru": "〔Аясэ〕«Теперь, когда {{TAG_01}}Гладиол{{TAG_02}} повержен, мне дарована новая роль».{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 40
+  },
+  {
+    "id": "script_029:0041",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“I am to be the Balladeer.”{{TAG_01}}",
+    "jp": "〔あやせ〕「それが、語り部」\\p;",
+    "ru": "〔Аясэ〕«Я стану сказительницей».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 41
+  },
+  {
+    "id": "script_029:0042",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Since time immemorial, tales of the gods’ adventures have been passed down through verse.”{{TAG_01}}",
+    "jp": "〔あやせ〕「古来、神々の冒険譚は、\\rs;詩\\rt;うた\\re;によって語り継がれてきたのよ」\\p;",
+    "ru": "〔Аясэ〕«С незапамятных времён сказания о деяниях богов передавались в стихах».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 42
+  },
+  {
+    "id": "script_029:0043",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“I shall follow in this.”{{TAG_01}}",
+    "jp": "〔あやせ〕「だから、私も」\\p;",
+    "ru": "〔Аясэ〕«Стало быть, и я последую сему».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 43
+  },
+  {
+    "id": "script_029:0044",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Apparently, Ayase had added an even deeper meaning to her singing beyond just loving to do it.{{TAG_01}}",
+    "jp": "どうやらあやせは、歌に対して“好きだ”ということだけじゃなくて、さらなる意味を付け加えたらしい。\\p;",
+    "ru": "Похоже, Аясэ вкладывала в своё пение не только любовь к нему, но и нечто куда более глубокое.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 44
+  },
+  {
+    "id": "script_029:0045",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "That said, I couldn’t help but think she didn’t have the best audience here.{{TAG_01}}",
+    "jp": "それにしても、語る相手を間違えている気がする。\\p;",
+    "ru": "И всё же, по-моему, слушателя она себе выбрала не самого подходящего.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 45
+  },
+  {
+    "id": "script_029:0046",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Incidentally, Takumi...”{{TAG_01}}",
+    "jp": "〔あやせ〕「ところで拓巳」\\p;",
+    "ru": "〔Аясэ〕«Кстати, Такуми...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 46
+  },
+  {
+    "id": "script_029:0047",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Suddenly, Ayase went for the fridge situated beside my figure shelves and opened it.{{TAG_01}}",
+    "jp": "あやせはおもむろに、フィギュアの棚の横にある冷蔵庫を開けた。\\p;",
+    "ru": "Аясэ вдруг открыла холодильник, стоящий рядом с полками с фигурками.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 47
+  },
+  {
+    "id": "script_029:0048",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Have you any chocolate?”{{TAG_01}}",
+    "jp": "〔あやせ〕「チョコレートはないの？」\\p;",
+    "ru": "〔Аясэ〕«У тебя нет шоколада?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 48
+  },
+  {
+    "id": "script_029:0049",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Huh? You want <i_block>more</i_block> chocolate?”{{TAG_01}}",
+    "jp": "〔拓巳〕「は？　またチョコレート？」\\p;",
+    "ru": "〔Такуми〕«А? Опять <i_block>шоколад</i_block>?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 49
+  },
+  {
+    "id": "script_029:0050",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“I have a craving I wish to sate.”{{TAG_01}}",
+    "jp": "〔あやせ〕「食べたいのよ」\\p;",
+    "ru": "〔Аясэ〕«Хочется полакомиться».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 50
+  },
+  {
+    "id": "script_029:0051",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I mean, I could go grab some from the convenience store, I guess.”{{TAG_01}}",
+    "jp": "〔拓巳〕「じゃあ、コンビニで買ってくればいい」\\p;",
+    "ru": "〔Такуми〕«Ну так сгоняю в магазин, куплю».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 51
+  },
+  {
+    "id": "script_029:0052",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“If you have none, that is quite all right—I will simply acquire some myself.”{{TAG_01}}",
+    "jp": "〔あやせ〕「ないなら、いいわ。自分で出すから」\\p;",
+    "ru": "〔Аясэ〕«Нет — и ладно. Я сама себя обеспечу».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 52
+  },
+  {
+    "id": "script_029:0053",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The second she said that, a bunch of chocolate bars had already appeared on top of the desk in front of her.{{TAG_01}}",
+    "jp": "そう言ったときには、すでにＰＣデスクの上に、板チョコが数枚出現していた。\\p;",
+    "ru": "Не успела она это сказать, как на столе перед ней уже возникло несколько плиток шоколада.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 53
+  },
+  {
+    "id": "script_029:0054",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I didn’t have a damn clue when she’d put them there...{{TAG_01}}",
+    "jp": "いつそこに置かれたのか、まったく気付かなかった……。\\p;",
+    "ru": "Я и понятия не имел, когда она их туда подложила...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 54
+  },
+  {
+    "id": "script_029:0055",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I was completely dumbfounded by how quickly she’d done that.{{TAG_01}}",
+    "jp": "あまりの早業に、一瞬、あ然としてしまう。\\p;",
+    "ru": "От такой скорости я на миг просто остолбенел.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 55
+  },
+  {
+    "id": "script_029:0056",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I couldn’t call it anything less than magic. That was the power of being a Gigalomaniac for you.{{TAG_01}}",
+    "jp": "まるでマジックだ。超誇大妄想力で出したな。\\p;",
+    "ru": "Настоящая магия. Вот она, сила гигаломаньяка.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 56
+  },
+  {
+    "id": "script_029:0057",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“You should partake as well.”{{TAG_01}}",
+    "jp": "〔あやせ〕「拓巳も食べて」\\p;",
+    "ru": "〔Аясэ〕«Ты тоже ешь».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 57
+  },
+  {
+    "id": "script_029:0058",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Ayase handed me one of her chocolate bars.{{TAG_01}}",
+    "jp": "一枚を僕の方に差し出してきた。\\p;",
+    "ru": "Аясэ протянула мне одну плитку.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 58
+  },
+  {
+    "id": "script_029:0059",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I took it and looked it over.{{TAG_01}}",
+    "jp": "受け取って、眺めてみる。\\p;",
+    "ru": "Я взял и принялся разглядывать.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 59
+  },
+  {
+    "id": "script_029:0060",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It didn’t seem particularly out of the ordinary.{{TAG_01}}",
+    "jp": "特におかしなところは見受けられない。\\p;",
+    "ru": "Ничего особенного вроде бы.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 60
+  },
+  {
+    "id": "script_029:0061",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I unwrapped it and gave it a sniff.{{TAG_01}}",
+    "jp": "銀紙を剥いで、匂いを嗅いでみた。\\p;",
+    "ru": "Я развернул фольгу и понюхал.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 61
+  },
+  {
+    "id": "script_029:0062",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Definitely <i_block>smelled</i_block> like chocolate...{{TAG_01}}",
+    "jp": "チョコレートの甘い香り。\\p;",
+    "ru": "Определённо <i_block>пахло</i_block> шоколадом...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 62
+  },
+  {
+    "id": "script_029:0063",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Come to think of it, ever since Ayase had started stopping by, she had pretty consistently smelled like either chocolate or vanilla.{{TAG_01}}",
+    "jp": "っていうか、こうしてあやせが入り浸るようになってから気付いたけど、あやせの身体からは、バニラっぽいというか、チョコレートっぽい匂いがするんだよな。\\p;",
+    "ru": "Кстати, с тех пор как Аясэ стала сюда захаживать, я заметил: от неё всегда пахнет то ли ванилью, то ли шоколадом.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 63
+  },
+  {
+    "id": "script_029:0064",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I’d just assumed she’d been wearing perfume or whatever.{{TAG_01}}",
+    "jp": "てっきり、香水かなにかを付けているのかと思ったけど。\\p;",
+    "ru": "Я-то думал, она духами какими-нибудь пользуется.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 64
+  },
+  {
+    "id": "script_029:0065",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Had it literally been chocolate the entire time? Really?{{TAG_01}}",
+    "jp": "まさか、ガチでチョコレートの匂いだったりして。\\p;",
+    "ru": "Неужели это и впрямь был шоколад? Да ну.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 65
+  },
+  {
+    "id": "script_029:0066",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "A coolheaded kuudere that ate so much chocolate, she literally <i_block>smelled</i_block> sweet...{{TAG_01}}",
+    "jp": "チョコレートの食べ過ぎで、常に甘い匂いを漂わせているクール系女子高生か……。\\p;",
+    "ru": "Хладнокровная кудэрэ, жрущая столько шоколада, что буквально <i_block>пахнет</i_block> сладким...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 66
+  },
+  {
+    "id": "script_029:0067",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Dayum, {{TAG_01}}lol{{TAG_02}}. Talk about moe, fuhihi.{{TAG_03}}",
+    "jp": "やべえ\\c:$W(45);ｗ\\c:0;萌えるんですけど\\c:$W(45);ｗ\\c:0;ふひひ\\c:$W(45);ｗｗｗ\\c:0;\\p;",
+    "ru": "Ну ваще {{TAG_01}}лол{{TAG_02}}. Это же моэ, фухихи.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 67
+  },
+  {
+    "id": "script_029:0068",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "As I sat there thinking about Ayase’s scent, she had already unwrapped one of the bars and started gnawing on it.{{TAG_01}}",
+    "jp": "あやせはすでに、板チョコをカリカリと囓っていた。\\p;",
+    "ru": "Пока я размышлял над запахом Аясэ, она уже развернула плитку и грызла её.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 68
+  },
+  {
+    "id": "script_029:0069",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The way she held it with both hands, chipping away at it bit by bit with her front teeth... it kind of reminded me of a chipmunk or a beaver or something.{{TAG_01}}",
+    "jp": "両手でチョコを持ち、前歯で少しずつ囓っていく様は、リスなどの小動物を連想させる。\\p;",
+    "ru": "Держит двумя руками и откусывает по чуть-чуть передними зубами... вылитый бурундук или бобр.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 69
+  },
+  {
+    "id": "script_029:0070",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It was unexpectedly cute... Never would’ve expected her to eat like that.{{TAG_01}}",
+    "jp": "意外とかわいい食べ方をするんだなあ……。\\p;",
+    "ru": "Неожиданно мило... не думал, что она так ест.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 70
+  },
+  {
+    "id": "script_029:0071",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Mm... Will you not indulge?”{{TAG_01}}",
+    "jp": "〔あやせ〕「食べないの？」\\p;",
+    "ru": "〔Аясэ〕«Не будешь?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 71
+  },
+  {
+    "id": "script_029:0072",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Oh, uh, I guess I can...”{{TAG_01}}",
+    "jp": "〔拓巳〕「あ、いただきます……」\\p;",
+    "ru": "〔Такуми〕«А, ну... угощусь...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 72
+  },
+  {
+    "id": "script_029:0073",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "With just one bite, the bittersweet taste spread throughout my mouth, coating my taste buds.{{TAG_01}}",
+    "jp": "一口囓ってみると、口の中にほろ苦い甘さが広がった。\\p;",
+    "ru": "От одного укуса во рту разлилась горько-сладкая волна, заполнившая всё нёбо.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 73
+  },
+  {
+    "id": "script_029:0074",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Ayase had deluded this flavor into existence...?{{TAG_01}}",
+    "jp": "これがあやせの妄想した味か……。\\p;",
+    "ru": "Неужто Аясэ выдумала этот вкус из воздуха...?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 74
+  },
+  {
+    "id": "script_029:0075",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It was such an awesome-sauce dupe that I couldn’t even deny it was actual chocolate. It was nice and bitter, too. A very... adult chocolate.{{TAG_01}}",
+    "jp": "再現度高すぎ。間違いなくチョコレートだ。しかもビター。\\p;",
+    "ru": "Слишком уж точно воспроизведено. Настоящий шоколад, без дураков. К тому же горький. Такой... взрослый шоколад.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 75
+  },
+  {
+    "id": "script_029:0076",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“The flavor you gave it... I dunno why, but it’s kinda sexy. Fuhihi.”{{TAG_01}}",
+    "jp": "〔拓巳〕「あやせの妄想した味、って、なんかエロス。ふひひ」\\p;",
+    "ru": "〔Такуми〕«Вкус, который ты себе выдумала... не знаю почему, но как-то даже эротично. Фухихи».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 76
+  },
+  {
+    "id": "script_029:0077",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“To whom are you speaking?”{{TAG_01}}",
+    "jp": "〔あやせ〕「誰と話しているの？」\\p;",
+    "ru": "〔Аясэ〕«С кем ты разговариваешь?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 77
+  },
+  {
+    "id": "script_029:0078",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“J-Just talking to myself!”{{TAG_01}}",
+    "jp": "〔拓巳〕「ひ、独り言」\\p;",
+    "ru": "〔Такуми〕«П-просто сам с собой!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 78
+  },
+  {
+    "id": "script_029:0079",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The two of us then just sat there in silence for a bit as we ate our chocolate.{{TAG_01}}",
+    "jp": "しばらくふたりで無言のままチョコを食べた。\\p;",
+    "ru": "Некоторое время мы просто молча ели шоколад.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 79
+  },
+  {
+    "id": "script_029:0080",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“So, uh... When do you think you’ll get around to making that song?”{{TAG_01}}",
+    "jp": "〔拓巳〕「あのさ……。曲は、いつ作るの？」\\p;",
+    "ru": "〔Такуми〕«Слушай, эм... А когда ты собираешься ту песню сделать?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 80
+  },
+  {
+    "id": "script_029:0081",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“I am making it as we speak.”{{TAG_01}}",
+    "jp": "〔あやせ〕「今も、作っているわ」\\p;",
+    "ru": "〔Аясэ〕«Я пишу её прямо сейчас».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 81
+  },
+  {
+    "id": "script_029:0082",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“You are?”{{TAG_01}}",
+    "jp": "〔拓巳〕「今も……？」\\p;",
+    "ru": "〔Такуми〕«Прямо сейчас...?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 82
+  },
+  {
+    "id": "script_029:0083",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Could’ve fooled me. All she was doing was sitting here gorging herself on chocolate after failing miserably to get Erin to say literally a single word.{{TAG_01}}",
+    "jp": "とてもそうは見えない。って言うか、エリンに\\c:$W(45);コキュートス\\c:0;と言わせようとして失敗した後、チョコを食べただけだぞ。\\p;",
+    "ru": "Да уж, не скажешь. Точнее, это было после того, как она безуспешно пыталась заставить Эрин сказать «Кокит», а потом просто уплетала шоколад.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 83
+  },
+  {
+    "id": "script_029:0084",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“I am pondering its words.”{{TAG_01}}",
+    "jp": "〔あやせ〕「詞を考えているのよ」\\p;",
+    "ru": "〔Аясэ〕«Я обдумываю её слова».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 84
+  },
+  {
+    "id": "script_029:0085",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“O-Oh...”{{TAG_01}}",
+    "jp": "〔拓巳〕「そ、そう……」\\p;",
+    "ru": "〔Такуми〕«А-ага...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 85
+  },
+  {
+    "id": "script_029:0086",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“A great deal of its inspiration is derived from you, Takumi.”{{TAG_01}}",
+    "jp": "〔あやせ〕「拓巳から、たくさんのインスピレーションをもらったわ」\\p;",
+    "ru": "〔Аясэ〕«Немало вдохновения я почерпнула из тебя, Такуми».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 86
+  },
+  {
+    "id": "script_029:0087",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Do look forward to its advent.”{{TAG_01}}",
+    "jp": "〔あやせ〕「期待していて」\\p;",
+    "ru": "〔Аясэ〕«Жди же её явления».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 87
+  },
+  {
+    "id": "script_029:0088",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Sure...”{{TAG_01}}",
+    "jp": "〔拓巳〕「うん……」\\p;",
+    "ru": "〔Такуми〕«Ага...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 88
+  },
+  {
+    "id": "script_029:0089",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Upon completing the song, I shall hold a {{TAG_01}}Black Mass{{TAG_02}} for the ages.”{{TAG_03}}",
+    "jp": "〔あやせ〕「\\c:$W(45);黒ミサ\\c:0;を開くわ。曲ができたら」\\p;",
+    "ru": "〔Аясэ〕«По завершении песни я проведу {{TAG_01}}Чёрную мессу{{TAG_02}}.{{TAG_03}}»",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 89
+  },
+  {
+    "id": "script_029:0090",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“A {{TAG_01}}Black Mass{{TAG_02}}?!”{{TAG_03}}",
+    "jp": "〔拓巳〕「\\c:$W(45);黒ミサ\\c:0;……！？」\\p;",
+    "ru": "〔Такуми〕«{{TAG_01}}Чёрную мессу{{TAG_02}}?!{{TAG_03}}»",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 90
+  },
+  {
+    "id": "script_029:0091",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“A ritual.”{{TAG_01}}",
+    "jp": "〔あやせ〕「儀式」\\p;",
+    "ru": "〔Аясэ〕«Ритуал».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 91
+  },
+  {
+    "id": "script_029:0092",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“A live performance.”{{TAG_01}}",
+    "jp": "〔あやせ〕「ライブ」\\p;",
+    "ru": "〔Аясэ〕«Живое выступление».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 92
+  },
+  {
+    "id": "script_029:0093",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“A concert.”{{TAG_01}}",
+    "jp": "〔あやせ〕「コンサート」\\p;",
+    "ru": "〔Аясэ〕«Концерт».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 93
+  },
+  {
+    "id": "script_029:0094",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“A recital.”{{TAG_01}}",
+    "jp": "〔あやせ〕「リサイタル」\\p;",
+    "ru": "〔Аясэ〕«Сольный концерт».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 94
+  },
+  {
+    "id": "script_029:0095",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“A dinner theater.”{{TAG_01}}",
+    "jp": "〔あやせ〕「ディナーショー」\\p;",
+    "ru": "〔Аясэ〕«Ужин-шоу».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 95
+  },
+  {
+    "id": "script_029:0096",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“A singing contest.”{{TAG_01}}",
+    "jp": "〔あやせ〕「歌合戦」\\p;",
+    "ru": "〔Аясэ〕«Певческий поединок».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 96
+  },
+  {
+    "id": "script_029:0097",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“The ways to describe it are many.”{{TAG_01}}",
+    "jp": "〔あやせ〕「言い方はそれぞれ」\\p;",
+    "ru": "〔Аясэ〕«Способов описать это множество».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 97
+  },
+  {
+    "id": "script_029:0098",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Oh, that was all she was talking about?{{TAG_01}}",
+    "jp": "なんだ、そういう意味か。\\p;",
+    "ru": "А, так вот она о чём.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 98
+  },
+  {
+    "id": "script_029:0099",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Her saying she was gonna hold a literal demonic Black Mass had nearly made me shit myself. But she just meant a concert.{{TAG_01}}",
+    "jp": "\\c:$W(45);黒ミサ\\c:0;なんて物騒なことを言うから、ゾッとしたじゃないか。\\p;",
+    "ru": "Она такую жуть сказала — «Чёрная месса», я аж вздрогнул. А это всего лишь концерт.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 99
+  },
+  {
+    "id": "script_029:0100",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Also, for the record, I was pretty sure dinner theaters and singing contests weren’t proper synonyms there.{{TAG_01}}",
+    "jp": "それと、“歌合戦”や“ディナーショー”はちょっと違うと思う。\\p;",
+    "ru": "И ещё: ужин-шоу и певческий поединок — не совсем синонимы.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 100
+  },
+  {
+    "id": "script_029:0101",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Takumi. When that moment at last arrives, there is a favor I would ask of you.”{{TAG_01}}",
+    "jp": "〔あやせ〕「そのときに、拓巳にお願いしたいことがあるのよ」\\p;",
+    "ru": "〔Аясэ〕«Такуми. Когда придёт тот миг, у меня будет к тебе просьба».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 101
+  },
+  {
+    "id": "script_029:0102",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“What is it?”{{TAG_01}}",
+    "jp": "〔拓巳〕「お願い？」\\p;",
+    "ru": "〔Такуми〕«Просьба?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 102
+  },
+  {
+    "id": "script_029:0103",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Hehe...”{{TAG_01}}",
+    "jp": "〔あやせ〕「ふふふ」\\p;",
+    "ru": "〔Аясэ〕«Хе-хе-хе...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 103
+  },
+  {
+    "id": "script_029:0104",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Ayase’s lips curled into a smile, and she leaned in close to my face.{{TAG_01}}",
+    "jp": "口をつぼめて笑うと、あやせは身を乗り出して、僕に顔を寄せてきた。\\p;",
+    "ru": "Аясэ сложила губы в улыбке и подалась вперёд, приблизив своё лицо к моему.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 104
+  },
+  {
+    "id": "script_029:0105",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Let that be an enigma... for the time is not yet ripe...”{{TAG_01}}",
+    "jp": "〔あやせ〕「内緒よ。今はまだ」\\p;",
+    "ru": "〔Аясэ〕«Пусть это останется тайной... ибо время ещё не приспело...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 105
+  },
+  {
+    "id": "script_029:0106",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...”{{TAG_01}}",
+    "jp": "〔拓巳〕「…………」\\p;",
+    "ru": "〔Такуми〕«…………»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 106
+  },
+  {
+    "id": "script_029:0107",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Her playful murmur led the air to smell like chocolate.{{TAG_01}}",
+    "jp": "あやせが囁くことで、チョコレートの甘い香りが漂う。\\p;",
+    "ru": "От её игривого шёпота в воздухе запахло шоколадом.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 107
+  },
+  {
+    "id": "script_029:0108",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "If we were to kiss, surely her lips would’ve tasted like chocolate too...{{TAG_01}}",
+    "jp": "きっと、今キスをしたらチョコの味がするだろう。\\p;",
+    "ru": "Поцелуй мы сейчас — её губы наверняка были бы на вкус как шоколад...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 108
+  },
+  {
+    "id": "script_029:0109",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "After that, Ayase took another chocolate bar and broke it into several smaller pieces.{{TAG_01}}",
+    "jp": "と、あやせは板チョコを小さく割って、差し出してきた。\\p;",
+    "ru": "Тут Аясэ разломила плитку на мелкие кусочки и протянула мне.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 109
+  },
+  {
+    "id": "script_029:0110",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Then, holding one of those pieces toward me, she gently slid it across my lips.{{TAG_01}}",
+    "jp": "僕の唇を、その欠片でそっと撫でる。\\p;",
+    "ru": "Потом поднесла один кусочек к моим губам и осторожно провела им по ним.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 110
+  },
+  {
+    "id": "script_029:0111",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "My body heat made short work of it; the chocolate began to melt, coating my lips in darkness.{{TAG_01}}",
+    "jp": "僕の体温で、欠片はすぐに溶け出して――\\p;",
+    "ru": "От моего тепла кусочек тут же начал таять —{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 111
+  },
+  {
+    "id": "script_029:0112",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“A-Ayase...”{{TAG_01}}",
+    "jp": "〔拓巳〕「あ、あやせ……」\\p;",
+    "ru": "〔Такуми〕«А-Аясэ...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 112
+  },
+  {
+    "id": "script_029:0113",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Takumi...”{{TAG_01}}",
+    "jp": "〔あやせ〕「拓巳……」\\p;",
+    "ru": "〔Аясэ〕«Такуми...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 113
+  },
+  {
+    "id": "script_029:0114",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“WHAAAAAT?!”{{TAG_01}}",
+    "jp": "〔梨深〕「あーっ！」\\p;",
+    "ru": "〔Рими〕«ЧЕГО-О-О?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 114
+  },
+  {
+    "id": "script_029:0115",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“—?!”{{TAG_01}}",
+    "jp": "〔拓巳〕「！？」\\p;",
+    "ru": "〔Такуми〕«—?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 115
+  },
+  {
+    "id": "script_029:0116",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Startled, my eyes snapped over to the door, where for whatever reason, Rimi was just standing there.{{TAG_01}}",
+    "jp": "ギクリとして扉の方を振り向くと、なぜか梨深がそこに立っていた。\\p;",
+    "ru": "Вздрогнув, я обернулся к двери — там, непонятно зачем, стояла Рими.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 116
+  },
+  {
+    "id": "script_029:0117",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She was pointing at me and Ayase and practically foaming at the mouth.{{TAG_01}}",
+    "jp": "口をあわあわとさせつつ、僕とあやせを指差してくる。\\p;",
+    "ru": "Она тыкала пальцем в меня и Аясэ, беззвучно открывая рот.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 117
+  },
+  {
+    "id": "script_029:0118",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Catfight incoming! So much win...!{{TAG_01}}",
+    "jp": "修羅場キター！\\p;",
+    "ru": "Разборка намечается! Вот это вин!..{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 118
+  },
+  {
+    "id": "script_029:0119",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But also, how long had she been standing there?!{{TAG_01}}",
+    "jp": "いつ入ってきたんだ！？\\p;",
+    "ru": "И вообще, давно она там стоит?!{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 119
+  },
+  {
+    "id": "script_029:0120",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“D-Did you tw—?! Did you two just... k-k-kiss?!”{{TAG_01}}",
+    "jp": "〔梨深〕「今！　ふたりで、キ、キ、キスをっ！？」\\p;",
+    "ru": "〔Рими〕«Т-Ты...?! Вы двое только что... п-п-поцеловались?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 120
+  },
+  {
+    "id": "script_029:0121",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I shoved Ayase away as quickly as possible, licking off the chocolate stuck to my lips in the process.{{TAG_01}}",
+    "jp": "とっさにあやせを押しのけ、自分の唇にこびりついたチョコを舐め取った。\\p;",
+    "ru": "Я поскорее отпихнул Аясэ и слизнул с губ прилипший шоколад.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 121
+  },
+  {
+    "id": "script_029:0122",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Um... Um, um, um...! What exactly am I supposed to do here?!”{{TAG_01}}",
+    "jp": "〔梨深〕「ええと、ええと、こういうときって、どうすればいいのかな！？」\\p;",
+    "ru": "〔Рими〕«Эм... эм, эм, эм...! И что мне тут вообще полагается делать?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 122
+  },
+  {
+    "id": "script_029:0123",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Should I just say, ‘Oh, am I interrupting something? Sorry!’ and go home?!”{{TAG_01}}",
+    "jp": "〔梨深〕「お邪魔しました〜、とか言って帰った方がいい！？」\\p;",
+    "ru": "〔Рими〕«Мне просто сказать: “Ой, я что, помешала? Извините!” — и уйти домой?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 123
+  },
+  {
+    "id": "script_029:0124",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Or should I be like, ‘What the heck is going on here?!’ and freak out and stuff?!”{{TAG_01}}",
+    "jp": "〔梨深〕「それとも、“いったいどういうこと！”って、追及した方がいい！？」\\p;",
+    "ru": "〔Рими〕«Или лучше мне возмутиться: “Да что тут вообще происходит?!” — и устроить истерику?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 124
+  },
+  {
+    "id": "script_029:0125",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“I’m soooo loooost!”{{TAG_01}}",
+    "jp": "〔梨深〕「どうしよー！」\\p;",
+    "ru": "〔Рими〕«Я тааак растеряяялась!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 125
+  },
+  {
+    "id": "script_029:0126",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“S-Start by calming down!”{{TAG_01}}",
+    "jp": "〔拓巳〕「お、落ち着けよぅ！」\\p;",
+    "ru": "〔Такуми〕«Д-Для начала успокойся!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 126
+  },
+  {
+    "id": "script_029:0127",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Did she genuinely expect a serious answer to such insane questions?{{TAG_01}}",
+    "jp": "そんなこと質問してくる時点で、論外だろ。\\p;",
+    "ru": "Она что, всерьёз ждёт внятного ответа на такие безумные вопросы?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 127
+  },
+  {
+    "id": "script_029:0128",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Classic Rimi. Her ability to not know how to read the room worth shit was truly unparalleled. Talk about {{TAG_01}}OP{{TAG_02}}.{{TAG_03}}",
+    "jp": "さすが梨深。空気の読めなさは\\c:$W(45);パネェ\\c:0;っす。\\p;",
+    "ru": "Классика Рими. В умении совершенно не читать атмосферу ей поистине нет равных. Вот это {{TAG_01}}имба{{TAG_02}}.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 128
+  },
+  {
+    "id": "script_029:0129",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Y-You can’t just barge in to someone’s place like that... Why’d you even...?”{{TAG_01}}",
+    "jp": "〔拓巳〕「な、なんで、勝手に入ってきてるんだ……」\\p;",
+    "ru": "〔Такуми〕«Н-Нельзя же так врываться к человеку... Ты вообще зачем...?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 129
+  },
+  {
+    "id": "script_029:0130",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“I mean, it was unlocked, so...”{{TAG_01}}",
+    "jp": "〔梨深〕「だって、鍵、開いてたし」\\p;",
+    "ru": "〔Рими〕«Ну, дверь же была не заперта...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 130
+  },
+  {
+    "id": "script_029:0131",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Do me a favor and at least knock then, woman...”{{TAG_01}}",
+    "jp": "〔拓巳〕「ノックぐらい、してくれ」\\p;",
+    "ru": "〔Такуми〕«Будь добра, хоть стучаться для начала...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 131
+  },
+  {
+    "id": "script_029:0132",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“I did knock! Nobody answered!”{{TAG_01}}",
+    "jp": "〔梨深〕「したよ。でも返事はなかった」\\p;",
+    "ru": "〔Рими〕«Я стучала! Никто не ответил!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 132
+  },
+  {
+    "id": "script_029:0133",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I hadn’t heard any knocking at all.{{TAG_01}}",
+    "jp": "全然気付かなかった。\\p;",
+    "ru": "Стука я вообще не слышал.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 133
+  },
+  {
+    "id": "script_029:0134",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“I was aware of her attempts to sound her arrival.”{{TAG_01}}",
+    "jp": "〔あやせ〕「私は気付いていたわ」\\p;",
+    "ru": "〔Аясэ〕«Я внимала её попыткам возвестить о приходе».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 134
+  },
+  {
+    "id": "script_029:0135",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>And</i_block> <i_block>you</i_block> <i_block>didn’t</i_block> <i_block>think</i_block> <i_block>to</i_block> <i_block>tell</i_block> <i_block>me...?</i_block>{{TAG_01}}",
+    "jp": "だったら教えろよ……。\\p;",
+    "ru": "<i_block>И</i_block> <i_block>ты</i_block> <i_block>не</i_block> <i_block>сочла</i_block> <i_block>нужным</i_block> <i_block>сказать</i_block> <i_block>мне...?</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 135
+  },
+  {
+    "id": "script_029:0136",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“*sigh*... Everyone’s worried about you two, y’know?”{{TAG_01}}",
+    "jp": "〔梨深〕「はあ……。みんな、心配してたよ〜？」\\p;",
+    "ru": "〔Рими〕«Эх... Все же за вас двоих волнуются, знаешь?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 136
+  },
+  {
+    "id": "script_029:0137",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“You haven’t been to school in forever, so we were all wondering what the heck was going on...”{{TAG_01}}",
+    "jp": "〔梨深〕「最近、ふたりとも学校に来てないでしょ？　いったいなにしてるのかな〜って、みんなで話してたの」\\p;",
+    "ru": "〔Рими〕«Вы же оба в последнее время в школу не ходите? Вот все и гадают, какого чёрта у вас там творится...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 137
+  },
+  {
+    "id": "script_029:0138",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“And well, since I live a floor below you, I figured I could just come and check in on you myself.”{{TAG_01}}",
+    "jp": "〔梨深〕「で、下に住んでるあたしがさ、偵察に来たってわけ」\\p;",
+    "ru": "〔Рими〕«А раз я живу этажом ниже, то и напросилась в разведку.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 138
+  },
+  {
+    "id": "script_029:0139",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“I am penning a song.”{{TAG_01}}",
+    "jp": "〔あやせ〕「曲を作っているのよ」\\p;",
+    "ru": "〔Аясэ〕«Я слагаю песнь.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 139
+  },
+  {
+    "id": "script_029:0140",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“You’re what? Oh, you’re writing a new Phantasm song?”{{TAG_01}}",
+    "jp": "〔梨深〕「曲……？　ファンタズムの？」\\p;",
+    "ru": "〔Рими〕«Песнь? А, это для Фантазм?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 140
+  },
+  {
+    "id": "script_029:0141",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Yes.”{{TAG_01}}",
+    "jp": "〔あやせ〕「ええ」\\p;",
+    "ru": "〔Аясэ〕«Да.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 141
+  },
+  {
+    "id": "script_029:0142",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“What about Taku?”{{TAG_01}}",
+    "jp": "〔梨深〕「タクは？」\\p;",
+    "ru": "〔Рими〕«А Таку при чём?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 142
+  },
+  {
+    "id": "script_029:0143",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I just shrugged.{{TAG_01}}",
+    "jp": "聞かれて、僕は肩をすくめた。\\p;",
+    "ru": "Я просто пожал плечами.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 143
+  },
+  {
+    "id": "script_029:0144",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I’m just along for the ride, I guess. Not by choice, and I sure as hell couldn’t tell you why.”{{TAG_01}}",
+    "jp": "〔拓巳〕「あやせに、付き合わされてる。理由は、分かんない」\\p;",
+    "ru": "〔Такуми〕«Меня Аясэ с собой таскает. А причины я не знаю.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 144
+  },
+  {
+    "id": "script_029:0145",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Such is necessary to preserve the balance within my wicked heart.”{{TAG_01}}",
+    "jp": "〔あやせ〕「私の邪心を、平衡に保つために必要なのよ」\\p;",
+    "ru": "〔Аясэ〕«Сие надобно, дабы блюсти равновесие в моей нечестивой душе.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 145
+  },
+  {
+    "id": "script_029:0146",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Wha...?”{{TAG_01}}",
+    "jp": "〔梨深〕「？？？」\\p;",
+    "ru": "〔Рими〕«Чего...?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 146
+  },
+  {
+    "id": "script_029:0147",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“In Japanese, plz.”{{TAG_01}}",
+    "jp": "〔拓巳〕「日本語でＯＫ」\\p;",
+    "ru": "〔Такуми〕«На японском, плиз.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 147
+  },
+  {
+    "id": "script_029:0148",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Ayase hadn’t been letting me search for Seira or even go to school.{{TAG_01}}",
+    "jp": "あやせは僕が星来を捜しに行くのも、学校に行くのも許してくれない。\\p;",
+    "ru": "Аясэ не давала мне ни искать Сэйру, ни даже ходить в школу.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 148
+  },
+  {
+    "id": "script_029:0149",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She’d always look at me with these puppy dog eyes, so I couldn’t turn her down no matter how badly I wanted to.{{TAG_01}}",
+    "jp": "すがるような目で懇願してくるから、断ることができなくて、結局、付き合ってしまっている。\\p;",
+    "ru": "Она смотрела на меня такими щенячьими глазами, что я не мог ей отказать, как бы ни хотел.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 149
+  },
+  {
+    "id": "script_029:0150",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I didn’t mind it, exactly... but honestly, I wasn’t helping Ayase with anything, so I couldn’t help feeling a little guilty.{{TAG_01}}",
+    "jp": "イヤだというわけじゃないんだけど、はっきり言って僕はあやせになんの協力もしてあげられていないから、申し訳ない気分になるんだ。\\p;",
+    "ru": "Не то чтобы меня это тяготило... но, честно говоря, я Аясэ ничем не помогаю, и от этого немного совестно.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 150
+  },
+  {
+    "id": "script_029:0151",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Kishimoto-san.”{{TAG_01}}",
+    "jp": "〔梨深〕「岸本さん」\\p;",
+    "ru": "〔Рими〕«Кисимото-сан.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 151
+  },
+  {
+    "id": "script_029:0152",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Rimi stared straight at Ayase with an intense expression.{{TAG_01}}",
+    "jp": "と、梨深が表情を険しくして、あやせをまっすぐに見据えた。\\p;",
+    "ru": "Тут лицо Рими стало серьёзным, и она в упор посмотрела на Аясэ.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 152
+  },
+  {
+    "id": "script_029:0153",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Seira’s our priority right now, so save the songwriting for—”{{TAG_01}}{{TAG_02}}{{TAG_03}}",
+    "jp": "〔梨深〕「今は、曲よりも、星来ちゃんを――」\\a:0;",
+    "ru": "〔Рими〕«Сейчас важнее Сэйра, так что песню отложи на...»{{TAG_01}}{{TAG_02}}{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\a:0;",
+      "{{TAG_02}}": "\\n;",
+      "{{TAG_03}}": "\\n;"
+    },
+    "line": 153
+  },
+  {
+    "id": "script_029:0154",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“We need not kill her.”{{TAG_01}}",
+    "jp": "〔あやせ〕「殺す必要はないわ」\\p;",
+    "ru": "〔Аясэ〕«Убивать её нужды нет.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 154
+  },
+  {
+    "id": "script_029:0155",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Huh?”{{TAG_01}}",
+    "jp": "〔梨深〕「えっ？」\\p;",
+    "ru": "〔Рими〕«Э?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 155
+  },
+  {
+    "id": "script_029:0156",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“We need not kill Seira.”{{TAG_01}}",
+    "jp": "〔あやせ〕「星来を殺す必要は、ない」\\p;",
+    "ru": "〔Аясэ〕«Убивать Сэйру нужды нет.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 156
+  },
+  {
+    "id": "script_029:0157",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“There is no meaning in killing her.”{{TAG_01}}",
+    "jp": "〔あやせ〕「殺す意味もない」\\p;",
+    "ru": "〔Аясэ〕«И смысла убивать её нет.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 157
+  },
+  {
+    "id": "script_029:0158",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Nor a method by which to do so.”{{TAG_01}}",
+    "jp": "〔あやせ〕「殺す手段もない」\\p;",
+    "ru": "〔Аясэ〕«И средства убить её тоже нет.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 158
+  },
+  {
+    "id": "script_029:0159",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“...”{{TAG_01}}",
+    "jp": "〔梨深〕「…………」\\p;",
+    "ru": "〔Рими〕«…………»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 159
+  },
+  {
+    "id": "script_029:0160",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Do you... know something I don’t?”{{TAG_01}}",
+    "jp": "〔梨深〕「なにか、分かったの？」\\p;",
+    "ru": "〔Рими〕«Ты… что-то знаешь, чего не знаю я?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 160
+  },
+  {
+    "id": "script_029:0161",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Did you find a way to awaken Taku?”{{TAG_01}}",
+    "jp": "〔梨深〕「タクを目覚めさせる方法を、知ってるの？」\\p;",
+    "ru": "〔Рими〕«Ты нашла способ разбудить Таку?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 161
+  },
+  {
+    "id": "script_029:0162",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“It is by the wicked heart’s guidance. All of it.”{{TAG_01}}",
+    "jp": "〔あやせ〕「……邪心の導きよ。すべて」\\p;",
+    "ru": "〔Аясэ〕«То — водительство нечистого сердца. Всё».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 162
+  },
+  {
+    "id": "script_029:0163",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Trust in me, Rimi.”{{TAG_01}}",
+    "jp": "〔あやせ〕「信じて。梨深」\\p;",
+    "ru": "〔Аясэ〕«Доверься мне, Рими».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 163
+  },
+  {
+    "id": "script_029:0164",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“...”{{TAG_01}}",
+    "jp": "〔梨深〕「…………」\\p;",
+    "ru": "〔Рими〕«…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 164
+  },
+  {
+    "id": "script_029:0165",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Okay.”{{TAG_01}}",
+    "jp": "〔梨深〕「分かった」\\p;",
+    "ru": "〔Рими〕«Ладно».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 165
+  },
+  {
+    "id": "script_029:0166",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Not that I know what to do either way... I’m totally spinning my wheels here...”{{TAG_01}}",
+    "jp": "〔梨深〕「どっちにしろ、あたしの方は完全に手詰まりで……」\\p;",
+    "ru": "〔Рими〕«Не то чтобы я знала, что делать… Я вообще в полном тупике…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 166
+  },
+  {
+    "id": "script_029:0167",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Things have been pretty bad...”{{TAG_01}}",
+    "jp": "〔梨深〕「困ってたんだ……」\\p;",
+    "ru": "〔Рими〕«Всё было совсем плохо…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 167
+  },
+  {
+    "id": "script_029:0168",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Taking a closer look, I could see bags beneath Rimi’s eyes.{{TAG_01}}",
+    "jp": "よく見ると、梨深の目の下には、隈ができている。\\p;",
+    "ru": "Приглядевшись, я заметил под глазами Рими тёмные круги.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 168
+  },
+  {
+    "id": "script_029:0169",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Had she not slept? Had she spent the entire night searching for Seira?{{TAG_01}}",
+    "jp": "もしかして、寝ずに星来を捜し回っていたんだろうか。\\p;",
+    "ru": "Неужели она не спала? Всю ночь искала Сэйру?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 169
+  },
+  {
+    "id": "script_029:0170",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Kishimoto-san... please look after Taku.”{{TAG_01}}",
+    "jp": "〔梨深〕「岸本さん、タクのこと、お願い」\\p;",
+    "ru": "〔Рими〕«Кисимото-сан… присмотри, пожалуйста, за Таку».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 170
+  },
+  {
+    "id": "script_029:0171",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“And if you ever need any help, I’m always around to lend a hand.”{{TAG_01}}",
+    "jp": "〔梨深〕「協力が必要ならさ、いつでも手を貸すから」\\p;",
+    "ru": "〔Рими〕«А если понадобится помощь — я всегда рядом, помогу».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 171
+  },
+  {
+    "id": "script_029:0172",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“It’s just... we’re running out of time...”{{TAG_01}}",
+    "jp": "〔梨深〕「もう、時間がないの……」\\p;",
+    "ru": "〔Рими〕«Просто… у нас кончается время…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 172
+  },
+  {
+    "id": "script_029:0173",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“We’re running out of time? What’s that supp—”{{TAG_01}}{{TAG_02}}{{TAG_03}}",
+    "jp": "〔拓巳〕「時間がないって、どういう――」\\a:0;",
+    "ru": "〔Такуми〕«Кончается время — что это значит…»{{TAG_01}}{{TAG_02}}{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\a:0;",
+      "{{TAG_02}}": "\\n;",
+      "{{TAG_03}}": "\\n;"
+    },
+    "line": 173
+  },
+  {
+    "id": "script_029:0174",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“O-Oh, uh, it’s nothing! Just dumb girl stuff, you know how it is!”{{TAG_01}}",
+    "jp": "〔梨深〕「あ、ううんっ！　こっちの話！」\\p;",
+    "ru": "〔Рими〕«А-ах, да нет! Это так, девчачьи глупости, ты же знаешь!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 174
+  },
+  {
+    "id": "script_029:0175",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Well, anyway! I’m gonna go tell everyone they can stop searching for Seira-chan.”{{TAG_01}}",
+    "jp": "〔梨深〕「じゃあ、あたし、星来ちゃん捜しは中止ってみんなに伝えておくからっ」\\p;",
+    "ru": "〔Рими〕«Ну, в общем! Я пойду скажу всем, что поиски Сэйры-тян можно прекращать».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 175
+  },
+  {
+    "id": "script_029:0176",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Taku, you be good and listen to what Kishimoto-san says!”{{TAG_01}}",
+    "jp": "〔梨深〕「タク、岸本さんの言うこと、ちゃんと聞くんだよ」\\p;",
+    "ru": "〔Рими〕«Таку, слушайся Кисимото-сан, будь умницей!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 176
+  },
+  {
+    "id": "script_029:0177",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“You’re acting like I’m her slave or child or some shit.”{{TAG_01}}",
+    "jp": "〔拓巳〕「僕は、あやせの奴隷でも子供でもないわけだが」\\p;",
+    "ru": "〔Такуми〕«Ты так говоришь, будто я её раб или ребёнок, блин».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 177
+  },
+  {
+    "id": "script_029:0178",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Not that I couldn’t get behind a little roleplay to that effect, lol.{{TAG_01}}",
+    "jp": "まあ、言うことを聞かされるのがイヤってわけじゃないけどね、プレイ的な意味で\\c:$W(45);ｗ\\c:0;\\p;",
+    "ru": "Не то чтобы я был против немного ролевой игры в этом духе, лол.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 178
+  },
+  {
+    "id": "script_029:0179",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“Okey-dokey! If you need me, I’m just a phone call away!”{{TAG_01}}",
+    "jp": "〔梨深〕「それじゃ。なんかあったらいつでも呼んで」\\p;",
+    "ru": "〔Рими〕«Ладушки! Если понадоблюсь — просто позвони!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 179
+  },
+  {
+    "id": "script_029:0180",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“As for you, Kishimoto-san...”{{TAG_01}}",
+    "jp": "〔梨深〕「それと岸本さん」\\p;",
+    "ru": "〔Рими〕«А что до тебя, Кисимото-сан…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 180
+  },
+  {
+    "id": "script_029:0181",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Rimi",
+    "speaker_jp": "梨深",
+    "en": "〔Rimi〕“If I find out you stayed the night here... I’m gonna be so freaking jealous! Bishi!”{{TAG_01}}",
+    "jp": "〔梨深〕「もしタクの部屋に泊まるつもりなら、あたし、妬いちゃうから。ビシィ！」\\p;",
+    "ru": "〔Рими〕«Если узнаю, что ты тут осталась ночевать… я так жутко ревновать буду! Биси!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 181
+  },
+  {
+    "id": "script_029:0182",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "After tossing out her usual salute, Rimi left my base.{{TAG_01}}",
+    "jp": "梨深はいつもの敬礼のようなポーズをして、出て行った。\\p;",
+    "ru": "Отсалютовав привычным жестом, Рими покинула мою базу.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 182
+  },
+  {
+    "id": "script_029:0183",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Had she really just said that?{{TAG_01}}",
+    "jp": "妬いちゃうから、だってさ。\\p;",
+    "ru": "Неужели она правда это сказала?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 183
+  },
+  {
+    "id": "script_029:0184",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "How presumptuous could someone get?{{TAG_01}}",
+    "jp": "憶測でものを言うにも程がある。\\p;",
+    "ru": "Ну и самомнение у человека.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 184
+  },
+  {
+    "id": "script_029:0185",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Besides, it wasn’t like Ayase had ever stayed the night before.{{TAG_01}}",
+    "jp": "そもそもあやせは、一度もここに泊まったことなんてないのに。\\p;",
+    "ru": "Тем более Аясэ и ночевать тут никогда не оставалась.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 185
+  },
+  {
+    "id": "script_029:0186",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Did she... <i_block>want</i_block> to stay the night?{{TAG_01}}",
+    "jp": "……もしかして、あやせは泊まっていきたいのかな。\\p;",
+    "ru": "Неужели она… <i_block>хочет</i_block> остаться на ночь?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 186
+  },
+  {
+    "id": "script_029:0187",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Shit... there was no way I could get that stupid question out of my head now. Goddammit, Rimi...{{TAG_01}}",
+    "jp": "まずい、梨深が変なことを言い残したせいで、意識せずにはいられない。\\p;",
+    "ru": "Блин… теперь этот дурацкий вопрос не выходит у меня из головы. Чёрт, Рими…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 187
+  },
+  {
+    "id": "script_029:0188",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "In an attempt to throw Ayase off my trail, I opted to throw out a couple actual questions to see if they stuck.{{TAG_01}}",
+    "jp": "それをごまかすために、あえて真面目な質問をした。\\p;",
+    "ru": "Чтобы сбить Аясэ со следа, я решил задать пару серьёзных вопросов — вдруг прокатит.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 188
+  },
+  {
+    "id": "script_029:0189",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“So what are you actually up to, Ayase?”{{TAG_01}}",
+    "jp": "〔拓巳〕「あやせは、なにをしようとしてるんだ？」\\p;",
+    "ru": "〔Такуми〕«Так что ты на самом деле задумала, Аясэ?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 189
+  },
+  {
+    "id": "script_029:0190",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Is this some kinda concert thing?”{{TAG_01}}",
+    "jp": "〔拓巳〕「ライブと関係あることなの？」\\p;",
+    "ru": "〔Такуми〕«Это как-то связано с концертом?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 190
+  },
+  {
+    "id": "script_029:0191",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Takumi. Listen well.”{{TAG_01}}",
+    "jp": "〔あやせ〕「拓巳。よく聞いて」\\p;",
+    "ru": "〔Аясэ〕«Такуми. Слушай внимательно».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 191
+  },
+  {
+    "id": "script_029:0192",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Taking her final bite of her chocolate bar, she crumpled up the foil wrapper into a ball and gently set it atop the table.{{TAG_01}}",
+    "jp": "あやせは食べ終わったチョコの銀紙をくしゃくしゃと丸めて、テーブルの上にそっと置いた。\\p;",
+    "ru": "Дожевав последний кусок шоколадки, она скомкала фольгу в шарик и аккуратно положила на стол.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 192
+  },
+  {
+    "id": "script_029:0193",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She was gazing toward me, but it didn’t take me long to realize it wasn’t me she was looking at, but the {{TAG_01}}Blood Tune{{TAG_02}} poster situated above my monitor.{{TAG_03}}",
+    "jp": "あやせの視線は、僕ではなく、ＰＣモニタの上に貼ってある、\\c:$W(45);ブラチュー\\c:0;ポスターへと向けられている。\\p;",
+    "ru": "Она смотрела в мою сторону, но я быстро понял, что взгляд её обращён не ко мне, а к плакату {{TAG_01}}Blood Tune{{TAG_02}} над монитором.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 193
+  },
+  {
+    "id": "script_029:0194",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Phantasm shall perform a summoning at their Black Mass.”{{TAG_01}}",
+    "jp": "〔あやせ〕「ファンタズムの\\c:$W(45);黒ミサ\\c:0;に、召喚するわ」\\p;",
+    "ru": "〔Аясэ〕«Фантазм на своей Чёрной мессе совершит призыв».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 194
+  },
+  {
+    "id": "script_029:0195",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“The summoning of Seira Orgel.”{{TAG_01}}",
+    "jp": "〔あやせ〕「星来オルジェルを」\\p;",
+    "ru": "〔Аясэ〕«Призыв Сэйры Оргель».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 195
+  },
+  {
+    "id": "script_029:0196",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...!”{{TAG_01}}",
+    "jp": "〔拓巳〕「……！」\\p;",
+    "ru": "〔Такуми〕«…!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 196
+  },
+  {
+    "id": "script_029:0197",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Was that related to us finding a way to break out of this world? Because it sure as hell didn’t seem like it.{{TAG_01}}",
+    "jp": "それが、僕がこの世界から抜け出すこととどう関係があるって言うんだ……。\\p;",
+    "ru": "И какое это имеет отношение к тому, чтобы выбраться из этого мира? Потому что как-то не похоже.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 197
+  },
+  {
+    "id": "script_029:0198",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Further, Takumi... I will henceforth be staying the night.”{{TAG_01}}",
+    "jp": "〔あやせ〕「それと拓巳。今日から、泊まるわ」\\p;",
+    "ru": "〔Аясэ〕«И ещё, Такуми… с сегодняшнего дня я буду ночевать тут».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 198
+  },
+  {
+    "id": "script_029:0199",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“S-Sure thing...”{{TAG_01}}",
+    "jp": "〔拓巳〕「そ、そう……」\\p;",
+    "ru": "〔Такуми〕«А-ага…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 199
+  },
+  {
+    "id": "script_029:0200",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Didn’t she know that it didn’t matter how many times I called out to Seira, she’d never show up?{{TAG_01}}",
+    "jp": "そもそも、僕がこれまでどれだけ呼んだって、星来は現れてくれなかったんだぞ？\\p;",
+    "ru": "Она что, не знает, что сколько бы я ни звал Сэйру, она всё равно не явится?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 200
+  },
+  {
+    "id": "script_029:0201",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...Wait, what?”{{TAG_01}}",
+    "jp": "〔拓巳〕「……は？」\\p;",
+    "ru": "〔Такуми〕«…А?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 201
+  },
+  {
+    "id": "script_029:0202",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Wait a second. What had she just said?{{TAG_01}}",
+    "jp": "待て。今、なんて言った？\\p;",
+    "ru": "Погоди. Что она сейчас сказала?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 202
+  },
+  {
+    "id": "script_029:0203",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Y-You’re gonna stay the night?!”{{TAG_01}}",
+    "jp": "〔拓巳〕「と、と、泊まる！？」\\p;",
+    "ru": "〔Такуми〕«Н-н-ночевать?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 203
+  },
+  {
+    "id": "script_029:0204",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Until the song has been penned in full, yes.”{{TAG_01}}",
+    "jp": "〔あやせ〕「曲ができるまで」\\p;",
+    "ru": "〔Аясэ〕«Пока песнь не будет дописана целиком, да.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 204
+  },
+  {
+    "id": "script_029:0205",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And how long would <i_block>that</i_block> take?!{{TAG_01}}",
+    "jp": "それっていつになるんだよ！？\\p;",
+    "ru": "И сколько же <i_block>это</i_block> продлится?!{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 205
+  },
+  {
+    "id": "script_029:0206",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Had Rimi’s dumbass sperging flipped a switch in her head or something?!{{TAG_01}}",
+    "jp": "梨深が余計なことを言ったせいで、あやせの心に火がついたんじゃないか！？\\p;",
+    "ru": "Неужели из-за того, что Рими ляпнула лишнее, в душе Аясэ вспыхнул огонь?!{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 206
+  },
+  {
+    "id": "script_029:0207",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Son</i_block> <i_block>of</i_block> <i_block>a</i_block> <i_block>bitch...!</i_block> <i_block>She</i_block> <i_block>just</i_block> had <i_block>to</i_block> <i_block>have</i_block> <i_block>the</i_block> <i_block>last</i_block> <i_block>word,</i_block> <i_block>huh?!</i_block> <i_block>And</i_block> <i_block>it</i_block> <i_block>wasn’t</i_block> <i_block>even</i_block> <i_block>witty</i_block> <i_block>or</i_block> <i_block>clever</i_block> <i_block>or</i_block> <i_block>anything!</i_block> <i_block>God,</i_block> <i_block>was</i_block> <i_block>it</i_block> <i_block>really</i_block> <i_block>so</i_block> <i_block>hard</i_block> <i_block>to</i_block> {{TAG_01}}<i_block>read</i_block> <i_block>the</i_block> <i_block>goddamn</i_block> <i_block>room</i_block>{{TAG_02}}<i_block>?!</i_block> <i_block>If</i_block> <i_block>it</i_block> <i_block>weren’t</i_block> <i_block>for</i_block> <i_block>her,</i_block> <i_block>Ayase</i_block> <i_block>wouldn’t</i_block> <i_block>have</i_block> <i_block>even</i_block> <i_block>thought</i_block> <i_block>of</i_block> <i_block>staying</i_block> <i_block>the</i_block> <i_block>night!</i_block> <i_block>...Okay,</i_block> <i_block>on</i_block> <i_block>second</i_block> <i_block>thought,</i_block> <i_block>carry</i_block> <i_block>on,</i_block> <i_block>Rimi,</i_block> {{TAG_03}}<i_block>lol</i_block>{{TAG_04}}<i_block>.</i_block> <i_block>So</i_block> <i_block>much</i_block> <i_block>win...!</i_block>{{TAG_05}}",
+    "jp": "チクショウ、なんで梨深はああいう捨てゼリフ（？）を吐いていくんだよ、煽りやがって、あの\\c:$W(45);空気嫁\\c:0;！　いいぞもっとやれ\\c:$W(46);ｗ\\c:0;\\p;",
+    "ru": "<i_block>Сука...!</i_block> <i_block>Вечно</i_block> <i_block>ей</i_block> <i_block>надо</i_block> <i_block>последнее</i_block> <i_block>слово</i_block> <i_block>оставить,</i_block> <i_block>а?!</i_block> <i_block>И</i_block> <i_block>ни</i_block> <i_block>остроты,</i_block> <i_block>ни</i_block> <i_block>ума</i_block> <i_block>—</i_block> <i_block>вообще</i_block> <i_block>ничего!</i_block> <i_block>Господи,</i_block> <i_block>неужели</i_block> <i_block>так</i_block> <i_block>трудно</i_block> {{TAG_01}}<i_block>читать</i_block> <i_block>эту</i_block> <i_block>чёртову</i_block> <i_block>атмосферу</i_block>{{TAG_02}}<i_block>?!</i_block> <i_block>Не</i_block> <i_block>будь</i_block> <i_block>её,</i_block> <i_block>Аясэ</i_block> <i_block>и</i_block> <i_block>ночевать</i_block> <i_block>бы</i_block> <i_block>не</i_block> <i_block>осталась!</i_block> <i_block>...Ладно,</i_block> <i_block>передумал,</i_block> <i_block>продолжай,</i_block> <i_block>Рими,</i_block> {{TAG_03}}<i_block>лол</i_block>{{TAG_04}}<i_block>.</i_block> <i_block>Столько</i_block> <i_block>выигрыша...!</i_block>{{TAG_05}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\c:$W(46);",
+      "{{TAG_04}}": "\\c:0;",
+      "{{TAG_05}}": "\\p;"
+    },
+    "line": 207
+  },
+  {
+    "id": "script_029:0208",
+    "file": "CHLCC_AY05.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>...Welp,</i_block> <i_block>better</i_block> <i_block>go</i_block> <i_block>take</i_block> <i_block>a</i_block> <i_block>shower,</i_block> <i_block>fuhihi.</i_block>{{TAG_01}}",
+    "jp": "さてシャワー浴びてこようっと。ふひひ。\\p;",
+    "ru": "<i_block>...Ну что ж, пойду схожу в душ, фухихи.</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 208
+  }
 ]

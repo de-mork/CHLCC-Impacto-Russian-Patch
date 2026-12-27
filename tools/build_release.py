@@ -10,7 +10,7 @@ Layout of the archive (unpack anywhere and run `python install.py`):
     patches/russian/gamedata/chlcc/...
 
 Usage:
-    python tools/build_release.py [--version 0.1] [--out dist] [--run-pack]
+    python tools/build_release.py [--version 0.2] [--out dist] [--run-pack]
         [--strict] [--no-pack]
 
 --run-pack runs tools/pack.py first (so patches/russian is rebuilt from
@@ -47,7 +47,7 @@ def iter_patch_files(root: Path):
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--version", default="0.1", help="release version (default 0.1)")
+    ap.add_argument("--version", default="0.2", help="release version (default 0.2)")
     ap.add_argument("--out", type=Path, default=C.ROOT / "dist", help="output directory for the zip")
     ap.add_argument("--run-pack", action="store_true", help="run tools/pack.py before packaging")
     ap.add_argument("--strict", action="store_true", help="pass --strict to tools/pack.py")

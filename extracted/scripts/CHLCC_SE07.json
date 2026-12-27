@@ -1,1143 +1,1143 @@
 [
- {
-  "id": "script_068:0000",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Summer is finally here.{{TAG_01}}",
-  "jp": "季節は、夏になろうとしている。\\p;",
-  "ru": "Лето наконец-то наступило.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 0
- },
- {
-  "id": "script_068:0001",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Funnily enough, it’s August now.{{TAG_01}}",
-  "jp": "奇しくも、時期は８月。\\p;",
-  "ru": "Как ни странно, на дворе уже август.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 1
- },
- {
-  "id": "script_068:0002",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The same season I experienced during that illusionary summer.{{TAG_01}}",
-  "jp": "僕が体験した、あの幻の夏と同じ季節。\\p;",
-  "ru": "То же самое время года, что и в то иллюзорное лето.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 2
- },
- {
-  "id": "script_068:0003",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Everyone is on summer vacation, and judging by the looks on their faces, every person I see pass by me is at complete ease.{{TAG_01}}",
-  "jp": "世間は夏休みで、街を歩く人たちの表情もどこか開放的だ。\\p;",
-  "ru": "У всех каникулы, и судя по лицам, каждый встречный выглядит совершенно беззаботным.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 3
- },
- {
-  "id": "script_068:0004",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Shibuya has completely recovered, with its former liveliness having returned in full.{{TAG_01}}",
-  "jp": "渋谷はすっかり復興を果たし、今はかつての活気も戻ってきている。\\p;",
-  "ru": "Сибуя полностью восстановилась, и прежняя живость вернулась в полной мере.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 4
- },
- {
-  "id": "script_068:0005",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And I’m fucking burning up here...{{TAG_01}}",
-  "jp": "それにしても暑い。\\p;",
-  "ru": "И я тут, блядь, просто плавлюсь от жары...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 5
- },
- {
-  "id": "script_068:0006",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "What’s taking Sena so long?{{TAG_01}}",
-  "jp": "セナはなにをのんびりしてるんだろう。\\p;",
-  "ru": "Чего это Сэна так долго?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 6
- },
- {
-  "id": "script_068:0007",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "There are two suitcases at my feet.{{TAG_01}}",
-  "jp": "僕の足許には、ふたり分のスーツケース。\\p;",
-  "ru": "У моих ног два чемодана.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 7
- },
- {
-  "id": "script_068:0008",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "One for me, and one for Sena.{{TAG_01}}",
-  "jp": "僕の分と、セナの分だ。\\p;",
-  "ru": "Один мой, один — Сэны.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 8
- },
- {
-  "id": "script_068:0009",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She said a little bit ago that she was gonna go buy some things, and she still hasn’t come back after fifteen minutes.{{TAG_01}}",
-  "jp": "さっき、買い物に行ってくると言ったまま、かれこれ１５分は戻ってきていない。\\p;",
-  "ru": "Она сказала, что сходит кое-что купить, и вот уже пятнадцать минут не возвращается.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 9
- },
- {
-  "id": "script_068:0010",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>What</i_block> <i_block>am</i_block> <i_block>I,</i_block> <i_block>your</i_block> <i_block>goddamn</i_block> <i_block>bellhop?!</i_block>{{TAG_01}}",
-  "jp": "荷物番をさせるにも程があるぞ……。\\p;",
-  "ru": "<i_block>Я</i_block> <i_block>что,</i_block> <i_block>твой</i_block> <i_block>грёбаный</i_block> <i_block>отельный</i_block> <i_block>носильщик,</i_block> <i_block>блин?!</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 10
- },
- {
-  "id": "script_068:0011",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Annoyed, I fish out a bottle of mineral water from my bag and down some of it.{{TAG_01}}",
-  "jp": "うんざりしつつ、僕はバッグに入れておいたミネラルウォーターのペットボトルを取り出し、喉を潤した。\\p;",
-  "ru": "Раздражённо я вытаскиваю из сумки бутылку минералки и делаю глоток.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 11
- },
- {
-  "id": "script_068:0012",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "As I go to put it back away, I look down at the Seira Post-Awakening Version figure resting in my bag.{{TAG_01}}",
-  "jp": "しまうついでに、バッグの中に入っている星来覚醒後バージョンのフィギュアに視線を落とす。\\p;",
-  "ru": "Убирая её обратно, я опускаю взгляд на фигурку Сэйры в версии «после пробуждения» в сумке.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 12
- },
- {
-  "id": "script_068:0013",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Her everlasting smile warms my heart.{{TAG_01}}",
-  "jp": "星来は今も変わらず、僕に微笑みかけている。\\p;",
-  "ru": "Её неизменная улыбка греет мне душу.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 13
- },
- {
-  "id": "script_068:0014",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Aah... Like my own personal goddess...{{TAG_01}}",
-  "jp": "ん〜、まさに僕だけの女神。\\p;",
-  "ru": "А-ах... Прямо-таки моя личная богиня...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 14
- },
- {
-  "id": "script_068:0015",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Seira...</i_block> <i_block>You’re</i_block> <i_block>so</i_block> <i_block>cute,</i_block> <i_block>Seira...</i_block>{{TAG_01}}",
-  "jp": "星来かわいいよ星来。\\p;",
-  "ru": "<i_block>Сэйра...</i_block> <i_block>Ты</i_block> <i_block>такая</i_block> <i_block>милая,</i_block> <i_block>Сэйра...</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 15
- },
- {
-  "id": "script_068:0016",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“What are you grinning about?”{{TAG_01}}",
-  "jp": "〔セナ〕「なにをヘラヘラしてるんだ」\\p;",
-  "ru": "〔Сэна〕«Чего это ты лыбишься?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 16
- },
- {
-  "id": "script_068:0017",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“It’s because you’re looking at Seira, isn’t it? I swear to god, you’re such a freak...”{{TAG_01}}",
-  "jp": "〔セナ〕「星来を見てニヤついてるとはな。どう見ても変態だぞ」\\p;",
-  "ru": "〔Сэна〕«Это ведь из-за Сэйры, да? Боже, ну ты и извращенец...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 17
- },
- {
-  "id": "script_068:0018",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Suddenly, Sena appears in front of me with a bouquet of flowers in hand.{{TAG_01}}",
-  "jp": "手に花束を持ったセナが、そこにいた。\\p;",
-  "ru": "Внезапно передо мной появляется Сэна с букетом цветов в руках.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 18
- },
- {
-  "id": "script_068:0019",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Wait. She’s wearing a white dress <i_block>and</i_block> holding a bouquet?!{{TAG_01}}",
-  "jp": "白いワンピースと、花束。\\p;",
-  "ru": "Погоди. На ней белое платье <i_block>и</i_block> букет в руках?!{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 19
- },
- {
-  "id": "script_068:0020",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Sena...</i_block> <i_block>You’re</i_block> <i_block>so</i_block> <i_block>cute,</i_block> <i_block>Sena...</i_block>{{TAG_01}}",
-  "jp": "セナかわいいよセナ。\\p;",
-  "ru": "<i_block>Сэна...</i_block> <i_block>Ты</i_block> <i_block>такая</i_block> <i_block>милая,</i_block> <i_block>Сэна...</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 20
- },
- {
-  "id": "script_068:0021",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Sorry for the wait.”{{TAG_01}}",
-  "jp": "〔セナ〕「済まん」\\p;",
-  "ru": "〔Сэна〕«Прости, что заставила ждать.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 21
- },
- {
-  "id": "script_068:0022",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Getting these took longer than I expected.”{{TAG_01}}",
-  "jp": "〔セナ〕「花を買っていて、遅くなった」\\p;",
-  "ru": "〔Сэна〕«Покупка цветов заняла больше времени, чем я думала.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 22
- },
- {
-  "id": "script_068:0023",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The bouquet has a nice mix of light pink and white; just looking at it seems to calm my spirit.{{TAG_01}}",
-  "jp": "それは薄いピンクと白が混じったような、見ているだけで爽やかな気分になる花だった。\\p;",
-  "ru": "Букет — смесь светло-розового и белого; от одного взгляда на него на душе становится свежо.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 23
- },
- {
-  "id": "script_068:0024",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“What kind did you get? I don’t recognize them.”{{TAG_01}}",
-  "jp": "〔拓巳〕「それ、なんて花？」\\p;",
-  "ru": "〔Такуми〕«А что это за цветы? Я таких не знаю.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 24
- },
- {
-  "id": "script_068:0025",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Oh, these? These are...”{{TAG_01}}",
-  "jp": "〔セナ〕「これか？　これは――」\\p;",
-  "ru": "〔Сэна〕«А, эти? Это...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 25
- },
- {
-  "id": "script_068:0026",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Sena gazes down lovingly at the flowers.{{TAG_01}}",
-  "jp": "セナは愛おしそうに花を見つめて。\\p;",
-  "ru": "Сэна с нежностью смотрит на цветы.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 26
- },
- {
-  "id": "script_068:0027",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“{{TAG_01}}Gladioli{{TAG_02}}.”{{TAG_03}}",
-  "jp": "〔セナ〕「\\c:$W(45);グラジオラス\\c:0;」\\p;",
-  "ru": "〔Сэна〕«{{TAG_01}}Гладиолусы{{TAG_02}}».{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 27
- },
- {
-  "id": "script_068:0028",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“For the grave, I’m guessing?”{{TAG_01}}",
-  "jp": "〔拓巳〕「お墓に、供えるんだね」\\p;",
-  "ru": "〔Такуми〕«Наверное, на могилу?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 28
- },
- {
-  "id": "script_068:0029",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Yeah.”{{TAG_01}}",
-  "jp": "〔セナ〕「ああ」\\p;",
-  "ru": "〔Сэна〕«Ага.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 29
- },
- {
-  "id": "script_068:0030",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“I saw them in a flower shop a while ago, and I immediately knew they were the right fit.”{{TAG_01}}",
-  "jp": "〔セナ〕「さっき、花屋さんで見かけて、一目で気に入ったんだ」\\p;",
-  "ru": "〔Сэна〕«Я увидела их в цветочном магазине и сразу поняла, что они в самый раз.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 30
- },
- {
-  "id": "script_068:0031",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Today, the two of us are planning to go visit the grave of Sena’s family.{{TAG_01}}",
-  "jp": "今日はこれから、セナの家族のお墓へお参りに行く予定だった。\\p;",
-  "ru": "Сегодня мы вдвоём собираемся навестить могилу семьи Сэны.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 31
- },
- {
-  "id": "script_068:0032",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "After that, we’re heading to the airport to leave for America.{{TAG_01}}",
-  "jp": "そして、その足で空港へ向かい、アメリカへ発つ。\\p;",
-  "ru": "А потом — прямиком в аэропорт и в Америку.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 32
- },
- {
-  "id": "script_068:0033",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“It’s been over a year by this point, huh?”{{TAG_01}}",
-  "jp": "〔拓巳〕「あれから、もう１年以上になるんだね」\\p;",
-  "ru": "〔Такуми〕«Уже больше года прошло, да?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 33
- },
- {
-  "id": "script_068:0034",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Yeah. It has.”{{TAG_01}}",
-  "jp": "〔セナ〕「ああ。そうだな」\\p;",
-  "ru": "〔Сэна〕«Да. Прошло.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 34
- },
- {
-  "id": "script_068:0035",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It’s been a year and a half since the {{TAG_01}}Third Melt{{TAG_02}}.{{TAG_03}}",
-  "jp": "\\c:$W(45);サードメルト\\c:0;から１年半。\\p;",
-  "ru": "Прошло полтора года с момента {{TAG_01}}Третьего Расплавления{{TAG_02}}.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 35
- },
- {
-  "id": "script_068:0036",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The two of us are about to enter our second summer together.{{TAG_01}}",
-  "jp": "二度目の夏を迎えようとしている。\\p;",
-  "ru": "Мы вдвоём вступаем во второе совместное лето.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 36
- },
- {
-  "id": "script_068:0037",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It’s already been two months since we graduated from high school.{{TAG_01}}",
-  "jp": "高校を卒業して、もう２ヶ月だ。\\p;",
-  "ru": "Со дня окончания школы прошло уже два месяца.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 37
- },
- {
-  "id": "script_068:0038",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "After that, we got accepted into an American university, and we’re starting this fall.{{TAG_01}}",
-  "jp": "僕とセナは、アメリカの大学に合格し、この秋から入学する。\\p;",
-  "ru": "После этого мы поступили в американский университет и начнём учёбу этой осенью.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 38
- },
- {
-  "id": "script_068:0039",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "That was definitely worth all the extra studying, I’d say.{{TAG_01}}",
-  "jp": "かなり猛勉強した甲斐があったよ。\\p;",
-  "ru": "Думаю, вся эта усиленная зубрёжка того стоила.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 39
- },
- {
-  "id": "script_068:0040",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Well, I’m already pretty damn smart to begin with, so I probably didn’t even need it. Fuhihi.{{TAG_01}}",
-  "jp": "まあ、僕は元々頭は良かったんだけどね。ふひひ。\\p;",
-  "ru": "Ну а я, в общем-то, и так чертовски умный, так что мне бы это и ни к чему. Фухихи.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 40
- },
- {
-  "id": "script_068:0041",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The reason it took a year and a half, though, is because Sena said she wanted to graduate from high school properly.{{TAG_01}}",
-  "jp": "あの事件から１年半もかかったのは、セナが“ちゃんと高校は卒業したい”と言ったからだ。\\p;",
-  "ru": "А на то, что ушло полтора года, причина в Сэне: она сказала, что хочет «нормально окончить школу».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 41
- },
- {
-  "id": "script_068:0042",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Since she was so low on attendance, she had to repeat the year.{{TAG_01}}",
-  "jp": "セナは出席日数が足りなくて、１年留年していた。\\p;",
-  "ru": "Сэна пропустила слишком много, и её оставили на второй год.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 42
- },
- {
-  "id": "script_068:0043",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "That’s why the graduation ceremony featured not just her, but me, Rimi, Kozupii, <i_block>and</i_block> Ayase.{{TAG_01}}",
-  "jp": "だから卒業式も僕や梨深、こずぴぃ、それにあやせと一緒だったんだ。\\p;",
-  "ru": "Поэтому на выпускном вместе со мной были и Рими, и Кодзупи, <i_block>и</i_block> Аясэ.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 43
- },
- {
-  "id": "script_068:0044",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Now that I’m here today, I really am glad I repeated the year.”{{TAG_01}}",
-  "jp": "〔セナ〕「……留年したのは、結果的に、よかった」\\p;",
-  "ru": "〔Сэна〕«…То, что я осталась на второй год, в итоге было к лучшему».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 44
- },
- {
-  "id": "script_068:0045",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...Huh? Why’s that?”{{TAG_01}}",
-  "jp": "〔拓巳〕「え？　なんで？」\\p;",
-  "ru": "〔Такуми〕«А? Почему?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 45
- },
- {
-  "id": "script_068:0046",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Because I got to spend an entire year with you as my classmate.”{{TAG_01}}",
-  "jp": "〔セナ〕「お前と１年間、クラスメイトとして、一緒に過ごせたからな」\\p;",
-  "ru": "〔Сэна〕«Потому что целый год я провела с тобой в одном классе».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 46
- },
- {
-  "id": "script_068:0047",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Sena...”{{TAG_01}}",
-  "jp": "〔拓巳〕「セナ……」\\p;",
-  "ru": "〔Такуми〕«Сэна…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 47
- },
- {
-  "id": "script_068:0048",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Seeing her all bashful gets me so wound up, I throw my arms open and try to bear-hug her.{{TAG_01}}",
-  "jp": "その照れている姿にキュンとなった僕は、両手を広げてセナに抱きつこうとした。\\p;",
-  "ru": "От её смущения у меня ёкнуло в груди, и я раскинул руки, чтобы обнять Сэну.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 48
- },
- {
-  "id": "script_068:0049",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“B-Back off, you jackass!”{{TAG_01}}",
-  "jp": "〔セナ〕「や、やめろバカっ」\\p;",
-  "ru": "〔Сэна〕«О-отстань, дурак!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 49
- },
- {
-  "id": "script_068:0050",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "However, she counters by smacking me right on the forehead.{{TAG_01}}",
-  "jp": "カウンターで額をはたかれる。\\p;",
-  "ru": "Но она в ответ шлёпнула меня по лбу.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 50
- },
- {
-  "id": "script_068:0051",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“What if you crush the flowers?!”{{TAG_01}}",
-  "jp": "〔セナ〕「花が潰れたら、どうするんだ」\\p;",
-  "ru": "〔Сэна〕«А если цветы помнёшь?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 51
- },
- {
-  "id": "script_068:0052",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Oh, good point. Soz.”{{TAG_01}}",
-  "jp": "〔拓巳〕「ああ、そうだった。サーセン」\\p;",
-  "ru": "〔Такуми〕«А, точно. Сорян».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 52
- },
- {
-  "id": "script_068:0053",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Deciding to just let it go, Sena lets out a single small sigh.{{TAG_01}}",
-  "jp": "セナは気持ちを切り替えるように、一度、ため息をついた。\\p;",
-  "ru": "Сэна, будто переключившись, один раз вздохнула.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 53
- },
- {
-  "id": "script_068:0054",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“All right then... Time to get going.”{{TAG_01}}",
-  "jp": "〔セナ〕「さて、そろそろ行くか」\\p;",
-  "ru": "〔Сэна〕«Ну что, пора идти».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 54
- },
- {
-  "id": "script_068:0055",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Any final regrets you need to take care of before we go?”{{TAG_01}}",
-  "jp": "〔セナ〕「渋谷に、もう未練はないか？」\\p;",
-  "ru": "〔Сэна〕«Ничего не жаль оставлять в Сибуе?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 55
- },
- {
-  "id": "script_068:0056",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“You’ve spent three years of your life here.”{{TAG_01}}",
-  "jp": "〔セナ〕「お前が３年以上を過ごした街だぞ」\\p;",
-  "ru": "〔Сэна〕«Ты прожил в этом городе больше трёх лет».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 56
- },
- {
-  "id": "script_068:0057",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Have you already said goodbye to Sakihata and the others?”{{TAG_01}}",
-  "jp": "〔セナ〕「咲畑たちにも、別れは済ませたか？」\\p;",
-  "ru": "〔Сэна〕«С Сакихатой и остальными уже попрощался?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 57
- },
- {
-  "id": "script_068:0058",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“We’re gonna be spending a lot of time researching after this point, so we won’t be coming back anytime soon.”{{TAG_01}}",
-  "jp": "〔セナ〕「これからは研究漬けになって、しばらく帰ってはこられない」\\p;",
-  "ru": "〔Сэна〕«Дальше мы с головой уйдём в исследования, так что скоро сюда не вернёмся».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 58
- },
- {
-  "id": "script_068:0059",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“The hell are you, my mom?”{{TAG_01}}",
-  "jp": "〔拓巳〕「保護者かよ……」\\p;",
-  "ru": "〔Такуми〕«Ты мне мать, что ли…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 59
- },
- {
-  "id": "script_068:0060",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I did already say my goodbyes to Rimi and the others.{{TAG_01}}",
-  "jp": "梨深たちとはちゃんと話してきた。\\p;",
-  "ru": "С Рими и остальными я уже нормально поговорил.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 60
- },
- {
-  "id": "script_068:0061",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "We could still send each other emails and talk over the phone, so it wasn’t an especially sad farewell.{{TAG_01}}",
-  "jp": "メールや電話のやり取りもできるし、悲愴な別れにはならなかったよ。\\p;",
-  "ru": "Мы можем писать друг другу и созваниваться, так что прощание вышло не таким уж печальным.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 61
- },
- {
-  "id": "script_068:0062",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“But no, I can’t think of any. What about you?”{{TAG_01}}",
-  "jp": "〔拓巳〕「そういうセナは、未練ないの？」\\p;",
-  "ru": "〔Такуми〕«Ладно, у меня нет. А у тебя?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 62
- },
- {
-  "id": "script_068:0063",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Hmm...”{{TAG_01}}",
-  "jp": "〔セナ〕「未練、か……」\\p;",
-  "ru": "〔Сэна〕«Жаль, значит…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 63
- },
- {
-  "id": "script_068:0064",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Sena almost starts to look back at the city...{{TAG_01}}",
-  "jp": "セナは街を振り返ろうとして――\\p;",
-  "ru": "Сэна было обернулась к городу…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 64
- },
- {
-  "id": "script_068:0065",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...but in the end, she doesn’t. With a shrug of her shoulders, she lets out a soft chuckle.{{TAG_01}}",
-  "jp": "結局、そうしなかった。かすかに笑いながら、肩をすくめる。\\p;",
-  "ru": "…но так и не обернулась. Чуть усмехнувшись, пожала плечами.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 65
- },
- {
-  "id": "script_068:0066",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“There’s no sense in looking back on the past.”{{TAG_01}}",
-  "jp": "〔セナ〕「過去は振り返らないさ」\\p;",
-  "ru": "〔Сэна〕«Прошлое незачем ворошить».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 66
- },
- {
-  "id": "script_068:0067",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“I’m too busy being excited about the future.”{{TAG_01}}",
-  "jp": "〔セナ〕「それよりも、未来にワクワクしている」\\p;",
-  "ru": "〔Сэна〕«Мне и без того есть чему радоваться — будущему».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 67
- },
- {
-  "id": "script_068:0068",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“With you by my side, I feel like the sky’s the limit.”{{TAG_01}}",
-  "jp": "〔セナ〕「お前が一緒なら、どこまでも、行けそうな気がするよ」\\p;",
-  "ru": "〔Сэна〕«Если ты рядом, мне кажется, я дойду куда угодно».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 68
- },
- {
-  "id": "script_068:0069",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Sena...”{{TAG_01}}",
-  "jp": "〔拓巳〕「セナ……」\\p;",
-  "ru": "〔Такуми〕«Сэна…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 69
- },
- {
-  "id": "script_068:0070",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Sena holds out her hand.{{TAG_01}}",
-  "jp": "セナが伸ばしてきた手。\\p;",
-  "ru": "Сэна протянула мне руку.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 70
- },
- {
-  "id": "script_068:0071",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Taking it in mine, I grasp it tightly.{{TAG_01}}",
-  "jp": "それを僕は、しっかりと握りしめる。\\p;",
-  "ru": "Я взял её и крепко сжал.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 71
- },
- {
-  "id": "script_068:0072",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Let’s go, Takumi.”{{TAG_01}}",
-  "jp": "〔セナ〕「行こう、拓巳」\\p;",
-  "ru": "〔Сэна〕«Идём, Такуми».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 72
- },
- {
-  "id": "script_068:0073",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Let’s go change the world.”{{TAG_01}}",
-  "jp": "〔セナ〕「世界を、変えるために」\\p;",
-  "ru": "〔Сэна〕«Идём менять мир».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 73
- },
- {
-  "id": "script_068:0074",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“{{TAG_01}}E-Epic{{TAG_02}} {{TAG_03}}chuuni{{TAG_04}} line. Ten out of ten.”{{TAG_05}}",
-  "jp": "〔拓巳〕「\\c:$W(45);中二病\\c:0;\\c:$W(46);乙\\c:0;」\\p;",
-  "ru": "〔Такуми〕«{{TAG_01}}Э-эпичная{{TAG_02}} {{TAG_03}}тюнибё{{TAG_04}}-реплика. Десять из десяти».{{TAG_05}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(46);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\c:$W(45);",
-   "{{TAG_04}}": "\\c:0;",
-   "{{TAG_05}}": "\\p;"
-  },
-  "line": 74
- },
- {
-  "id": "script_068:0075",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Wh—?! You dumbass! We were <i_block>just</i_block> about to leave on the perfect note!”{{TAG_01}}",
-  "jp": "〔セナ〕「なっ、このっ、せっかく清々しく出発しようとしたのに！」\\p;",
-  "ru": "〔Сэна〕«Ч-что?! Дурак! Мы <i_block>только</i_block> собрались уйти так красиво!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 75
- },
- {
-  "id": "script_068:0076",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“To be fair, I’ve been thinking that for a while now—you’re definitely a total {{TAG_01}}chuunibyou{{TAG_02}}.”{{TAG_03}}",
-  "jp": "〔拓巳〕「前から思ってたけど、セナって\\c:$W(45);中二病\\c:0;だよね」\\p;",
-  "ru": "〔Такуми〕«Да я давно думаю: ты же {{TAG_01}}тюнибё{{TAG_02}}.{{TAG_03}}»",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 76
- },
- {
-  "id": "script_068:0077",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“What the hell does that even mean? I have no idea what you’re saying to me.”{{TAG_01}}",
-  "jp": "〔セナ〕「なんだその\\c:$W(45);中二病\\c:0;って。意味が分からないぞ」\\p;",
-  "ru": "〔Сэна〕«Что ещё за тюнибё? Не понимаю, о чём ты».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 77
- },
- {
-  "id": "script_068:0078",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“You know what? Forget it. I’m going without you.”{{TAG_01}}",
-  "jp": "〔セナ〕「もう知らん。先に行く」\\p;",
-  "ru": "〔Сэна〕«Всё, не знаю тебя. Я пошла».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 78
- },
- {
-  "id": "script_068:0079",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“H-Hey, wait up!”{{TAG_01}}",
-  "jp": "〔拓巳〕「あっ、ちょっと待ってよ」\\p;",
-  "ru": "〔Такуми〕«Эй, погоди!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 79
- },
- {
-  "id": "script_068:0080",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Make sure you grab my luggage. And make it snappy!”{{TAG_01}}",
-  "jp": "〔セナ〕「私の荷物をちゃんと持ってこいよ」\\p;",
-  "ru": "〔Сэна〕«Мой багаж не забудь прихватить. И пошевеливайся!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 80
- },
- {
-  "id": "script_068:0081",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Is that all I’m here for?!”{{TAG_01}}",
-  "jp": "〔拓巳〕「僕はただの荷物持ちですか！？」\\p;",
-  "ru": "〔Такуми〕«Я тут что, только для того, чтобы за багажом таскаться?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 81
- },
- {
-  "id": "script_068:0082",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Hehe... Maybe.”{{TAG_01}}",
-  "jp": "〔セナ〕「フフ。そうかもな」\\p;",
-  "ru": "〔Сэна〕«Хе-хе… Может быть.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 82
- },
- {
-  "id": "script_068:0083",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "Sena",
-  "speaker_jp": "セナ",
-  "en": "〔Sena〕“Come on, hurry it up, Takumi!”{{TAG_01}}",
-  "jp": "〔セナ〕「ほら、早く来い、拓巳！」\\p;",
-  "ru": "〔Сэна〕«Ну давай, шевелись, Такуми!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 83
- },
- {
-  "id": "script_068:0084",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "From this point forward, there won’t be a single day Sena won’t drag me all over the place.{{TAG_01}}",
-  "jp": "この先も、セナに引っ張り回されそうな。\\p;",
-  "ru": "Дальше не будет ни дня, чтобы Сэна не таскала меня за собой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 84
- },
- {
-  "id": "script_068:0085",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And that’s not just a theory—that’s an absolute fact.{{TAG_01}}",
-  "jp": "それは予感じゃなくて、確信で。\\p;",
-  "ru": "И это не предчувствие — это твёрдая уверенность.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 85
- },
- {
-  "id": "script_068:0086",
-  "file": "CHLCC_SE07.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But with a future like that on the horizon... I’m just as excited as she is.{{TAG_01}}",
-  "jp": "でも、そんな未来に、セナと同じようにワクワクしている自分がいた。\\p;",
-  "ru": "Но и я, глядя на такое будущее, волнуюсь не меньше неё.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 86
- }
+  {
+    "id": "script_068:0000",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Summer is finally here.{{TAG_01}}",
+    "jp": "季節は、夏になろうとしている。\\p;",
+    "ru": "Лето наконец-то наступило.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 0
+  },
+  {
+    "id": "script_068:0001",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Funnily enough, it’s August now.{{TAG_01}}",
+    "jp": "奇しくも、時期は８月。\\p;",
+    "ru": "Как ни странно, на дворе уже август.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 1
+  },
+  {
+    "id": "script_068:0002",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The same season I experienced during that illusionary summer.{{TAG_01}}",
+    "jp": "僕が体験した、あの幻の夏と同じ季節。\\p;",
+    "ru": "То же самое время года, что и в то иллюзорное лето.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 2
+  },
+  {
+    "id": "script_068:0003",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Everyone is on summer vacation, and judging by the looks on their faces, every person I see pass by me is at complete ease.{{TAG_01}}",
+    "jp": "世間は夏休みで、街を歩く人たちの表情もどこか開放的だ。\\p;",
+    "ru": "У всех каникулы, и судя по лицам, каждый встречный выглядит совершенно беззаботным.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 3
+  },
+  {
+    "id": "script_068:0004",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Shibuya has completely recovered, with its former liveliness having returned in full.{{TAG_01}}",
+    "jp": "渋谷はすっかり復興を果たし、今はかつての活気も戻ってきている。\\p;",
+    "ru": "Сибуя полностью восстановилась, и прежняя живость вернулась в полной мере.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 4
+  },
+  {
+    "id": "script_068:0005",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And I’m fucking burning up here...{{TAG_01}}",
+    "jp": "それにしても暑い。\\p;",
+    "ru": "И я тут, блядь, просто плавлюсь от жары...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 5
+  },
+  {
+    "id": "script_068:0006",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "What’s taking Sena so long?{{TAG_01}}",
+    "jp": "セナはなにをのんびりしてるんだろう。\\p;",
+    "ru": "Чего это Сэна так долго?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 6
+  },
+  {
+    "id": "script_068:0007",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "There are two suitcases at my feet.{{TAG_01}}",
+    "jp": "僕の足許には、ふたり分のスーツケース。\\p;",
+    "ru": "У моих ног два чемодана.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 7
+  },
+  {
+    "id": "script_068:0008",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "One for me, and one for Sena.{{TAG_01}}",
+    "jp": "僕の分と、セナの分だ。\\p;",
+    "ru": "Один мой, один — Сэны.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 8
+  },
+  {
+    "id": "script_068:0009",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She said a little bit ago that she was gonna go buy some things, and she still hasn’t come back after fifteen minutes.{{TAG_01}}",
+    "jp": "さっき、買い物に行ってくると言ったまま、かれこれ１５分は戻ってきていない。\\p;",
+    "ru": "Она сказала, что сходит кое-что купить, и вот уже пятнадцать минут не возвращается.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 9
+  },
+  {
+    "id": "script_068:0010",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>What</i_block> <i_block>am</i_block> <i_block>I,</i_block> <i_block>your</i_block> <i_block>goddamn</i_block> <i_block>bellhop?!</i_block>{{TAG_01}}",
+    "jp": "荷物番をさせるにも程があるぞ……。\\p;",
+    "ru": "<i_block>Я</i_block> <i_block>что,</i_block> <i_block>твой</i_block> <i_block>грёбаный</i_block> <i_block>отельный</i_block> <i_block>носильщик,</i_block> <i_block>блин?!</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 10
+  },
+  {
+    "id": "script_068:0011",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Annoyed, I fish out a bottle of mineral water from my bag and down some of it.{{TAG_01}}",
+    "jp": "うんざりしつつ、僕はバッグに入れておいたミネラルウォーターのペットボトルを取り出し、喉を潤した。\\p;",
+    "ru": "Раздражённо я вытаскиваю из сумки бутылку минералки и делаю глоток.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 11
+  },
+  {
+    "id": "script_068:0012",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "As I go to put it back away, I look down at the Seira Post-Awakening Version figure resting in my bag.{{TAG_01}}",
+    "jp": "しまうついでに、バッグの中に入っている星来覚醒後バージョンのフィギュアに視線を落とす。\\p;",
+    "ru": "Убирая её обратно, я опускаю взгляд на фигурку Сэйры в версии «после пробуждения» в сумке.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 12
+  },
+  {
+    "id": "script_068:0013",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Her everlasting smile warms my heart.{{TAG_01}}",
+    "jp": "星来は今も変わらず、僕に微笑みかけている。\\p;",
+    "ru": "Её неизменная улыбка греет мне душу.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 13
+  },
+  {
+    "id": "script_068:0014",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Aah... Like my own personal goddess...{{TAG_01}}",
+    "jp": "ん〜、まさに僕だけの女神。\\p;",
+    "ru": "А-ах... Прямо-таки моя личная богиня...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 14
+  },
+  {
+    "id": "script_068:0015",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Seira...</i_block> <i_block>You’re</i_block> <i_block>so</i_block> <i_block>cute,</i_block> <i_block>Seira...</i_block>{{TAG_01}}",
+    "jp": "星来かわいいよ星来。\\p;",
+    "ru": "<i_block>Сэйра...</i_block> <i_block>Ты</i_block> <i_block>такая</i_block> <i_block>милая,</i_block> <i_block>Сэйра...</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 15
+  },
+  {
+    "id": "script_068:0016",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“What are you grinning about?”{{TAG_01}}",
+    "jp": "〔セナ〕「なにをヘラヘラしてるんだ」\\p;",
+    "ru": "〔Сэна〕«Чего это ты лыбишься?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 16
+  },
+  {
+    "id": "script_068:0017",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“It’s because you’re looking at Seira, isn’t it? I swear to god, you’re such a freak...”{{TAG_01}}",
+    "jp": "〔セナ〕「星来を見てニヤついてるとはな。どう見ても変態だぞ」\\p;",
+    "ru": "〔Сэна〕«Это ведь из-за Сэйры, да? Боже, ну ты и извращенец...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 17
+  },
+  {
+    "id": "script_068:0018",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Suddenly, Sena appears in front of me with a bouquet of flowers in hand.{{TAG_01}}",
+    "jp": "手に花束を持ったセナが、そこにいた。\\p;",
+    "ru": "Внезапно передо мной появляется Сэна с букетом цветов в руках.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 18
+  },
+  {
+    "id": "script_068:0019",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Wait. She’s wearing a white dress <i_block>and</i_block> holding a bouquet?!{{TAG_01}}",
+    "jp": "白いワンピースと、花束。\\p;",
+    "ru": "Погоди. На ней белое платье <i_block>и</i_block> букет в руках?!{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 19
+  },
+  {
+    "id": "script_068:0020",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Sena...</i_block> <i_block>You’re</i_block> <i_block>so</i_block> <i_block>cute,</i_block> <i_block>Sena...</i_block>{{TAG_01}}",
+    "jp": "セナかわいいよセナ。\\p;",
+    "ru": "<i_block>Сэна...</i_block> <i_block>Ты</i_block> <i_block>такая</i_block> <i_block>милая,</i_block> <i_block>Сэна...</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 20
+  },
+  {
+    "id": "script_068:0021",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Sorry for the wait.”{{TAG_01}}",
+    "jp": "〔セナ〕「済まん」\\p;",
+    "ru": "〔Сэна〕«Прости, что заставила ждать.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 21
+  },
+  {
+    "id": "script_068:0022",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Getting these took longer than I expected.”{{TAG_01}}",
+    "jp": "〔セナ〕「花を買っていて、遅くなった」\\p;",
+    "ru": "〔Сэна〕«Покупка цветов заняла больше времени, чем я думала.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 22
+  },
+  {
+    "id": "script_068:0023",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The bouquet has a nice mix of light pink and white; just looking at it seems to calm my spirit.{{TAG_01}}",
+    "jp": "それは薄いピンクと白が混じったような、見ているだけで爽やかな気分になる花だった。\\p;",
+    "ru": "Букет — смесь светло-розового и белого; от одного взгляда на него на душе становится свежо.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 23
+  },
+  {
+    "id": "script_068:0024",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“What kind did you get? I don’t recognize them.”{{TAG_01}}",
+    "jp": "〔拓巳〕「それ、なんて花？」\\p;",
+    "ru": "〔Такуми〕«А что это за цветы? Я таких не знаю.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 24
+  },
+  {
+    "id": "script_068:0025",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Oh, these? These are...”{{TAG_01}}",
+    "jp": "〔セナ〕「これか？　これは――」\\p;",
+    "ru": "〔Сэна〕«А, эти? Это...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 25
+  },
+  {
+    "id": "script_068:0026",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Sena gazes down lovingly at the flowers.{{TAG_01}}",
+    "jp": "セナは愛おしそうに花を見つめて。\\p;",
+    "ru": "Сэна с нежностью смотрит на цветы.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 26
+  },
+  {
+    "id": "script_068:0027",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“{{TAG_01}}Gladioli{{TAG_02}}.”{{TAG_03}}",
+    "jp": "〔セナ〕「\\c:$W(45);グラジオラス\\c:0;」\\p;",
+    "ru": "〔Сэна〕«{{TAG_01}}Гладиолусы{{TAG_02}}».{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 27
+  },
+  {
+    "id": "script_068:0028",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“For the grave, I’m guessing?”{{TAG_01}}",
+    "jp": "〔拓巳〕「お墓に、供えるんだね」\\p;",
+    "ru": "〔Такуми〕«Наверное, на могилу?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 28
+  },
+  {
+    "id": "script_068:0029",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Yeah.”{{TAG_01}}",
+    "jp": "〔セナ〕「ああ」\\p;",
+    "ru": "〔Сэна〕«Ага.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 29
+  },
+  {
+    "id": "script_068:0030",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“I saw them in a flower shop a while ago, and I immediately knew they were the right fit.”{{TAG_01}}",
+    "jp": "〔セナ〕「さっき、花屋さんで見かけて、一目で気に入ったんだ」\\p;",
+    "ru": "〔Сэна〕«Я увидела их в цветочном магазине и сразу поняла, что они в самый раз.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 30
+  },
+  {
+    "id": "script_068:0031",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Today, the two of us are planning to go visit the grave of Sena’s family.{{TAG_01}}",
+    "jp": "今日はこれから、セナの家族のお墓へお参りに行く予定だった。\\p;",
+    "ru": "Сегодня мы вдвоём собираемся навестить могилу семьи Сэны.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 31
+  },
+  {
+    "id": "script_068:0032",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "After that, we’re heading to the airport to leave for America.{{TAG_01}}",
+    "jp": "そして、その足で空港へ向かい、アメリカへ発つ。\\p;",
+    "ru": "А потом — прямиком в аэропорт и в Америку.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 32
+  },
+  {
+    "id": "script_068:0033",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“It’s been over a year by this point, huh?”{{TAG_01}}",
+    "jp": "〔拓巳〕「あれから、もう１年以上になるんだね」\\p;",
+    "ru": "〔Такуми〕«Уже больше года прошло, да?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 33
+  },
+  {
+    "id": "script_068:0034",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Yeah. It has.”{{TAG_01}}",
+    "jp": "〔セナ〕「ああ。そうだな」\\p;",
+    "ru": "〔Сэна〕«Да. Прошло.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 34
+  },
+  {
+    "id": "script_068:0035",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It’s been a year and a half since the {{TAG_01}}Third Melt{{TAG_02}}.{{TAG_03}}",
+    "jp": "\\c:$W(45);サードメルト\\c:0;から１年半。\\p;",
+    "ru": "Прошло полтора года с момента {{TAG_01}}Третьего Мелта{{TAG_02}}.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 35
+  },
+  {
+    "id": "script_068:0036",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The two of us are about to enter our second summer together.{{TAG_01}}",
+    "jp": "二度目の夏を迎えようとしている。\\p;",
+    "ru": "Мы вдвоём вступаем во второе совместное лето.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 36
+  },
+  {
+    "id": "script_068:0037",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It’s already been two months since we graduated from high school.{{TAG_01}}",
+    "jp": "高校を卒業して、もう２ヶ月だ。\\p;",
+    "ru": "Со дня окончания школы прошло уже два месяца.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 37
+  },
+  {
+    "id": "script_068:0038",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "After that, we got accepted into an American university, and we’re starting this fall.{{TAG_01}}",
+    "jp": "僕とセナは、アメリカの大学に合格し、この秋から入学する。\\p;",
+    "ru": "После этого мы поступили в американский университет и начнём учёбу этой осенью.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 38
+  },
+  {
+    "id": "script_068:0039",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "That was definitely worth all the extra studying, I’d say.{{TAG_01}}",
+    "jp": "かなり猛勉強した甲斐があったよ。\\p;",
+    "ru": "Думаю, вся эта усиленная зубрёжка того стоила.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 39
+  },
+  {
+    "id": "script_068:0040",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Well, I’m already pretty damn smart to begin with, so I probably didn’t even need it. Fuhihi.{{TAG_01}}",
+    "jp": "まあ、僕は元々頭は良かったんだけどね。ふひひ。\\p;",
+    "ru": "Ну а я, в общем-то, и так чертовски умный, так что мне бы это и ни к чему. Фухихи.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 40
+  },
+  {
+    "id": "script_068:0041",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The reason it took a year and a half, though, is because Sena said she wanted to graduate from high school properly.{{TAG_01}}",
+    "jp": "あの事件から１年半もかかったのは、セナが“ちゃんと高校は卒業したい”と言ったからだ。\\p;",
+    "ru": "А на то, что ушло полтора года, причина в Сэне: она сказала, что хочет «нормально окончить школу».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 41
+  },
+  {
+    "id": "script_068:0042",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Since she was so low on attendance, she had to repeat the year.{{TAG_01}}",
+    "jp": "セナは出席日数が足りなくて、１年留年していた。\\p;",
+    "ru": "Сэна пропустила слишком много, и её оставили на второй год.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 42
+  },
+  {
+    "id": "script_068:0043",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "That’s why the graduation ceremony featured not just her, but me, Rimi, Kozupii, <i_block>and</i_block> Ayase.{{TAG_01}}",
+    "jp": "だから卒業式も僕や梨深、こずぴぃ、それにあやせと一緒だったんだ。\\p;",
+    "ru": "Поэтому на выпускном вместе со мной были и Рими, и Кодзу-пии, <i_block>и</i_block> Аясэ.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 43
+  },
+  {
+    "id": "script_068:0044",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Now that I’m here today, I really am glad I repeated the year.”{{TAG_01}}",
+    "jp": "〔セナ〕「……留年したのは、結果的に、よかった」\\p;",
+    "ru": "〔Сэна〕«…То, что я осталась на второй год, в итоге было к лучшему».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 44
+  },
+  {
+    "id": "script_068:0045",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...Huh? Why’s that?”{{TAG_01}}",
+    "jp": "〔拓巳〕「え？　なんで？」\\p;",
+    "ru": "〔Такуми〕«А? Почему?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 45
+  },
+  {
+    "id": "script_068:0046",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Because I got to spend an entire year with you as my classmate.”{{TAG_01}}",
+    "jp": "〔セナ〕「お前と１年間、クラスメイトとして、一緒に過ごせたからな」\\p;",
+    "ru": "〔Сэна〕«Потому что целый год я провела с тобой в одном классе».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 46
+  },
+  {
+    "id": "script_068:0047",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Sena...”{{TAG_01}}",
+    "jp": "〔拓巳〕「セナ……」\\p;",
+    "ru": "〔Такуми〕«Сэна…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 47
+  },
+  {
+    "id": "script_068:0048",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Seeing her all bashful gets me so wound up, I throw my arms open and try to bear-hug her.{{TAG_01}}",
+    "jp": "その照れている姿にキュンとなった僕は、両手を広げてセナに抱きつこうとした。\\p;",
+    "ru": "От её смущения у меня ёкнуло в груди, и я раскинул руки, чтобы обнять Сэну.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 48
+  },
+  {
+    "id": "script_068:0049",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“B-Back off, you jackass!”{{TAG_01}}",
+    "jp": "〔セナ〕「や、やめろバカっ」\\p;",
+    "ru": "〔Сэна〕«О-отстань, дурак!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 49
+  },
+  {
+    "id": "script_068:0050",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "However, she counters by smacking me right on the forehead.{{TAG_01}}",
+    "jp": "カウンターで額をはたかれる。\\p;",
+    "ru": "Но она в ответ шлёпнула меня по лбу.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 50
+  },
+  {
+    "id": "script_068:0051",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“What if you crush the flowers?!”{{TAG_01}}",
+    "jp": "〔セナ〕「花が潰れたら、どうするんだ」\\p;",
+    "ru": "〔Сэна〕«А если цветы помнёшь?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 51
+  },
+  {
+    "id": "script_068:0052",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Oh, good point. Soz.”{{TAG_01}}",
+    "jp": "〔拓巳〕「ああ、そうだった。サーセン」\\p;",
+    "ru": "〔Такуми〕«А, точно. Сорян».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 52
+  },
+  {
+    "id": "script_068:0053",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Deciding to just let it go, Sena lets out a single small sigh.{{TAG_01}}",
+    "jp": "セナは気持ちを切り替えるように、一度、ため息をついた。\\p;",
+    "ru": "Сэна, будто переключившись, один раз вздохнула.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 53
+  },
+  {
+    "id": "script_068:0054",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“All right then... Time to get going.”{{TAG_01}}",
+    "jp": "〔セナ〕「さて、そろそろ行くか」\\p;",
+    "ru": "〔Сэна〕«Ну что, пора идти».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 54
+  },
+  {
+    "id": "script_068:0055",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Any final regrets you need to take care of before we go?”{{TAG_01}}",
+    "jp": "〔セナ〕「渋谷に、もう未練はないか？」\\p;",
+    "ru": "〔Сэна〕«Ничего не жаль оставлять в Сибуе?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 55
+  },
+  {
+    "id": "script_068:0056",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“You’ve spent three years of your life here.”{{TAG_01}}",
+    "jp": "〔セナ〕「お前が３年以上を過ごした街だぞ」\\p;",
+    "ru": "〔Сэна〕«Ты прожил в этом городе три года».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 56
+  },
+  {
+    "id": "script_068:0057",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Have you already said goodbye to Sakihata and the others?”{{TAG_01}}",
+    "jp": "〔セナ〕「咲畑たちにも、別れは済ませたか？」\\p;",
+    "ru": "〔Сэна〕«С Сакихатой и остальными уже попрощался?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 57
+  },
+  {
+    "id": "script_068:0058",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“We’re gonna be spending a lot of time researching after this point, so we won’t be coming back anytime soon.”{{TAG_01}}",
+    "jp": "〔セナ〕「これからは研究漬けになって、しばらく帰ってはこられない」\\p;",
+    "ru": "〔Сэна〕«Дальше мы с головой уйдём в исследования, так что скоро сюда не вернёмся».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 58
+  },
+  {
+    "id": "script_068:0059",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“The hell are you, my mom?”{{TAG_01}}",
+    "jp": "〔拓巳〕「保護者かよ……」\\p;",
+    "ru": "〔Такуми〕«Ты мне мать, что ли…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 59
+  },
+  {
+    "id": "script_068:0060",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I did already say my goodbyes to Rimi and the others.{{TAG_01}}",
+    "jp": "梨深たちとはちゃんと話してきた。\\p;",
+    "ru": "С Рими и остальными я уже попрощался.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 60
+  },
+  {
+    "id": "script_068:0061",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "We could still send each other emails and talk over the phone, so it wasn’t an especially sad farewell.{{TAG_01}}",
+    "jp": "メールや電話のやり取りもできるし、悲愴な別れにはならなかったよ。\\p;",
+    "ru": "Мы можем писать друг другу и созваниваться, так что прощание вышло не таким уж печальным.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 61
+  },
+  {
+    "id": "script_068:0062",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“But no, I can’t think of any. What about you?”{{TAG_01}}",
+    "jp": "〔拓巳〕「そういうセナは、未練ないの？」\\p;",
+    "ru": "〔Такуми〕«Ладно, у меня нет. А у тебя?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 62
+  },
+  {
+    "id": "script_068:0063",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Hmm...”{{TAG_01}}",
+    "jp": "〔セナ〕「未練、か……」\\p;",
+    "ru": "〔Сэна〕«Хм…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 63
+  },
+  {
+    "id": "script_068:0064",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Sena almost starts to look back at the city...{{TAG_01}}",
+    "jp": "セナは街を振り返ろうとして――\\p;",
+    "ru": "Сэна было обернулась к городу…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 64
+  },
+  {
+    "id": "script_068:0065",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...but in the end, she doesn’t. With a shrug of her shoulders, she lets out a soft chuckle.{{TAG_01}}",
+    "jp": "結局、そうしなかった。かすかに笑いながら、肩をすくめる。\\p;",
+    "ru": "…но так и не обернулась. Чуть усмехнувшись, пожала плечами.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 65
+  },
+  {
+    "id": "script_068:0066",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“There’s no sense in looking back on the past.”{{TAG_01}}",
+    "jp": "〔セナ〕「過去は振り返らないさ」\\p;",
+    "ru": "〔Сэна〕«Прошлое незачем ворошить».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 66
+  },
+  {
+    "id": "script_068:0067",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“I’m too busy being excited about the future.”{{TAG_01}}",
+    "jp": "〔セナ〕「それよりも、未来にワクワクしている」\\p;",
+    "ru": "〔Сэна〕«Мне и без того есть чему радоваться — будущему».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 67
+  },
+  {
+    "id": "script_068:0068",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“With you by my side, I feel like the sky’s the limit.”{{TAG_01}}",
+    "jp": "〔セナ〕「お前が一緒なら、どこまでも、行けそうな気がするよ」\\p;",
+    "ru": "〔Сэна〕«Если ты рядом, мне кажется, я дойду куда угодно».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 68
+  },
+  {
+    "id": "script_068:0069",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Sena...”{{TAG_01}}",
+    "jp": "〔拓巳〕「セナ……」\\p;",
+    "ru": "〔Такуми〕«Сэна…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 69
+  },
+  {
+    "id": "script_068:0070",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Sena holds out her hand.{{TAG_01}}",
+    "jp": "セナが伸ばしてきた手。\\p;",
+    "ru": "Сэна протянула мне руку.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 70
+  },
+  {
+    "id": "script_068:0071",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Taking it in mine, I grasp it tightly.{{TAG_01}}",
+    "jp": "それを僕は、しっかりと握りしめる。\\p;",
+    "ru": "Я взял её и крепко сжал.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 71
+  },
+  {
+    "id": "script_068:0072",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Let’s go, Takumi.”{{TAG_01}}",
+    "jp": "〔セナ〕「行こう、拓巳」\\p;",
+    "ru": "〔Сэна〕«Идём, Такуми».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 72
+  },
+  {
+    "id": "script_068:0073",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Let’s go change the world.”{{TAG_01}}",
+    "jp": "〔セナ〕「世界を、変えるために」\\p;",
+    "ru": "〔Сэна〕«Идём менять мир».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 73
+  },
+  {
+    "id": "script_068:0074",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“{{TAG_01}}E-Epic{{TAG_02}} {{TAG_03}}chuuni{{TAG_04}} line. Ten out of ten.”{{TAG_05}}",
+    "jp": "〔拓巳〕「\\c:$W(45);中二病\\c:0;\\c:$W(46);乙\\c:0;」\\p;",
+    "ru": "〔Такуми〕«{{TAG_01}}Э-эпичная{{TAG_02}} {{TAG_03}}чунибё{{TAG_04}}-реплика. Десять из десяти».{{TAG_05}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(46);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\c:$W(45);",
+      "{{TAG_04}}": "\\c:0;",
+      "{{TAG_05}}": "\\p;"
+    },
+    "line": 74
+  },
+  {
+    "id": "script_068:0075",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Wh—?! You dumbass! We were <i_block>just</i_block> about to leave on the perfect note!”{{TAG_01}}",
+    "jp": "〔セナ〕「なっ、このっ、せっかく清々しく出発しようとしたのに！」\\p;",
+    "ru": "〔Сэна〕«Ч-что?! Дурак! Мы <i_block>только</i_block> собрались уйти так красиво!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 75
+  },
+  {
+    "id": "script_068:0076",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“To be fair, I’ve been thinking that for a while now—you’re definitely a total {{TAG_01}}chuunibyou{{TAG_02}}.”{{TAG_03}}",
+    "jp": "〔拓巳〕「前から思ってたけど、セナって\\c:$W(45);中二病\\c:0;だよね」\\p;",
+    "ru": "〔Такуми〕«Да я давно думаю: ты же {{TAG_01}}чунибё{{TAG_02}}.{{TAG_03}}»",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 76
+  },
+  {
+    "id": "script_068:0077",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“What the hell does that even mean? I have no idea what you’re saying to me.”{{TAG_01}}",
+    "jp": "〔セナ〕「なんだその\\c:$W(45);中二病\\c:0;って。意味が分からないぞ」\\p;",
+    "ru": "〔Сэна〕«Что ещё за чунибё? Не понимаю, о чём ты».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 77
+  },
+  {
+    "id": "script_068:0078",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“You know what? Forget it. I’m going without you.”{{TAG_01}}",
+    "jp": "〔セナ〕「もう知らん。先に行く」\\p;",
+    "ru": "〔Сэна〕«Всё, не знаю тебя. Я пошла».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 78
+  },
+  {
+    "id": "script_068:0079",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“H-Hey, wait up!”{{TAG_01}}",
+    "jp": "〔拓巳〕「あっ、ちょっと待ってよ」\\p;",
+    "ru": "〔Такуми〕«Эй, погоди!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 79
+  },
+  {
+    "id": "script_068:0080",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Make sure you grab my luggage. And make it snappy!”{{TAG_01}}",
+    "jp": "〔セナ〕「私の荷物をちゃんと持ってこいよ」\\p;",
+    "ru": "〔Сэна〕«Мой багаж не забудь прихватить. И пошевеливайся!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 80
+  },
+  {
+    "id": "script_068:0081",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Is that all I’m here for?!”{{TAG_01}}",
+    "jp": "〔拓巳〕「僕はただの荷物持ちですか！？」\\p;",
+    "ru": "〔Такуми〕«Я тут что, только для того, чтобы за багажом таскаться?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 81
+  },
+  {
+    "id": "script_068:0082",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Hehe... Maybe.”{{TAG_01}}",
+    "jp": "〔セナ〕「フフ。そうかもな」\\p;",
+    "ru": "〔Сэна〕«Хе-хе… Может быть.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 82
+  },
+  {
+    "id": "script_068:0083",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "Sena",
+    "speaker_jp": "セナ",
+    "en": "〔Sena〕“Come on, hurry it up, Takumi!”{{TAG_01}}",
+    "jp": "〔セナ〕「ほら、早く来い、拓巳！」\\p;",
+    "ru": "〔Сэна〕«Ну давай, шевелись, Такуми!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 83
+  },
+  {
+    "id": "script_068:0084",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "From this point forward, there won’t be a single day Sena won’t drag me all over the place.{{TAG_01}}",
+    "jp": "この先も、セナに引っ張り回されそうな。\\p;",
+    "ru": "Дальше не будет ни дня, чтобы Сэна не таскала меня за собой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 84
+  },
+  {
+    "id": "script_068:0085",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And that’s not just a theory—that’s an absolute fact.{{TAG_01}}",
+    "jp": "それは予感じゃなくて、確信で。\\p;",
+    "ru": "И это не предчувствие — это твёрдая уверенность.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 85
+  },
+  {
+    "id": "script_068:0086",
+    "file": "CHLCC_SE07.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But with a future like that on the horizon... I’m just as excited as she is.{{TAG_01}}",
+    "jp": "でも、そんな未来に、セナと同じようにワクワクしている自分がいた。\\p;",
+    "ru": "Но и я, глядя на такое будущее, волнуюсь не меньше неё.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 86
+  }
 ]

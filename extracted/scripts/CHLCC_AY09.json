@@ -1,621 +1,621 @@
 [
- {
-  "id": "script_033:0000",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Summer is right around the corner.{{TAG_01}}",
-  "jp": "季節は、夏になろうとしている。\\p;",
-  "ru": "Вот-вот наступит лето.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0000",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Summer is right around the corner.{{TAG_01}}",
+    "jp": "季節は、夏になろうとしている。\\p;",
+    "ru": "Вот-вот наступит лето.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 0
   },
-  "line": 0
- },
- {
-  "id": "script_033:0001",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The season from my image world of Shibuya—my delusion.{{TAG_01}}",
-  "jp": "僕が心象世界として妄想した、あの渋谷と同じ季節。\\p;",
-  "ru": "То же самое время года, что и в Сибуе из моего мира образов — моей бредовой фантазии.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0001",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The season from my image world of Shibuya—my delusion.{{TAG_01}}",
+    "jp": "僕が心象世界として妄想した、あの渋谷と同じ季節。\\p;",
+    "ru": "То же самое время года, что и в Сибуе из моего мира образов — моей бредовой фантазии.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 1
   },
-  "line": 1
- },
- {
-  "id": "script_033:0002",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But there’s a crucial difference between it and reality.{{TAG_01}}",
-  "jp": "だけど、現実と心象世界で、決定的に違うことがある。\\p;",
-  "ru": "Но между ним и реальностью есть принципиальная разница.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0002",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But there’s a crucial difference between it and reality.{{TAG_01}}",
+    "jp": "だけど、現実と心象世界で、決定的に違うことがある。\\p;",
+    "ru": "Но между ним и реальностью есть принципиальная разница.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 2
   },
-  "line": 2
- },
- {
-  "id": "script_033:0003",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Right now, Shibuya is still in the midst of reconstruction.{{TAG_01}}",
-  "jp": "今の渋谷は、いまだ復興の最中だということ。\\p;",
-  "ru": "Нынешняя Сибуя всё ещё восстанавливается после разрушений.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0003",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Right now, Shibuya is still in the midst of reconstruction.{{TAG_01}}",
+    "jp": "今の渋谷は、いまだ復興の最中だということ。\\p;",
+    "ru": "Нынешняя Сибуя всё ещё восстанавливается после разрушений.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 3
   },
-  "line": 3
- },
- {
-  "id": "script_033:0004",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I hear it’s taking longer than anticipated.{{TAG_01}}",
-  "jp": "復興事業は意外と手間取っているらしいと聞いた。\\p;",
-  "ru": "Говорят, работы затянулись дольше, чем ожидалось.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0004",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I hear it’s taking longer than anticipated.{{TAG_01}}",
+    "jp": "復興事業は意外と手間取っているらしいと聞いた。\\p;",
+    "ru": "Говорят, работы затянулись дольше, чем ожидалось.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 4
   },
-  "line": 4
- },
- {
-  "id": "script_033:0005",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Even now, there are still loads of places that are under construction; Shibuya has a long way to go before it gets back to the animated place it once was.{{TAG_01}}",
-  "jp": "今も、あちこちで工事中だ。渋谷は、かつての活気をまだ取り戻していない。\\p;",
-  "ru": "Даже сейчас то и дело что-то строят; Сибуе ещё далеко до прежней бойкой жизни.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0005",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Even now, there are still loads of places that are under construction; Shibuya has a long way to go before it gets back to the animated place it once was.{{TAG_01}}",
+    "jp": "今も、あちこちで工事中だ。渋谷は、かつての活気をまだ取り戻していない。\\p;",
+    "ru": "Даже сейчас то и дело что-то строят; Сибуе ещё далеко до прежней бойкой жизни.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 5
   },
-  "line": 5
- },
- {
-  "id": "script_033:0006",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But that sure hasn’t stopped it from being hot as hell. Just walking out here’s enough to have me drowning in sweat.{{TAG_01}}",
-  "jp": "もっとも、夏の暑さに関してはまったく同じと言ってもいい。歩いているだけで汗をかいてくる。\\p;",
-  "ru": "Но жаре всё это не помеха: стоит выйти — и я уже обливаюсь потом.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0006",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But that sure hasn’t stopped it from being hot as hell. Just walking out here’s enough to have me drowning in sweat.{{TAG_01}}",
+    "jp": "もっとも、夏の暑さに関してはまったく同じと言ってもいい。歩いているだけで汗をかいてくる。\\p;",
+    "ru": "Но жаре всё это не помеха: стоит выйти — и я уже обливаюсь потом.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 6
   },
-  "line": 6
- },
- {
-  "id": "script_033:0007",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "School started back up way sooner than I figured it would.{{TAG_01}}",
-  "jp": "学校は意外と早く再開した。\\p;",
-  "ru": "Школа открылась раньше, чем я ожидал.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0007",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "School started back up way sooner than I figured it would.{{TAG_01}}",
+    "jp": "学校は意外と早く再開した。\\p;",
+    "ru": "Школа открылась раньше, чем я ожидал.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 7
   },
-  "line": 7
- },
- {
-  "id": "script_033:0008",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "They’re still using those prefab classrooms that were built around the start of the year.{{TAG_01}}",
-  "jp": "年明け早々に完成したプレハブ教室を、いまだに使い続けている。\\p;",
-  "ru": "Всё ещё занимаемся в тех же сборных классах, что поставили в начале года.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0008",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "They’re still using those prefab classrooms that were built around the start of the year.{{TAG_01}}",
+    "jp": "年明け早々に完成したプレハブ教室を、いまだに使い続けている。\\p;",
+    "ru": "Всё ещё занимаемся в тех же сборных классах, что поставили в начале года.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 8
   },
-  "line": 8
- },
- {
-  "id": "script_033:0009",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Same place where I managed to link back up with Rimi and the other girls.{{TAG_01}}",
-  "jp": "そこで梨深たちとも無事に再会できた。\\p;",
-  "ru": "Там же я благополучно снова встретил Рими и остальных.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0009",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Same place where I managed to link back up with Rimi and the other girls.{{TAG_01}}",
+    "jp": "そこで梨深たちとも無事に再会できた。\\p;",
+    "ru": "Там же я благополучно снова встретил Рими и остальных.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 9
   },
-  "line": 9
- },
- {
-  "id": "script_033:0010",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Oh yeah, as for Ayase and Phantasm...{{TAG_01}}",
-  "jp": "ちなみに、あやせとファンタズムは――\\p;",
-  "ru": "Кстати, насчёт Аясэ и “Фантазм”…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0010",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Oh yeah, as for Ayase and Phantasm...{{TAG_01}}",
+    "jp": "ちなみに、あやせとファンタズムは――\\p;",
+    "ru": "Кстати, насчёт Аясэ и «Фантазм»…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 10
   },
-  "line": 10
- },
- {
-  "id": "script_033:0011",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "They actually had their big break—they got to do the theme song for some anime called RaiNet Kakeru.{{TAG_01}}",
-  "jp": "『雷ネット翔』っていうテレビアニメの主題歌で、メジャーデビューを果たした。\\p;",
-  "ru": "Они и правда пробились — записали песню к аниме «Райнет какэру» и дебютировали по-крупному.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0011",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "They actually had their big break—they got to do the theme song for some anime called RaiNet Kakeru.{{TAG_01}}",
+    "jp": "『雷ネット翔』っていうテレビアニメの主題歌で、メジャーデビューを果たした。\\p;",
+    "ru": "Они и правда пробились — записали песню к аниме «Райнет какэру» и дебютировали по-крупному.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 11
   },
-  "line": 11
- },
- {
-  "id": "script_033:0012",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "That was such unbelievably big news to me—to the point where when Ayase first told me about it, I practically shouted, “Yeah, nice bait, loser. Too bad I’m not falling for it.” As for her haters...{{TAG_01}}",
-  "jp": "それは僕にとっては驚きの展開で、初めてあやせから聞かされたときは、“そんなエサには釣られクマー”と叫んでしまったくらいだ。\\p;",
-  "ru": "Новость была настолько дикой, что когда Аясэ впервые о ней сказала, я чуть не заорал: «Да ну, развёл, лузер, я на такое не куплюсь». А что до её хейтеров…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0012",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "That was such unbelievably big news to me—to the point where when Ayase first told me about it, I practically shouted, “Yeah, nice bait, loser. Too bad I’m not falling for it.” As for her haters...{{TAG_01}}",
+    "jp": "それは僕にとっては驚きの展開で、初めてあやせから聞かされたときは、“そんなエサには釣られクマー”と叫んでしまったくらいだ。\\p;",
+    "ru": "Новость была настолько дикой, что когда Аясэ впервые о ней сказала, я чуть не заорал: «Да ну, развёл, лузер, я на такое не куплюсь». А что до её хейтеров…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 12
   },
-  "line": 12
- },
- {
-  "id": "script_033:0013",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "“LMAO, why is Phantasm doing the OP???”{{TAG_01}}",
-  "jp": "“あのファンタズムが、アニメの主題歌（笑）”\\p;",
-  "ru": "«ЛОЛ, с чего вдруг “Фантазм” в опенинге???»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0013",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "“LMAO, why is Phantasm doing the OP???”{{TAG_01}}",
+    "jp": "“あのファンタズムが、アニメの主題歌（笑）”\\p;",
+    "ru": "«ЛОЛ, с чего вдруг “Фантазм” в опенинге???»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 13
   },
-  "line": 13
- },
- {
-  "id": "script_033:0014",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "“FES’s lyrics are usually pretty dark, so wtf? Don’t they realize how bad that clashes with the tone?”{{TAG_01}}",
-  "jp": "“そもそもＦＥＳの詞はかなりダークな世界観だから、アニメと合わないだろ”\\p;",
-  "ru": "«У FES тексты обычно довольно мрачные — какой из них опенинг? Они вообще понимают, что это не в тон?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0014",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "“FES’s lyrics are usually pretty dark, so wtf? Don’t they realize how bad that clashes with the tone?”{{TAG_01}}",
+    "jp": "“そもそもＦＥＳの詞はかなりダークな世界観だから、アニメと合わないだろ”\\p;",
+    "ru": "«У ФЭС тексты обычно довольно мрачные — какой из них опенинг? Они вообще понимают, что это не в тон?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 14
   },
-  "line": 14
- },
- {
-  "id": "script_033:0015",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "They’re still writing shit like that online even now. Losers.{{TAG_01}}",
-  "jp": "そんな一部のアンチ意見が、ネット上では今もよく書き込まれている。\\p;",
-  "ru": "Такие вот антифанатские вопли и сейчас частенько мелькают в сети. Лохи.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0015",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "They’re still writing shit like that online even now. Losers.{{TAG_01}}",
+    "jp": "そんな一部のアンチ意見が、ネット上では今もよく書き込まれている。\\p;",
+    "ru": "Такие вот антифанатские вопли и сейчас частенько мелькают в сети. Лохи.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 15
   },
-  "line": 15
- },
- {
-  "id": "script_033:0016",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But hey, most people seem to like it.{{TAG_01}}",
-  "jp": "だけど、全体で見れば、おおむね好意的に受け取られているらしい。\\p;",
-  "ru": "Но если смотреть в целом, большинство, похоже, восприняло всё благосклонно.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0016",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But hey, most people seem to like it.{{TAG_01}}",
+    "jp": "だけど、全体で見れば、おおむね好意的に受け取られているらしい。\\p;",
+    "ru": "Но если смотреть в целом, большинство, похоже, восприняло всё благосклонно.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 16
   },
-  "line": 16
- },
- {
-  "id": "script_033:0017",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Of course, Phantasm <i_block>did</i_block> once have everyone thinking they were prophets back during {{TAG_01}}New Gen{{TAG_02}}; people were pretty terrified, so it definitely made them live in infamy for a bit. That, and the fact that they had a drop-dead gorgeous vocalist definitely helped them stick in the public eye...{{TAG_03}}",
-  "jp": "ましてや、かつて日本中を恐怖のどん底に突き落とした『\\c:$W(45);ニュージェネ事件\\c:0;』の最中、予言者とまで噂されたバンドであり、なおかつボーカルが美少女となれば――\\p;",
-  "ru": "Конечно, во время {{TAG_01}}Нью-Джен{{TAG_02}} “Фантазм” <i_block>и правда</i_block> многие считали пророками; люди изрядно перепугались — дурная слава им обеспечена. Да и вокалистка — писаная красотка…{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
+  {
+    "id": "script_033:0017",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Of course, Phantasm <i_block>did</i_block> once have everyone thinking they were prophets back during {{TAG_01}}New Gen{{TAG_02}}; people were pretty terrified, so it definitely made them live in infamy for a bit. That, and the fact that they had a drop-dead gorgeous vocalist definitely helped them stick in the public eye...{{TAG_03}}",
+    "jp": "ましてや、かつて日本中を恐怖のどん底に突き落とした『\\c:$W(45);ニュージェネ事件\\c:0;』の最中、予言者とまで噂されたバンドであり、なおかつボーカルが美少女となれば――\\p;",
+    "ru": "Конечно, во время {{TAG_01}}Нью-Джен{{TAG_02}} «Фантазм» <i_block>и правда</i_block> многие считали пророками; люди изрядно перепугались — дурная слава им обеспечена. Да и вокалистка — писаная красотка…{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 17
   },
-  "line": 17
- },
- {
-  "id": "script_033:0018",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Point is, it’s obvious why they draw so much attention from both the media and niche groupies alike.{{TAG_01}}",
-  "jp": "マスコミや、サブカル好きのマニアたちの注目度が高くなるのも当然と言えた。\\p;",
-  "ru": "Короче, понятно, почему они притягивают внимание и массмедиа, и отаку-маньяков.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0018",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Point is, it’s obvious why they draw so much attention from both the media and niche groupies alike.{{TAG_01}}",
+    "jp": "マスコミや、サブカル好きのマニアたちの注目度が高くなるのも当然と言えた。\\p;",
+    "ru": "Короче, понятно, почему они притягивают внимание и массмедиа, и отаку-маньяков.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 18
   },
-  "line": 18
- },
- {
-  "id": "script_033:0019",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And now, FES—Ayase is striving for places that are just beyond me.{{TAG_01}}",
-  "jp": "もはや、ＦＥＳ――あやせは、僕の手の届かない場所へ、上り詰めようとしている。\\p;",
-  "ru": "А теперь FES — Аясэ — карабкается туда, куда мне уже не дотянуться.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0019",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And now, FES—Ayase is striving for places that are just beyond me.{{TAG_01}}",
+    "jp": "もはや、ＦＥＳ――あやせは、僕の手の届かない場所へ、上り詰めようとしている。\\p;",
+    "ru": "А теперь ФЭС — Аясэ — карабкается туда, куда мне уже не дотянуться.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 19
   },
-  "line": 19
- },
- {
-  "id": "script_033:0020",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Once classes are over, I head home. And that’s pretty much it.{{TAG_01}}",
-  "jp": "学校での授業を終えて、帰路についた。\\p;",
-  "ru": "После уроков я пошёл домой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0020",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Once classes are over, I head home. And that’s pretty much it.{{TAG_01}}",
+    "jp": "学校での授業を終えて、帰路についた。\\p;",
+    "ru": "После уроков я пошёл домой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 20
   },
-  "line": 20
- },
- {
-  "id": "script_033:0021",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I still reside here in Shibuya.{{TAG_01}}",
-  "jp": "僕は今も渋谷で暮らしている。\\p;",
-  "ru": "Я по-прежнему живу в Сибуе.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0021",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I still reside here in Shibuya.{{TAG_01}}",
+    "jp": "僕は今も渋谷で暮らしている。\\p;",
+    "ru": "Я по-прежнему живу в Сибуе.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 21
   },
-  "line": 21
- },
- {
-  "id": "script_033:0022",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The KURENAI building straight-up collapsed, so I’ve been renting another apartment.{{TAG_01}}",
-  "jp": "ＫＵＲＥＮＡＩビルは倒壊してしまったから、別のアパートを借りた。\\p;",
-  "ru": "Здание KURENAI рухнуло, так что я снимаю другую квартиру.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0022",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The KURENAI building straight-up collapsed, so I’ve been renting another apartment.{{TAG_01}}",
+    "jp": "ＫＵＲＥＮＡＩビルは倒壊してしまったから、別のアパートを借りた。\\p;",
+    "ru": "Здание KURENAI рухнуло, так что я снимаю другую квартиру.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 22
   },
-  "line": 22
- },
- {
-  "id": "script_033:0023",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "In the end, I never went back to my parents’ place.{{TAG_01}}",
-  "jp": "結局、実家には戻らなかった。\\p;",
-  "ru": "В итоге я так и не вернулся в родительский дом.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0023",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "In the end, I never went back to my parents’ place.{{TAG_01}}",
+    "jp": "結局、実家には戻らなかった。\\p;",
+    "ru": "В итоге я так и не вернулся в родительский дом.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 23
   },
-  "line": 23
- },
- {
-  "id": "script_033:0024",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "It’s not because I have a particular problem with them, per se... it’s just that...{{TAG_01}}",
-  "jp": "それは、家族云々の問題というよりも、むしろ――\\p;",
-  "ru": "Дело вовсе не в семье как таковой… скорее…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0024",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "It’s not because I have a particular problem with them, per se... it’s just that...{{TAG_01}}",
+    "jp": "それは、家族云々の問題というよりも、むしろ――\\p;",
+    "ru": "Дело вовсе не в семье как таковой… скорее…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 24
   },
-  "line": 24
- },
- {
-  "id": "script_033:0025",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Welcome home, dearest.”{{TAG_01}}",
-  "jp": "〔あやせ〕「おかえりなさい」\\p;",
-  "ru": "〔Аясэ〕«С возвращением, милый мой.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0025",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Welcome home, dearest.”{{TAG_01}}",
+    "jp": "〔あやせ〕「おかえりなさい」\\p;",
+    "ru": "〔Аясэ〕«С возвращением, милый мой.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 25
   },
-  "line": 25
- },
- {
-  "id": "script_033:0026",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“It’s good to be home.”{{TAG_01}}",
-  "jp": "〔拓巳〕「ただいま」\\p;",
-  "ru": "〔Такуми〕«Я дома.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0026",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“It’s good to be home.”{{TAG_01}}",
+    "jp": "〔拓巳〕「ただいま」\\p;",
+    "ru": "〔Такуми〕«Я дома.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 26
   },
-  "line": 26
- },
- {
-  "id": "script_033:0027",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...Ayase and I decided to live together.{{TAG_01}}",
-  "jp": "あやせと、こうして一緒に暮らすことにしたから。\\p;",
-  "ru": "…Мы с Аясэ решили жить вместе.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0027",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...Ayase and I decided to live together.{{TAG_01}}",
+    "jp": "あやせと、こうして一緒に暮らすことにしたから。\\p;",
+    "ru": "…Мы с Аясэ решили жить вместе.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 27
   },
-  "line": 27
- },
- {
-  "id": "script_033:0028",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Is this that cohabitation thing all the normies love to brag about?{{TAG_01}}",
-  "jp": "いわゆるひとつの、同棲ってやつ？\\p;",
-  "ru": "Это что, та самая совместная жизнь, которой так любят хвастаться риадзю?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0028",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Is this that cohabitation thing all the normies love to brag about?{{TAG_01}}",
+    "jp": "いわゆるひとつの、同棲ってやつ？\\p;",
+    "ru": "Это что, та самая совместная жизнь, которой так любят хвастаться нормисы?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 28
   },
-  "line": 28
- },
- {
-  "id": "script_033:0029",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Fuhihi, good shit, right? Sharing a living space with a {{TAG_01}}grill{{TAG_02}} at my age is the apex of {{TAG_03}}normie{{TAG_04}}hood.{{TAG_05}}",
-  "jp": "ふひひ、すごくね？　この歳で同棲とか、\\c:$W(45);リア充\\c:0;にもほどがあるよね。\\p;",
-  "ru": "Фухихи, круто же? В мои годы жить под одной крышей с {{TAG_01}}тёлкой{{TAG_02}} — это вершина {{TAG_03}}риадзю{{TAG_04}}-ности.{{TAG_05}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\c:$W(46);",
-   "{{TAG_04}}": "\\c:0;",
-   "{{TAG_05}}": "\\p;"
+  {
+    "id": "script_033:0029",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Fuhihi, good shit, right? Sharing a living space with a {{TAG_01}}grill{{TAG_02}} at my age is the apex of {{TAG_03}}normie{{TAG_04}}hood.{{TAG_05}}",
+    "jp": "ふひひ、すごくね？　この歳で同棲とか、\\c:$W(45);リア充\\c:0;にもほどがあるよね。\\p;",
+    "ru": "Фухихи, круто же? В мои годы жить под одной крышей с {{TAG_01}}тёлкой{{TAG_02}} — это вершина {{TAG_03}}нормисной{{TAG_04}} жизни.{{TAG_05}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\c:$W(46);",
+      "{{TAG_04}}": "\\c:0;",
+      "{{TAG_05}}": "\\p;"
+    },
+    "line": 29
   },
-  "line": 29
- },
- {
-  "id": "script_033:0030",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Are you se— Ayase, how many times do I have to tell you not to keep the Seira figure in the kitchen?!”{{TAG_01}}",
-  "jp": "〔拓巳〕「って、あやせ、キッチンに星来フィギュアを置くなって、何度言ったらわかるんだよぅ！」\\p;",
-  "ru": "〔Такуми〕«И вообще, Аясэ, сколько раз говорить, чтобы ты не ставила фигурку Сэйры на кухне?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0030",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Are you se— Ayase, how many times do I have to tell you not to keep the Seira figure in the kitchen?!”{{TAG_01}}",
+    "jp": "〔拓巳〕「って、あやせ、キッチンに星来フィギュアを置くなって、何度言ったらわかるんだよぅ！」\\p;",
+    "ru": "〔Такуми〕«И вообще, Аясэ, сколько раз говорить, чтобы ты не ставила фигурку Сэйры на кухне?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 30
   },
-  "line": 30
- },
- {
-  "id": "script_033:0031",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“You did not hurry home to me, Takumi. I grew lonely without you.”{{TAG_01}}",
-  "jp": "〔あやせ〕「拓巳が早く帰ってきてくれなくて、寂しかったのよ」\\p;",
-  "ru": "〔Аясэ〕«Ты не спешил домой ко мне, Такуми. Мне было одиноко.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0031",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“You did not hurry home to me, Takumi. I grew lonely without you.”{{TAG_01}}",
+    "jp": "〔あやせ〕「拓巳が早く帰ってきてくれなくて、寂しかったのよ」\\p;",
+    "ru": "〔Аясэ〕«Ты не спешил домой ко мне, Такуми. Мне было одиноко.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 31
   },
-  "line": 31
- },
- {
-  "id": "script_033:0032",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>You’re</i_block> <i_block>supposed</i_block> <i_block>to</i_block> <i_block>say</i_block> <i_block>stuff</i_block> <i_block>like</i_block> <i_block>that</i_block> <i_block>with</i_block> <i_block>at</i_block> <i_block>least</i_block> <i_block>a</i_block> little <i_block>emotion,</i_block> <i_block>but</i_block> <i_block>I’ll</i_block> <i_block>take</i_block> <i_block>it.</i_block>{{TAG_01}}",
-  "jp": "それは、淡々と言うべきセリフじゃないわけだが。\\p;",
-  "ru": "<i_block>Такое вообще-то положено говорить хоть с капелькой эмоций</i_block>, но ладно уж, приму.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0032",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>You’re</i_block> <i_block>supposed</i_block> <i_block>to</i_block> <i_block>say</i_block> <i_block>stuff</i_block> <i_block>like</i_block> <i_block>that</i_block> <i_block>with</i_block> <i_block>at</i_block> <i_block>least</i_block> <i_block>a</i_block> little <i_block>emotion,</i_block> <i_block>but</i_block> <i_block>I’ll</i_block> <i_block>take</i_block> <i_block>it.</i_block>{{TAG_01}}",
+    "jp": "それは、淡々と言うべきセリフじゃないわけだが。\\p;",
+    "ru": "<i_block>Такое вообще-то положено говорить хоть с капелькой эмоций</i_block>, но ладно уж, приму.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 32
   },
-  "line": 32
- },
- {
-  "id": "script_033:0033",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Now that Ayase’s had her big break as FES, she’s become a real up-and-coming artist—one drawing attention from all throughout Japan.{{TAG_01}}",
-  "jp": "あやせはＦＥＳとしてメジャーデビューを果たし、今や日本中が注目する新進気鋭のアーティスト。\\p;",
-  "ru": "Пробившись как FES, Аясэ стала настоящей восходящей звездой — её теперь знает вся Япония.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0033",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Now that Ayase’s had her big break as FES, she’s become a real up-and-coming artist—one drawing attention from all throughout Japan.{{TAG_01}}",
+    "jp": "あやせはＦＥＳとしてメジャーデビューを果たし、今や日本中が注目する新進気鋭のアーティスト。\\p;",
+    "ru": "Пробившись как ФЭС, Аясэ стала настоящей восходящей звездой — её теперь знает вся Япония.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 33
   },
-  "line": 33
- },
- {
-  "id": "script_033:0034",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>And</i_block> she’s my girlfriend.{{TAG_01}}",
-  "jp": "そして、僕のカノジョ。\\p;",
-  "ru": "<i_block>И</i_block> она — моя девушка.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0034",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>And</i_block> she’s my girlfriend.{{TAG_01}}",
+    "jp": "そして、僕のカノジョ。\\p;",
+    "ru": "<i_block>И</i_block> она — моя девушка.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 34
   },
-  "line": 34
- },
- {
-  "id": "script_033:0035",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“So? Whatcha making?”{{TAG_01}}",
-  "jp": "〔拓巳〕「で、なにを作ってるんだ？」\\p;",
-  "ru": "〔Такуми〕«Ну? Что готовишь?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0035",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“So? Whatcha making?”{{TAG_01}}",
+    "jp": "〔拓巳〕「で、なにを作ってるんだ？」\\p;",
+    "ru": "〔Такуми〕«Ну? Что готовишь?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 35
   },
-  "line": 35
- },
- {
-  "id": "script_033:0036",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Tonight’s meal shall be chocolate gratin.”{{TAG_01}}",
-  "jp": "〔あやせ〕「今日の夕食は、チョコレートグラタンよ」\\p;",
-  "ru": "〔Аясэ〕«Сегодняшний ужин — шоколадный гратен.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0036",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Tonight’s meal shall be chocolate gratin.”{{TAG_01}}",
+    "jp": "〔あやせ〕「今日の夕食は、チョコレートグラタンよ」\\p;",
+    "ru": "〔Аясэ〕«Сегодняшний ужин — шоколадный гратен.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 36
   },
-  "line": 36
- },
- {
-  "id": "script_033:0037",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“{{TAG_01}}O...rlynao...{{TAG_02}}”{{TAG_03}}",
-  "jp": "〔拓巳〕「なん……だと……？」\\p;",
-  "ru": "〔Такуми〕«{{TAG_01}}О… рли? Нао…{{TAG_02}}»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
+  {
+    "id": "script_033:0037",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“{{TAG_01}}O...rlynao...{{TAG_02}}”{{TAG_03}}",
+    "jp": "〔拓巳〕「なん……だと……？」\\p;",
+    "ru": "〔Такуми〕«{{TAG_01}}О… рли? Нао…{{TAG_02}}»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 37
   },
-  "line": 37
- },
- {
-  "id": "script_033:0038",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The only downside to this life is being stuck eating experimental chocolate-based “cuisine” pretty much on the daily.{{TAG_01}}",
-  "jp": "毎日、こうしてチョコレートを使った創作料理（？）を食べさせられるのは、玉に瑕だけど。\\p;",
-  "ru": "Единственный минус такой жизни — почти каждый день есть экспериментальную «кухню» на шоколаде.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0038",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The only downside to this life is being stuck eating experimental chocolate-based “cuisine” pretty much on the daily.{{TAG_01}}",
+    "jp": "毎日、こうしてチョコレートを使った創作料理（？）を食べさせられるのは、玉に瑕だけど。\\p;",
+    "ru": "Единственный минус такой жизни — почти каждый день есть экспериментальную «кухню» на шоколаде.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 38
   },
-  "line": 38
- },
- {
-  "id": "script_033:0039",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But this is the life that allows me to create new memories together with the girl I love every day.{{TAG_01}}",
-  "jp": "僕らはこうして日々、想い出を紡いでいく。\\p;",
-  "ru": "Но именно так я каждый день создаю новые воспоминания с любимой девушкой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0039",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But this is the life that allows me to create new memories together with the girl I love every day.{{TAG_01}}",
+    "jp": "僕らはこうして日々、想い出を紡いでいく。\\p;",
+    "ru": "Но именно так я каждый день создаю новые воспоминания с любимой девушкой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 39
   },
-  "line": 39
- },
- {
-  "id": "script_033:0040",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Joyous, tender, peaceful memories.{{TAG_01}}",
-  "jp": "楽しくて、穏やかで、優しい想い出を。\\p;",
-  "ru": "Радостные, нежные, мирные воспоминания.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0040",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Joyous, tender, peaceful memories.{{TAG_01}}",
+    "jp": "楽しくて、穏やかで、優しい想い出を。\\p;",
+    "ru": "Радостные, нежные, мирные воспоминания.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 40
   },
-  "line": 40
- },
- {
-  "id": "script_033:0041",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“H-Hey, is something burning?”{{TAG_01}}",
-  "jp": "〔拓巳〕「ね、ねえ、なんかちょっと、焦げ臭くない？」\\p;",
-  "ru": "〔Такуми〕«Э-эй, а у нас как-то… гарью не пахнет?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0041",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“H-Hey, is something burning?”{{TAG_01}}",
+    "jp": "〔拓巳〕「ね、ねえ、なんかちょっと、焦げ臭くない？」\\p;",
+    "ru": "〔Такуми〕«Э-эй, а у нас как-то… гарью не пахнет?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 41
   },
-  "line": 41
- },
- {
-  "id": "script_033:0042",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Such cannot be.”{{TAG_01}}",
-  "jp": "〔あやせ〕「そんなはずはないわ」\\p;",
-  "ru": "〔Аясэ〕«Быть сего не может».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0042",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Such cannot be.”{{TAG_01}}",
+    "jp": "〔あやせ〕「そんなはずはないわ」\\p;",
+    "ru": "〔Аясэ〕«Быть сего не может».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 42
   },
-  "line": 42
- },
- {
-  "id": "script_033:0043",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“No, it’s <i_block>gotta</i_block> be—look at all the smoke!”{{TAG_01}}",
-  "jp": "〔拓巳〕「いや、煙出てるって！」\\p;",
-  "ru": "〔Такуми〕«Да нет, <i_block>точно</i_block> горит же — смотри, дымит!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0043",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“No, it’s <i_block>gotta</i_block> be—look at all the smoke!”{{TAG_01}}",
+    "jp": "〔拓巳〕「いや、煙出てるって！」\\p;",
+    "ru": "〔Такуми〕«Да нет, <i_block>точно</i_block> горит же — смотри, дымит!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 43
   },
-  "line": 43
- },
- {
-  "id": "script_033:0044",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "Ayase",
-  "speaker_jp": "あやせ",
-  "en": "〔Ayase〕“Be not deceived by the delusions of your wicked heart, Takumi.”{{TAG_01}}",
-  "jp": "〔あやせ〕「……邪心の妄想に惑わされてはいけないわ、拓巳」\\p;",
-  "ru": "〔Аясэ〕«Не внимай заблуждениям порочного сердца своего, Такуми».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0044",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "Ayase",
+    "speaker_jp": "あやせ",
+    "en": "〔Ayase〕“Be not deceived by the delusions of your wicked heart, Takumi.”{{TAG_01}}",
+    "jp": "〔あやせ〕「……邪心の妄想に惑わされてはいけないわ、拓巳」\\p;",
+    "ru": "〔Аясэ〕«Не внимай заблуждениям порочного сердца своего, Такуми».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 44
   },
-  "line": 44
- },
- {
-  "id": "script_033:0045",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Ayase, for once in your life just accept reality for what it is!”{{TAG_01}}",
-  "jp": "〔拓巳〕「あやせこそ、現実を認めてくれー！」\\p;",
-  "ru": "〔Такуми〕«Аясэ, это ты прими уже реальность!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
+  {
+    "id": "script_033:0045",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Ayase, for once in your life just accept reality for what it is!”{{TAG_01}}",
+    "jp": "〔拓巳〕「あやせこそ、現実を認めてくれー！」\\p;",
+    "ru": "〔Такуми〕«Аясэ, хоть раз в жизни прими реальность такой, какая она есть!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 45
   },
-  "line": 45
- },
- {
-  "id": "script_033:0046",
-  "file": "CHLCC_AY09.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Well... Perhaps it’s a bit too soon to be calling them peaceful.{{TAG_01}}",
-  "jp": "穏やか……なのかは、ちょっと自信がないけど。\\p;",
-  "ru": "Ну… назвать это мирным, пожалуй, ещё рановато.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 46
- }
+  {
+    "id": "script_033:0046",
+    "file": "CHLCC_AY09.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Well... Perhaps it’s a bit too soon to be calling them peaceful.{{TAG_01}}",
+    "jp": "穏やか……なのかは、ちょっと自信がないけど。\\p;",
+    "ru": "Ну… назвать это мирным, пожалуй, ещё рановато.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 46
+  }
 ]

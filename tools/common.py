@@ -191,6 +191,7 @@ def base_tips_sort_mapping() -> list[int]:
 
 
 TIPS_CATEGORY_LINE = 5       # category alphabet (CategoryStringIndex); where the displayed header chars live
+TIPS_EXTRA_SORT_CHARS = " !\"#'()*+,-./:;<=>?@[]^_`~«»…—–‘’“”☆★♪"
 
 
 def tips_category_string_en() -> str:
@@ -228,6 +229,17 @@ def ru_tips_sort() -> tuple[str, str, list[int]]:
     for k in range(len(RU_ALPHABET)):
         cat_index = len(base_cat) + k  # index of the uppercase letter in ext_cat
         ext_map.extend([cat_index, cat_index])
+    # TipsComparator compares whole sort keys character by character and needs EVERY
+    # character to be present in the sort string; otherwise it mixes sort-index order
+    # with raw glyph-id order, which is not a strict weak ordering (std::sort UB, can
+    # hang/crash) and spams "Character Not Found in Sort String" errors.  Add the
+    # punctuation/typographic characters that occur inside sort keys.  They cannot be
+    # the first character of a key (category headers stay letters/digits/@), so they
+    # are mapped to category 0; their relative order is simply "after everything".
+    for ch in TIPS_EXTRA_SORT_CHARS:
+        if ch not in ext_sort:
+            ext_sort += ch
+            ext_map.append(0)
     assert len(ext_map) == len(ext_sort)
     assert max(ext_map) < len(ext_cat)
     return ext_sort, ext_cat, ext_map

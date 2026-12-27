@@ -1,926 +1,926 @@
 [
- {
-  "id": "script_085:0000",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Spring is about to arrive.{{TAG_01}}",
-  "jp": "季節は、春になろうとしている。\\p;",
-  "ru": "Весна уже на пороге.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 0
- },
- {
-  "id": "script_085:0001",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The trees planted around the schoolyard have begun to show off a sea of lush, green leaves.{{TAG_01}}",
-  "jp": "校庭を囲むように植えられている木々にも、青々とした葉が見られるようになった。\\p;",
-  "ru": "Деревья, посаженные вокруг школьного двора, уже начали щеголять морем сочной зелёной листвы.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 1
- },
- {
-  "id": "script_085:0002",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Before long, the cherry blossoms will start to bloom. It’s going to be beautiful, no doubt.{{TAG_01}}",
-  "jp": "もうすぐ、桜が咲き始める。そうしたらきっとキレイだろうな。\\p;",
-  "ru": "Совсем скоро начнут распускаться сакуры. Наверняка будет красотища.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 2
- },
- {
-  "id": "script_085:0003",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Up until recently, I never even bothered to look at such gorgeous scenes like these.{{TAG_01}}",
-  "jp": "今まで、そういう風景すら僕は自分の視界に入れようとしていなかった。\\p;",
-  "ru": "До недавних пор я даже не удосуживался взглянуть на такие прекрасные пейзажи.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 3
- },
- {
-  "id": "script_085:0004",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But that all changed when I returned to reality...{{TAG_01}}",
-  "jp": "現実に戻ってきて。\\p;",
-  "ru": "Но всё изменилось, когда я вернулся в реальность...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 4
- },
- {
-  "id": "script_085:0005",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...where I once again saw the devastated state of Shibuya firsthand.{{TAG_01}}",
-  "jp": "崩壊した渋谷の悲惨な光景を、改めて目の当たりにして。\\p;",
-  "ru": "...и снова воочию увидел разрушенную Сибуя.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 5
- },
- {
-  "id": "script_085:0006",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The stark contrast between my memories of that illusionary summer version of Shibuya and it left me speechless.{{TAG_01}}",
-  "jp": "脳裏に浮かんだ幻の夏の渋谷との、あまりの落差に、愕然となった。\\p;",
-  "ru": "Слишком резкий контраст с летней Сибуей из моих грёз оставил меня онемевшим.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 6
- },
- {
-  "id": "script_085:0007",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "That’s why I now understand the importance of ordinary scenes such as these.{{TAG_01}}",
-  "jp": "だからこそ、こうした何気ない風景の大切さが、今なら分かる。\\p;",
-  "ru": "Вот почему только теперь я понимаю, как важны такие обыденные сцены.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 7
- },
- {
-  "id": "script_085:0008",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And the value of the people who live alongside their beauty.{{TAG_01}}",
-  "jp": "そして、その風景とともに生きている人たちの大切さも。\\p;",
-  "ru": "И как важны люди, живущие рядом с этой красотой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 8
- },
- {
-  "id": "script_085:0009",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“Nishijou-kun!”{{TAG_01}}",
-  "jp": "〔美愛〕「西條くん」\\p;",
-  "ru": "〔Мия〕«Нисидзё-кун!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 9
- },
- {
-  "id": "script_085:0010",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“Sorry for the wait!”{{TAG_01}}",
-  "jp": "〔美愛〕「お待たせ」\\p;",
-  "ru": "〔Мия〕«Извини, что заставила ждать!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 10
- },
- {
-  "id": "script_085:0011",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Congrats, grad.”{{TAG_01}}",
-  "jp": "〔拓巳〕「卒業、おめでとう」\\p;",
-  "ru": "〔Такуми〕«Поздравляю с выпуском.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 11
- },
- {
-  "id": "script_085:0012",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“Heh... Thanks.”{{TAG_01}}",
-  "jp": "〔美愛〕「うん……。ありがと」\\p;",
-  "ru": "〔Мия〕«Хе-хе... Спасибо.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 12
- },
- {
-  "id": "script_085:0013",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Today’s the day of Mia’s graduation ceremony.{{TAG_01}}",
-  "jp": "今日は、美愛の卒業式だった。\\p;",
-  "ru": "Сегодня день выпускной церемонии Мии.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 13
- },
- {
-  "id": "script_085:0014",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Since she and I go to different schools, we decided to meet up at Shoto Park.{{TAG_01}}",
-  "jp": "僕と美愛とは、学校が違うから、こうして松濤公園で待ち合わせたんだ。\\p;",
-  "ru": "Мы с Мией учимся в разных школах, так что договорились встретиться в парке Сёто.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 14
- },
- {
-  "id": "script_085:0015",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“It’s embarrassing to admit, but I miiight’ve shed a tear or two during the ceremony.”{{TAG_01}}",
-  "jp": "〔美愛〕「式のとき、ちょっと、泣いちゃった」\\p;",
-  "ru": "〔Мия〕«Стыдно признаться, но я, пожалуй, проронила слезинку-другую на церемонии.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 15
- },
- {
-  "id": "script_085:0016",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Mia is about to enter college.{{TAG_01}}",
-  "jp": "美愛は大学に進学が決まっている。\\p;",
-  "ru": "Мия собирается поступать в университет.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 16
- },
- {
-  "id": "script_085:0017",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "A lot of things happened between last year’s summer and now—all of which must’ve been very, very difficult for her.{{TAG_01}}",
-  "jp": "去年の夏の終わりから冬にかけて、色々なことがあって。美愛にとっては、辛いことばかりだったはずなのに。\\p;",
-  "ru": "С прошлого лета и до сегодняшнего дня случилось много всего — и всё это, должно быть, далось ей очень, очень тяжело.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 17
- },
- {
-  "id": "script_085:0018",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Still, I’ve found myself consistently impressed with how driven she’s been; from the very second she found the college she loved, she’s been going for it with all she has. I swear, my respect for her has grown tenfold.{{TAG_01}}",
-  "jp": "きちんと志望校への入学を決めるなんて、すごいよな。その話を聞いたとき、僕は尊敬の念を抱いたくらいだ。\\p;",
-  "ru": "И всё же меня неизменно восхищает, какая она целеустремлённая: едва отыскав вуз по душе, она идёт к нему изо всех сил. Клянусь, моё уважение к ней выросло вдесятеро.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 18
- },
- {
-  "id": "script_085:0019",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“As happy as I am, I’m still kinda frustrated...”{{TAG_01}}",
-  "jp": "〔美愛〕「なんだか……悔しいな」\\p;",
-  "ru": "〔Мия〕«Как я ни рада, всё равно немного досадно...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 19
- },
- {
-  "id": "script_085:0020",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Huh? What are you frustrated about?”{{TAG_01}}",
-  "jp": "〔拓巳〕「え、悔しいって、なにが？」\\p;",
-  "ru": "〔Такуми〕«А? Чему ты досадуешь?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 20
- },
- {
-  "id": "script_085:0021",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“The fact that I graduated today makes it hit pretty hard that I’m older than you.”{{TAG_01}}",
-  "jp": "〔美愛〕「自分が、あなたより年上なんだって、今日はつくづく思い知らされちゃって」\\p;",
-  "ru": "〔Мия〕«Тому, что сегодня я выпускаюсь, и это прямо-таки врезало мне в голову: я ведь старше тебя.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 21
- },
- {
-  "id": "script_085:0022",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“If I somehow knew I’d end up meeting you? God, what I would’ve given to be born just one year later.”{{TAG_01}}",
-  "jp": "〔美愛〕「こんなことなら、あと１年、遅く生まれるんだった」\\p;",
-  "ru": "〔Мия〕«Знала бы я, что встречу тебя, — боже, всё отдала бы, чтобы родиться на год позже.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 22
- },
- {
-  "id": "script_085:0023",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Huh...? I feel like what she’s saying doesn’t make a ton of sense.{{TAG_01}}",
-  "jp": "えええ……。なんだその無茶苦茶な理論は。\\p;",
-  "ru": "А?.. Мне кажется, то, что она говорит, не больно-то логично.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 23
- },
- {
-  "id": "script_085:0024",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“And also, I wish I would’ve gone to Suimei instead.”{{TAG_01}}",
-  "jp": "〔美愛〕「それと、こんなことなら、わたしも翠明に通うんだった」\\p;",
-  "ru": "〔Мия〕«И ещё — знала бы, так пошла бы в Суймэй.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 24
- },
- {
-  "id": "script_085:0025",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“If I had, I would’ve been able to spend so much more time with you.”{{TAG_01}}",
-  "jp": "〔美愛〕「そうしたら、西條くんと、もっと一緒にいられたのに」\\p;",
-  "ru": "〔Мия〕«Тогда я могла бы проводить с тобой гораздо больше времени.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 25
- },
- {
-  "id": "script_085:0026",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Suimei got hit pretty hard by the {{TAG_01}}Third Melt{{TAG_02}}, so they opted to throw together a smaller single-story building for us to use in the meantime. They finished that up shortly after the new year began, and classes started back up surprisingly quickly, all things considered.{{TAG_03}}",
-  "jp": "翠明の校舎は\\c:$W(45);サードメルト\\c:0;でかなりの被害を被ったけど、授業再開は意外と早かった。年明け直後には、プレハブ平屋建ての仮校舎がすでに建てられていた。\\p;",
-  "ru": "Суймэй изрядно пострадала от {{TAG_01}}Третьего Мелта{{TAG_02}}, поэтому для нас наспех соорудили одноэтажное здание поменьше — на первое время. Его закончили вскоре после Нового года, и занятия возобновились на удивление быстро, если подумать.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 26
- },
- {
-  "id": "script_085:0027",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Honestly, it was a little lonely not going to the same school as Mia, with her attending {{TAG_01}}Awafuji{{TAG_02}} and all.{{TAG_03}}",
-  "jp": "\\c:$W(45);淡藤\\c:0;に通う美愛とは、一緒に学校に通うことはできなかったから、ちょっぴり寂しかったのは事実だ。\\p;",
-  "ru": "Честно говоря, без Мии в одной школе было немного одиноко — она ведь училась в {{TAG_01}}Авафудзи{{TAG_02}}.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 27
- },
- {
-  "id": "script_085:0028",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Not that Mia had to be such a stickler about it... She could’ve just kept coming to Suimei as Yua instead of going back there, but whatever.{{TAG_01}}",
-  "jp": "美愛も美愛で、律儀に\\c:$W(45);淡藤\\c:0;に戻らずに、優愛として通えばよかったのに。\\p;",
-  "ru": "Не то чтобы Мие нужно было так строго блюсти правила... Она могла бы просто остаться в Суймэй как Юа, а не возвращаться обратно, но ладно.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 28
- },
- {
-  "id": "script_085:0029",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“Hey, Nishijou-kun? I’ve got a request for you. That okay?”{{TAG_01}}",
-  "jp": "〔美愛〕「ねえ、西條くん。お願いがあるんだけど、聞いてもらえる？」\\p;",
-  "ru": "〔Мия〕«Слушай, Нисидзё-кун? У меня к тебе просьба. Можно?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 29
- },
- {
-  "id": "script_085:0030",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Sure. What is it?”{{TAG_01}}",
-  "jp": "〔拓巳〕「うん。なに？」\\p;",
-  "ru": "〔Такуми〕«Конечно. Какая?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 30
- },
- {
-  "id": "script_085:0031",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“I’ve been eyeing the second button of your uniform, and... can I have it? Y’know, for safekeeping?”{{TAG_01}}",
-  "jp": "〔美愛〕「西條くんの制服の、第二ボタン……譲ってくれない？」\\p;",
-  "ru": "〔Мия〕«Я присматривалась ко второй пуговице твоей формы, и... можно я её заберу? Ну, на память?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 31
- },
- {
-  "id": "script_085:0032",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“No, that reasoning is flawed.”{{TAG_01}}",
-  "jp": "〔拓巳〕「いや、そのりくつはおかしい」\\p;",
-  "ru": "〔Такуми〕«Нет, эта логика неверна.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 32
- },
- {
-  "id": "script_085:0033",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I really am happy that Mia said that to me. Like, over the moon happy!{{TAG_01}}",
-  "jp": "美愛がそう言ってくれたのは嬉しいよ。すごく嬉しい！\\p;",
-  "ru": "То, что Мия мне это сказала, меня правда радует. Очень радует!{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 33
- },
- {
-  "id": "script_085:0034",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I mean, the ritual she’s kicking off is one that I thought only {{TAG_01}}normies{{TAG_02}} were permitted to undergo!{{TAG_03}}",
-  "jp": "\\c:$W(45);リア充\\c:0;しか許されない“卒業式に第二ボタンを女子に欲しがられる”っていう儀式をリアルで体験してるんだから。\\p;",
-  "ru": "В смысле, ритуал, который она запускает, — я думал, на такое имеют право только {{TAG_01}}нормисы{{TAG_02}}!{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 34
- },
- {
-  "id": "script_085:0035",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But the problem is—she’s totally doing it wrong.{{TAG_01}}",
-  "jp": "でも、おかしくね？\\p;",
-  "ru": "Но проблема в том — она всё делает неправильно.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 35
- },
- {
-  "id": "script_085:0036",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "How the tradition is supposed to go is that the younger <i_block>girl</i_block> asks the graduating <i_block>boy</i_block> for their second button.{{TAG_01}}",
-  "jp": "だって本来は、卒業する男子の第二ボタンを後輩女子が欲しがる、っていう儀式でしょ。\\p;",
-  "ru": "По традиции младшая <i_block>девушка</i_block> просит вторую пуговицу у выпускающегося <i_block>парня</i_block>.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 36
- },
- {
-  "id": "script_085:0037",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I’m still a second-year. If I give her my second button now, I’ll have to go through an entire year with a missing button. So if “for safekeeping” is her reasoning, it’s unquestionably flawed.{{TAG_01}}",
-  "jp": "僕はまだ２年生なんだぞ。もしここで第二ボタンをあげちゃったら、あと１年、ボタンが足りないままで通わなくちゃいけないじゃないか。\\p;",
-  "ru": "Я всё ещё второкурсник. Если я отдам ей вторую пуговицу сейчас, мне придётся весь год ходить с недостающей пуговицей. Так что если её довод — «на память», он бесспорно ошибочен.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 37
- },
- {
-  "id": "script_085:0038",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“Okay, maybe my reasoning isn’t great... but I still want it anyway.”{{TAG_01}}",
-  "jp": "〔美愛〕「確かにおかしいけど、欲しいな、って」\\p;",
-  "ru": "〔Мия〕«Ладно, может, довод и не блестящий... но я всё равно хочу.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 38
- },
- {
-  "id": "script_085:0039",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“Wait, I got it! How about we make a trade?”{{TAG_01}}",
-  "jp": "〔美愛〕「あ、だったら、交換しよう」\\p;",
-  "ru": "〔Мия〕«Стоп, придумала! Давай обменяемся?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 39
- },
- {
-  "id": "script_085:0040",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“Here, I’ll... uhh...”{{TAG_01}}",
-  "jp": "〔美愛〕「わたしは、そうだな……」\\p;",
-  "ru": "〔Мия〕«Вот, я... эм...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 40
- },
- {
-  "id": "script_085:0041",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“You can have my choker!”{{TAG_01}}",
-  "jp": "〔美愛〕「このチョーカー、あげる」\\p;",
-  "ru": "〔Мия〕«Дарю тебе мой чокер!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 41
- },
- {
-  "id": "script_085:0042",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Mid-sentence, Mia starts unfastening the ribbon choker forming a little bow on her chest.{{TAG_01}}",
-  "jp": "そう言って、美愛は胸元の、リボンタイ型のチョーカーを外してしまった。\\p;",
-  "ru": "С этими словами Мия сняла чокер-ленту, завязанную бантиком у неё на груди.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 42
- },
- {
-  "id": "script_085:0043",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I mean, I’ll gladly take it, but I can’t exactly use it.”{{TAG_01}}",
-  "jp": "〔拓巳〕「……もらっても、使えないし」\\p;",
-  "ru": "〔Такуми〕«...Да и пользоваться им я всё равно не смогу.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 43
- },
- {
-  "id": "script_085:0044",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“Huh, guess you’re right...”{{TAG_01}}",
-  "jp": "〔美愛〕「だよね……」\\p;",
-  "ru": "〔Мия〕«Ну да...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 44
- },
- {
-  "id": "script_085:0045",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Mia deflates a little.{{TAG_01}}",
-  "jp": "美愛はしゅんとしてしまった。\\p;",
-  "ru": "Мия слегка поникла.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 45
- },
- {
-  "id": "script_085:0046",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "With a soft exhale out of my nose, I silently accept the choker.{{TAG_01}}",
-  "jp": "僕は小さく息をつくと、黙ってチョーカーを受け取った。\\p;",
-  "ru": "Я тихонько выдохнул и молча принял чокер.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 46
- },
- {
-  "id": "script_085:0047",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I then unfasten my second button and hand it to her in return.{{TAG_01}}",
-  "jp": "それから第二ボタンを外し、代わりに差し出す。\\p;",
-  "ru": "Потом оторвал вторую пуговицу и протянул ей в ответ.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 47
- },
- {
-  "id": "script_085:0048",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“Nishijou-kun...”{{TAG_01}}",
-  "jp": "〔美愛〕「西條くん」\\p;",
-  "ru": "〔Мия〕«Нисидзё-кун...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 48
- },
- {
-  "id": "script_085:0049",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "A small smile spreads across Mia’s face... and while it may not be the largest smile in the world, I find myself feeling very, very happy.{{TAG_01}}",
-  "jp": "少しだけど、優愛は嬉しそうな顔をした。それを見て、僕も嬉しくなった。\\p;",
-  "ru": "Мия слегка улыбнулась... и хоть улыбка была не самой широкой, мне стало очень-очень радостно.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 49
- },
- {
-  "id": "script_085:0050",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "To think that just a stupid button could make her mood do a whole one-eighty like that...{{TAG_01}}",
-  "jp": "僕なんかの第二ボタンだけで、そこまで一喜一憂してくれるなんて。\\p;",
-  "ru": "Подумать только — какая-то дурацкая пуговица заставила её так воспрянуть духом.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 50
- },
- {
-  "id": "script_085:0051",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“About that thing you said...”{{TAG_01}}",
-  "jp": "〔拓巳〕「さっきの……」\\p;",
-  "ru": "〔Такуми〕«Насчёт того, что ты говорила...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 51
- },
- {
-  "id": "script_085:0052",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“Hm?”{{TAG_01}}",
-  "jp": "〔美愛〕「うん？」\\p;",
-  "ru": "〔Мия〕«А?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 52
- },
- {
-  "id": "script_085:0053",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“You said you were feeling frustrated. Well...”{{TAG_01}}",
-  "jp": "〔拓巳〕「悔しい、って言ってたこと、だけど」\\p;",
-  "ru": "〔Такуми〕«Ты говорила, что тебе досадно. Так вот...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 53
- },
- {
-  "id": "script_085:0054",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“If I get into the same university as you next year... then we can be together again.”{{TAG_01}}",
-  "jp": "〔拓巳〕「来年、僕が、美愛と同じ大学に入れたら、また……一緒、だから」\\p;",
-  "ru": "〔Такуми〕«Если в следующем году я поступлю в тот же университет, что и ты... то мы снова будем вместе.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 54
- },
- {
-  "id": "script_085:0055",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“Wait... what?! Did you say what I think you just said?! Are you gonna go to my college?!”{{TAG_01}}",
-  "jp": "〔美愛〕「え……。そうなの？　わたしと同じ大学、受けるんだ？」\\p;",
-  "ru": "〔Мия〕«Погоди... правда?! Ты правда это сказал?! Ты собираешься в мой универ?!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 55
- },
- {
-  "id": "script_085:0056",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...Yeah. That’s the plan.”{{TAG_01}}",
-  "jp": "〔拓巳〕「……そのつもり」\\p;",
-  "ru": "〔Такуми〕«...Ага. Такие планы.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 56
- },
- {
-  "id": "script_085:0057",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I had no intention of going to college before.{{TAG_01}}",
-  "jp": "大学なんて、以前は行くつもりはなかった。\\p;",
-  "ru": "Раньше я вообще не собирался ни в какой университет.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 57
- },
- {
-  "id": "script_085:0058",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Hell, I thought that just graduating from high school would be a total pain in the ass.{{TAG_01}}",
-  "jp": "高校卒業さえ面倒だと思っていた。\\p;",
-  "ru": "Я и школу-то окончить считал сплошной морокой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 58
- },
- {
-  "id": "script_085:0059",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But Mia... She gave me something to shoot for. Something to aspire to.{{TAG_01}}",
-  "jp": "そんな僕に、美愛っていう存在が、目標を与えてくれたんだ。\\p;",
-  "ru": "Но Мия... Она дала мне цель. К чему стремиться.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 59
- },
- {
-  "id": "script_085:0060",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And I mean, I’m pretty damn smart, so I’m sure the entrance exams will be baby shit anyway, {{TAG_01}}lol{{TAG_02}}.{{TAG_03}}",
-  "jp": "まあ、僕は頭はいいから、入試についてはきっと楽勝だろうね\\c:$W(45);ｗ\\c:0;\\p;",
-  "ru": "Впрочем, я же головастый, так что экзамены для меня — раз плюнуть, {{TAG_01}}лол{{TAG_02}}.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 60
- },
- {
-  "id": "script_085:0061",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“Hmph... Well, that’s news to me. Why the heck did you keep it a secret?”{{TAG_01}}",
-  "jp": "〔美愛〕「ふーん、初めて聞いた。なんでナイショにしてたの？」\\p;",
-  "ru": "〔Мия〕«Хм... Впервые об этом слышу. И зачем ты всё скрывал?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 61
- },
- {
-  "id": "script_085:0062",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Wh—?! Why’s she being so aggro all of a sudden?!{{TAG_01}}",
-  "jp": "って、なんで責められてるんだ……！？\\p;",
-  "ru": "А?! Чего это она вдруг наезжает...!?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 62
- },
- {
-  "id": "script_085:0063",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“Well, whatever.”{{TAG_01}}",
-  "jp": "〔美愛〕「ま、いいけど」\\p;",
-  "ru": "〔Мия〕«Ну, ладно.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 63
- },
- {
-  "id": "script_085:0064",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“I’m really happy to hear that.”{{TAG_01}}",
-  "jp": "〔美愛〕「嬉しかったし」\\p;",
-  "ru": "〔Мия〕«Я всё равно рада.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 64
- },
- {
-  "id": "script_085:0065",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "{{TAG_01}}Epic{{TAG_02}} {{TAG_03}}tsundere{{TAG_04}} routine {{TAG_05}}lololol{{TAG_06}}{{TAG_07}}",
-  "jp": "\\c:$W(45);ツンデレ\\c:0;\\c:$W(46);乙\\c:0;\\c:$W(47);ｗｗｗ\\c:0;\\p;",
-  "ru": "{{TAG_01}}Классическая{{TAG_02}} {{TAG_03}}цундэрэ{{TAG_04}}-рутина, {{TAG_05}}лол{{TAG_06}}{{TAG_07}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(46);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\c:$W(45);",
-   "{{TAG_04}}": "\\c:0;",
-   "{{TAG_05}}": "\\c:$W(47);",
-   "{{TAG_06}}": "\\c:0;",
-   "{{TAG_07}}": "\\p;"
-  },
-  "line": 65
- },
- {
-  "id": "script_085:0066",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“Welp.”{{TAG_01}}",
-  "jp": "〔美愛〕「じゃあ、西條くん」\\p;",
-  "ru": "〔Мия〕«Ну, тогда, Нисидзё-кун.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 66
- },
- {
-  "id": "script_085:0067",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“You better make good on that, Nishijou-kun, because it’s a promise.”{{TAG_01}}",
-  "jp": "〔美愛〕「きっと、迎えに来てね」\\p;",
-  "ru": "〔Мия〕«Обязательно приходи за мной — это же обещание.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 67
- },
- {
-  "id": "script_085:0068",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“I’ll be waiting, you hear me?”{{TAG_01}}",
-  "jp": "〔美愛〕「わたし、待ってるから」\\p;",
-  "ru": "〔Мия〕«Я буду ждать.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 68
- },
- {
-  "id": "script_085:0069",
-  "file": "CHLCC_YU09B.scx",
-  "speaker_en": "Mia",
-  "speaker_jp": "美愛",
-  "en": "〔Mia〕“And if you don’t show up real quick, I’ll come and get you myself!”{{TAG_01}}",
-  "jp": "〔美愛〕「もし、来てくれなかったら、わたしの方から、捜しに行っちゃうよ」\\p;",
-  "ru": "〔Мия〕«А если не придёшь, я сама за тобой приду!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 69
- }
+  {
+    "id": "script_085:0000",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Spring is about to arrive.{{TAG_01}}",
+    "jp": "季節は、春になろうとしている。\\p;",
+    "ru": "Весна уже на пороге.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 0
+  },
+  {
+    "id": "script_085:0001",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The trees planted around the schoolyard have begun to show off a sea of lush, green leaves.{{TAG_01}}",
+    "jp": "校庭を囲むように植えられている木々にも、青々とした葉が見られるようになった。\\p;",
+    "ru": "Деревья, посаженные вокруг школьного двора, уже начали щеголять морем сочной зелёной листвы.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 1
+  },
+  {
+    "id": "script_085:0002",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Before long, the cherry blossoms will start to bloom. It’s going to be beautiful, no doubt.{{TAG_01}}",
+    "jp": "もうすぐ、桜が咲き始める。そうしたらきっとキレイだろうな。\\p;",
+    "ru": "Совсем скоро начнут распускаться сакуры. Наверняка будет красотища.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 2
+  },
+  {
+    "id": "script_085:0003",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Up until recently, I never even bothered to look at such gorgeous scenes like these.{{TAG_01}}",
+    "jp": "今まで、そういう風景すら僕は自分の視界に入れようとしていなかった。\\p;",
+    "ru": "До недавних пор я даже не удосуживался взглянуть на такие прекрасные пейзажи.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 3
+  },
+  {
+    "id": "script_085:0004",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But that all changed when I returned to reality...{{TAG_01}}",
+    "jp": "現実に戻ってきて。\\p;",
+    "ru": "Но всё изменилось, когда я вернулся в реальность...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 4
+  },
+  {
+    "id": "script_085:0005",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...where I once again saw the devastated state of Shibuya firsthand.{{TAG_01}}",
+    "jp": "崩壊した渋谷の悲惨な光景を、改めて目の当たりにして。\\p;",
+    "ru": "...и снова воочию увидел разрушенную Сибую.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 5
+  },
+  {
+    "id": "script_085:0006",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The stark contrast between my memories of that illusionary summer version of Shibuya and it left me speechless.{{TAG_01}}",
+    "jp": "脳裏に浮かんだ幻の夏の渋谷との、あまりの落差に、愕然となった。\\p;",
+    "ru": "Слишком резкий контраст с летней Сибую из моих грёз оставил меня онемевшим.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 6
+  },
+  {
+    "id": "script_085:0007",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "That’s why I now understand the importance of ordinary scenes such as these.{{TAG_01}}",
+    "jp": "だからこそ、こうした何気ない風景の大切さが、今なら分かる。\\p;",
+    "ru": "Вот почему только теперь я понимаю, как важны такие обыденные сцены.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 7
+  },
+  {
+    "id": "script_085:0008",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And the value of the people who live alongside their beauty.{{TAG_01}}",
+    "jp": "そして、その風景とともに生きている人たちの大切さも。\\p;",
+    "ru": "И как важны люди, живущие рядом с этой красотой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 8
+  },
+  {
+    "id": "script_085:0009",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“Nishijou-kun!”{{TAG_01}}",
+    "jp": "〔美愛〕「西條くん」\\p;",
+    "ru": "〔Миа〕«Нисидзё-кун!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 9
+  },
+  {
+    "id": "script_085:0010",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“Sorry for the wait!”{{TAG_01}}",
+    "jp": "〔美愛〕「お待たせ」\\p;",
+    "ru": "〔Миа〕«Извини, что заставила ждать!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 10
+  },
+  {
+    "id": "script_085:0011",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Congrats, grad.”{{TAG_01}}",
+    "jp": "〔拓巳〕「卒業、おめでとう」\\p;",
+    "ru": "〔Такуми〕«Поздравляю с выпуском.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 11
+  },
+  {
+    "id": "script_085:0012",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“Heh... Thanks.”{{TAG_01}}",
+    "jp": "〔美愛〕「うん……。ありがと」\\p;",
+    "ru": "〔Миа〕«Хе-хе... Спасибо.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 12
+  },
+  {
+    "id": "script_085:0013",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Today’s the day of Mia’s graduation ceremony.{{TAG_01}}",
+    "jp": "今日は、美愛の卒業式だった。\\p;",
+    "ru": "Сегодня день выпускной церемонии Мии.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 13
+  },
+  {
+    "id": "script_085:0014",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Since she and I go to different schools, we decided to meet up at Shoto Park.{{TAG_01}}",
+    "jp": "僕と美愛とは、学校が違うから、こうして松濤公園で待ち合わせたんだ。\\p;",
+    "ru": "Мы с Мией учимся в разных школах, так что договорились встретиться в парке Сёто.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 14
+  },
+  {
+    "id": "script_085:0015",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“It’s embarrassing to admit, but I miiight’ve shed a tear or two during the ceremony.”{{TAG_01}}",
+    "jp": "〔美愛〕「式のとき、ちょっと、泣いちゃった」\\p;",
+    "ru": "〔Миа〕«Стыдно признаться, но я, пожалуй, проронила слезинку-другую на церемонии.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 15
+  },
+  {
+    "id": "script_085:0016",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Mia is about to enter college.{{TAG_01}}",
+    "jp": "美愛は大学に進学が決まっている。\\p;",
+    "ru": "Миа собирается поступать в университет.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 16
+  },
+  {
+    "id": "script_085:0017",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "A lot of things happened between last year’s summer and now—all of which must’ve been very, very difficult for her.{{TAG_01}}",
+    "jp": "去年の夏の終わりから冬にかけて、色々なことがあって。美愛にとっては、辛いことばかりだったはずなのに。\\p;",
+    "ru": "С прошлого лета и до сегодняшнего дня случилось много всего — и всё это, должно быть, далось ей очень, очень тяжело.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 17
+  },
+  {
+    "id": "script_085:0018",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Still, I’ve found myself consistently impressed with how driven she’s been; from the very second she found the college she loved, she’s been going for it with all she has. I swear, my respect for her has grown tenfold.{{TAG_01}}",
+    "jp": "きちんと志望校への入学を決めるなんて、すごいよな。その話を聞いたとき、僕は尊敬の念を抱いたくらいだ。\\p;",
+    "ru": "И всё же меня неизменно восхищает, какая она целеустремлённая: едва отыскав вуз по душе, она идёт к нему изо всех сил. Клянусь, моё уважение к ней выросло вдесятеро.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 18
+  },
+  {
+    "id": "script_085:0019",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“As happy as I am, I’m still kinda frustrated...”{{TAG_01}}",
+    "jp": "〔美愛〕「なんだか……悔しいな」\\p;",
+    "ru": "〔Миа〕«Как я ни рада, всё равно немного досадно...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 19
+  },
+  {
+    "id": "script_085:0020",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Huh? What are you frustrated about?”{{TAG_01}}",
+    "jp": "〔拓巳〕「え、悔しいって、なにが？」\\p;",
+    "ru": "〔Такуми〕«А? Чему ты досадуешь?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 20
+  },
+  {
+    "id": "script_085:0021",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“The fact that I graduated today makes it hit pretty hard that I’m older than you.”{{TAG_01}}",
+    "jp": "〔美愛〕「自分が、あなたより年上なんだって、今日はつくづく思い知らされちゃって」\\p;",
+    "ru": "〔Миа〕«То, что я сегодня выпускаюсь, прямо-таки врезало мне в голову: я ведь старше тебя.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 21
+  },
+  {
+    "id": "script_085:0022",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“If I somehow knew I’d end up meeting you? God, what I would’ve given to be born just one year later.”{{TAG_01}}",
+    "jp": "〔美愛〕「こんなことなら、あと１年、遅く生まれるんだった」\\p;",
+    "ru": "〔Миа〕«Знала бы я, что встречу тебя, — боже, всё отдала бы, чтобы родиться на год позже.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 22
+  },
+  {
+    "id": "script_085:0023",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Huh...? I feel like what she’s saying doesn’t make a ton of sense.{{TAG_01}}",
+    "jp": "えええ……。なんだその無茶苦茶な理論は。\\p;",
+    "ru": "А?.. Мне кажется, то, что она говорит, не больно-то логично.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 23
+  },
+  {
+    "id": "script_085:0024",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“And also, I wish I would’ve gone to Suimei instead.”{{TAG_01}}",
+    "jp": "〔美愛〕「それと、こんなことなら、わたしも翠明に通うんだった」\\p;",
+    "ru": "〔Миа〕«И ещё — знала бы, так пошла бы в Суймэй.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 24
+  },
+  {
+    "id": "script_085:0025",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“If I had, I would’ve been able to spend so much more time with you.”{{TAG_01}}",
+    "jp": "〔美愛〕「そうしたら、西條くんと、もっと一緒にいられたのに」\\p;",
+    "ru": "〔Миа〕«Тогда я могла бы проводить с тобой гораздо больше времени.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 25
+  },
+  {
+    "id": "script_085:0026",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Suimei got hit pretty hard by the {{TAG_01}}Third Melt{{TAG_02}}, so they opted to throw together a smaller single-story building for us to use in the meantime. They finished that up shortly after the new year began, and classes started back up surprisingly quickly, all things considered.{{TAG_03}}",
+    "jp": "翠明の校舎は\\c:$W(45);サードメルト\\c:0;でかなりの被害を被ったけど、授業再開は意外と早かった。年明け直後には、プレハブ平屋建ての仮校舎がすでに建てられていた。\\p;",
+    "ru": "Суймэй изрядно пострадала от {{TAG_01}}Третьего Мелта{{TAG_02}}, поэтому для нас наспех соорудили одноэтажное здание поменьше — на первое время. Его закончили вскоре после Нового года, и занятия возобновились на удивление быстро, если подумать.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 26
+  },
+  {
+    "id": "script_085:0027",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Honestly, it was a little lonely not going to the same school as Mia, with her attending {{TAG_01}}Awafuji{{TAG_02}} and all.{{TAG_03}}",
+    "jp": "\\c:$W(45);淡藤\\c:0;に通う美愛とは、一緒に学校に通うことはできなかったから、ちょっぴり寂しかったのは事実だ。\\p;",
+    "ru": "Честно говоря, без Мии в одной школе было немного одиноко — она ведь училась в {{TAG_01}}Авафудзи{{TAG_02}}.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 27
+  },
+  {
+    "id": "script_085:0028",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Not that Mia had to be such a stickler about it... She could’ve just kept coming to Suimei as Yua instead of going back there, but whatever.{{TAG_01}}",
+    "jp": "美愛も美愛で、律儀に\\c:$W(45);淡藤\\c:0;に戻らずに、優愛として通えばよかったのに。\\p;",
+    "ru": "Не то чтобы Мие нужно было так строго блюсти правила... Она могла бы просто остаться в Суймэй как Юа, а не возвращаться обратно, но ладно.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 28
+  },
+  {
+    "id": "script_085:0029",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“Hey, Nishijou-kun? I’ve got a request for you. That okay?”{{TAG_01}}",
+    "jp": "〔美愛〕「ねえ、西條くん。お願いがあるんだけど、聞いてもらえる？」\\p;",
+    "ru": "〔Миа〕«Слушай, Нисидзё-кун? У меня к тебе просьба. Можно?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 29
+  },
+  {
+    "id": "script_085:0030",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Sure. What is it?”{{TAG_01}}",
+    "jp": "〔拓巳〕「うん。なに？」\\p;",
+    "ru": "〔Такуми〕«Конечно. Какая?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 30
+  },
+  {
+    "id": "script_085:0031",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“I’ve been eyeing the second button of your uniform, and... can I have it? Y’know, for safekeeping?”{{TAG_01}}",
+    "jp": "〔美愛〕「西條くんの制服の、第二ボタン……譲ってくれない？」\\p;",
+    "ru": "〔Миа〕«Я присматривалась ко второй пуговице твоей формы, и... можно я её заберу? Ну, на память?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 31
+  },
+  {
+    "id": "script_085:0032",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“No, that reasoning is flawed.”{{TAG_01}}",
+    "jp": "〔拓巳〕「いや、そのりくつはおかしい」\\p;",
+    "ru": "〔Такуми〕«Нет, эта логика неверна.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 32
+  },
+  {
+    "id": "script_085:0033",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I really am happy that Mia said that to me. Like, over the moon happy!{{TAG_01}}",
+    "jp": "美愛がそう言ってくれたのは嬉しいよ。すごく嬉しい！\\p;",
+    "ru": "То, что Миа мне это сказала, меня правда радует. Очень радует!{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 33
+  },
+  {
+    "id": "script_085:0034",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I mean, the ritual she’s kicking off is one that I thought only {{TAG_01}}normies{{TAG_02}} were permitted to undergo!{{TAG_03}}",
+    "jp": "\\c:$W(45);リア充\\c:0;しか許されない“卒業式に第二ボタンを女子に欲しがられる”っていう儀式をリアルで体験してるんだから。\\p;",
+    "ru": "В смысле, ритуал, который она запускает, — я думал, на такое имеют право только {{TAG_01}}нормисы{{TAG_02}}!{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 34
+  },
+  {
+    "id": "script_085:0035",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But the problem is—she’s totally doing it wrong.{{TAG_01}}",
+    "jp": "でも、おかしくね？\\p;",
+    "ru": "Но проблема в том — она всё делает неправильно.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 35
+  },
+  {
+    "id": "script_085:0036",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "How the tradition is supposed to go is that the younger <i_block>girl</i_block> asks the graduating <i_block>boy</i_block> for their second button.{{TAG_01}}",
+    "jp": "だって本来は、卒業する男子の第二ボタンを後輩女子が欲しがる、っていう儀式でしょ。\\p;",
+    "ru": "По традиции младшая <i_block>девушка</i_block> просит вторую пуговицу у выпускающегося <i_block>парня</i_block>.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 36
+  },
+  {
+    "id": "script_085:0037",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I’m still a second-year. If I give her my second button now, I’ll have to go through an entire year with a missing button. So if “for safekeeping” is her reasoning, it’s unquestionably flawed.{{TAG_01}}",
+    "jp": "僕はまだ２年生なんだぞ。もしここで第二ボタンをあげちゃったら、あと１年、ボタンが足りないままで通わなくちゃいけないじゃないか。\\p;",
+    "ru": "Я всё ещё второкурсник. Если я отдам ей вторую пуговицу сейчас, мне придётся весь год ходить с недостающей пуговицей. Так что если её довод — «на память», он бесспорно ошибочен.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 37
+  },
+  {
+    "id": "script_085:0038",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“Okay, maybe my reasoning isn’t great... but I still want it anyway.”{{TAG_01}}",
+    "jp": "〔美愛〕「確かにおかしいけど、欲しいな、って」\\p;",
+    "ru": "〔Миа〕«Ладно, может, довод и не блестящий... но я всё равно хочу.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 38
+  },
+  {
+    "id": "script_085:0039",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“Wait, I got it! How about we make a trade?”{{TAG_01}}",
+    "jp": "〔美愛〕「あ、だったら、交換しよう」\\p;",
+    "ru": "〔Миа〕«Стоп, придумала! Давай обменяемся?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 39
+  },
+  {
+    "id": "script_085:0040",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“Here, I’ll... uhh...”{{TAG_01}}",
+    "jp": "〔美愛〕「わたしは、そうだな……」\\p;",
+    "ru": "〔Миа〕«Вот, я... эм...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 40
+  },
+  {
+    "id": "script_085:0041",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“You can have my choker!”{{TAG_01}}",
+    "jp": "〔美愛〕「このチョーカー、あげる」\\p;",
+    "ru": "〔Миа〕«Дарю тебе мой чокер!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 41
+  },
+  {
+    "id": "script_085:0042",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Mid-sentence, Mia starts unfastening the ribbon choker forming a little bow on her chest.{{TAG_01}}",
+    "jp": "そう言って、美愛は胸元の、リボンタイ型のチョーカーを外してしまった。\\p;",
+    "ru": "С этими словами Миа сняла чокер-ленту, завязанную бантиком у неё на груди.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 42
+  },
+  {
+    "id": "script_085:0043",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I mean, I’ll gladly take it, but I can’t exactly use it.”{{TAG_01}}",
+    "jp": "〔拓巳〕「……もらっても、使えないし」\\p;",
+    "ru": "〔Такуми〕«Я-то с радостью возьму, но пользоваться им я всё равно не смогу.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 43
+  },
+  {
+    "id": "script_085:0044",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“Huh, guess you’re right...”{{TAG_01}}",
+    "jp": "〔美愛〕「だよね……」\\p;",
+    "ru": "〔Миа〕«Ну да...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 44
+  },
+  {
+    "id": "script_085:0045",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Mia deflates a little.{{TAG_01}}",
+    "jp": "美愛はしゅんとしてしまった。\\p;",
+    "ru": "Миа слегка поникла.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 45
+  },
+  {
+    "id": "script_085:0046",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "With a soft exhale out of my nose, I silently accept the choker.{{TAG_01}}",
+    "jp": "僕は小さく息をつくと、黙ってチョーカーを受け取った。\\p;",
+    "ru": "Я тихонько выдохнул и молча принял чокер.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 46
+  },
+  {
+    "id": "script_085:0047",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I then unfasten my second button and hand it to her in return.{{TAG_01}}",
+    "jp": "それから第二ボタンを外し、代わりに差し出す。\\p;",
+    "ru": "Потом оторвал вторую пуговицу и протянул ей в ответ.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 47
+  },
+  {
+    "id": "script_085:0048",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“Nishijou-kun...”{{TAG_01}}",
+    "jp": "〔美愛〕「西條くん」\\p;",
+    "ru": "〔Миа〕«Нисидзё-кун...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 48
+  },
+  {
+    "id": "script_085:0049",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "A small smile spreads across Mia’s face... and while it may not be the largest smile in the world, I find myself feeling very, very happy.{{TAG_01}}",
+    "jp": "少しだけど、優愛は嬉しそうな顔をした。それを見て、僕も嬉しくなった。\\p;",
+    "ru": "Миа слегка улыбнулась... и хоть улыбка была не самой широкой, мне стало очень-очень радостно.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 49
+  },
+  {
+    "id": "script_085:0050",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "To think that just a stupid button could make her mood do a whole one-eighty like that...{{TAG_01}}",
+    "jp": "僕なんかの第二ボタンだけで、そこまで一喜一憂してくれるなんて。\\p;",
+    "ru": "Подумать только — какая-то дурацкая пуговица заставила её так воспрянуть духом.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 50
+  },
+  {
+    "id": "script_085:0051",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“About that thing you said...”{{TAG_01}}",
+    "jp": "〔拓巳〕「さっきの……」\\p;",
+    "ru": "〔Такуми〕«Насчёт того, что ты говорила...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 51
+  },
+  {
+    "id": "script_085:0052",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“Hm?”{{TAG_01}}",
+    "jp": "〔美愛〕「うん？」\\p;",
+    "ru": "〔Миа〕«А?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 52
+  },
+  {
+    "id": "script_085:0053",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“You said you were feeling frustrated. Well...”{{TAG_01}}",
+    "jp": "〔拓巳〕「悔しい、って言ってたこと、だけど」\\p;",
+    "ru": "〔Такуми〕«Ты говорила, что тебе досадно. Так вот...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 53
+  },
+  {
+    "id": "script_085:0054",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“If I get into the same university as you next year... then we can be together again.”{{TAG_01}}",
+    "jp": "〔拓巳〕「来年、僕が、美愛と同じ大学に入れたら、また……一緒、だから」\\p;",
+    "ru": "〔Такуми〕«Если в следующем году я поступлю в тот же университет, что и ты... то мы снова будем вместе.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 54
+  },
+  {
+    "id": "script_085:0055",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“Wait... what?! Did you say what I think you just said?! Are you gonna go to my college?!”{{TAG_01}}",
+    "jp": "〔美愛〕「え……。そうなの？　わたしと同じ大学、受けるんだ？」\\p;",
+    "ru": "〔Миа〕«Погоди... правда?! Ты правда это сказал?! Ты собираешься в мой универ?!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 55
+  },
+  {
+    "id": "script_085:0056",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...Yeah. That’s the plan.”{{TAG_01}}",
+    "jp": "〔拓巳〕「……そのつもり」\\p;",
+    "ru": "〔Такуми〕«...Ага. Такие планы.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 56
+  },
+  {
+    "id": "script_085:0057",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I had no intention of going to college before.{{TAG_01}}",
+    "jp": "大学なんて、以前は行くつもりはなかった。\\p;",
+    "ru": "Раньше я вообще не собирался ни в какой университет.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 57
+  },
+  {
+    "id": "script_085:0058",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Hell, I thought that just graduating from high school would be a total pain in the ass.{{TAG_01}}",
+    "jp": "高校卒業さえ面倒だと思っていた。\\p;",
+    "ru": "Я и школу-то окончить считал сплошной морокой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 58
+  },
+  {
+    "id": "script_085:0059",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But Mia... She gave me something to shoot for. Something to aspire to.{{TAG_01}}",
+    "jp": "そんな僕に、美愛っていう存在が、目標を与えてくれたんだ。\\p;",
+    "ru": "Но Миа... Она дала мне цель. К чему стремиться.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 59
+  },
+  {
+    "id": "script_085:0060",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And I mean, I’m pretty damn smart, so I’m sure the entrance exams will be baby shit anyway, {{TAG_01}}lol{{TAG_02}}.{{TAG_03}}",
+    "jp": "まあ、僕は頭はいいから、入試についてはきっと楽勝だろうね\\c:$W(45);ｗ\\c:0;\\p;",
+    "ru": "Впрочем, я же головастый, так что экзамены для меня — раз плюнуть, {{TAG_01}}лол{{TAG_02}}.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 60
+  },
+  {
+    "id": "script_085:0061",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“Hmph... Well, that’s news to me. Why the heck did you keep it a secret?”{{TAG_01}}",
+    "jp": "〔美愛〕「ふーん、初めて聞いた。なんでナイショにしてたの？」\\p;",
+    "ru": "〔Миа〕«Хм... Впервые об этом слышу. И зачем ты всё скрывал?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 61
+  },
+  {
+    "id": "script_085:0062",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Wh—?! Why’s she being so aggro all of a sudden?!{{TAG_01}}",
+    "jp": "って、なんで責められてるんだ……！？\\p;",
+    "ru": "А?! Чего это она вдруг наезжает...!?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 62
+  },
+  {
+    "id": "script_085:0063",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“Well, whatever.”{{TAG_01}}",
+    "jp": "〔美愛〕「ま、いいけど」\\p;",
+    "ru": "〔Миа〕«Ну, ладно.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 63
+  },
+  {
+    "id": "script_085:0064",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“I’m really happy to hear that.”{{TAG_01}}",
+    "jp": "〔美愛〕「嬉しかったし」\\p;",
+    "ru": "〔Миа〕«Я всё равно рада.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 64
+  },
+  {
+    "id": "script_085:0065",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "{{TAG_01}}Epic{{TAG_02}} {{TAG_03}}tsundere{{TAG_04}} routine {{TAG_05}}lololol{{TAG_06}}{{TAG_07}}",
+    "jp": "\\c:$W(45);ツンデレ\\c:0;\\c:$W(46);乙\\c:0;\\c:$W(47);ｗｗｗ\\c:0;\\p;",
+    "ru": "{{TAG_01}}Классическая{{TAG_02}} {{TAG_03}}цундэрэ{{TAG_04}}-рутина, {{TAG_05}}лол{{TAG_06}}{{TAG_07}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(46);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\c:$W(45);",
+      "{{TAG_04}}": "\\c:0;",
+      "{{TAG_05}}": "\\c:$W(47);",
+      "{{TAG_06}}": "\\c:0;",
+      "{{TAG_07}}": "\\p;"
+    },
+    "line": 65
+  },
+  {
+    "id": "script_085:0066",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“Welp.”{{TAG_01}}",
+    "jp": "〔美愛〕「じゃあ、西條くん」\\p;",
+    "ru": "〔Миа〕«Ну, тогда, Нисидзё-кун.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 66
+  },
+  {
+    "id": "script_085:0067",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“You better make good on that, Nishijou-kun, because it’s a promise.”{{TAG_01}}",
+    "jp": "〔美愛〕「きっと、迎えに来てね」\\p;",
+    "ru": "〔Миа〕«Обязательно приходи за мной — это же обещание.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 67
+  },
+  {
+    "id": "script_085:0068",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“I’ll be waiting, you hear me?”{{TAG_01}}",
+    "jp": "〔美愛〕「わたし、待ってるから」\\p;",
+    "ru": "〔Миа〕«Я буду ждать.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 68
+  },
+  {
+    "id": "script_085:0069",
+    "file": "CHLCC_YU09B.scx",
+    "speaker_en": "Mia",
+    "speaker_jp": "美愛",
+    "en": "〔Mia〕“And if you don’t show up real quick, I’ll come and get you myself!”{{TAG_01}}",
+    "jp": "〔美愛〕「もし、来てくれなかったら、わたしの方から、捜しに行っちゃうよ」\\p;",
+    "ru": "〔Миа〕«А если не придёшь, я сама за тобой приду!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 69
+  }
 ]

@@ -395,6 +395,9 @@ def build_scripts(rep: Report, charset: set[str], wt: C.WidthTable, compile_: bo
                     reason = f"too long ({len(ru_key)} chars, looks like a definition)"
                 elif ru_key[0] not in tips_allowed:
                     reason = f"first char {ru_key[0]!r} is not in the sort string"
+                elif any(ch not in tips_allowed for ch in ru_key):
+                    bad = sorted({ch for ch in ru_key if ch not in tips_allowed})
+                    reason = f"chars not in the sort string: {bad!r}"
                 if reason:
                     rep.warn(rec["id"], f"tips sort key replaced with English key: {reason}")
                     rep.stats["script_fallback"] += 1
@@ -520,8 +523,9 @@ def main():
     print("[1/4] validating script lines ...")
     build_scripts(rep, charset, wt, compile_=not args.no_compile)
     print("[2/4] updating UI Lua strings ...")
+    _ts, _tc, _tm = C.ru_tips_sort()
     C.write_tips_lua()
-    print("  lua: profiles/chlcc/tipssystem.lua: extended SortCategoryMapping written (210 entries)")
+    print(f"  lua: profiles/chlcc/tipssystem.lua: extended SortCategoryMapping written ({len(_tm)} entries)")
     rewrite_ui(ui, rep, charset)
     print("[3/4] updating subtitles ...")
     rewrite_subtitles(subs, rep, charset)

@@ -21,3 +21,6 @@ venv/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# proofreading checkpoints (local progress, not committed)
+tools/proofread_checkpoint*.jsonl

@@ -1,1855 +1,1855 @@
 [
- {
-  "id": "script_078:0000",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The following morning, I found myself gazing up at the blue sky above.{{TAG_01}}",
-  "jp": "翌朝。\\p;",
-  "ru": "На следующее утро я стоял, глядя вверх на голубое небо.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 0
- },
- {
-  "id": "script_078:0001",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I let out a nice, big sigh.{{TAG_01}}",
-  "jp": "青空を見上げて、僕はため息をついていた。\\p;",
-  "ru": "Я смачно, от души вздохнул.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 1
- },
- {
-  "id": "script_078:0002",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "That blue was so clear and pure...{{TAG_01}}",
-  "jp": "空は突き抜けるように青い。\\p;",
-  "ru": "Это небо было таким чистым и ясным…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 2
- },
- {
-  "id": "script_078:0003",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But since my vision was still a little fuzzy, I struggled to take it all in.{{TAG_01}}",
-  "jp": "でも、目がかすんでいて、その青さもはっきりとは見えない。\\p;",
-  "ru": "Но глаза всё ещё слегка расплывались, и я никак не мог разглядеть эту синеву.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 3
- },
- {
-  "id": "script_078:0004",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I pressed my fingers gently against my eyelids and began to massage my eyes.{{TAG_01}}",
-  "jp": "指でまぶた越しに眼球をグリグリと押し、マッサージをしてみる。\\p;",
-  "ru": "Я мягко надавил пальцами сквозь веки на глазные яблоки и принялся их массировать.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 4
- },
- {
-  "id": "script_078:0005",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Nishijou-kun.”{{TAG_01}}",
-  "jp": "〔優愛〕「西條くん」\\p;",
-  "ru": "〔Юа〕«Нисидзё-кун.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 5
- },
- {
-  "id": "script_078:0006",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The door to my {{TAG_01}}base{{TAG_02}} opened, and Yua appeared from inside the container.{{TAG_03}}",
-  "jp": "\\c:$W(45);ベース\\c:0;の扉が開いて、中から優愛が顔を見せた。\\p;",
-  "ru": "Дверь моего {{TAG_01}}бейса{{TAG_02}} отворилась, и из контейнера показалась Юа.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 6
- },
- {
-  "id": "script_078:0007",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Good... morning.”{{TAG_01}}",
-  "jp": "〔優愛〕「おはよう……ございます」\\p;",
-  "ru": "〔Юа〕«Доброе… утро.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 7
- },
- {
-  "id": "script_078:0008",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Yeah.”{{TAG_01}}",
-  "jp": "〔拓巳〕「うん……」\\p;",
-  "ru": "〔Такуми〕«Ага…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 8
- },
- {
-  "id": "script_078:0009",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Wait, your clothes...”{{TAG_01}}",
-  "jp": "〔拓巳〕「着替えたの……？」\\p;",
-  "ru": "〔Такуми〕«Постой, ты переоделась…?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 9
- },
- {
-  "id": "script_078:0010",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“I decided to give the method Sakihata-san taught me a little test run.”{{TAG_01}}",
-  "jp": "〔優愛〕「以前、咲畑さんに教えてもらった方法を試してみたんです」\\p;",
-  "ru": "〔Юа〕«Я решила немного испробовать способ, которому меня научила Сакихата-сан.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 10
- },
- {
-  "id": "script_078:0011",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“So today’s outfit is one I realbooted. Quite convincing, isn’t it?”{{TAG_01}}",
-  "jp": "〔優愛〕「リアルブート。うまく再現できたと思いませんか？」\\p;",
-  "ru": "〔Юа〕«Так что сегодняшний наряд я риалбутила. Убедительно вышло, правда?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 11
- },
- {
-  "id": "script_078:0012",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Yua smiled and spun around.{{TAG_01}}",
-  "jp": "優愛は微笑んで、その場でくるりと回って見せた。\\p;",
-  "ru": "Юа улыбнулась и крутанулась на месте.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 12
- },
- {
-  "id": "script_078:0013",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The hem of her skirt swayed gently.{{TAG_01}}",
-  "jp": "長いスカートの裾が、ふわりと揺れて。\\p;",
-  "ru": "Подол её длинной юбки мягко колыхнулся.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 13
- },
- {
-  "id": "script_078:0014",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Oh no...!”{{TAG_01}}",
-  "jp": "〔優愛〕「あら……？」\\p;",
-  "ru": "〔Юа〕«Ой…!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 14
- },
- {
-  "id": "script_078:0015",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But before she could complete the full spin, her footing became unsteady.{{TAG_01}}",
-  "jp": "一回転し終わる前に、優愛の足許がふらついた。\\p;",
-  "ru": "Но не успела она завершить оборот, как её пошатнуло.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 15
- },
- {
-  "id": "script_078:0016",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Realizing she was about to fall, I hurriedly reached out my hand to catch her.{{TAG_01}}",
-  "jp": "転びそうになるのを見て、僕は慌てて手を差し伸べる。\\p;",
-  "ru": "Увидев, что она вот-вот упадёт, я поспешно протянул руку, чтобы её подхватить.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 16
- },
- {
-  "id": "script_078:0017",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Yua quickly grabbed on, stopping herself from beefing it. She smiled bashfully.{{TAG_01}}",
-  "jp": "優愛はその手につかまり、苦笑した。\\p;",
-  "ru": "Юа быстро ухватилась за неё и удержалась. Она смущённо улыбнулась.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 17
- },
- {
-  "id": "script_078:0018",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Sorry about that... I suppose I’m still as clumsy as ever, huh?”{{TAG_01}}",
-  "jp": "〔優愛〕「すみません。相変わらずわたし、鈍臭いですね」\\p;",
-  "ru": "〔Юа〕«Простите… Похоже, я всё такая же неуклюжая.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 18
- },
- {
-  "id": "script_078:0019",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“I... didn’t get a lot of sleep last night...”{{TAG_01}}",
-  "jp": "〔優愛〕「すごく、寝不足で……」\\p;",
-  "ru": "〔Юа〕«Я… почти не спала сегодня ночью…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 19
- },
- {
-  "id": "script_078:0020",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Same here...”{{TAG_01}}",
-  "jp": "〔拓巳〕「僕も」\\p;",
-  "ru": "〔Такуми〕«Я тоже…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 20
- },
- {
-  "id": "script_078:0021",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Yua had stayed the night last night.{{TAG_01}}",
-  "jp": "優愛は昨日、ここに泊まっていったんだ。\\p;",
-  "ru": "Юа осталась у меня ночевать.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 21
- },
- {
-  "id": "script_078:0022",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "As for what exactly that’d entailed... Well, use your imagination. Fuhihi.{{TAG_01}}",
-  "jp": "それがなにを意味するか……後は分かるな？　ふひひ。\\p;",
-  "ru": "А что именно это значило… Ну, сами догадайтесь. Фухихи.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 22
- },
- {
-  "id": "script_078:0023",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“I would just like to say... yesterday’s {{TAG_01}}Blood Tune{{TAG_02}} watch party was so much fun!”{{TAG_03}}",
-  "jp": "〔優愛〕「昨日の、\\c:$W(45);ブラチュー\\c:0;マラソン鑑賞、楽しかったですね」\\p;",
-  "ru": "〔Юа〕«Хочу сказать… вчерашний марафон {{TAG_01}}Blood Tune{{TAG_02}} был таким весёлым!»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 23
- },
- {
-  "id": "script_078:0024",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...Okay, yeah, we’d spent the entire night marathoning {{TAG_01}}Blood Tune{{TAG_02}} from start to finish. What of it?{{TAG_03}}",
-  "jp": "……ええ、徹夜してふたりで、\\c:$W(45);ブラチュー\\c:0;を第１話からぶっ通しで見てましたよ。それがなにか？\\p;",
-  "ru": "…Ага, мы всю ночь напролёт гнали {{TAG_01}}Blood Tune{{TAG_02}} с первой до последней серии. И что с того?{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 24
- },
- {
-  "id": "script_078:0025",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "For a virgin such as myself, finding the courage to do anything beyond a kiss was a fucking <i_block>Herculean</i_block> task, dammit!{{TAG_01}}",
-  "jp": "童貞がキスから先へ踏み込むには、全宇宙の命運を懸けるほどの勇気が必要なんだよ、クソッ！\\p;",
-  "ru": "Для такого девственника, как я, набраться храбрости шагнуть дальше поцелуя — это, блядь, <i_block>подвиг Геракла</i_block>!{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 25
- },
- {
-  "id": "script_078:0026",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I’d figured a hardcore sadist {{TAG_01}}grill{{TAG_02}} like her would’ve taken the lead, so I just sat there waiting for it like a dumbass. FML.{{TAG_03}}",
-  "jp": "“ドＳおねいさん”なだけに、優愛の方から誘ってきてくれるかと期待していた僕は、死ねばいいのに。\\p;",
-  "ru": "Я-то думал, что такая матёрая садистка-{{TAG_01}}тян{{TAG_02}} сама меня соблазнит, и сидел ждал, как дебил. Мне бы сдохнуть.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 26
- },
- {
-  "id": "script_078:0027",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And if that hadn’t already been bad enough, Erin’s dumbass had kept popping up on the screen over and over again during each episode with her shitty commentary, so there hadn’t been a chance for the mood to turn sexy anyway. So yeah, DOA.{{TAG_01}}",
-  "jp": "そもそも\\c:$W(45);ブラチュー\\c:0;鑑賞中、いちいち画面内にエリンが現れてどうでもいい解説を入れてくるという余計なことをしてくれたので、エッチな雰囲気になんてなるわけがないんだ。\\p;",
-  "ru": "И этого было мало: этот придурок Эрин то и дело выскакивала на экране в каждой серии со своими дурацкими комментариями, так что эротической атмосфере взяться было неоткуда. Короче, дело сдохло.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 27
- },
- {
-  "id": "script_078:0028",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>Damn</i_block> <i_block>you,</i_block> <i_block>Erin...</i_block> <i_block>One</i_block> <i_block>day,</i_block> <i_block>I’ll</i_block> <i_block>get</i_block> <i_block>my</i_block> <i_block>revenge</i_block> <i_block>on</i_block> <i_block>you</i_block> <i_block>by</i_block> <i_block>forcing</i_block> <i_block>you</i_block> <i_block>to</i_block> <i_block>wear</i_block> <i_block>a</i_block> <i_block>pair</i_block> <i_block>of</i_block> <i_block>polka-dot</i_block> <i_block>panties...</i_block> <i_block>Just</i_block> <i_block>you</i_block> <i_block>wait...!</i_block>{{TAG_01}}",
-  "jp": "エリンのクソめ、いつか水玉パンツを穿かせてやる。覚えてろ。\\p;",
-  "ru": "<i_block>Да</i_block> <i_block>пошла</i_block> <i_block>ты,</i_block> <i_block>Эрин...</i_block> <i_block>Однажды</i_block> <i_block>я</i_block> <i_block>тебе</i_block> <i_block>всё</i_block> <i_block>равно</i_block> <i_block>отомщу —</i_block> <i_block>заставлю</i_block> <i_block>тебя</i_block> <i_block>напялить</i_block> <i_block>трусы</i_block> <i_block>в</i_block> <i_block>горошек...</i_block> <i_block>Просто</i_block> <i_block>ты</i_block> <i_block>ещё</i_block> <i_block>об</i_block> <i_block>этом</i_block> <i_block>не</i_block> <i_block>догадываешься...</i_block> <i_block>Вот увидишь...!</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 28
- },
- {
-  "id": "script_078:0029",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Despite the missed opportunities, though, rewatching {{TAG_01}}Blood Tune{{TAG_02}} from the start had definitely had some positives.{{TAG_03}}",
-  "jp": "ただ、\\c:$W(45);ブラチュー\\c:0;を第１話から改めて見たことには、意義があった。\\p;",
-  "ru": "И всё же, несмотря на упущенные возможности, пересмотр {{TAG_01}}Blood Tune{{TAG_02}} с самого начала определённо дал свои плюсы.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 29
- },
- {
-  "id": "script_078:0030",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Mainly, it’d made me realize something.{{TAG_01}}",
-  "jp": "僕は、気付いたんだ。\\p;",
-  "ru": "Главное — он заставил меня кое-что понять.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 30
- },
- {
-  "id": "script_078:0031",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Yua, I was thinking about what you said yesterday.”{{TAG_01}}",
-  "jp": "〔拓巳〕「昨日、優愛はこう言ってたよね」\\p;",
-  "ru": "〔Такуми〕«Юа, я тут думал о том, что ты вчера сказала.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 31
- },
- {
-  "id": "script_078:0032",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“How because you’re a fan of {{TAG_01}}Blood Tune{{TAG_02}} and therefore Seira, for just a brief moment, you hesitated to kill her.”{{TAG_03}}",
-  "jp": "〔拓巳〕「\\c:$W(45);ブラチュー\\c:0;ファンで、星来ファンだった自分は、星来を殺すことを一瞬でも\\rs;躊躇\\rt;ためら\\re;ってしまった、って」\\p;",
-  "ru": "〔Такуми〕«Что, мол, будучи фанаткой {{TAG_01}}Blood Tune{{TAG_02}} и, значит, Сэйры, ты хоть на миг, но поколебалась её убивать.»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 32
- },
- {
-  "id": "script_078:0033",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Yes... That did happen.”{{TAG_01}}",
-  "jp": "〔優愛〕「……はい」\\p;",
-  "ru": "〔Юа〕«Да… Всё так и было.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 33
- },
- {
-  "id": "script_078:0034",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“When you said that, it was almost as if you were echoing my own thoughts right back to me.”{{TAG_01}}",
-  "jp": "〔拓巳〕「そのとき、僕は、まるで自分のことを言われたような気がしたんだ」\\p;",
-  "ru": "〔Такуми〕«Когда ты это сказала, мне показалось, будто ты озвучила мои собственные мысли.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 34
- },
- {
-  "id": "script_078:0035",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“I’m sorry, what do you mean?”{{TAG_01}}",
-  "jp": "〔優愛〕「どういうことですか？」\\p;",
-  "ru": "〔Юа〕«Простите, что вы имеете в виду?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 35
- },
- {
-  "id": "script_078:0036",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...”{{TAG_01}}",
-  "jp": "〔拓巳〕「…………」\\p;",
-  "ru": "〔Такуми〕«…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 36
- },
- {
-  "id": "script_078:0037",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "That was it... I...{{TAG_01}}",
-  "jp": "そう、僕は――\\p;",
-  "ru": "Вот именно… Я…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 37
- },
- {
-  "id": "script_078:0038",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I can’t kill Seira either.”{{TAG_01}}",
-  "jp": "〔拓巳〕「僕も、星来を殺せない」\\p;",
-  "ru": "〔Такуми〕«Я тоже не могу убить Сэйру.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 38
- },
- {
-  "id": "script_078:0039",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I know I keep saying how I want to excise the {{TAG_01}}otaku{{TAG_02}} side of myself, how I want to become a {{TAG_03}}normie{{TAG_04}}, and how I’m not opposed to killing Seira... but...”{{TAG_05}}",
-  "jp": "〔拓巳〕「口では、\\c:$W(45);脱オタ\\c:0;とか、目指せ\\c:$W(46);リア充\\c:0;とか言ってるし、星来を殺すことにも反対しなかった。でも――」\\p;",
-  "ru": "〔Такуми〕«Я вроде бы всё говорю, что хочу вытравить из себя {{TAG_01}}отаку{{TAG_02}}, стать {{TAG_03}}нормисом{{TAG_04}}, и что не против убить Сэйру… но…»{{TAG_05}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\c:$W(46);",
-   "{{TAG_04}}": "\\c:0;",
-   "{{TAG_05}}": "\\p;"
-  },
-  "line": 39
- },
- {
-  "id": "script_078:0040",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Deep down...”{{TAG_01}}",
-  "jp": "〔拓巳〕「心の底では、僕は……」\\p;",
-  "ru": "〔Такуми〕«В глубине души...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 40
- },
- {
-  "id": "script_078:0041",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“At my very core itself...”{{TAG_01}}",
-  "jp": "〔拓巳〕「僕の本質は……」\\p;",
-  "ru": "〔Такуми〕«В самой моей сути...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 41
- },
- {
-  "id": "script_078:0042",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...I’m still an otaku through and through.”{{TAG_01}}",
-  "jp": "〔拓巳〕「どこまでも、オタなんだ……」\\p;",
-  "ru": "〔Такуми〕«...я всё равно до мозга костей отаку.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 42
- },
- {
-  "id": "script_078:0043",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "For reasons I couldn’t hope to fathom, when those words left my lips, I found myself bursting into tears.{{TAG_01}}",
-  "jp": "なぜだろう。気が付けば、涙が溢れていた。\\p;",
-  "ru": "Не знаю почему, но когда эти слова слетели с моих губ, я вдруг разрыдался.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 43
- },
- {
-  "id": "script_078:0044",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Were they tears of sadness? Frustration? Loneliness?{{TAG_01}}",
-  "jp": "悲しいのかな？　悔しいのかな？　寂しいのかな？\\p;",
-  "ru": "Слёзы печали? Досады? Одиночества?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 44
- },
- {
-  "id": "script_078:0045",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Memories of Seira flickered through my mind like a film reel.{{TAG_01}}",
-  "jp": "星来との想い出が、脳裏を走馬燈のように流れていく。\\p;",
-  "ru": "Воспоминания о Сэйре понеслись в голове, как киноплёнка.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 45
- },
- {
-  "id": "script_078:0046",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Oh... I understood now... I...{{TAG_01}}",
-  "jp": "ああ……僕は……\\p;",
-  "ru": "Ах... теперь я понял... я...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 46
- },
- {
-  "id": "script_078:0047",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I love {{TAG_01}}Blood Tune{{TAG_02}} and Seira with all my heart...”{{TAG_03}}",
-  "jp": "〔拓巳〕「\\c:$W(45);ブラチュー\\c:0;と星来が、こんなにも、好きなんだ」\\p;",
-  "ru": "〔Такуми〕«Я люблю {{TAG_01}}Blood Tune{{TAG_02}} и Сэйру всем сердцем...»{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 47
- },
- {
-  "id": "script_078:0048",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I love them... because they were the only things keeping me going!”{{TAG_01}}",
-  "jp": "〔拓巳〕「だって、ずっと、僕の心の支えだったんだよ！？」\\p;",
-  "ru": "〔Такуми〕«Я люблю их... ведь только они поддерживали меня всё это время!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 48
- },
- {
-  "id": "script_078:0049",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“For so long, all I knew was solitude, emptiness, and a never-ending stream of terror that kept knocking me down again and again...”{{TAG_01}}",
-  "jp": "〔拓巳〕「ひたすら孤独で、寂しくて、恐ろしいことにばっかり直面してた」\\p;",
-  "ru": "〔Такуми〕«Так долго я знал лишь одиночество, пустоту и бесконечный ужас, который раз за разом сбивал меня с ног...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 49
- },
- {
-  "id": "script_078:0050",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“The only reason I was able to stay sane through all that... was Seira!”{{TAG_01}}",
-  "jp": "〔拓巳〕「そんな僕が、正気でいられたのは、星来のおかげなんだ……！」\\p;",
-  "ru": "〔Такуми〕«Единственное, что не давало мне сойти с ума... была Сэйра!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 50
- },
- {
-  "id": "script_078:0051",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Those memories... they’re precious to me... I can’t bring myself... to throw them away...!”{{TAG_01}}",
-  "jp": "〔拓巳〕「そんな大切な想い出を、切り捨てることなんて……できないよ……！」\\p;",
-  "ru": "〔Такуми〕«Эти воспоминания... они мне дороги... я не могу... выбросить их...!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 51
- },
- {
-  "id": "script_078:0052",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“There, there... Don’t cry...”{{TAG_01}}",
-  "jp": "〔優愛〕「泣かないで……」\\p;",
-  "ru": "〔Юа〕«Ну, ну... не плачь...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 52
- },
- {
-  "id": "script_078:0053",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "In an attempt to soothe me, Yua brought her hand to my head and stroked it.{{TAG_01}}",
-  "jp": "優愛が、僕の頭をあやすように撫でてくれた。\\p;",
-  "ru": "Чтобы успокоить меня, Юа положила руку мне на голову и погладила.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 53
- },
- {
-  "id": "script_078:0054",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "With her touch, I could feel myself calming down a little.{{TAG_01}}",
-  "jp": "そのおかげで、少し落ち着くことができた。\\p;",
-  "ru": "От её прикосновения я почувствовал, что немного успокаиваюсь.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 54
- },
- {
-  "id": "script_078:0055",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“I believe... I finally understand now.”{{TAG_01}}",
-  "jp": "〔優愛〕「でも、これでやっと、分かりました」\\p;",
-  "ru": "〔Юа〕«Кажется... теперь я наконец поняла.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 55
- },
- {
-  "id": "script_078:0056",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Huh...? Understand... what...?”{{TAG_01}}",
-  "jp": "〔拓巳〕「分かったって、なにが……？」\\p;",
-  "ru": "〔Такуми〕«А...? Поняла... что...?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 56
- },
- {
-  "id": "script_078:0057",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“The enigmatic nature of this world.”{{TAG_01}}",
-  "jp": "〔優愛〕「この世界の謎が」\\p;",
-  "ru": "〔Юа〕«Загадку этого мира.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 57
- },
- {
-  "id": "script_078:0058",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "A soft smile rose to her lips, bringing me comfort and granting me salvation from my sorrow.{{TAG_01}}",
-  "jp": "優愛が優しく笑いかけてくれることが、僕には救いになる。\\p;",
-  "ru": "Мягкая улыбка на её губах утешала меня и спасала от печали.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 58
- },
- {
-  "id": "script_078:0059",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“There’s a reason we could never reach Seira-chan... Simply put...”{{TAG_01}}",
-  "jp": "〔優愛〕「わたしたちが、星来ちゃんに手も足も出なかったのには、理由があったんです。つまり――」\\p;",
-  "ru": "〔Юа〕«То, что мы не могли добраться до Сэйры-тян, имело причину. Проще говоря...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 59
- },
- {
-  "id": "script_078:0060",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“...it isn’t what you wished for, Nishijou-kun.”{{TAG_01}}",
-  "jp": "〔優愛〕「“西條くんがそれを望んでいなかった”」\\p;",
-  "ru": "〔Юа〕«...это не то, чего ты желал, Нисидзё-кун.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 60
- },
- {
-  "id": "script_078:0061",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“For the real thing that you, the progenitor of this image world, want most... is to protect her.”{{TAG_01}}",
-  "jp": "〔優愛〕「この心象世界の主である西條くんは、必死に、星来ちゃんを守っていたんですよ」\\p;",
-  "ru": "〔Юа〕«Ведь на самом деле ты, создатель этого мира образов, больше всего хочешь защитить её.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 61
- },
- {
-  "id": "script_078:0062",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I wanted... to protect her...?{{TAG_01}}",
-  "jp": "僕が……守っていた……。\\p;",
-  "ru": "Я хотел... защитить её...?{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 62
- },
- {
-  "id": "script_078:0063",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“The way she kept appearing and disappearing...”{{TAG_01}}",
-  "jp": "〔優愛〕「星来ちゃんが神出鬼没なのも」\\p;",
-  "ru": "〔Юа〕«То, что она то появлялась, то исчезала...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 63
- },
- {
-  "id": "script_078:0064",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“The way that, no matter how much you called out to her, she never answered...”{{TAG_01}}",
-  "jp": "〔優愛〕「西條くんがどれだけ呼んでも、現れてくれないのも」\\p;",
-  "ru": "〔Юа〕«То, что сколько бы ты её ни звал, она не отвечала...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 64
- },
- {
-  "id": "script_078:0065",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Even the invisible attacks.”{{TAG_01}}",
-  "jp": "〔優愛〕「あの“見えない攻撃”も」\\p;",
-  "ru": "〔Юа〕«Даже те невидимые атаки.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 65
- },
- {
-  "id": "script_078:0066",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“All of these things were yet another facet of the delusion you wished for, Nishijou-kun.”{{TAG_01}}",
-  "jp": "〔優愛〕「西條くんの望んだ、妄想」\\p;",
-  "ru": "〔Юа〕«Всё это — ещё одна грань заблуждения, которого ты пожелал, Нисидзё-кун.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 66
- },
- {
-  "id": "script_078:0067",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“It all follows, meeting at that one conclusion.”{{TAG_01}}",
-  "jp": "〔優愛〕「そういうことだったんですよ」\\p;",
-  "ru": "〔Юа〕«Всё сходится к одному выводу.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 67
- },
- {
-  "id": "script_078:0068",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Seira was a projection of my own psyche.{{TAG_01}}",
-  "jp": "星来は、僕自身の心の投影。\\p;",
-  "ru": "Сэйра была проекцией моего собственного разума.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 68
- },
- {
-  "id": "script_078:0069",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I should have taken the time to think about what everything around me truly meant.{{TAG_01}}",
-  "jp": "その意味を、もっときちんと考えるべきだったんだ。\\p;",
-  "ru": "Мне стоило как следует подумать, что на самом деле означает всё вокруг.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 69
- },
- {
-  "id": "script_078:0070",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But I’d chosen to forget all that... I’d rejected who I was, and instead focused everything I had into becoming a {{TAG_01}}normie{{TAG_02}} instead.{{TAG_03}}",
-  "jp": "でも僕は、その事実を忘れて、これまでの僕を否定して、\\c:$W(45);リア充\\c:0;になんかなろうとしてた。\\p;",
-  "ru": "Но я предпочёл забыть об этом... отверг себя прежнего и вместо этого пытался стать {{TAG_01}}нормисом{{TAG_02}}.{{TAG_03}}",
-  "tags": {
-   "{{TAG_01}}": "\\c:$W(45);",
-   "{{TAG_02}}": "\\c:0;",
-   "{{TAG_03}}": "\\p;"
-  },
-  "line": 70
- },
- {
-  "id": "script_078:0071",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I had been pretending to be someone I wasn’t.{{TAG_01}}",
-  "jp": "僕は僕を偽ろうとしていた。\\p;",
-  "ru": "Я притворялся кем-то, кем не был.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 71
- },
- {
-  "id": "script_078:0072",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I’d been punching way above my weight class, acting bigger than I was... and I’d let it go to my head.{{TAG_01}}",
-  "jp": "背伸びして、調子に乗って――\\p;",
-  "ru": "Я тянулся выше головы, корчил из себя больше, чем есть... и зазнался.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 72
- },
- {
-  "id": "script_078:0073",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Back when I’d stood at the heart of Shibuya, there had been something I’d screamed out toward all the people who had been bearing down on me.{{TAG_01}}",
-  "jp": "かつて僕は、渋谷の中心でこう叫んだ。\\p;",
-  "ru": "Когда-то, в самом центре Сибуи, я прокричал всем, кто на меня наседал.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 73
- },
- {
-  "id": "script_078:0074",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "“I won’t let other people like you all decide who I am!”{{TAG_01}}",
-  "jp": "“他人に、僕っていう人間を決めさせない”\\p;",
-  "ru": "«Не позволю таким, как вы, решать, кто я!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 74
- },
- {
-  "id": "script_078:0075",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "“I’ll decide what I really am!”{{TAG_01}}",
-  "jp": "“僕の本質は、僕が決める”\\p;",
-  "ru": "«Мою суть определяю я!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 75
- },
- {
-  "id": "script_078:0076",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But the reality was... all I’d actually been doing...{{TAG_01}}",
-  "jp": "だけど、僕がやろうとしていたのは。\\p;",
-  "ru": "Но на самом деле... всё, что я делал...{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 76
- },
- {
-  "id": "script_078:0077",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...was punching above my weight class like I said... and denying all the parts of myself I didn’t like...{{TAG_01}}",
-  "jp": "背伸びして、自分の嫌いな部分を否定して。\\p;",
-  "ru": "«...это тянулся выше головы, как я и сказал... и отрицал всё в себе, что мне не нравилось...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 77
- },
- {
-  "id": "script_078:0078",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "...only to drift further and further away from who I really was.{{TAG_01}}",
-  "jp": "結果的に、本質から遠ざかることだった。\\p;",
-  "ru": "«...только всё дальше уходил от того, кем был на самом деле.»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 78
- },
- {
-  "id": "script_078:0079",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I’d put a label on myself, rejected it, then tried to replace it with one that had been even further from who I really was.{{TAG_01}}",
-  "jp": "自分にレッテルを貼って、そのレッテルを否定することで、本質とはほど遠い新しいレッテルを貼ろうとしていた。\\p;",
-  "ru": "Я навесил на себя ярлык, отверг его и попытался заменить другим, ещё более далёким от моей сути.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 79
- },
- {
-  "id": "script_078:0080",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Maybe that was why Seira and Erin had appeared before me—to tell me I’d been making a mistake.{{TAG_01}}",
-  "jp": "星来やエリンは、そんな僕に、“お前は間違ってるぞ”と伝えるために現れたのかもしれない。\\p;",
-  "ru": "Может, поэтому Сэйра и Эрин и явились ко мне — сказать, что я ошибаюсь.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 80
- },
- {
-  "id": "script_078:0081",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Hey, Yua...? What do I do...? What should I do...?”{{TAG_01}}",
-  "jp": "〔拓巳〕「ねえ、優愛……。どうしよう……。僕は、どうしたらいい？」\\p;",
-  "ru": "〔Такуми〕«Эй, Юа…? Что мне делать…? Как мне быть…?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 81
- },
- {
-  "id": "script_078:0082",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I can’t kill Seira... and I don’t want anyone else to do it, either...”{{TAG_01}}",
-  "jp": "〔拓巳〕「僕は、星来を、殺せないし、みんなにも、殺してほしくないんだ……」\\p;",
-  "ru": "〔Такуми〕«Я не могу убить Сэйру… и никому другому тоже не позволю…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 82
- },
- {
-  "id": "script_078:0083",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I didn’t even realize that was how I really felt until now...”{{TAG_01}}",
-  "jp": "〔拓巳〕「しかも、そう思っていることを、自覚さえできてなかった……」\\p;",
-  "ru": "〔Такуми〕«Да я до сих пор и не понимал, что чувствую на самом деле…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 83
- },
- {
-  "id": "script_078:0084",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“If I’d just been strong enough, none of this would have happened...”{{TAG_01}}",
-  "jp": "〔拓巳〕「僕がしっかりしていれば、こんなことには、ならなかったのに……」\\p;",
-  "ru": "〔Такуми〕«Будь я хоть чуть посильнее, ничего бы этого не случилось…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 84
- },
- {
-  "id": "script_078:0085",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“...You know, I admire you, Nishijou-kun.”{{TAG_01}}",
-  "jp": "〔優愛〕「立派ですよ」\\p;",
-  "ru": "〔Юа〕«…Знаете, Нисидзё-кун, я вами восхищаюсь».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 85
- },
- {
-  "id": "script_078:0086",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Yua took my hands in hers.{{TAG_01}}",
-  "jp": "優愛が手を握ってくれる。\\p;",
-  "ru": "Юа взяла меня за руки.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 86
- },
- {
-  "id": "script_078:0087",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Then, she gently wiped away my tears with a sweet-smelling handkerchief.{{TAG_01}}",
-  "jp": "僕の涙を、いい匂いがするハンカチで拭ってくれた。\\p;",
-  "ru": "Потом она бережно вытерла мои слёзы платком с приятным запахом.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 87
- },
- {
-  "id": "script_078:0088",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“It is genuinely admirable that you’ve found all this within yourself.”{{TAG_01}}",
-  "jp": "〔優愛〕「それに気付けた西條くんは、立派です」\\p;",
-  "ru": "〔Юа〕«То, что вы отыскали всё это в себе, поистине достойно уважения».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 88
- },
- {
-  "id": "script_078:0089",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Sorting through your own emotions is no easy feat. Not at all.”{{TAG_01}}",
-  "jp": "〔優愛〕「自分の中にある色々な感情を整理するのは、とても大変で」\\p;",
-  "ru": "〔Юа〕«Разобраться в собственных чувствах — задача не из простых. Совсем не из простых».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 89
- },
- {
-  "id": "script_078:0090",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“There are truths within all of us that are incredibly difficult to face.”{{TAG_01}}",
-  "jp": "〔優愛〕「認めたくないことだって、あるのに」\\p;",
-  "ru": "〔Юа〕«В каждом из нас есть истины, взглянуть на которые невыносимо тяжело».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 90
- },
- {
-  "id": "script_078:0091",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“But you faced them all the same. Be proud of that.”{{TAG_01}}",
-  "jp": "〔優愛〕「よく頑張りましたね」\\p;",
-  "ru": "〔Юа〕«Но вы всё равно взглянули им в лицо. Гордитесь этим».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 91
- },
- {
-  "id": "script_078:0092",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...”{{TAG_01}}",
-  "jp": "〔拓巳〕「…………」\\p;",
-  "ru": "〔Такуми〕«…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 92
- },
- {
-  "id": "script_078:0093",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“If you can face the truth, Nishijou-kun... then you have nothing to worry about.”{{TAG_01}}",
-  "jp": "〔優愛〕「認めることができたなら、もう、なにも心配はないはずです」\\p;",
-  "ru": "〔Юа〕«Если вы сумели признать правду, Нисидзё-кун… то беспокоиться больше не о чем».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 93
- },
- {
-  "id": "script_078:0094",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“If erasing Seira-chan is out of the question...”{{TAG_01}}",
-  "jp": "〔優愛〕「星来ちゃんを消すのが無理なら――」\\p;",
-  "ru": "〔Юа〕«Если стереть Сэйру-тян невозможно…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 94
- },
- {
-  "id": "script_078:0095",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Perhaps you should accept her instead.”{{TAG_01}}",
-  "jp": "〔優愛〕「受け入れましょう」\\p;",
-  "ru": "〔Юа〕«Тогда, быть может, стоит её принять».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 95
- },
- {
-  "id": "script_078:0096",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“I should... accept her...?”{{TAG_01}}",
-  "jp": "〔拓巳〕「受け入れる……？」\\p;",
-  "ru": "〔Такуми〕«Принять… её…?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 96
- },
- {
-  "id": "script_078:0097",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Now, that might sound like an easy task... but it’s actually quite complicated.”{{TAG_01}}",
-  "jp": "〔優愛〕「とても簡単なように見えて、とても難しいこと」\\p;",
-  "ru": "〔Юа〕«Звучит просто, но на деле это ой как непросто».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 97
- },
- {
-  "id": "script_078:0098",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“It is my belief that you should live as you truly are, Nishijou-kun.”{{TAG_01}}",
-  "jp": "〔優愛〕「西條くんの思うままにすればいい」\\p;",
-  "ru": "〔Юа〕«Я полагаю, вам стоит жить таким, какой вы есть, Нисидзё-кун».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 98
- },
- {
-  "id": "script_078:0099",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“You don’t have to act tough... live in fear... or twist yourself in knots to become something you’re not. You don’t need to care what anyone else thinks.”{{TAG_01}}",
-  "jp": "〔優愛〕「強がったり、怖がったり、ひねくれたりせず、誰の目も気にせずに」\\p;",
-  "ru": "〔Юа〕«Не хорохорьтесь, не бойтесь, не выкручивайтесь и не лепите из себя кого-то другого. Плевать, что скажут люди».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 99
- },
- {
-  "id": "script_078:0100",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Do what you genuinely wish for the most.”{{TAG_01}}",
-  "jp": "〔優愛〕「西條くんが一番、純粋に望むことを」\\p;",
-  "ru": "〔Юа〕«Делайте то, чего желаете искренне, всем сердцем».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 100
- },
- {
-  "id": "script_078:0101",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "What I genuinely wished for most...{{TAG_01}}",
-  "jp": "僕が一番純粋に望むこと。\\p;",
-  "ru": "Чего я желаю искренне, всем сердцем…{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 101
- },
- {
-  "id": "script_078:0102",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Are you sure... I should accept her...?”{{TAG_01}}",
-  "jp": "〔拓巳〕「受け入れて、いいの？」\\p;",
-  "ru": "〔Такуми〕«Точно… мне можно её принять…?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 102
- },
- {
-  "id": "script_078:0103",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“If Seira-chan is your shackle, then perhaps escaping this world was never about killing her...”{{TAG_01}}",
-  "jp": "〔優愛〕「星来ちゃんが“枷”なら、この世界から抜け出す方法は、殺すことではなくて――」\\p;",
-  "ru": "〔Юа〕«Если Сэйра-тян — ваши “оковы”, то сбежать из этого мира можно не через убийство…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 103
- },
- {
-  "id": "script_078:0104",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“...but to accept her.”{{TAG_01}}",
-  "jp": "〔優愛〕「受け入れることなのかも、しれませんから」\\p;",
-  "ru": "〔Юа〕«…а через то, чтобы принять её».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 104
- },
- {
-  "id": "script_078:0105",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“...No, there is no ‘perhaps.’ I am sure of it.”{{TAG_01}}",
-  "jp": "〔優愛〕「ううん。きっと、そうです」\\p;",
-  "ru": "〔Юа〕«…Нет, никаких “быть может”. Я уверена».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 105
- },
- {
-  "id": "script_078:0106",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“That is what I want to believe, too.”{{TAG_01}}",
-  "jp": "〔優愛〕「そうだと、わたしも思いたいんです」\\p;",
-  "ru": "〔Юа〕«Мне и самой хочется в это верить».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 106
- },
- {
-  "id": "script_078:0107",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“But no matter what you wish for... I will support you.”{{TAG_01}}",
-  "jp": "〔優愛〕「いずれにせよ、わたしは、あなたがなにを望んだとしても、必ず、付いていきます」\\p;",
-  "ru": "〔Юа〕«Но что бы вы ни пожелали… я всегда буду рядом».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 107
- },
- {
-  "id": "script_078:0108",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“For this reason... and so many more... there’s no need to be afraid.”{{TAG_01}}",
-  "jp": "〔優愛〕「だから、怖がらないで」\\p;",
-  "ru": "〔Юа〕«А потому… и ещё по множеству причин… не надо бояться».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 108
- },
- {
-  "id": "script_078:0109",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Just hearing those words alone put my heart at ease.{{TAG_01}}",
-  "jp": "優愛がそう言ってくれるだけで、僕は安心できた。\\p;",
-  "ru": "Одних этих слов было достаточно, чтобы на душе стало спокойнее.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 109
- },
- {
-  "id": "script_078:0110",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And for the first time in a long time, I truly believed that everything would be okay.{{TAG_01}}",
-  "jp": "大丈夫なんだって、素直に思えた。\\p;",
-  "ru": "И впервые за долгое время я искренне поверил, что всё будет хорошо.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 110
- },
- {
-  "id": "script_078:0111",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Will Seira... forgive me...?”{{TAG_01}}",
-  "jp": "〔拓巳〕「……星来は、僕を、許してくれるかな？」\\p;",
-  "ru": "〔Такуми〕«А Сэйра… простит меня…?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 111
- },
- {
-  "id": "script_078:0112",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Of course she will.”{{TAG_01}}",
-  "jp": "〔優愛〕「もちろんですよ」\\p;",
-  "ru": "〔Юа〕«Разумеется, простит».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 112
- },
- {
-  "id": "script_078:0113",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“I mean, it’s Seira-chan we’re talking about here, silly♪”{{TAG_01}}",
-  "jp": "〔優愛〕「だって、相手はあの星来ちゃんですよ♪」\\p;",
-  "ru": "〔Юа〕«Подумайте сами — речь ведь о Сэйре-тян, глупышка♪»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 113
- },
- {
-  "id": "script_078:0114",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“I’m sure she’ll just laugh and say, ‘Oh well, them’s the breaks, ya big dum-dum♪’”{{TAG_01}}",
-  "jp": "〔優愛〕「きっと“しょうがないなぁ、ぼけなす♪”って、笑ってくれますよ」\\p;",
-  "ru": "〔Юа〕«Она наверняка рассмеётся: “Ну что ж поделать, растяпа ты эдакий♪”».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 114
- },
- {
-  "id": "script_078:0115",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“...Yeah. I’d love that.”{{TAG_01}}",
-  "jp": "〔拓巳〕「……うん。そうだといいな」\\p;",
-  "ru": "〔Такуми〕«…Ага. Вот бы так и было».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 115
- },
- {
-  "id": "script_078:0116",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I was glad Yua was there with me.{{TAG_01}}",
-  "jp": "優愛がいてくれて、よかった。\\p;",
-  "ru": "Как же хорошо, что Юа была рядом.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 116
- },
- {
-  "id": "script_078:0117",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "If I’d been alone, I would never have been able to make this decision.{{TAG_01}}",
-  "jp": "ひとりだったら、この決断はできなかった。\\p;",
-  "ru": "Останься я один — ни за что не решился бы на это.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 117
- },
- {
-  "id": "script_078:0118",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“B-But... there’s still a problem. We’ll have to find Seira all over again...”{{TAG_01}}",
-  "jp": "〔拓巳〕「だ、だけど、問題は、また星来を捜さなくちゃいけないことなんだよな……」\\p;",
-  "ru": "〔Такуми〕«Н-но… есть ещё проблема. Сэйру ведь придётся искать заново…»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 118
- },
- {
-  "id": "script_078:0119",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Don’t be silly—there’s no need to.”{{TAG_01}}",
-  "jp": "〔優愛〕「捜す必要なんて、ないはずですよ」\\p;",
-  "ru": "〔Юа〕«Глупости — искать её вовсе не нужно».{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 119
- },
- {
-  "id": "script_078:0120",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“What do you mean?”{{TAG_01}}",
-  "jp": "〔拓巳〕「どういうこと？」\\p;",
-  "ru": "〔Такуми〕«В смысле?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 120
- },
- {
-  "id": "script_078:0121",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Did you already forget what I just told you?”{{TAG_01}}",
-  "jp": "〔優愛〕「たった今言ったばかりのこと、忘れちゃいましたか？」\\p;",
-  "ru": "〔Юа〕«Неужели вы уже забыли, что я только что сказала?»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 121
- },
- {
-  "id": "script_078:0122",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“The reason we couldn’t ever pin down Seira-chan was because, deep down, you didn’t want us to.”{{TAG_01}}",
-  "jp": "〔優愛〕「星来ちゃんと会えなかったのは、西條くんがそう望んだからだって」\\p;",
-  "ru": "〔Юа〕«Мы не могли найти Сэйру-тян, потому что вы сами, Нисидзё-кун, этого не хотели»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 122
- },
- {
-  "id": "script_078:0123",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She was right: if Seira had faced Rimi, Sena, Kozupii—or anyone but Yua, really—head-on, not only would she have lost... but she would’ve been killed.{{TAG_01}}",
-  "jp": "そう。優愛はともかく、梨深やセナやこずぴぃあたりとまともにやり合ったら、星来は負けてしまう。そして死ぬ。\\p;",
-  "ru": "Верно. С Рими, Сэной или Кодзупи — с кем угодно, кроме Юа, — Сэйра в открытом бою не победила бы. И погибла бы.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 123
- },
- {
-  "id": "script_078:0124",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "That was why, unconsciously, I’d made her as elusive as she was—I’d even given her those invisible attacks to protect herself.{{TAG_01}}",
-  "jp": "だから僕は無意識のうちに、星来を神出鬼没にしていた。さらには“見えない攻撃”による完全防御能力まで与えた。\\p;",
-  "ru": "Поэтому я подсознательно сделал Сэйру такой неуловимой. И даже дал ей «невидимую атаку» с полной защитой.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 124
- },
- {
-  "id": "script_078:0125",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "I’d done it all so that she would never die.{{TAG_01}}",
-  "jp": "すべては、星来を死なせたくないため。\\p;",
-  "ru": "Всё ради того, чтобы Сэйра не погибла.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 125
- },
- {
-  "id": "script_078:0126",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“But now...”{{TAG_01}}",
-  "jp": "〔優愛〕「でも今なら」\\p;",
-  "ru": "〔Юа〕«Но теперь...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 126
- },
- {
-  "id": "script_078:0127",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Now that you’ve decided to accept her...”{{TAG_01}}",
-  "jp": "〔優愛〕「星来ちゃんを受け入れると決めた今なら」\\p;",
-  "ru": "〔Юа〕«Теперь, когда вы решили принять Сэйру-тян...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 127
- },
- {
-  "id": "script_078:0128",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“I’m sure that she will answer your call.”{{TAG_01}}",
-  "jp": "〔優愛〕「あなたの呼ぶ声に、きっと応えてくれます」\\p;",
-  "ru": "〔Юа〕«Она наверняка откликнется на ваш зов»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 128
- },
- {
-  "id": "script_078:0129",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Oh...”{{TAG_01}}",
-  "jp": "〔拓巳〕「そうか……」\\p;",
-  "ru": "〔Такуми〕«Вот как...»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 129
- },
- {
-  "id": "script_078:0130",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "There was something Erin had said that had stuck with me:{{TAG_01}}",
-  "jp": "エリンはこう言っていた。\\p;",
-  "ru": "Мне запомнились слова Эрин:{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 130
- },
- {
-  "id": "script_078:0131",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "“Seira Orgel is omnipresent.”{{TAG_01}}",
-  "jp": "“星来オルジェルは遍在している”\\p;",
-  "ru": "«Сэйра Оржель вездесуща»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 131
- },
- {
-  "id": "script_078:0132",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "Seira was everywhere.{{TAG_01}}",
-  "jp": "星来はどこにでもいる。\\p;",
-  "ru": "Сэйра была повсюду.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 132
- },
- {
-  "id": "script_078:0133",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "She had always <i_block>been</i_block> everywhere. Ever since this world had begun.{{TAG_01}}",
-  "jp": "最初から、この世界のどこにでもいた。\\p;",
-  "ru": "Она всегда <i_block>была</i_block> повсюду. С самого начала этого мира.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 133
- },
- {
-  "id": "script_078:0134",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "And that was because... this was my image world.{{TAG_01}}",
-  "jp": "だってここは、僕の心象世界なんだから。\\p;",
-  "ru": "А причина в том... что это мой мир образов.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 134
- },
- {
-  "id": "script_078:0135",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "The only reason why I hadn’t been able to see her again was because I hadn’t truly wished for it.{{TAG_01}}",
-  "jp": "なのに星来に会えなかったのは、僕がそれを望んでいなかったから。\\p;",
-  "ru": "А не видел я её потому, что сам этого не желал.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 135
- },
- {
-  "id": "script_078:0136",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "That was all there was to it.{{TAG_01}}",
-  "jp": "それだけのこと。\\p;",
-  "ru": "Вот и всё.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 136
- },
- {
-  "id": "script_078:0137",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "But now, it was just as Yua had said—there was no longer any reason for me not to want to see her.{{TAG_01}}",
-  "jp": "そして、今なら優愛の言う通り、“星来と会えない”理由はない。\\p;",
-  "ru": "Но теперь, как и сказала Юа, причин не хотеть видеть Сэйру больше нет.{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 137
- },
- {
-  "id": "script_078:0138",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Takumi",
-  "speaker_jp": "拓巳",
-  "en": "〔Takumi〕“Let’s call for her.”{{TAG_01}}",
-  "jp": "〔拓巳〕「星来を、呼ぼう」\\p;",
-  "ru": "〔Такуми〕«Давай позовём её»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 138
- },
- {
-  "id": "script_078:0139",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "Yua",
-  "speaker_jp": "優愛",
-  "en": "〔Yua〕“Let’s!”{{TAG_01}}",
-  "jp": "〔優愛〕「はい」\\p;",
-  "ru": "〔Юа〕«Да!»{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 139
- },
- {
-  "id": "script_078:0140",
-  "file": "CHLCC_YU06A.scx",
-  "speaker_en": "",
-  "speaker_jp": "",
-  "en": "<i_block>And</i_block> <i_block>this</i_block> <i_block>time,</i_block> <i_block>our</i_block> <i_block>voices</i_block> <i_block>will</i_block> <i_block>reach</i_block> <i_block>her.</i_block> <i_block>I’m</i_block> <i_block>sure</i_block> <i_block>of</i_block> <i_block>it.</i_block>{{TAG_01}}",
-  "jp": "僕らの声は、きっと星来に届くはずだ。\\p;",
-  "ru": "<i_block>И</i_block> <i_block>на</i_block> <i_block>этот</i_block> <i_block>раз</i_block> <i_block>наши</i_block> <i_block>голоса</i_block> <i_block>дойдут</i_block> <i_block>до</i_block> <i_block>неё.</i_block> <i_block>Я</i_block> <i_block>уверен</i_block> <i_block>в этом.</i_block>{{TAG_01}}",
-  "tags": {
-   "{{TAG_01}}": "\\p;"
-  },
-  "line": 140
- }
+  {
+    "id": "script_078:0000",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The following morning, I found myself gazing up at the blue sky above.{{TAG_01}}",
+    "jp": "翌朝。\\p;",
+    "ru": "На следующее утро я стоял, глядя вверх на голубое небо.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 0
+  },
+  {
+    "id": "script_078:0001",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I let out a nice, big sigh.{{TAG_01}}",
+    "jp": "青空を見上げて、僕はため息をついていた。\\p;",
+    "ru": "Я смачно, от души вздохнул.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 1
+  },
+  {
+    "id": "script_078:0002",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "That blue was so clear and pure...{{TAG_01}}",
+    "jp": "空は突き抜けるように青い。\\p;",
+    "ru": "Это небо было таким чистым и ясным…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 2
+  },
+  {
+    "id": "script_078:0003",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But since my vision was still a little fuzzy, I struggled to take it all in.{{TAG_01}}",
+    "jp": "でも、目がかすんでいて、その青さもはっきりとは見えない。\\p;",
+    "ru": "Но глаза всё ещё слегка расплывались, и я никак не мог разглядеть эту синеву.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 3
+  },
+  {
+    "id": "script_078:0004",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I pressed my fingers gently against my eyelids and began to massage my eyes.{{TAG_01}}",
+    "jp": "指でまぶた越しに眼球をグリグリと押し、マッサージをしてみる。\\p;",
+    "ru": "Я мягко надавил пальцами сквозь веки на глазные яблоки и принялся их массировать.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 4
+  },
+  {
+    "id": "script_078:0005",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Nishijou-kun.”{{TAG_01}}",
+    "jp": "〔優愛〕「西條くん」\\p;",
+    "ru": "〔Юа〕«Нисидзё-кун.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 5
+  },
+  {
+    "id": "script_078:0006",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The door to my {{TAG_01}}base{{TAG_02}} opened, and Yua appeared from inside the container.{{TAG_03}}",
+    "jp": "\\c:$W(45);ベース\\c:0;の扉が開いて、中から優愛が顔を見せた。\\p;",
+    "ru": "Дверь моего {{TAG_01}}бейса{{TAG_02}} отворилась, и из контейнера показалась Юа.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 6
+  },
+  {
+    "id": "script_078:0007",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Good... morning.”{{TAG_01}}",
+    "jp": "〔優愛〕「おはよう……ございます」\\p;",
+    "ru": "〔Юа〕«Доброе… утро.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 7
+  },
+  {
+    "id": "script_078:0008",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Yeah.”{{TAG_01}}",
+    "jp": "〔拓巳〕「うん……」\\p;",
+    "ru": "〔Такуми〕«Ага…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 8
+  },
+  {
+    "id": "script_078:0009",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Wait, your clothes...”{{TAG_01}}",
+    "jp": "〔拓巳〕「着替えたの……？」\\p;",
+    "ru": "〔Такуми〕«Постой, ты переоделась…?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 9
+  },
+  {
+    "id": "script_078:0010",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“I decided to give the method Sakihata-san taught me a little test run.”{{TAG_01}}",
+    "jp": "〔優愛〕「以前、咲畑さんに教えてもらった方法を試してみたんです」\\p;",
+    "ru": "〔Юа〕«Я решила немного испробовать способ, которому меня научила Сакихата-сан.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 10
+  },
+  {
+    "id": "script_078:0011",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“So today’s outfit is one I realbooted. Quite convincing, isn’t it?”{{TAG_01}}",
+    "jp": "〔優愛〕「リアルブート。うまく再現できたと思いませんか？」\\p;",
+    "ru": "〔Юа〕«Так что сегодняшний наряд я реалбутила. Убедительно вышло, правда?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 11
+  },
+  {
+    "id": "script_078:0012",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Yua smiled and spun around.{{TAG_01}}",
+    "jp": "優愛は微笑んで、その場でくるりと回って見せた。\\p;",
+    "ru": "Юа улыбнулась и крутанулась на месте.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 12
+  },
+  {
+    "id": "script_078:0013",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The hem of her skirt swayed gently.{{TAG_01}}",
+    "jp": "長いスカートの裾が、ふわりと揺れて。\\p;",
+    "ru": "Подол её длинной юбки мягко колыхнулся.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 13
+  },
+  {
+    "id": "script_078:0014",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Oh no...!”{{TAG_01}}",
+    "jp": "〔優愛〕「あら……？」\\p;",
+    "ru": "〔Юа〕«Ой…!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 14
+  },
+  {
+    "id": "script_078:0015",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But before she could complete the full spin, her footing became unsteady.{{TAG_01}}",
+    "jp": "一回転し終わる前に、優愛の足許がふらついた。\\p;",
+    "ru": "Но не успела она завершить оборот, как её пошатнуло.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 15
+  },
+  {
+    "id": "script_078:0016",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Realizing she was about to fall, I hurriedly reached out my hand to catch her.{{TAG_01}}",
+    "jp": "転びそうになるのを見て、僕は慌てて手を差し伸べる。\\p;",
+    "ru": "Увидев, что она вот-вот упадёт, я поспешно протянул руку, чтобы её подхватить.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 16
+  },
+  {
+    "id": "script_078:0017",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Yua quickly grabbed on, stopping herself from beefing it. She smiled bashfully.{{TAG_01}}",
+    "jp": "優愛はその手につかまり、苦笑した。\\p;",
+    "ru": "Юа быстро ухватилась за неё и удержалась. Она смущённо улыбнулась.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 17
+  },
+  {
+    "id": "script_078:0018",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Sorry about that... I suppose I’m still as clumsy as ever, huh?”{{TAG_01}}",
+    "jp": "〔優愛〕「すみません。相変わらずわたし、鈍臭いですね」\\p;",
+    "ru": "〔Юа〕«Простите… Похоже, я всё такая же неуклюжая.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 18
+  },
+  {
+    "id": "script_078:0019",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“I... didn’t get a lot of sleep last night...”{{TAG_01}}",
+    "jp": "〔優愛〕「すごく、寝不足で……」\\p;",
+    "ru": "〔Юа〕«Я… почти не спала сегодня ночью…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 19
+  },
+  {
+    "id": "script_078:0020",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Same here...”{{TAG_01}}",
+    "jp": "〔拓巳〕「僕も」\\p;",
+    "ru": "〔Такуми〕«Я тоже…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 20
+  },
+  {
+    "id": "script_078:0021",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Yua had stayed the night last night.{{TAG_01}}",
+    "jp": "優愛は昨日、ここに泊まっていったんだ。\\p;",
+    "ru": "Юа осталась у меня ночевать.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 21
+  },
+  {
+    "id": "script_078:0022",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "As for what exactly that’d entailed... Well, use your imagination. Fuhihi.{{TAG_01}}",
+    "jp": "それがなにを意味するか……後は分かるな？　ふひひ。\\p;",
+    "ru": "А что именно это значило… Ну, сами догадайтесь. Фухихи.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 22
+  },
+  {
+    "id": "script_078:0023",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“I would just like to say... yesterday’s {{TAG_01}}Blood Tune{{TAG_02}} watch party was so much fun!”{{TAG_03}}",
+    "jp": "〔優愛〕「昨日の、\\c:$W(45);ブラチュー\\c:0;マラソン鑑賞、楽しかったですね」\\p;",
+    "ru": "〔Юа〕«Хочу сказать… вчерашний марафон {{TAG_01}}Blood Tune{{TAG_02}} был таким весёлым!»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 23
+  },
+  {
+    "id": "script_078:0024",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...Okay, yeah, we’d spent the entire night marathoning {{TAG_01}}Blood Tune{{TAG_02}} from start to finish. What of it?{{TAG_03}}",
+    "jp": "……ええ、徹夜してふたりで、\\c:$W(45);ブラチュー\\c:0;を第１話からぶっ通しで見てましたよ。それがなにか？\\p;",
+    "ru": "…Ага, мы всю ночь напролёт гнали {{TAG_01}}Blood Tune{{TAG_02}} с первой до последней серии. И что с того?{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 24
+  },
+  {
+    "id": "script_078:0025",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "For a virgin such as myself, finding the courage to do anything beyond a kiss was a fucking <i_block>Herculean</i_block> task, dammit!{{TAG_01}}",
+    "jp": "童貞がキスから先へ踏み込むには、全宇宙の命運を懸けるほどの勇気が必要なんだよ、クソッ！\\p;",
+    "ru": "Для такого девственника, как я, набраться храбрости шагнуть дальше поцелуя — это, блядь, <i_block>подвиг Геракла</i_block>!{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 25
+  },
+  {
+    "id": "script_078:0026",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I’d figured a hardcore sadist {{TAG_01}}grill{{TAG_02}} like her would’ve taken the lead, so I just sat there waiting for it like a dumbass. FML.{{TAG_03}}",
+    "jp": "“ドＳおねいさん”なだけに、優愛の方から誘ってきてくれるかと期待していた僕は、死ねばいいのに。\\p;",
+    "ru": "Я-то думал, что такая матёрая садистка-{{TAG_01}}тян{{TAG_02}} сама меня соблазнит, и сидел ждал, как дебил. Мне бы сдохнуть.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 26
+  },
+  {
+    "id": "script_078:0027",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And if that hadn’t already been bad enough, Erin’s dumbass had kept popping up on the screen over and over again during each episode with her shitty commentary, so there hadn’t been a chance for the mood to turn sexy anyway. So yeah, DOA.{{TAG_01}}",
+    "jp": "そもそも\\c:$W(45);ブラチュー\\c:0;鑑賞中、いちいち画面内にエリンが現れてどうでもいい解説を入れてくるという余計なことをしてくれたので、エッチな雰囲気になんてなるわけがないんだ。\\p;",
+    "ru": "И этого было мало: эта дура Эрин то и дело выскакивала на экране в каждой серии со своими дурацкими комментариями, так что эротической атмосфере взяться было неоткуда. Короче, дело сдохло.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 27
+  },
+  {
+    "id": "script_078:0028",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>Damn</i_block> <i_block>you,</i_block> <i_block>Erin...</i_block> <i_block>One</i_block> <i_block>day,</i_block> <i_block>I’ll</i_block> <i_block>get</i_block> <i_block>my</i_block> <i_block>revenge</i_block> <i_block>on</i_block> <i_block>you</i_block> <i_block>by</i_block> <i_block>forcing</i_block> <i_block>you</i_block> <i_block>to</i_block> <i_block>wear</i_block> <i_block>a</i_block> <i_block>pair</i_block> <i_block>of</i_block> <i_block>polka-dot</i_block> <i_block>panties...</i_block> <i_block>Just</i_block> <i_block>you</i_block> <i_block>wait...!</i_block>{{TAG_01}}",
+    "jp": "エリンのクソめ、いつか水玉パンツを穿かせてやる。覚えてろ。\\p;",
+    "ru": "<i_block>Да</i_block> <i_block>пошла</i_block> <i_block>ты,</i_block> <i_block>Эрин...</i_block> <i_block>Однажды</i_block> <i_block>я</i_block> <i_block>тебе</i_block> <i_block>всё</i_block> <i_block>равно</i_block> <i_block>отомщу —</i_block> <i_block>заставлю</i_block> <i_block>тебя</i_block> <i_block>напялить</i_block> <i_block>трусы</i_block> <i_block>в</i_block> <i_block>горошек...</i_block> <i_block>Просто</i_block> <i_block>ты</i_block> <i_block>ещё</i_block> <i_block>об</i_block> <i_block>этом</i_block> <i_block>не</i_block> <i_block>догадываешься...</i_block> <i_block>Вот увидишь...!</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 28
+  },
+  {
+    "id": "script_078:0029",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Despite the missed opportunities, though, rewatching {{TAG_01}}Blood Tune{{TAG_02}} from the start had definitely had some positives.{{TAG_03}}",
+    "jp": "ただ、\\c:$W(45);ブラチュー\\c:0;を第１話から改めて見たことには、意義があった。\\p;",
+    "ru": "И всё же, несмотря на упущенные возможности, пересмотр {{TAG_01}}Blood Tune{{TAG_02}} с самого начала определённо дал свои плюсы.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 29
+  },
+  {
+    "id": "script_078:0030",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Mainly, it’d made me realize something.{{TAG_01}}",
+    "jp": "僕は、気付いたんだ。\\p;",
+    "ru": "Главное — он заставил меня кое-что понять.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 30
+  },
+  {
+    "id": "script_078:0031",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Yua, I was thinking about what you said yesterday.”{{TAG_01}}",
+    "jp": "〔拓巳〕「昨日、優愛はこう言ってたよね」\\p;",
+    "ru": "〔Такуми〕«Юа, я тут думал о том, что ты вчера сказала.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 31
+  },
+  {
+    "id": "script_078:0032",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“How because you’re a fan of {{TAG_01}}Blood Tune{{TAG_02}} and therefore Seira, for just a brief moment, you hesitated to kill her.”{{TAG_03}}",
+    "jp": "〔拓巳〕「\\c:$W(45);ブラチュー\\c:0;ファンで、星来ファンだった自分は、星来を殺すことを一瞬でも\\rs;躊躇\\rt;ためら\\re;ってしまった、って」\\p;",
+    "ru": "〔Такуми〕«Что, мол, будучи фанаткой {{TAG_01}}Blood Tune{{TAG_02}} и, значит, Сэйры, ты хоть на миг, но поколебалась её убивать.»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 32
+  },
+  {
+    "id": "script_078:0033",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Yes... That did happen.”{{TAG_01}}",
+    "jp": "〔優愛〕「……はい」\\p;",
+    "ru": "〔Юа〕«Да… Всё так и было.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 33
+  },
+  {
+    "id": "script_078:0034",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“When you said that, it was almost as if you were echoing my own thoughts right back to me.”{{TAG_01}}",
+    "jp": "〔拓巳〕「そのとき、僕は、まるで自分のことを言われたような気がしたんだ」\\p;",
+    "ru": "〔Такуми〕«Когда ты это сказала, мне показалось, будто ты озвучила мои собственные мысли.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 34
+  },
+  {
+    "id": "script_078:0035",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“I’m sorry, what do you mean?”{{TAG_01}}",
+    "jp": "〔優愛〕「どういうことですか？」\\p;",
+    "ru": "〔Юа〕«Простите, что вы имеете в виду?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 35
+  },
+  {
+    "id": "script_078:0036",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...”{{TAG_01}}",
+    "jp": "〔拓巳〕「…………」\\p;",
+    "ru": "〔Такуми〕«…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 36
+  },
+  {
+    "id": "script_078:0037",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "That was it... I...{{TAG_01}}",
+    "jp": "そう、僕は――\\p;",
+    "ru": "Вот именно… Я…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 37
+  },
+  {
+    "id": "script_078:0038",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I can’t kill Seira either.”{{TAG_01}}",
+    "jp": "〔拓巳〕「僕も、星来を殺せない」\\p;",
+    "ru": "〔Такуми〕«Я тоже не могу убить Сэйру.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 38
+  },
+  {
+    "id": "script_078:0039",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I know I keep saying how I want to excise the {{TAG_01}}otaku{{TAG_02}} side of myself, how I want to become a {{TAG_03}}normie{{TAG_04}}, and how I’m not opposed to killing Seira... but...”{{TAG_05}}",
+    "jp": "〔拓巳〕「口では、\\c:$W(45);脱オタ\\c:0;とか、目指せ\\c:$W(46);リア充\\c:0;とか言ってるし、星来を殺すことにも反対しなかった。でも――」\\p;",
+    "ru": "〔Такуми〕«Я вроде бы всё говорю, что хочу вытравить из себя {{TAG_01}}отаку{{TAG_02}}, стать {{TAG_03}}нормисом{{TAG_04}}, и что не против убить Сэйру… но…»{{TAG_05}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\c:$W(46);",
+      "{{TAG_04}}": "\\c:0;",
+      "{{TAG_05}}": "\\p;"
+    },
+    "line": 39
+  },
+  {
+    "id": "script_078:0040",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Deep down...”{{TAG_01}}",
+    "jp": "〔拓巳〕「心の底では、僕は……」\\p;",
+    "ru": "〔Такуми〕«В глубине души...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 40
+  },
+  {
+    "id": "script_078:0041",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“At my very core itself...”{{TAG_01}}",
+    "jp": "〔拓巳〕「僕の本質は……」\\p;",
+    "ru": "〔Такуми〕«В самой моей сути...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 41
+  },
+  {
+    "id": "script_078:0042",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...I’m still an otaku through and through.”{{TAG_01}}",
+    "jp": "〔拓巳〕「どこまでも、オタなんだ……」\\p;",
+    "ru": "〔Такуми〕«...я всё равно до мозга костей отаку.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 42
+  },
+  {
+    "id": "script_078:0043",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "For reasons I couldn’t hope to fathom, when those words left my lips, I found myself bursting into tears.{{TAG_01}}",
+    "jp": "なぜだろう。気が付けば、涙が溢れていた。\\p;",
+    "ru": "Не знаю почему, но когда эти слова слетели с моих губ, я вдруг разрыдался.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 43
+  },
+  {
+    "id": "script_078:0044",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Were they tears of sadness? Frustration? Loneliness?{{TAG_01}}",
+    "jp": "悲しいのかな？　悔しいのかな？　寂しいのかな？\\p;",
+    "ru": "Слёзы печали? Досады? Одиночества?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 44
+  },
+  {
+    "id": "script_078:0045",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Memories of Seira flickered through my mind like a film reel.{{TAG_01}}",
+    "jp": "星来との想い出が、脳裏を走馬燈のように流れていく。\\p;",
+    "ru": "Воспоминания о Сэйре понеслись в голове, как киноплёнка.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 45
+  },
+  {
+    "id": "script_078:0046",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Oh... I understood now... I...{{TAG_01}}",
+    "jp": "ああ……僕は……\\p;",
+    "ru": "Ах... теперь я понял... я...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 46
+  },
+  {
+    "id": "script_078:0047",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I love {{TAG_01}}Blood Tune{{TAG_02}} and Seira with all my heart...”{{TAG_03}}",
+    "jp": "〔拓巳〕「\\c:$W(45);ブラチュー\\c:0;と星来が、こんなにも、好きなんだ」\\p;",
+    "ru": "〔Такуми〕«Я люблю {{TAG_01}}Blood Tune{{TAG_02}} и Сэйру всем сердцем...»{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 47
+  },
+  {
+    "id": "script_078:0048",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I love them... because they were the only things keeping me going!”{{TAG_01}}",
+    "jp": "〔拓巳〕「だって、ずっと、僕の心の支えだったんだよ！？」\\p;",
+    "ru": "〔Такуми〕«Я люблю их... ведь только они поддерживали меня всё это время!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 48
+  },
+  {
+    "id": "script_078:0049",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“For so long, all I knew was solitude, emptiness, and a never-ending stream of terror that kept knocking me down again and again...”{{TAG_01}}",
+    "jp": "〔拓巳〕「ひたすら孤独で、寂しくて、恐ろしいことにばっかり直面してた」\\p;",
+    "ru": "〔Такуми〕«Так долго я знал лишь одиночество, пустоту и бесконечный ужас, который раз за разом сбивал меня с ног...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 49
+  },
+  {
+    "id": "script_078:0050",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“The only reason I was able to stay sane through all that... was Seira!”{{TAG_01}}",
+    "jp": "〔拓巳〕「そんな僕が、正気でいられたのは、星来のおかげなんだ……！」\\p;",
+    "ru": "〔Такуми〕«Единственное, что не давало мне сойти с ума... была Сэйра!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 50
+  },
+  {
+    "id": "script_078:0051",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Those memories... they’re precious to me... I can’t bring myself... to throw them away...!”{{TAG_01}}",
+    "jp": "〔拓巳〕「そんな大切な想い出を、切り捨てることなんて……できないよ……！」\\p;",
+    "ru": "〔Такуми〕«Эти воспоминания... они мне дороги... я не могу... выбросить их...!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 51
+  },
+  {
+    "id": "script_078:0052",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“There, there... Don’t cry...”{{TAG_01}}",
+    "jp": "〔優愛〕「泣かないで……」\\p;",
+    "ru": "〔Юа〕«Ну, ну... не плачь...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 52
+  },
+  {
+    "id": "script_078:0053",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "In an attempt to soothe me, Yua brought her hand to my head and stroked it.{{TAG_01}}",
+    "jp": "優愛が、僕の頭をあやすように撫でてくれた。\\p;",
+    "ru": "Чтобы успокоить меня, Юа положила руку мне на голову и погладила.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 53
+  },
+  {
+    "id": "script_078:0054",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "With her touch, I could feel myself calming down a little.{{TAG_01}}",
+    "jp": "そのおかげで、少し落ち着くことができた。\\p;",
+    "ru": "От её прикосновения я почувствовал, что немного успокаиваюсь.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 54
+  },
+  {
+    "id": "script_078:0055",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“I believe... I finally understand now.”{{TAG_01}}",
+    "jp": "〔優愛〕「でも、これでやっと、分かりました」\\p;",
+    "ru": "〔Юа〕«Кажется... теперь я наконец поняла.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 55
+  },
+  {
+    "id": "script_078:0056",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Huh...? Understand... what...?”{{TAG_01}}",
+    "jp": "〔拓巳〕「分かったって、なにが……？」\\p;",
+    "ru": "〔Такуми〕«А...? Поняла... что...?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 56
+  },
+  {
+    "id": "script_078:0057",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“The enigmatic nature of this world.”{{TAG_01}}",
+    "jp": "〔優愛〕「この世界の謎が」\\p;",
+    "ru": "〔Юа〕«Загадку этого мира.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 57
+  },
+  {
+    "id": "script_078:0058",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "A soft smile rose to her lips, bringing me comfort and granting me salvation from my sorrow.{{TAG_01}}",
+    "jp": "優愛が優しく笑いかけてくれることが、僕には救いになる。\\p;",
+    "ru": "Мягкая улыбка на её губах утешала меня и спасала от печали.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 58
+  },
+  {
+    "id": "script_078:0059",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“There’s a reason we could never reach Seira-chan... Simply put...”{{TAG_01}}",
+    "jp": "〔優愛〕「わたしたちが、星来ちゃんに手も足も出なかったのには、理由があったんです。つまり――」\\p;",
+    "ru": "〔Юа〕«То, что мы не могли добраться до Сэйры-тян, имело причину. Проще говоря...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 59
+  },
+  {
+    "id": "script_078:0060",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“...it isn’t what you wished for, Nishijou-kun.”{{TAG_01}}",
+    "jp": "〔優愛〕「“西條くんがそれを望んでいなかった”」\\p;",
+    "ru": "〔Юа〕«...это не то, чего ты желал, Нисидзё-кун.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 60
+  },
+  {
+    "id": "script_078:0061",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“For the real thing that you, the progenitor of this image world, want most... is to protect her.”{{TAG_01}}",
+    "jp": "〔優愛〕「この心象世界の主である西條くんは、必死に、星来ちゃんを守っていたんですよ」\\p;",
+    "ru": "〔Юа〕«Ведь на самом деле ты, создатель этого мира образов, больше всего хочешь защитить её.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 61
+  },
+  {
+    "id": "script_078:0062",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I wanted... to protect her...?{{TAG_01}}",
+    "jp": "僕が……守っていた……。\\p;",
+    "ru": "Я хотел... защитить её...?{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 62
+  },
+  {
+    "id": "script_078:0063",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“The way she kept appearing and disappearing...”{{TAG_01}}",
+    "jp": "〔優愛〕「星来ちゃんが神出鬼没なのも」\\p;",
+    "ru": "〔Юа〕«То, что она то появлялась, то исчезала...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 63
+  },
+  {
+    "id": "script_078:0064",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“The way that, no matter how much you called out to her, she never answered...”{{TAG_01}}",
+    "jp": "〔優愛〕「西條くんがどれだけ呼んでも、現れてくれないのも」\\p;",
+    "ru": "〔Юа〕«То, что сколько бы ты её ни звал, она не отвечала...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 64
+  },
+  {
+    "id": "script_078:0065",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Even the invisible attacks.”{{TAG_01}}",
+    "jp": "〔優愛〕「あの“見えない攻撃”も」\\p;",
+    "ru": "〔Юа〕«Даже те невидимые атаки.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 65
+  },
+  {
+    "id": "script_078:0066",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“All of these things were yet another facet of the delusion you wished for, Nishijou-kun.”{{TAG_01}}",
+    "jp": "〔優愛〕「西條くんの望んだ、妄想」\\p;",
+    "ru": "〔Юа〕«Всё это — ещё одна грань иллюзии, которую ты пожелал, Нисидзё-кун.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 66
+  },
+  {
+    "id": "script_078:0067",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“It all follows, meeting at that one conclusion.”{{TAG_01}}",
+    "jp": "〔優愛〕「そういうことだったんですよ」\\p;",
+    "ru": "〔Юа〕«Всё сходится к одному выводу.»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 67
+  },
+  {
+    "id": "script_078:0068",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Seira was a projection of my own psyche.{{TAG_01}}",
+    "jp": "星来は、僕自身の心の投影。\\p;",
+    "ru": "Сэйра была проекцией моего собственного разума.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 68
+  },
+  {
+    "id": "script_078:0069",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I should have taken the time to think about what everything around me truly meant.{{TAG_01}}",
+    "jp": "その意味を、もっときちんと考えるべきだったんだ。\\p;",
+    "ru": "Мне стоило как следует подумать, что на самом деле означает всё вокруг.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 69
+  },
+  {
+    "id": "script_078:0070",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But I’d chosen to forget all that... I’d rejected who I was, and instead focused everything I had into becoming a {{TAG_01}}normie{{TAG_02}} instead.{{TAG_03}}",
+    "jp": "でも僕は、その事実を忘れて、これまでの僕を否定して、\\c:$W(45);リア充\\c:0;になんかなろうとしてた。\\p;",
+    "ru": "Но я предпочёл забыть об этом... отверг себя прежнего и вместо этого пытался стать {{TAG_01}}нормисом{{TAG_02}}.{{TAG_03}}",
+    "tags": {
+      "{{TAG_01}}": "\\c:$W(45);",
+      "{{TAG_02}}": "\\c:0;",
+      "{{TAG_03}}": "\\p;"
+    },
+    "line": 70
+  },
+  {
+    "id": "script_078:0071",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I had been pretending to be someone I wasn’t.{{TAG_01}}",
+    "jp": "僕は僕を偽ろうとしていた。\\p;",
+    "ru": "Я притворялся кем-то, кем не был.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 71
+  },
+  {
+    "id": "script_078:0072",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I’d been punching way above my weight class, acting bigger than I was... and I’d let it go to my head.{{TAG_01}}",
+    "jp": "背伸びして、調子に乗って――\\p;",
+    "ru": "Я тянулся выше головы, корчил из себя больше, чем есть... и зазнался.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 72
+  },
+  {
+    "id": "script_078:0073",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Back when I’d stood at the heart of Shibuya, there had been something I’d screamed out toward all the people who had been bearing down on me.{{TAG_01}}",
+    "jp": "かつて僕は、渋谷の中心でこう叫んだ。\\p;",
+    "ru": "Когда-то, в самом центре Сибуи, я прокричал всем, кто на меня наседал.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 73
+  },
+  {
+    "id": "script_078:0074",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "“I won’t let other people like you all decide who I am!”{{TAG_01}}",
+    "jp": "“他人に、僕っていう人間を決めさせない”\\p;",
+    "ru": "«Не позволю таким, как вы, решать, кто я!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 74
+  },
+  {
+    "id": "script_078:0075",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "“I’ll decide what I really am!”{{TAG_01}}",
+    "jp": "“僕の本質は、僕が決める”\\p;",
+    "ru": "«Мою суть определяю я!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 75
+  },
+  {
+    "id": "script_078:0076",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But the reality was... all I’d actually been doing...{{TAG_01}}",
+    "jp": "だけど、僕がやろうとしていたのは。\\p;",
+    "ru": "Но на самом деле... всё, что я делал...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 76
+  },
+  {
+    "id": "script_078:0077",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...was punching above my weight class like I said... and denying all the parts of myself I didn’t like...{{TAG_01}}",
+    "jp": "背伸びして、自分の嫌いな部分を否定して。\\p;",
+    "ru": "...это тянулся выше головы, как я и сказал... и отрицал всё в себе, что мне не нравилось...{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 77
+  },
+  {
+    "id": "script_078:0078",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "...only to drift further and further away from who I really was.{{TAG_01}}",
+    "jp": "結果的に、本質から遠ざかることだった。\\p;",
+    "ru": "...только всё дальше уходил от того, кем был на самом деле.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 78
+  },
+  {
+    "id": "script_078:0079",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I’d put a label on myself, rejected it, then tried to replace it with one that had been even further from who I really was.{{TAG_01}}",
+    "jp": "自分にレッテルを貼って、そのレッテルを否定することで、本質とはほど遠い新しいレッテルを貼ろうとしていた。\\p;",
+    "ru": "Я навесил на себя ярлык, отверг его и попытался заменить другим, ещё более далёким от моей сути.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 79
+  },
+  {
+    "id": "script_078:0080",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Maybe that was why Seira and Erin had appeared before me—to tell me I’d been making a mistake.{{TAG_01}}",
+    "jp": "星来やエリンは、そんな僕に、“お前は間違ってるぞ”と伝えるために現れたのかもしれない。\\p;",
+    "ru": "Может, поэтому Сэйра и Эрин и явились ко мне — сказать, что я ошибаюсь.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 80
+  },
+  {
+    "id": "script_078:0081",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Hey, Yua...? What do I do...? What should I do...?”{{TAG_01}}",
+    "jp": "〔拓巳〕「ねえ、優愛……。どうしよう……。僕は、どうしたらいい？」\\p;",
+    "ru": "〔Такуми〕«Эй, Юа…? Что мне делать…? Как мне быть…?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 81
+  },
+  {
+    "id": "script_078:0082",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I can’t kill Seira... and I don’t want anyone else to do it, either...”{{TAG_01}}",
+    "jp": "〔拓巳〕「僕は、星来を、殺せないし、みんなにも、殺してほしくないんだ……」\\p;",
+    "ru": "〔Такуми〕«Я не могу убить Сэйру… и никому другому тоже не позволю…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 82
+  },
+  {
+    "id": "script_078:0083",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I didn’t even realize that was how I really felt until now...”{{TAG_01}}",
+    "jp": "〔拓巳〕「しかも、そう思っていることを、自覚さえできてなかった……」\\p;",
+    "ru": "〔Такуми〕«Да я до сих пор и не понимал, что чувствую на самом деле…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 83
+  },
+  {
+    "id": "script_078:0084",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“If I’d just been strong enough, none of this would have happened...”{{TAG_01}}",
+    "jp": "〔拓巳〕「僕がしっかりしていれば、こんなことには、ならなかったのに……」\\p;",
+    "ru": "〔Такуми〕«Будь я хоть чуть посильнее, ничего бы этого не случилось…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 84
+  },
+  {
+    "id": "script_078:0085",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“...You know, I admire you, Nishijou-kun.”{{TAG_01}}",
+    "jp": "〔優愛〕「立派ですよ」\\p;",
+    "ru": "〔Юа〕«…Знаете, Нисидзё-кун, я вами восхищаюсь».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 85
+  },
+  {
+    "id": "script_078:0086",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Yua took my hands in hers.{{TAG_01}}",
+    "jp": "優愛が手を握ってくれる。\\p;",
+    "ru": "Юа взяла меня за руки.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 86
+  },
+  {
+    "id": "script_078:0087",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Then, she gently wiped away my tears with a sweet-smelling handkerchief.{{TAG_01}}",
+    "jp": "僕の涙を、いい匂いがするハンカチで拭ってくれた。\\p;",
+    "ru": "Потом она бережно вытерла мои слёзы платком с приятным запахом.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 87
+  },
+  {
+    "id": "script_078:0088",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“It is genuinely admirable that you’ve found all this within yourself.”{{TAG_01}}",
+    "jp": "〔優愛〕「それに気付けた西條くんは、立派です」\\p;",
+    "ru": "〔Юа〕«То, что вы отыскали всё это в себе, поистине достойно уважения».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 88
+  },
+  {
+    "id": "script_078:0089",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Sorting through your own emotions is no easy feat. Not at all.”{{TAG_01}}",
+    "jp": "〔優愛〕「自分の中にある色々な感情を整理するのは、とても大変で」\\p;",
+    "ru": "〔Юа〕«Разобраться в собственных чувствах — задача не из простых. Совсем не из простых».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 89
+  },
+  {
+    "id": "script_078:0090",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“There are truths within all of us that are incredibly difficult to face.”{{TAG_01}}",
+    "jp": "〔優愛〕「認めたくないことだって、あるのに」\\p;",
+    "ru": "〔Юа〕«В каждом из нас есть истины, взглянуть на которые невыносимо тяжело».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 90
+  },
+  {
+    "id": "script_078:0091",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“But you faced them all the same. Be proud of that.”{{TAG_01}}",
+    "jp": "〔優愛〕「よく頑張りましたね」\\p;",
+    "ru": "〔Юа〕«Но вы всё равно взглянули им в лицо. Гордитесь этим».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 91
+  },
+  {
+    "id": "script_078:0092",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...”{{TAG_01}}",
+    "jp": "〔拓巳〕「…………」\\p;",
+    "ru": "〔Такуми〕«…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 92
+  },
+  {
+    "id": "script_078:0093",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“If you can face the truth, Nishijou-kun... then you have nothing to worry about.”{{TAG_01}}",
+    "jp": "〔優愛〕「認めることができたなら、もう、なにも心配はないはずです」\\p;",
+    "ru": "〔Юа〕«Если вы сумели признать правду, Нисидзё-кун… то беспокоиться больше не о чем».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 93
+  },
+  {
+    "id": "script_078:0094",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“If erasing Seira-chan is out of the question...”{{TAG_01}}",
+    "jp": "〔優愛〕「星来ちゃんを消すのが無理なら――」\\p;",
+    "ru": "〔Юа〕«Если стереть Сэйру-тян невозможно…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 94
+  },
+  {
+    "id": "script_078:0095",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Perhaps you should accept her instead.”{{TAG_01}}",
+    "jp": "〔優愛〕「受け入れましょう」\\p;",
+    "ru": "〔Юа〕«Тогда, быть может, стоит её принять».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 95
+  },
+  {
+    "id": "script_078:0096",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“I should... accept her...?”{{TAG_01}}",
+    "jp": "〔拓巳〕「受け入れる……？」\\p;",
+    "ru": "〔Такуми〕«Принять… её…?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 96
+  },
+  {
+    "id": "script_078:0097",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Now, that might sound like an easy task... but it’s actually quite complicated.”{{TAG_01}}",
+    "jp": "〔優愛〕「とても簡単なように見えて、とても難しいこと」\\p;",
+    "ru": "〔Юа〕«Звучит просто, но на деле это ой как непросто».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 97
+  },
+  {
+    "id": "script_078:0098",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“It is my belief that you should live as you truly are, Nishijou-kun.”{{TAG_01}}",
+    "jp": "〔優愛〕「西條くんの思うままにすればいい」\\p;",
+    "ru": "〔Юа〕«Я полагаю, вам стоит жить таким, какой вы есть, Нисидзё-кун».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 98
+  },
+  {
+    "id": "script_078:0099",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“You don’t have to act tough... live in fear... or twist yourself in knots to become something you’re not. You don’t need to care what anyone else thinks.”{{TAG_01}}",
+    "jp": "〔優愛〕「強がったり、怖がったり、ひねくれたりせず、誰の目も気にせずに」\\p;",
+    "ru": "〔Юа〕«Не хорохорьтесь, не бойтесь, не выкручивайтесь и не лепите из себя кого-то другого. Плевать, что скажут люди».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 99
+  },
+  {
+    "id": "script_078:0100",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Do what you genuinely wish for the most.”{{TAG_01}}",
+    "jp": "〔優愛〕「西條くんが一番、純粋に望むことを」\\p;",
+    "ru": "〔Юа〕«Делайте то, чего желаете искренне, всем сердцем».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 100
+  },
+  {
+    "id": "script_078:0101",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "What I genuinely wished for most...{{TAG_01}}",
+    "jp": "僕が一番純粋に望むこと。\\p;",
+    "ru": "Чего я желаю искренне, всем сердцем…{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 101
+  },
+  {
+    "id": "script_078:0102",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Are you sure... I should accept her...?”{{TAG_01}}",
+    "jp": "〔拓巳〕「受け入れて、いいの？」\\p;",
+    "ru": "〔Такуми〕«Точно… мне можно её принять…?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 102
+  },
+  {
+    "id": "script_078:0103",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“If Seira-chan is your shackle, then perhaps escaping this world was never about killing her...”{{TAG_01}}",
+    "jp": "〔優愛〕「星来ちゃんが“枷”なら、この世界から抜け出す方法は、殺すことではなくて――」\\p;",
+    "ru": "〔Юа〕«Если Сэйра-тян — ваши “оковы”, то сбежать из этого мира можно не через убийство…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 103
+  },
+  {
+    "id": "script_078:0104",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“...but to accept her.”{{TAG_01}}",
+    "jp": "〔優愛〕「受け入れることなのかも、しれませんから」\\p;",
+    "ru": "〔Юа〕«…а через то, чтобы принять её».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 104
+  },
+  {
+    "id": "script_078:0105",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“...No, there is no ‘perhaps.’ I am sure of it.”{{TAG_01}}",
+    "jp": "〔優愛〕「ううん。きっと、そうです」\\p;",
+    "ru": "〔Юа〕«…Нет, никаких “быть может”. Я уверена».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 105
+  },
+  {
+    "id": "script_078:0106",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“That is what I want to believe, too.”{{TAG_01}}",
+    "jp": "〔優愛〕「そうだと、わたしも思いたいんです」\\p;",
+    "ru": "〔Юа〕«Мне и самой хочется в это верить».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 106
+  },
+  {
+    "id": "script_078:0107",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“But no matter what you wish for... I will support you.”{{TAG_01}}",
+    "jp": "〔優愛〕「いずれにせよ、わたしは、あなたがなにを望んだとしても、必ず、付いていきます」\\p;",
+    "ru": "〔Юа〕«Но что бы вы ни пожелали… я всегда буду рядом».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 107
+  },
+  {
+    "id": "script_078:0108",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“For this reason... and so many more... there’s no need to be afraid.”{{TAG_01}}",
+    "jp": "〔優愛〕「だから、怖がらないで」\\p;",
+    "ru": "〔Юа〕«А потому… и ещё по множеству причин… не надо бояться».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 108
+  },
+  {
+    "id": "script_078:0109",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Just hearing those words alone put my heart at ease.{{TAG_01}}",
+    "jp": "優愛がそう言ってくれるだけで、僕は安心できた。\\p;",
+    "ru": "Одних этих слов было достаточно, чтобы на душе стало спокойнее.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 109
+  },
+  {
+    "id": "script_078:0110",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And for the first time in a long time, I truly believed that everything would be okay.{{TAG_01}}",
+    "jp": "大丈夫なんだって、素直に思えた。\\p;",
+    "ru": "И впервые за долгое время я искренне поверил, что всё будет хорошо.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 110
+  },
+  {
+    "id": "script_078:0111",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Will Seira... forgive me...?”{{TAG_01}}",
+    "jp": "〔拓巳〕「……星来は、僕を、許してくれるかな？」\\p;",
+    "ru": "〔Такуми〕«А Сэйра… простит меня…?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 111
+  },
+  {
+    "id": "script_078:0112",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Of course she will.”{{TAG_01}}",
+    "jp": "〔優愛〕「もちろんですよ」\\p;",
+    "ru": "〔Юа〕«Разумеется, простит».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 112
+  },
+  {
+    "id": "script_078:0113",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“I mean, it’s Seira-chan we’re talking about here, silly♪”{{TAG_01}}",
+    "jp": "〔優愛〕「だって、相手はあの星来ちゃんですよ♪」\\p;",
+    "ru": "〔Юа〕«Подумайте сами — речь ведь о Сэйре-тян, глупышка♪»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 113
+  },
+  {
+    "id": "script_078:0114",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“I’m sure she’ll just laugh and say, ‘Oh well, them’s the breaks, ya big dum-dum♪’”{{TAG_01}}",
+    "jp": "〔優愛〕「きっと“しょうがないなぁ、ぼけなす♪”って、笑ってくれますよ」\\p;",
+    "ru": "〔Юа〕«Она наверняка рассмеётся: “Ну что ж поделать, растяпа ты эдакий♪”».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 114
+  },
+  {
+    "id": "script_078:0115",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“...Yeah. I’d love that.”{{TAG_01}}",
+    "jp": "〔拓巳〕「……うん。そうだといいな」\\p;",
+    "ru": "〔Такуми〕«…Ага. Вот бы так и было».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 115
+  },
+  {
+    "id": "script_078:0116",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I was glad Yua was there with me.{{TAG_01}}",
+    "jp": "優愛がいてくれて、よかった。\\p;",
+    "ru": "Как же хорошо, что Юа была рядом.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 116
+  },
+  {
+    "id": "script_078:0117",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "If I’d been alone, I would never have been able to make this decision.{{TAG_01}}",
+    "jp": "ひとりだったら、この決断はできなかった。\\p;",
+    "ru": "Останься я один — ни за что не решился бы на это.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 117
+  },
+  {
+    "id": "script_078:0118",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“B-But... there’s still a problem. We’ll have to find Seira all over again...”{{TAG_01}}",
+    "jp": "〔拓巳〕「だ、だけど、問題は、また星来を捜さなくちゃいけないことなんだよな……」\\p;",
+    "ru": "〔Такуми〕«Н-но… есть ещё проблема. Сэйру ведь придётся искать заново…»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 118
+  },
+  {
+    "id": "script_078:0119",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Don’t be silly—there’s no need to.”{{TAG_01}}",
+    "jp": "〔優愛〕「捜す必要なんて、ないはずですよ」\\p;",
+    "ru": "〔Юа〕«Глупости — искать её вовсе не нужно».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 119
+  },
+  {
+    "id": "script_078:0120",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“What do you mean?”{{TAG_01}}",
+    "jp": "〔拓巳〕「どういうこと？」\\p;",
+    "ru": "〔Такуми〕«В смысле?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 120
+  },
+  {
+    "id": "script_078:0121",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Did you already forget what I just told you?”{{TAG_01}}",
+    "jp": "〔優愛〕「たった今言ったばかりのこと、忘れちゃいましたか？」\\p;",
+    "ru": "〔Юа〕«Неужели вы уже забыли, что я только что сказала?»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 121
+  },
+  {
+    "id": "script_078:0122",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“The reason we couldn’t ever pin down Seira-chan was because, deep down, you didn’t want us to.”{{TAG_01}}",
+    "jp": "〔優愛〕「星来ちゃんと会えなかったのは、西條くんがそう望んだからだって」\\p;",
+    "ru": "〔Юа〕«Мы не могли найти Сэйру-тян, потому что вы сами, Нисидзё-кун, этого не хотели».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 122
+  },
+  {
+    "id": "script_078:0123",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She was right: if Seira had faced Rimi, Sena, Kozupii—or anyone but Yua, really—head-on, not only would she have lost... but she would’ve been killed.{{TAG_01}}",
+    "jp": "そう。優愛はともかく、梨深やセナやこずぴぃあたりとまともにやり合ったら、星来は負けてしまう。そして死ぬ。\\p;",
+    "ru": "Верно. С Рими, Сэной или Кодзу-пии — с кем угодно, кроме Юа, — Сэйра в открытом бою не победила бы. И погибла бы.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 123
+  },
+  {
+    "id": "script_078:0124",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "That was why, unconsciously, I’d made her as elusive as she was—I’d even given her those invisible attacks to protect herself.{{TAG_01}}",
+    "jp": "だから僕は無意識のうちに、星来を神出鬼没にしていた。さらには“見えない攻撃”による完全防御能力まで与えた。\\p;",
+    "ru": "Поэтому я подсознательно сделал Сэйру такой неуловимой. И даже дал ей «невидимую атаку» с полной защитой.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 124
+  },
+  {
+    "id": "script_078:0125",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "I’d done it all so that she would never die.{{TAG_01}}",
+    "jp": "すべては、星来を死なせたくないため。\\p;",
+    "ru": "Всё ради того, чтобы Сэйра не погибла.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 125
+  },
+  {
+    "id": "script_078:0126",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“But now...”{{TAG_01}}",
+    "jp": "〔優愛〕「でも今なら」\\p;",
+    "ru": "〔Юа〕«Но теперь...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 126
+  },
+  {
+    "id": "script_078:0127",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Now that you’ve decided to accept her...”{{TAG_01}}",
+    "jp": "〔優愛〕「星来ちゃんを受け入れると決めた今なら」\\p;",
+    "ru": "〔Юа〕«Теперь, когда вы решили принять Сэйру-тян...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 127
+  },
+  {
+    "id": "script_078:0128",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“I’m sure that she will answer your call.”{{TAG_01}}",
+    "jp": "〔優愛〕「あなたの呼ぶ声に、きっと応えてくれます」\\p;",
+    "ru": "〔Юа〕«Она наверняка откликнется на ваш зов».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 128
+  },
+  {
+    "id": "script_078:0129",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Oh...”{{TAG_01}}",
+    "jp": "〔拓巳〕「そうか……」\\p;",
+    "ru": "〔Такуми〕«Вот как...»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 129
+  },
+  {
+    "id": "script_078:0130",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "There was something Erin had said that had stuck with me:{{TAG_01}}",
+    "jp": "エリンはこう言っていた。\\p;",
+    "ru": "Мне запомнились слова Эрин:{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 130
+  },
+  {
+    "id": "script_078:0131",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "“Seira Orgel is omnipresent.”{{TAG_01}}",
+    "jp": "“星来オルジェルは遍在している”\\p;",
+    "ru": "«Сэйра Оргель вездесуща».{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 131
+  },
+  {
+    "id": "script_078:0132",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "Seira was everywhere.{{TAG_01}}",
+    "jp": "星来はどこにでもいる。\\p;",
+    "ru": "Сэйра была повсюду.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 132
+  },
+  {
+    "id": "script_078:0133",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "She had always <i_block>been</i_block> everywhere. Ever since this world had begun.{{TAG_01}}",
+    "jp": "最初から、この世界のどこにでもいた。\\p;",
+    "ru": "Она всегда <i_block>была</i_block> повсюду. С самого начала этого мира.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 133
+  },
+  {
+    "id": "script_078:0134",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "And that was because... this was my image world.{{TAG_01}}",
+    "jp": "だってここは、僕の心象世界なんだから。\\p;",
+    "ru": "А причина в том... что это мой мир образов.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 134
+  },
+  {
+    "id": "script_078:0135",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "The only reason why I hadn’t been able to see her again was because I hadn’t truly wished for it.{{TAG_01}}",
+    "jp": "なのに星来に会えなかったのは、僕がそれを望んでいなかったから。\\p;",
+    "ru": "А не видел я её потому, что сам этого не желал.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 135
+  },
+  {
+    "id": "script_078:0136",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "That was all there was to it.{{TAG_01}}",
+    "jp": "それだけのこと。\\p;",
+    "ru": "Вот и всё.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 136
+  },
+  {
+    "id": "script_078:0137",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "But now, it was just as Yua had said—there was no longer any reason for me not to want to see her.{{TAG_01}}",
+    "jp": "そして、今なら優愛の言う通り、“星来と会えない”理由はない。\\p;",
+    "ru": "Но теперь, как и сказала Юа, причин не хотеть видеть Сэйру больше нет.{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 137
+  },
+  {
+    "id": "script_078:0138",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Takumi",
+    "speaker_jp": "拓巳",
+    "en": "〔Takumi〕“Let’s call for her.”{{TAG_01}}",
+    "jp": "〔拓巳〕「星来を、呼ぼう」\\p;",
+    "ru": "〔Такуми〕«Давай позовём её»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 138
+  },
+  {
+    "id": "script_078:0139",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "Yua",
+    "speaker_jp": "優愛",
+    "en": "〔Yua〕“Let’s!”{{TAG_01}}",
+    "jp": "〔優愛〕「はい」\\p;",
+    "ru": "〔Юа〕«Да!»{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 139
+  },
+  {
+    "id": "script_078:0140",
+    "file": "CHLCC_YU06A.scx",
+    "speaker_en": "",
+    "speaker_jp": "",
+    "en": "<i_block>And</i_block> <i_block>this</i_block> <i_block>time,</i_block> <i_block>our</i_block> <i_block>voices</i_block> <i_block>will</i_block> <i_block>reach</i_block> <i_block>her.</i_block> <i_block>I’m</i_block> <i_block>sure</i_block> <i_block>of</i_block> <i_block>it.</i_block>{{TAG_01}}",
+    "jp": "僕らの声は、きっと星来に届くはずだ。\\p;",
+    "ru": "<i_block>И</i_block> <i_block>на</i_block> <i_block>этот</i_block> <i_block>раз</i_block> <i_block>наши</i_block> <i_block>голоса</i_block> <i_block>дойдут</i_block> <i_block>до</i_block> <i_block>неё.</i_block> <i_block>Я</i_block> <i_block>уверен</i_block> <i_block>в этом.</i_block>{{TAG_01}}",
+    "tags": {
+      "{{TAG_01}}": "\\p;"
+    },
+    "line": 140
+  }
 ]
