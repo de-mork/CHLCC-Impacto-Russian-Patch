@@ -1,0 +1,853 @@
+[
+ {
+  "id": "script_084:0000",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Spring is about to arrive.{{TAG_01}}",
+  "jp": "季節は、春になろうとしている。\\p;",
+  "ru": "Вот-вот наступит весна.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 0
+ },
+ {
+  "id": "script_084:0001",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The trees planted around the schoolyard have begun to show off a sea of lush, green leaves.{{TAG_01}}",
+  "jp": "校庭を囲むように植えられている木々にも、青々とした葉が見られるようになった。\\p;",
+  "ru": "Деревья, высаженные вокруг школьного двора, уже начали щеголять морем сочной зелёной листвы.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 1
+ },
+ {
+  "id": "script_084:0002",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Before long, the cherry blossoms will start to bloom. It’s going to be beautiful, no doubt.{{TAG_01}}",
+  "jp": "もうすぐ、桜が咲き始める。そうしたらきっとキレイだろうな。\\p;",
+  "ru": "Скоро начнут распускаться сакуры. Наверняка будет очень красиво.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 2
+ },
+ {
+  "id": "script_084:0003",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Up until recently, I never even bothered to look at such gorgeous scenes like these.{{TAG_01}}",
+  "jp": "今まで、そういう風景すら僕は自分の視界に入れようとしていなかった。\\p;",
+  "ru": "Ещё недавно я даже не пытался замечать такие прекрасные пейзажи.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 3
+ },
+ {
+  "id": "script_084:0004",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But that all changed when I returned to reality...{{TAG_01}}",
+  "jp": "現実に戻ってきて。\\p;",
+  "ru": "Но всё изменилось, когда я вернулся в реальность...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 4
+ },
+ {
+  "id": "script_084:0005",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...where I once again saw the devastated state of Shibuya firsthand.{{TAG_01}}",
+  "jp": "崩壊した渋谷の悲惨な光景を、改めて目の当たりにして。\\p;",
+  "ru": "...и снова увидел собственными глазами разрушенную Сибуя.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 5
+ },
+ {
+  "id": "script_084:0006",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The stark contrast between my memories of that illusionary summer version of Shibuya and it left me speechless.{{TAG_01}}",
+  "jp": "脳裏に浮かんだ幻の夏の渋谷との、あまりの落差に、愕然となった。\\p;",
+  "ru": "Вопиющий контраст с воспоминанием о той призрачной летней Сибуя лишил меня дара речи.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 6
+ },
+ {
+  "id": "script_084:0007",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That’s why I now understand the importance of ordinary scenes such as these.{{TAG_01}}",
+  "jp": "だからこそ、こうした何気ない風景の大切さが、今なら分かる。\\p;",
+  "ru": "Вот почему теперь я понимаю, насколько важны такие обыденные пейзажи.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 7
+ },
+ {
+  "id": "script_084:0008",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And the value of the people who live alongside their beauty.{{TAG_01}}",
+  "jp": "そして、その風景とともに生きている人たちの大切さも。\\p;",
+  "ru": "И насколько важны люди, живущие бок о бок с этой красотой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 8
+ },
+ {
+  "id": "script_084:0009",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Nishijou-kun!”{{TAG_01}}",
+  "jp": "〔優愛〕「西條くん」\\p;",
+  "ru": "〔Юа〕«Нисидзё-кун!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 9
+ },
+ {
+  "id": "script_084:0010",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“I’m sorry, you must have been waiting an awfully long while!”{{TAG_01}}",
+  "jp": "〔優愛〕「待ってて、くれたんですね」\\p;",
+  "ru": "〔Юа〕«Простите, вам пришлось так долго меня ждать!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 10
+ },
+ {
+  "id": "script_084:0011",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Congrats, grad.”{{TAG_01}}",
+  "jp": "〔拓巳〕「卒業、おめでとう」\\p;",
+  "ru": "〔Такуми〕«Поздравляю с выпуском.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 11
+ },
+ {
+  "id": "script_084:0012",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Aw. Thank you very much.”{{TAG_01}}",
+  "jp": "〔優愛〕「はい。ありがとうございます」\\p;",
+  "ru": "〔Юа〕«Ах. Большое спасибо.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 12
+ },
+ {
+  "id": "script_084:0013",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Today’s the day of Yua’s graduation ceremony.{{TAG_01}}",
+  "jp": "今日は、優愛の卒業式だった。\\p;",
+  "ru": "Сегодня день выпускного Юа.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 13
+ },
+ {
+  "id": "script_084:0014",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Us underclassmen have the day off, but I’ve been here waiting for her the whole time.{{TAG_01}}",
+  "jp": "在校生は休みだけど、僕はずっとここで優愛を待っていたんだ。\\p;",
+  "ru": "У нас, младшекурсников, сегодня выходной, но я всё это время ждал её здесь.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 14
+ },
+ {
+  "id": "script_084:0015",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Truth be told, during the ceremony, I may or may not have shed a tear or two.”{{TAG_01}}",
+  "jp": "〔優愛〕「式のとき、ちょっと、泣いちゃいました」\\p;",
+  "ru": "〔Юа〕«Честно говоря, на церемонии я, кажется, проронила слезу-другую.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 15
+ },
+ {
+  "id": "script_084:0016",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Yua is about to enter college.{{TAG_01}}",
+  "jp": "優愛は大学に進学が決まっている。\\p;",
+  "ru": "Юа собирается поступать в университет.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 16
+ },
+ {
+  "id": "script_084:0017",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A lot of things happened between last year’s summer and now—all of which must’ve been very, very difficult for her.{{TAG_01}}",
+  "jp": "去年の夏の終わりから冬にかけて、色々なことがあって。優愛にとっては、辛いことばかりだったはずなのに。\\p;",
+  "ru": "С прошлого лета и до сегодняшнего дня произошло много всего — и всё это, должно быть, далось ей очень, очень тяжело.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 17
+ },
+ {
+  "id": "script_084:0018",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Still, I’ve found myself consistently impressed with how driven she’s been; from the very second she found the college she loved, she’s been going for it with all she has. I swear, my respect for her has grown tenfold.{{TAG_01}}",
+  "jp": "きちんと志望校への入学を決めるなんて、すごいよな。その話を聞いたとき、僕は尊敬の念を抱いたくらいだ。\\p;",
+  "ru": "И всё же я неизменно восхищаюсь тем, как она целеустремлённа: едва найдя вуз своей мечты, она сразу начала пробиваться туда изо всех сил. Клянусь, моё уважение к ней выросло в десять раз.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 18
+ },
+ {
+  "id": "script_084:0019",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“As happy as I am, I’m still a little... frustrated.”{{TAG_01}}",
+  "jp": "〔優愛〕「なんだか……悔しいな」\\p;",
+  "ru": "〔Юа〕«Как я ни рада, всё равно немного... досадно.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 19
+ },
+ {
+  "id": "script_084:0020",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Huh? What are you frustrated about?”{{TAG_01}}",
+  "jp": "〔拓巳〕「え、悔しいって、なにが？」\\p;",
+  "ru": "〔Такуми〕«А? Досадно — из-за чего?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 20
+ },
+ {
+  "id": "script_084:0021",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Because I was born a year before you were, that means I had to graduate before you too...”{{TAG_01}}",
+  "jp": "〔優愛〕「１年早く生まれちゃったせいで、西條くんより先に、卒業しなくちゃいけないなんて」\\p;",
+  "ru": "〔Юа〕«Из-за того, что я родилась на год раньше, мне пришлось и выпуститься раньше вас...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 21
+ },
+ {
+  "id": "script_084:0022",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Truthfully, I just wish I could attend this school with you for a little while longer...”{{TAG_01}}",
+  "jp": "〔優愛〕「本当は、もっと、西條くんと一緒に、ここに通いたかったです」\\p;",
+  "ru": "〔Юа〕«Честно говоря, я хотела бы ещё немного походить в эту школу вместе с вами...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 22
+ },
+ {
+  "id": "script_084:0023",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "We go to the same school, but we really only started actually <i_block>going</i_block> together about two months ago.{{TAG_01}}",
+  "jp": "僕らは同じ学校に通っていたけど、“一緒に”通うようになったのは、ほんの２ヶ月前からだ。\\p;",
+  "ru": "Мы учимся в одной школе, но по-настоящему <i_block>вместе</i_block> ходить в неё стали всего месяца два назад.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 23
+ },
+ {
+  "id": "script_084:0024",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The campus got hit pretty hard by the {{TAG_01}}Third Melt{{TAG_02}}, so they opted to throw together a smaller single-story building for us to use in the meantime. They finished that up shortly after the new year began, and classes started back up surprisingly quickly, all things considered.{{TAG_03}}",
+  "jp": "学校の校舎も\\c:$W(45);サードメルト\\c:0;でかなりの被害を被ったけど、授業再開は意外と早かった。年明け直後には、プレハブ平屋建ての仮校舎がすでに建てられていた。\\p;",
+  "ru": "Школьное здание тоже изрядно пострадало от {{TAG_01}}Третьего Мелта{{TAG_02}}, но занятия возобновились на удивление быстро. Сразу после Нового года для нас уже стояла одноэтажная времянка.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 24
+ },
+ {
+  "id": "script_084:0025",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But that only left us with two months. Two short little months...{{TAG_01}}",
+  "jp": "でも、たったの２ヶ月か。\\p;",
+  "ru": "Но на это оставалось всего два месяца. Два коротеньких месяца...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 25
+ },
+ {
+  "id": "script_084:0026",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I wanted to make so many more memories with Yua here at this school... so in truth, I feel the same way as her.{{TAG_01}}",
+  "jp": "この学校で、もっと優愛との想い出を作りたかった。その思いは、僕も同じだ。\\p;",
+  "ru": "Мне хотелось создать здесь, в этой школе, ещё столько воспоминаний с Юа... Так что на самом деле я чувствую то же самое.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 26
+ },
+ {
+  "id": "script_084:0027",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Um... Nishijou-kun? I have a request to make. May I?”{{TAG_01}}",
+  "jp": "〔優愛〕「あの、西條くん。お願いがあるんですけど、聞いてもらえますか？」\\p;",
+  "ru": "〔Юа〕«Эм... Нисидзё-кун? У меня есть просьба. Можно?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 27
+ },
+ {
+  "id": "script_084:0028",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Sure. What is it?”{{TAG_01}}",
+  "jp": "〔拓巳〕「うん。なに？」\\p;",
+  "ru": "〔Такуми〕«Конечно. Какая?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 28
+ },
+ {
+  "id": "script_084:0029",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Nishijou-kun... the second button of your uniform... May I take it for safekeeping?”{{TAG_01}}",
+  "jp": "〔優愛〕「西條くんの制服の、第二ボタンを……譲って、ほしいんです」\\p;",
+  "ru": "〔Юа〕«Нисидзё-кун... вторая пуговица вашей формы... Можно я заберу её на хранение?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 29
+ },
+ {
+  "id": "script_084:0030",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“No, that reasoning is flawed.”{{TAG_01}}",
+  "jp": "〔拓巳〕「いや、そのりくつはおかしい」\\p;",
+  "ru": "〔Такуми〕«Нет, эта логика ошибочна.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 30
+ },
+ {
+  "id": "script_084:0031",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I really am happy that Yua said that to me. Like, over the moon happy!{{TAG_01}}",
+  "jp": "優愛がそう言ってくれたのは嬉しいよ。すごく嬉しい！\\p;",
+  "ru": "Я и правда рад, что Юа так сказала. Очень рад!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 31
+ },
+ {
+  "id": "script_084:0032",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I mean, the ritual she’s kicking off is one that I thought only {{TAG_01}}normies{{TAG_02}} were permitted to undergo!{{TAG_03}}",
+  "jp": "\\c:$W(45);リア充\\c:0;しか許されない“卒業式に第二ボタンを女子に欲しがられる”っていう儀式をリアルで体験してるんだから。\\p;",
+  "ru": "То есть этот ритуал, который она затевает, — я-то думал, на него имеют право только {{TAG_01}}риадзю{{TAG_02}}!{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 32
+ },
+ {
+  "id": "script_084:0033",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But the problem is—she’s totally doing it wrong.{{TAG_01}}",
+  "jp": "でも、おかしくね？\\p;",
+  "ru": "Но вот в чём проблема — она всё делает неправильно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 33
+ },
+ {
+  "id": "script_084:0034",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "How the tradition is supposed to go is that the younger <i_block>girl</i_block> asks the graduating <i_block>boy</i_block> for their second button.{{TAG_01}}",
+  "jp": "だって本来は、卒業する男子の第二ボタンを後輩女子が欲しがる、っていう儀式でしょ。\\p;",
+  "ru": "По традиции младшая <i_block>девочка</i_block> должна просить вторую пуговицу у выпускающегося <i_block>парня</i_block>.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 34
+ },
+ {
+  "id": "script_084:0035",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’m still a second-year. If I give her my second button now, I’ll have to go through an entire year with a missing button. So if “for safekeeping” is her reasoning, it’s unquestionably flawed.{{TAG_01}}",
+  "jp": "僕はまだ２年生なんだぞ。もしここで第二ボタンをあげちゃったら、あと１年、ボタンが足りないままで通わなくちゃいけないじゃないか。\\p;",
+  "ru": "Я всё ещё второкурсник. Если я отдам ей вторую пуговицу сейчас, мне придётся целый год ходить с недостающей пуговицей. Так что логика «на хранение» тут явно хромает.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 35
+ },
+ {
+  "id": "script_084:0036",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Perhaps my reasoning isn’t especially thought out, but... I would like to have your button all the same.”{{TAG_01}}",
+  "jp": "〔優愛〕「確かにおかしいですけど、欲しいな、って」\\p;",
+  "ru": "〔Юа〕«Пожалуй, моя логика не слишком продумана, но... я всё равно хочу вашу пуговицу.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 36
+ },
+ {
+  "id": "script_084:0037",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Oh, I know! Why don’t we make a trade?”{{TAG_01}}",
+  "jp": "〔優愛〕「あ、だったら、交換しませんか？」\\p;",
+  "ru": "〔Юа〕«О, знаю! Может, давайте обменяемся?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 37
+ },
+ {
+  "id": "script_084:0038",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“I will... let’s see...”{{TAG_01}}",
+  "jp": "〔優愛〕「わたしは、そうですね……」\\p;",
+  "ru": "〔Юа〕«Я... посмотрим...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 38
+ },
+ {
+  "id": "script_084:0039",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“How about I give you my necktie, Nishijou-kun?”{{TAG_01}}",
+  "jp": "〔優愛〕「このネクタイを、西條くんにあげちゃいます」\\p;",
+  "ru": "〔Юа〕«Может, я отдам вам свой галстук, Нисидзё-кун?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 39
+ },
+ {
+  "id": "script_084:0040",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As she says that, Yua unfastens her necktie.{{TAG_01}}",
+  "jp": "そう言って、優愛はネクタイを外してしまった。\\p;",
+  "ru": "С этими словами Юа сняла свой галстук.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 40
+ },
+ {
+  "id": "script_084:0041",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I mean, I’ll gladly take it, but I can’t exactly use it.”{{TAG_01}}",
+  "jp": "〔拓巳〕「……もらっても、使えないし」\\p;",
+  "ru": "〔Такуми〕«…Взять-то я его возьму, только вот использовать не смогу».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 41
+ },
+ {
+  "id": "script_084:0042",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Oh... Phooey...”{{TAG_01}}",
+  "jp": "〔優愛〕「そうですか……」\\p;",
+  "ru": "〔Юа〕«Ох… вот как…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 42
+ },
+ {
+  "id": "script_084:0043",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Yua deflates a little.{{TAG_01}}",
+  "jp": "優愛はしゅんとしてしまった。\\p;",
+  "ru": "Юа слегка поникла.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 43
+ },
+ {
+  "id": "script_084:0044",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With a soft exhale out of my nose, I silently accept the necktie.{{TAG_01}}",
+  "jp": "僕は小さく息をつくと、黙ってネクタイを受け取った。\\p;",
+  "ru": "Тихонько выдохнув через нос, я молча принял галстук.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 44
+ },
+ {
+  "id": "script_084:0045",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I then unfasten my second button and hand it to her in return.{{TAG_01}}",
+  "jp": "それから第二ボタンを外し、代わりに差し出す。\\p;",
+  "ru": "Потом оторвал вторую пуговицу и протянул ей в ответ.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 45
+ },
+ {
+  "id": "script_084:0046",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Nishijou-kun...”{{TAG_01}}",
+  "jp": "〔優愛〕「西條くん」\\p;",
+  "ru": "〔Юа〕«Нисидзё-кун…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 46
+ },
+ {
+  "id": "script_084:0047",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As I watch her face light up, I find myself feeling just as happy as she must be.{{TAG_01}}",
+  "jp": "ぱぁっと表情が輝く優愛を見て、僕も嬉しくなった。\\p;",
+  "ru": "Глядя, как её лицо озаряется, я и сам почувствовал радость.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 47
+ },
+ {
+  "id": "script_084:0048",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "To think that just a stupid button could make her mood do a whole one-eighty like that...{{TAG_01}}",
+  "jp": "僕なんかの第二ボタンだけで、そこまで一喜一憂してくれるなんて。\\p;",
+  "ru": "Подумать только — какая-то дурацкая пуговица так меняет ей настроение…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 48
+ },
+ {
+  "id": "script_084:0049",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“About that thing you said...”{{TAG_01}}",
+  "jp": "〔拓巳〕「さっきの……」\\p;",
+  "ru": "〔Такуми〕«Насчёт того, что ты говорила…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 49
+ },
+ {
+  "id": "script_084:0050",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Yes?”{{TAG_01}}",
+  "jp": "〔優愛〕「はい？」\\p;",
+  "ru": "〔Юа〕«Да?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 50
+ },
+ {
+  "id": "script_084:0051",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You said you were feeling frustrated. Well...”{{TAG_01}}",
+  "jp": "〔拓巳〕「悔しい、って言ってたこと、だけど」\\p;",
+  "ru": "〔Такуми〕«Ты говорила, что тебе обидно. Ну так вот…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 51
+ },
+ {
+  "id": "script_084:0052",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“If I get into the same university as you next year... then we can be together again.”{{TAG_01}}",
+  "jp": "〔拓巳〕「来年、僕が、優愛と同じ大学に入れたら、また……一緒、だから」\\p;",
+  "ru": "〔Такуми〕«Если в следующем году я поступлю в тот же университет, что и ты… то мы снова будем вместе».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 52
+ },
+ {
+  "id": "script_084:0053",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Huh?! Wait, are you saying what I think you’re saying?! Are you going to apply to the same college I’m going to?!”{{TAG_01}}",
+  "jp": "〔優愛〕「え……。そうなんですか？　わたしと同じ大学を、受けるんですね？」\\p;",
+  "ru": "〔Юа〕«Э…? Постой… Ты это серьёзно? Собираешься поступать в тот же университет, что и я?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 53
+ },
+ {
+  "id": "script_084:0054",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...Yeah. That’s the plan.”{{TAG_01}}",
+  "jp": "〔拓巳〕「……そのつもり」\\p;",
+  "ru": "〔Такуми〕«…Ага. Такие планы».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 54
+ },
+ {
+  "id": "script_084:0055",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I had no intention of going to college before.{{TAG_01}}",
+  "jp": "大学なんて、以前は行くつもりはなかった。\\p;",
+  "ru": "Раньше я и не собирался ни в какой университет.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 55
+ },
+ {
+  "id": "script_084:0056",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Hell, I thought that just graduating from high school would be a total pain in the ass.{{TAG_01}}",
+  "jp": "高校卒業さえ面倒だと思っていた。\\p;",
+  "ru": "Я и школу-то закончить считал жуткой морокой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 56
+ },
+ {
+  "id": "script_084:0057",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But Yua... She gave me something to shoot for. Something to aspire to.{{TAG_01}}",
+  "jp": "そんな僕に、優愛っていう存在が、目標を与えてくれたんだ。\\p;",
+  "ru": "Но Юа… Она дала мне цель. То, к чему стоит стремиться.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 57
+ },
+ {
+  "id": "script_084:0058",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And I mean, I’m pretty damn smart, so I’m sure the entrance exams will be baby shit anyway, {{TAG_01}}lol{{TAG_02}}.{{TAG_03}}",
+  "jp": "まあ、僕は頭はいいから、入試についてはきっと楽勝だろうね\\c:$W(45);ｗ\\c:0;\\p;",
+  "ru": "А я ведь довольно умён, так что вступительные для меня — раз плюнуть, {{TAG_01}}лол{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 58
+ },
+ {
+  "id": "script_084:0059",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Oh, yay...! Gosh, that’s news to me, but I’m very happy to hear it! You silly boy, what do you think you’re doing keeping secrets from me?”{{TAG_01}}",
+  "jp": "〔優愛〕「わあ、初めて聞きました♪　ナイショにしているなんて、ズルいですよ」\\p;",
+  "ru": "〔Юа〕«Ой, как здорово♪ Я впервые это слышу! Но как же приятно! Скрывать такое — это нечестно».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 59
+ },
+ {
+  "id": "script_084:0060",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>I</i_block> <i_block>mean,</i_block> <i_block>come</i_block> <i_block>on...</i_block> <i_block>I</i_block> <i_block>was</i_block> <i_block>just...</i_block> <i_block>embarrassed,</i_block> <i_block>okay?</i_block> <i_block>Of</i_block> <i_block>course</i_block> <i_block>I</i_block> <i_block>kept</i_block> <i_block>it</i_block> <i_block>a</i_block> <i_block>secret...</i_block>{{TAG_01}}",
+  "jp": "だって、なんだか、気恥ずかしかったから。\\p;",
+  "ru": "<i_block>Да</i_block> <i_block>я</i_block> <i_block>просто</i_block> <i_block>стеснялся,</i_block> <i_block>ну</i_block> <i_block>правда</i_block> <i_block>же?</i_block> <i_block>Конечно</i_block> <i_block>я</i_block> <i_block>молчал,</i_block> <i_block>мне</i_block> <i_block>было</i_block> <i_block>так</i_block> <i_block>неловко,</i_block> <i_block>понимаешь?</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 60
+ },
+ {
+  "id": "script_084:0061",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Well then, Nishijou-kun.”{{TAG_01}}",
+  "jp": "〔優愛〕「じゃあ、西條くん」\\p;",
+  "ru": "〔Юа〕«Ну что ж, Нисидзё-кун».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 61
+ },
+ {
+  "id": "script_084:0062",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“You better make good on that, because it’s a promise.”{{TAG_01}}",
+  "jp": "〔優愛〕「きっと、迎えに来てくださいね」\\p;",
+  "ru": "〔Юа〕«Только обязательно приходите за мной — это же обещание».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 62
+ },
+ {
+  "id": "script_084:0063",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“I’ll be waiting for you.”{{TAG_01}}",
+  "jp": "〔優愛〕「わたし、待ってます……」\\p;",
+  "ru": "〔Юа〕«Я буду ждать…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 63
+ },
+ {
+  "id": "script_084:0064",
+  "file": "CHLCC_YU09A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“And if I don’t see you there pronto... I’ll just have to come and get you myself!”{{TAG_01}}",
+  "jp": "〔優愛〕「もし、来てくれなかったら、わたしの方から、捜しに行っちゃいますから」\\p;",
+  "ru": "〔Юа〕«А если вы не придёте… я сама пойду вас искать!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 64
+ }
+]

@@ -1,0 +1,15 @@
+[
+ {
+  "id": "script_090:0000",
+  "file": "MAIN90.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Branching Error.{{TAG_01}}",
+  "jp": "分岐先指定ミス\\p;",
+  "ru": "Ошибка ветвления.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 0
+ }
+]

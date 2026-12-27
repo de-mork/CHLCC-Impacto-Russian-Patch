@@ -1,0 +1,821 @@
+[
+ {
+  "id": "script_060:0000",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I slowly open my eyes.{{TAG_01}}",
+  "jp": "ゆっくりと、目を開いた。\\p;",
+  "ru": "Я медленно открыл глаза.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 0
+ },
+ {
+  "id": "script_060:0001",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’s so terribly cold...{{TAG_01}}",
+  "jp": "ひどく寒い。\\p;",
+  "ru": "Как же чертовски холодно...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 1
+ },
+ {
+  "id": "script_060:0002",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The light shining through the window is no longer of the moon, but the setting sun.{{TAG_01}}",
+  "jp": "窓から射し込む光は、月光ではなく残陽に変わっていて。\\p;",
+  "ru": "Свет, льющийся из окна, был уже не лунным, а закатным.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 2
+ },
+ {
+  "id": "script_060:0003",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "My body is dyed the color of twilight.{{TAG_01}}",
+  "jp": "僕の身体を、黄昏色に染めている。\\p;",
+  "ru": "Он окрашивал моё тело в сумеречные тона.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 3
+ },
+ {
+  "id": "script_060:0004",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The scenery around me has changed slightly.{{TAG_01}}",
+  "jp": "風景も、少し変化していた。\\p;",
+  "ru": "Пейзаж вокруг тоже немного изменился.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 4
+ },
+ {
+  "id": "script_060:0005",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The place I am in now looks like an abandoned building.{{TAG_01}}",
+  "jp": "ここはまるで、廃墟のよう。\\p;",
+  "ru": "Это место похоже на руины.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 5
+ },
+ {
+  "id": "script_060:0006",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Desks and chairs are scattered everywhere; the blackboard is heavily slanted toward the floor; the windows are broken; and the walls are crumbling all around me.{{TAG_01}}",
+  "jp": "机やイスは散乱し、黒板は傾き、窓は割れ、壁は崩れてしまっている。\\p;",
+  "ru": "Парты и стулья разбросаны, доска накренилась к полу, окна выбиты, а стены осыпаются.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 6
+ },
+ {
+  "id": "script_060:0007",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Beyond the giant gaping hole in the wall, I can see a few crows flying leisurely into the sky marked by the sunset.{{TAG_01}}",
+  "jp": "ぽっかりと穴を開けた壁の向こうに、のんびりと夕焼け空の中を飛ぶ数羽のカラスの姿が見えた。\\p;",
+  "ru": "За огромной дырой в стене я увидел нескольких ворон, неспешно летящих по закатному небу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 7
+ },
+ {
+  "id": "script_060:0008",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If I crane my neck slightly, I can make out the sea of buildings that tower over the center of Shibuya.{{TAG_01}}",
+  "jp": "わずかに顔を傾ければ、渋谷の中心にそびえていたビル群が見える。\\p;",
+  "ru": "Если чуть повернуть голову, видны небоскрёбы, что высились в центре Сибуи.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 8
+ },
+ {
+  "id": "script_060:0009",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "They’re all riddled with damage, with some having crumbled to the ground completely. Not a single building came out unscathed.{{TAG_01}}",
+  "jp": "それらは今、傷付き、倒れ、かつての姿を保ってはいない。\\p;",
+  "ru": "Теперь они все изранены, повалены и уже не выглядят по-прежнему.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 9
+ },
+ {
+  "id": "script_060:0010",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The collapsed Shibuya.{{TAG_01}}",
+  "jp": "崩壊した渋谷。\\p;",
+  "ru": "Разрушенная Сибуя.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 10
+ },
+ {
+  "id": "script_060:0011",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As I look upon my shattered home from slumped down on the floor, a painful sense of longing fills me.{{TAG_01}}",
+  "jp": "その光景を前にして、僕は横たわったまま、郷愁のようなものを覚えた。\\p;",
+  "ru": "Глядя на этот пейзаж лёжа, я ощутил что-то вроде тоски по родине.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 11
+ },
+ {
+  "id": "script_060:0012",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A warm feeling surges in the small of my back.{{TAG_01}}",
+  "jp": "背中には、温かな感触がある。\\p;",
+  "ru": "В спине — тёплое ощущение.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 12
+ },
+ {
+  "id": "script_060:0013",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’s so incredibly comforting... it’s almost as if I’m back in my mother’s womb, floating in amniotic fluid.{{TAG_01}}",
+  "jp": "それは、母胎に包まれているかのような、心地よさ。\\p;",
+  "ru": "Оно такое приятное, будто меня обнимает материнская утроба.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 13
+ },
+ {
+  "id": "script_060:0014",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Welcome home, Taku.”{{TAG_01}}",
+  "jp": "〔梨深〕「おかえり、タク」\\p;",
+  "ru": "〔Рими〕«С возвращением, Таку».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 14
+ },
+ {
+  "id": "script_060:0015",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The person who said that—the person who’s currently holding me... It’s Rimi.{{TAG_01}}",
+  "jp": "僕を抱きしめてくれていたのは、梨深だった。\\p;",
+  "ru": "Обнимала меня Рими.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 15
+ },
+ {
+  "id": "script_060:0016",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She looks tired... Like she’s been through a lot...{{TAG_01}}",
+  "jp": "少し、疲れているように見える。\\p;",
+  "ru": "Выглядит она немного уставшей.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 16
+ },
+ {
+  "id": "script_060:0017",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her eyes are just the slightest bit red.{{TAG_01}}",
+  "jp": "目が、わずかに赤い。\\p;",
+  "ru": "Глаза чуть покраснели.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 17
+ },
+ {
+  "id": "script_060:0018",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The uniform she’s wearing is dirty in a few places.{{TAG_01}}",
+  "jp": "それに、着ている制服はところどころ汚れていたし。\\p;",
+  "ru": "Да и форма на ней кое-где испачкана.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 18
+ },
+ {
+  "id": "script_060:0019",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Even her hair is covered in dust.{{TAG_01}}",
+  "jp": "髪だって、埃まみれだ。\\p;",
+  "ru": "И волосы в пыли.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 19
+ },
+ {
+  "id": "script_060:0020",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Worn this ragged, collapsed in the middle of a city that’s been reduced to rubble... and yet...{{TAG_01}}",
+  "jp": "瓦礫の山と化した渋谷で、こんなにもボロボロになって、なお――\\p;",
+  "ru": "В превратившейся в груду обломков Сибуе, такая измотанная, израненная, и всё же —{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 20
+ },
+ {
+  "id": "script_060:0021",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...she’s still here with me. Gazing at me with a gentle smile on her face.{{TAG_01}}",
+  "jp": "梨深は、穏やかな笑みを浮かべて、僕を見つめていた。\\p;",
+  "ru": "Рими смотрела на меня со спокойной улыбкой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 21
+ },
+ {
+  "id": "script_060:0022",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“We’re... back...”{{TAG_01}}",
+  "jp": "〔拓巳〕「……帰って、こられたんだ」\\p;",
+  "ru": "〔Такуми〕«...Мы смогли вернуться».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 22
+ },
+ {
+  "id": "script_060:0023",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I murmur that so that she may affirm it, and affirm it she does; looking as if she’s about to cry, Rimi nods softly.{{TAG_01}}",
+  "jp": "確認するようにつぶやくと、梨深は泣き出しそうな顔で、かすかにうなずいた。\\p;",
+  "ru": "Я пробормотал это, словно проверяя, и Рими, с лицом на грани слёз, едва заметно кивнула.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 23
+ },
+ {
+  "id": "script_060:0024",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“How long have we been like this...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「いつから、こうしてたの？」\\p;",
+  "ru": "〔Такуми〕«И давно мы так?..»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 24
+ },
+ {
+  "id": "script_060:0025",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“I’m not sure... but it feels like it’s been a really, really long time...”{{TAG_01}}",
+  "jp": "〔梨深〕「すごく、長い間だったような気もするし」\\p;",
+  "ru": "〔Рими〕«Не знаю... кажется, очень-очень долго»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 25
+ },
+ {
+  "id": "script_060:0026",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Yet at the same time... it also feels like it’s been only a couple seconds...”{{TAG_01}}",
+  "jp": "〔梨深〕「一瞬の出来事だったような気もする」\\p;",
+  "ru": "〔Рими〕«А с другой стороны... будто всё произошло за одно мгновение»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 26
+ },
+ {
+  "id": "script_060:0027",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“So... I guess... in the end, it was all just a delusion, huh...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「結局、あれは全部……妄想だったのかな？」\\p;",
+  "ru": "〔Такуми〕«Значит, в итоге... всё это было просто бредом?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 27
+ },
+ {
+  "id": "script_060:0028",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was an image world that existed only in my memories.{{TAG_01}}",
+  "jp": "心象世界は、僕の記憶の中にしかない。\\p;",
+  "ru": "Мир образов существует лишь в моей памяти.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 28
+ },
+ {
+  "id": "script_060:0029",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And it, too, has already disappeared.{{TAG_01}}",
+  "jp": "それももう、消えてしまった。\\p;",
+  "ru": "И он тоже уже исчез.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 29
+ },
+ {
+  "id": "script_060:0030",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Those days I spent under the summer sun were nothing but an illusion.{{TAG_01}}",
+  "jp": "あの夏の日々は、すべて幻。\\p;",
+  "ru": "Те летние дни — всё было иллюзией.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 30
+ },
+ {
+  "id": "script_060:0031",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“No, Taku. That’s not true.”{{TAG_01}}",
+  "jp": "〔梨深〕「違うよ」\\p;",
+  "ru": "〔Рими〕«Нет, Таку»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 31
+ },
+ {
+  "id": "script_060:0032",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“It wasn’t all a delusion.”{{TAG_01}}",
+  "jp": "〔梨深〕「全部が妄想だったわけじゃない」\\p;",
+  "ru": "〔Рими〕«Не всё было бредом»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 32
+ },
+ {
+  "id": "script_060:0033",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Here... Look.”{{TAG_01}}",
+  "jp": "〔梨深〕「ほら、これ」\\p;",
+  "ru": "〔Рими〕«Вот, смотри»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 33
+ },
+ {
+  "id": "script_060:0034",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi is holding something in her hand.{{TAG_01}}",
+  "jp": "梨深の手に握られているもの。\\p;",
+  "ru": "В руке Рими что-то зажато.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 34
+ },
+ {
+  "id": "script_060:0035",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“My Seira figure...”{{TAG_01}}",
+  "jp": "〔拓巳〕「星来の、フィギュア……」\\p;",
+  "ru": "〔Такуми〕«Фигурка Сэйры...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 35
+ },
+ {
+  "id": "script_060:0036",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’s Seira, the Post-Awakening Version.{{TAG_01}}",
+  "jp": "それは覚醒後バージョンだった。\\p;",
+  "ru": "Это была версия после пробуждения.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 36
+ },
+ {
+  "id": "script_060:0037",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’s covered in dust, and the tip of the hair is broken off...{{TAG_01}}",
+  "jp": "埃で汚れているし、髪の先端が折れてしまってもいるけど。\\p;",
+  "ru": "Она в пыли, да и кончик волос отломан.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 37
+ },
+ {
+  "id": "script_060:0038",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But even so—even after everything—she still has the same smile on her face.{{TAG_01}}",
+  "jp": "今も、変わらぬ笑顔を浮かべている。\\p;",
+  "ru": "Но всё равно на её лице та же самая улыбка.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 38
+ },
+ {
+  "id": "script_060:0039",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“I don’t know how or when I got her... but I’ve got her.”{{TAG_01}}",
+  "jp": "〔梨深〕「いつの間にか、持ってた」\\p;",
+  "ru": "〔Рими〕«Не знаю, когда и как она у меня оказалась, но она со мной»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 39
+ },
+ {
+  "id": "script_060:0040",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Did we realboot her?{{TAG_01}}",
+  "jp": "リアルブートされたものなのか。\\p;",
+  "ru": "Её что, реалбутнули?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 40
+ },
+ {
+  "id": "script_060:0041",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Or did the things that happened in that image world actually affect reality?{{TAG_01}}",
+  "jp": "あるいは、あの心象世界での出来事が現実にまで影響を及ぼしたのか。\\p;",
+  "ru": "Или то, что случилось в том мире образов, реально повлияло на явь?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 41
+ },
+ {
+  "id": "script_060:0042",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I don’t know the answer... but it doesn’t matter.{{TAG_01}}",
+  "jp": "それは分からないし、どうでもいいこと。\\p;",
+  "ru": "Ответа я не знаю… да и неважно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 42
+ },
+ {
+  "id": "script_060:0043",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I take the figure from Rimi.{{TAG_01}}",
+  "jp": "僕は梨深から、フィギュアを受け取った。\\p;",
+  "ru": "Я забрал фигурку у Рими.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 43
+ },
+ {
+  "id": "script_060:0044",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Nice</i_block> <i_block>to</i_block> <i_block>see</i_block> <i_block>you</i_block> <i_block>again,</i_block> <i_block>Seira.</i_block>{{TAG_01}}",
+  "jp": "また、会えたね、星来。\\p;",
+  "ru": "<i_block>Как</i_block> <i_block>же</i_block> <i_block>приятно</i_block> <i_block>снова</i_block> <i_block>тебя</i_block> <i_block>видеть, Сэйра.</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 44
+ },
+ {
+  "id": "script_060:0045",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The only thing that matters...{{TAG_01}}",
+  "jp": "大事なのは――\\p;",
+  "ru": "Важно лишь одно…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 45
+ },
+ {
+  "id": "script_060:0046",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...is that, for a time, we really did exist in that world.{{TAG_01}}",
+  "jp": "確かに、僕らはあの世界にいた、っていうこと。\\p;",
+  "ru": "…что мы, пусть и недолго, но действительно были в том мире.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 46
+ },
+ {
+  "id": "script_060:0047",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“We were in that illusionary Shibuya together.”{{TAG_01}}",
+  "jp": "〔梨深〕「あたしたちは、あの幻の渋谷にいたんだよ」\\p;",
+  "ru": "〔Рими〕«Мы вместе были в той иллюзорной Сибуе».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 47
+ },
+ {
+  "id": "script_060:0048",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“That means... it can’t have all been a delusion.”{{TAG_01}}",
+  "jp": "〔梨深〕「だから、全部が妄想だったんじゃない」\\p;",
+  "ru": "〔Рими〕«Значит… всё это не могло быть сплошным бредом».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 48
+ },
+ {
+  "id": "script_060:0049",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“You and I still share the same memories of those wonderful days we spent together... so how can it be fake?”{{TAG_01}}",
+  "jp": "〔梨深〕「あたしとタクは、あの素敵な日々の記憶を、共有してる」\\p;",
+  "ru": "〔Рими〕«У нас с Таку общие воспоминания о тех прекрасных днях… Так как же это может быть фальшивкой?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 49
+ },
+ {
+  "id": "script_060:0050",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Do you... remember the promise we made...?”{{TAG_01}}",
+  "jp": "〔梨深〕「約束、覚えてる？」\\p;",
+  "ru": "〔Рими〕«Помнишь… наше обещание?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 50
+ },
+ {
+  "id": "script_060:0051",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I...”{{TAG_01}}",
+  "jp": "〔拓巳〕「約束……」\\p;",
+  "ru": "〔Такуми〕«Обещание…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 51
+ },
+ {
+  "id": "script_060:0052",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi and I made a promise together in that summer version of Shibuya.{{TAG_01}}",
+  "jp": "僕と梨深は、あの夏の渋谷で、約束を交わした。\\p;",
+  "ru": "Мы с Рими дали обещание в той летней Сибуе.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 52
+ },
+ {
+  "id": "script_060:0053",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Of course I remember it.{{TAG_01}}",
+  "jp": "もちろん、僕は覚えている。\\p;",
+  "ru": "Конечно, я его помню.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 53
+ },
+ {
+  "id": "script_060:0054",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And if I remember it, that means both the promise, and the world itself, weren’t illusions at all.{{TAG_01}}",
+  "jp": "だから、あの世界も、約束も、幻なんかじゃない。\\p;",
+  "ru": "А раз помню — значит, ни тот мир, ни обещание вовсе не были иллюзией.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 54
+ },
+ {
+  "id": "script_060:0055",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As for that promise...{{TAG_01}}",
+  "jp": "その約束を、今――\\p;",
+  "ru": "А то обещание… сейчас…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 55
+ },
+ {
+  "id": "script_060:0056",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was one worth mutually recognizing once more—by the girl I love and myself.{{TAG_01}}",
+  "jp": "もう一度、僕らふたりの、共通の認識にしよう。\\p;",
+  "ru": "Пусть оно снова станет общим — моим и моей любимой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 56
+ },
+ {
+  "id": "script_060:0057",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Please, Rimi... be my girlfriend. Be mine.”{{TAG_01}}",
+  "jp": "〔拓巳〕「僕の、恋人に、なってください」\\p;",
+  "ru": "〔Такуми〕«Пожалуйста, Рими… стань моей девушкой. Будь моей».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 57
+ },
+ {
+  "id": "script_060:0058",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“And someday... please, be my wife, too.”{{TAG_01}}",
+  "jp": "〔拓巳〕「それで、いつか、僕のお嫁さんに、なってください」\\p;",
+  "ru": "〔Такуми〕«И однажды… пожалуйста, стань моей женой».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 58
+ },
+ {
+  "id": "script_060:0059",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“...There’s nothing I’d love more...”{{TAG_01}}",
+  "jp": "〔梨深〕「……うん。もちろんだよ」\\p;",
+  "ru": "〔Рими〕«…Я бы большего и не пожелала…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 59
+ },
+ {
+  "id": "script_060:0060",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She still looks like she’s about to cry...{{TAG_01}}",
+  "jp": "泣き出しそうな顔のまま。\\p;",
+  "ru": "Она всё ещё выглядит так, будто вот-вот заплачет…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 60
+ },
+ {
+  "id": "script_060:0061",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...but this time, it’s from sheer happiness.{{TAG_01}}",
+  "jp": "けれど、とても嬉しそうに。\\p;",
+  "ru": "…но на этот раз — от счастья.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 61
+ },
+ {
+  "id": "script_060:0062",
+  "file": "CHLCC_RI08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Turning to face me, Rimi smiles from the bottom of her heart.{{TAG_01}}",
+  "jp": "梨深は、僕に向かって、微笑んでくれた。\\p;",
+  "ru": "Повернувшись ко мне, Рими улыбается от всего сердца.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 62
+ }
+]

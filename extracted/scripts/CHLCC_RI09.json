@@ -1,0 +1,834 @@
+[
+ {
+  "id": "script_061:0000",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "This blue sky I’m looking up at is no delusion, but a reality I can be sure of.{{TAG_01}}",
+  "jp": "こうして見上げている青い空は、妄想ではなくて、確かな現実。\\p;",
+  "ru": "Это голубое небо, на которое я смотрю, — не выдумка, а реальность, в которой я уверен.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 0
+ },
+ {
+  "id": "script_061:0001",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The wind caresses my cheek.{{TAG_01}}",
+  "jp": "風が、僕の頬をくすぐる。\\p;",
+  "ru": "Ветер ласкает мою щёку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 1
+ },
+ {
+  "id": "script_061:0002",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The faint smell of the sea reaches me.{{TAG_01}}",
+  "jp": "かすかな潮の匂い。\\p;",
+  "ru": "До меня доносится слабый запах моря.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 2
+ },
+ {
+  "id": "script_061:0003",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I take the cell phone I was holding up to my ear and put it in my pocket.{{TAG_01}}",
+  "jp": "僕は、耳に添えていたケータイ電話をポケットにしまった。\\p;",
+  "ru": "Я убираю в карман мобильник, который держал у уха.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 3
+ },
+ {
+  "id": "script_061:0004",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’m visiting the grave of someone very dear to me today.{{TAG_01}}",
+  "jp": "今日は、とても大切な人の、墓参りに来ていた。\\p;",
+  "ru": "Сегодня я пришёл на могилу очень дорогого мне человека.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 4
+ },
+ {
+  "id": "script_061:0005",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi is with me too, of course.{{TAG_01}}",
+  "jp": "もちろん、梨深も一緒だ。\\p;",
+  "ru": "Рими, конечно, тоже со мной.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 5
+ },
+ {
+  "id": "script_061:0006",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Did you get ahold of Nana-chan?”{{TAG_01}}",
+  "jp": "〔梨深〕「ナナちゃんと、連絡付いた？」\\p;",
+  "ru": "〔Рими〕«Ты связался с Нана-тян?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 6
+ },
+ {
+  "id": "script_061:0007",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Yeah. She said her train’s running late again, so she might be a while.”{{TAG_01}}",
+  "jp": "〔拓巳〕「うん。例によって、電車が遅れてるらしい」\\p;",
+  "ru": "〔Такуми〕«Ага. Говорит, поезд опять опаздывает, так что её ещё ждать и ждать».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 7
+ },
+ {
+  "id": "script_061:0008",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’s been almost a month since Shibuya’s reconstruction kicked off.{{TAG_01}}",
+  "jp": "渋谷の復興事業が始まって、そろそろ１ヶ月ほどが経とうとしている。\\p;",
+  "ru": "Прошёл почти месяц с тех пор, как в Сибуе началась реконструкция.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 8
+ },
+ {
+  "id": "script_061:0009",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As such, the public transportation system hasn’t been restored to full function yet, leaving the railway schedule to be fairly unreliable.{{TAG_01}}",
+  "jp": "渋谷を通る公共交通機関は、今も完全復旧は為されておらず、そのダイヤは不安定なままだ。\\p;",
+  "ru": "Так что общественный транспорт до сих пор не восстановлен полностью, а расписание электричек то и дело сбоит.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 9
+ },
+ {
+  "id": "script_061:0010",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Seems that Nanami is stuck dealing with that.{{TAG_01}}",
+  "jp": "七海も、それに巻き込まれたらしい。\\p;",
+  "ru": "Похоже, Нанами как раз в это и влипла.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 10
+ },
+ {
+  "id": "script_061:0011",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Should we wait for her?”{{TAG_01}}",
+  "jp": "〔梨深〕「じゃあ、待ってようか」\\p;",
+  "ru": "〔Рими〕«Может, тогда подождём её?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 11
+ },
+ {
+  "id": "script_061:0012",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“No, it’s okay. She told us to go on ahead.”{{TAG_01}}",
+  "jp": "〔拓巳〕「いや、先に行っててくれ、って」\\p;",
+  "ru": "〔Такуми〕«Не, всё нормально. Она сказала, чтобы мы шли вперёд».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 12
+ },
+ {
+  "id": "script_061:0013",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There’s a hill up ahead with an incredible view of the ocean and sky.{{TAG_01}}",
+  "jp": "そこは、海と空がよく見える丘。\\p;",
+  "ru": "Впереди холм, откуда открывается потрясающий вид на море и небо.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 13
+ },
+ {
+  "id": "script_061:0014",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The deep blue sky and the soft blue sea intertwine along the horizon, stretching as far as the eye can see.{{TAG_01}}",
+  "jp": "真っ青な空と海とが交じり合う水平線が、遠くに広がっている。\\p;",
+  "ru": "На горизонте, уходящем в бескрайнюю даль, сливаются густо-синее небо и мягкое синее море.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 14
+ },
+ {
+  "id": "script_061:0015",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And on that hillside...{{TAG_01}}",
+  "jp": "その丘の中腹に。\\p;",
+  "ru": "А на склоне того холма...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 15
+ },
+ {
+  "id": "script_061:0016",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...is a grave that only we know of, and only we visit.{{TAG_01}}",
+  "jp": "僕らしか知らず、僕らしか訪れない、ひとつの墓が、そこにあった。\\p;",
+  "ru": "...есть могила, о которой знаем только мы и которую посещаем только мы.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 16
+ },
+ {
+  "id": "script_061:0017",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "In place of a traditional tombstone is a stone in the shape of a wheel from a wheelchair.{{TAG_01}}",
+  "jp": "墓標として、車椅子の車輪を象った石が置かれているだけ。\\p;",
+  "ru": "Вместо обычного надгробия — всего лишь камень в форме колеса от инвалидной коляски.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 17
+ },
+ {
+  "id": "script_061:0018",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’s unlikely that anyone would even recognize it as a grave at first glance.{{TAG_01}}",
+  "jp": "おそらく、一目見てこれが墓だと思う人は、まずいないだろう。\\p;",
+  "ru": "Вряд ли кто-то с первого взгляда признает в нём могилу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 18
+ },
+ {
+  "id": "script_061:0019",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi gently places the bouquet of flowers she had brought with her next to the wheel.{{TAG_01}}",
+  "jp": "梨深が、持ってきた花束を車輪の横にそっと置く。\\p;",
+  "ru": "Рими аккуратно кладёт принесённый букет рядом с колесом.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 19
+ },
+ {
+  "id": "script_061:0020",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She then takes my hand in hers.{{TAG_01}}",
+  "jp": "それから、僕の手を握りしめてきた。\\p;",
+  "ru": "А потом берёт меня за руку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 20
+ },
+ {
+  "id": "script_061:0021",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Hand in hand, she and I offer a silent prayer.{{TAG_01}}",
+  "jp": "僕と梨深は、並んで手を繋ぎ、黙祷を捧げる。\\p;",
+  "ru": "Взявшись за руки, мы с ней молча возносим молитву.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 21
+ },
+ {
+  "id": "script_061:0022",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Praying that “he” may have a peaceful slumber.{{TAG_01}}",
+  "jp": "“彼”の、安らかな眠りを祈る。\\p;",
+  "ru": "Молимся о том, чтобы «он» спал спокойно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 22
+ },
+ {
+  "id": "script_061:0023",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Now that “his” memories have been passed down to me, the world recognizes me as Nishijou Takumi and has forgotten the existence of him, the original Nishijou Takumi.{{TAG_01}}",
+  "jp": "僕に記憶が受け継がれて、西條拓巳としての認識がすべての人に与えられた今、“彼”――オリジナルの西條拓巳の存在は、この世のあらゆる人の間から、消滅してしまった。\\p;",
+  "ru": "Теперь, когда «его» воспоминания унаследованы мной, а мир признаёт меня как Нисидзё Такуми, существование «его» — настоящего Нисидзё Такуми — исчезло из мира всех людей.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 23
+ },
+ {
+  "id": "script_061:0024",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’s as if “he” never existed.{{TAG_01}}",
+  "jp": "無かったことに、されてしまった。\\p;",
+  "ru": "Словно «его» никогда и не было.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 24
+ },
+ {
+  "id": "script_061:0025",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But that’s what “he” himself desired.{{TAG_01}}",
+  "jp": "それを“彼”自身が望んだ。\\p;",
+  "ru": "Но «он» сам этого хотел.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 25
+ },
+ {
+  "id": "script_061:0026",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I am sure this is the delusion “he” wished for as he hung by death’s door.{{TAG_01}}",
+  "jp": "死の間際に、きっとそういう“妄想”をしたんだろう。\\p;",
+  "ru": "Уверен, именно такую «выдумку» он и нарисовал себе на смертном одре.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 26
+ },
+ {
+  "id": "script_061:0027",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Even “his” parents recognize me as him—as Takumi.{{TAG_01}}",
+  "jp": "“彼”の両親でさえ、拓巳と言えば僕だと認識していた。\\p;",
+  "ru": "Даже «его» родители признают во мне его — Такуми.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 27
+ },
+ {
+  "id": "script_061:0028",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "They will likely never remember “him” as he truly was.{{TAG_01}}",
+  "jp": "“彼”を思い出すことは、ないだろう。\\p;",
+  "ru": "Наверное, они уже никогда не вспомнят «его» прежнего.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 28
+ },
+ {
+  "id": "script_061:0029",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "We are the only people in the world who still remember.{{TAG_01}}",
+  "jp": "だから、世界中で、“彼”のことを\\rs;識\\rt;し\\re;っているのは。\\p;",
+  "ru": "Поэтому во всём мире помнит о «нём»... {{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 29
+ },
+ {
+  "id": "script_061:0030",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Nanami, Rimi, and I.{{TAG_01}}",
+  "jp": "僕と、梨深と、七海。\\p;",
+  "ru": "Нанами, Рими и я.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 30
+ },
+ {
+  "id": "script_061:0031",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just the three of us.{{TAG_01}}",
+  "jp": "その３人だけ。\\p;",
+  "ru": "Только эти трое.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 31
+ },
+ {
+  "id": "script_061:0032",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "We couldn’t even bury “him” in a proper cemetery.{{TAG_01}}",
+  "jp": "“彼”を墓地に埋葬することはできなかった。\\p;",
+  "ru": "Мы даже не смогли похоронить «его» на нормальном кладбище.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 32
+ },
+ {
+  "id": "script_061:0033",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Nanami told us that, when he breathed “his” last breath under her care, his body vanished without a trace—just like his entire existence had.{{TAG_01}}",
+  "jp": "七海が最期を看取ったという“彼”の遺体は、“彼”の存在と同じように、いつの間にか消えてしまっていたらしい。\\p;",
+  "ru": "Нанами рассказывала: когда «он» испустил последний вздох у неё на руках, тело его бесследно исчезло — как и всё его существование.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 33
+ },
+ {
+  "id": "script_061:0034",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Therefore, even if a proper grave was made for “him,” his body wouldn’t be resting underneath it.{{TAG_01}}",
+  "jp": "だから、こうして墓を作っても、“彼”の亡骸は、ここにはない。\\p;",
+  "ru": "Поэтому, даже если устроить «ему» настоящую могилу, останков его под ней не было бы.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 34
+ },
+ {
+  "id": "script_061:0035",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But even so, the three of us put together this site so that we may honor “him.”{{TAG_01}}",
+  "jp": "それでも、僕たちはこうして形ばかりの墓を作った。\\p;",
+  "ru": "И всё же мы втроём устроили этот вот символический памятник.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 35
+ },
+ {
+  "id": "script_061:0036",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So that we may never forget “him.”{{TAG_01}}",
+  "jp": "僕ら３人だけは、決して、“彼”のことを忘れないように。\\p;",
+  "ru": "Чтобы никогда не забыть «его».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 36
+ },
+ {
+  "id": "script_061:0037",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There is no doubt that “he” lived. That he existed in this world.{{TAG_01}}",
+  "jp": "確かに、この世界に“彼”は存在していて。\\p;",
+  "ru": "Несомненно, «он» жил. Существовал в этом мире.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 37
+ },
+ {
+  "id": "script_061:0038",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "“He” was who made me.{{TAG_01}}",
+  "jp": "僕を生み出し。\\p;",
+  "ru": "«Он» породил меня.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 38
+ },
+ {
+  "id": "script_061:0039",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "“He” was who saved Rimi.{{TAG_01}}",
+  "jp": "梨深を救い。\\p;",
+  "ru": "«Он» спас Рими.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 39
+ },
+ {
+  "id": "script_061:0040",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "“He” was who fought until the very end to protect the world we live in. May this grave never let us forget any of that.{{TAG_01}}",
+  "jp": "世界を守るために最期まで戦い続けた“彼”を、忘れないために。\\p;",
+  "ru": "«Он» сражался до самого конца, защищая мир, в котором мы живём. Пусть эта могила не даст нам забыть об этом.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 40
+ },
+ {
+  "id": "script_061:0041",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Takumi...”{{TAG_01}}",
+  "jp": "〔梨深〕「タクミ」\\p;",
+  "ru": "〔Рими〕«Такуми…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 41
+ },
+ {
+  "id": "script_061:0042",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“You gave me a life to live.”{{TAG_01}}",
+  "jp": "〔梨深〕「あなたが、あたしに、この命をくれた」\\p;",
+  "ru": "〔Рими〕«Ты подарил мне эту жизнь.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 42
+ },
+ {
+  "id": "script_061:0043",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "In a soft murmur, Rimi speaks to the grave.{{TAG_01}}",
+  "jp": "梨深が、囁くような声で墓に向かって語り出す。\\p;",
+  "ru": "Рими тихо, почти шёпотом, начинает говорить, обращаясь к могиле.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 43
+ },
+ {
+  "id": "script_061:0044",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Because of you... I was finally able to see the blue sky.”{{TAG_01}}",
+  "jp": "〔梨深〕「あなたがいたから、あたしは青い空を見ることができた」\\p;",
+  "ru": "〔Рими〕«Благодаря тебе… я наконец смогла увидеть синее небо.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 44
+ },
+ {
+  "id": "script_061:0045",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Because of you... I met Taku.”{{TAG_01}}",
+  "jp": "〔梨深〕「あなたがいたから、あたしは、タクと出会えた」\\p;",
+  "ru": "〔Рими〕«Благодаря тебе… я встретила Таку.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 45
+ },
+ {
+  "id": "script_061:0046",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I squeeze Rimi’s hand tightly.{{TAG_01}}",
+  "jp": "僕は、きつく梨深の手を握りしめる。\\p;",
+  "ru": "Я крепко сжимаю руку Рими.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 46
+ },
+ {
+  "id": "script_061:0047",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her hand is so warm, and so soft.{{TAG_01}}",
+  "jp": "温かくて柔らかな手。\\p;",
+  "ru": "Такая тёплая и мягкая рука.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 47
+ },
+ {
+  "id": "script_061:0048",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her hand guides me, and it keeps me close.{{TAG_01}}",
+  "jp": "僕を導き、僕を引っ張ってくれた。\\p;",
+  "ru": "Она вела меня вперёд и тянула за собой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 48
+ },
+ {
+  "id": "script_061:0049",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>I</i_block> <i_block>won’t</i_block> <i_block>let</i_block> <i_block>you</i_block> <i_block>go</i_block> <i_block>ever</i_block> <i_block>again,</i_block> <i_block>Rimi.</i_block>{{TAG_01}}",
+  "jp": "もう、梨深を離さない。\\p;",
+  "ru": "<i_block>Я</i_block> <i_block>больше</i_block> <i_block>тебя</i_block> <i_block>никогда</i_block> <i_block>и</i_block> <i_block>не</i_block> <i_block>отпущу,</i_block> <i_block>Рими.</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 49
+ },
+ {
+  "id": "script_061:0050",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“From this moment forward... I’m going to keep on living with the time you gave me.”{{TAG_01}}",
+  "jp": "〔梨深〕「あたし、これから、あなたの分まで生きていくね」\\p;",
+  "ru": "〔Рими〕«С этой минуты… я буду жить дальше — и за тебя тоже.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 50
+ },
+ {
+  "id": "script_061:0051",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Together with Taku... I’ll do everything I can... to live the best <i_block>life</i_block> I can.”{{TAG_01}}",
+  "jp": "〔梨深〕「タクと一緒に、頑張って、生きていくから」\\p;",
+  "ru": "〔Рими〕«Вместе с Таку… я постараюсь… прожить <i_block>самую</i_block> лучшую жизнь, какую смогу.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 51
+ },
+ {
+  "id": "script_061:0052",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“So... Takumi...”{{TAG_01}}",
+  "jp": "〔梨深〕「だから、タクミ」\\p;",
+  "ru": "〔Рими〕«Так вот… Такуми…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 52
+ },
+ {
+  "id": "script_061:0053",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Please... watch over us.”{{TAG_01}}",
+  "jp": "〔梨深〕「ここで、あたしたちのこと、見守っていてください」\\p;",
+  "ru": "〔Рими〕«Пожалуйста… присматривай за нами отсюда.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 53
+ },
+ {
+  "id": "script_061:0054",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The two of us are here now because of the life he gave us.{{TAG_01}}",
+  "jp": "“彼”から生まれた、僕らふたりだから。\\p;",
+  "ru": "Мы оба здесь сейчас потому, что он дал нам жизнь.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 54
+ },
+ {
+  "id": "script_061:0055",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And from this point forward, the two lives he gave will never be separated.{{TAG_01}}",
+  "jp": "これからも、ずっと一緒に、歩いていく。\\p;",
+  "ru": "И отныне две жизни, что он подарил, не разлучатся никогда.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 55
+ },
+ {
+  "id": "script_061:0056",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Hey, do you mind if we stop by Animeight in Yokohama while we’re out?”{{TAG_01}}",
+  "jp": "〔拓巳〕「あのさ、帰りに、横浜のアニメイトに寄ってもいい？」\\p;",
+  "ru": "〔Такуми〕«Слушай, а давай по пути заглянем в «Анимеит» в Йокогаме?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 56
+ },
+ {
+  "id": "script_061:0057",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕<i_block>“Again?”</i_block>{{TAG_01}}",
+  "jp": "〔梨深〕「またぁ？」\\p;",
+  "ru": "〔Рими〕<i_block>«Опять?»</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 57
+ },
+ {
+  "id": "script_061:0058",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“A new Seira figure’s coming out!”{{TAG_01}}",
+  "jp": "〔拓巳〕「星来フィギュアの新作が、出るんだ」\\p;",
+  "ru": "〔Такуми〕«Новая фигурка Сэйры выходит!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 58
+ },
+ {
+  "id": "script_061:0059",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“And not only is it new, but it’s 1/4 scale, which is a first for Seira! I’ve gotta make sure I get it pre-ordered.”{{TAG_01}}",
+  "jp": "〔拓巳〕「しかも、これまでなかった、１／４スケールなんだよ。予約してこなくちゃ」\\p;",
+  "ru": "〔Такуми〕«И это не просто новинка — масштаб 1/4, такого с Сэйрой ещё не было! Надо обязательно оформить предзаказ.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 59
+ },
+ {
+  "id": "script_061:0060",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Oh, fine! Just know that if you keep <i_block>only</i_block> having fantasies about Seira-chan, I’m really gonna get mad this time!”{{TAG_01}}",
+  "jp": "〔梨深〕「もぉ。星来ちゃんにばっかり夢中になってたら、あたし、怒っちゃうんだからね」\\p;",
+  "ru": "〔Рими〕«Ну ладно! Только знай: если ты и дальше будешь <i_block>только</i_block> и мечтать о Сэйре-тян, я в этот раз и правда рассержусь!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 60
+ },
+ {
+  "id": "script_061:0061",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Heh, jealous much? Fuhihi.”{{TAG_01}}",
+  "jp": "〔拓巳〕「嫉妬\\c:$W(45);乙\\c:0;。ふひひ」\\p;",
+  "ru": "〔Такуми〕«Хех, ревнуешь, что ли? Фухихи.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 61
+ },
+ {
+  "id": "script_061:0062",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“And whose fault is that?! Come on! I just want you to pay attention to me, too!”{{TAG_01}}",
+  "jp": "〔梨深〕「そうさせてるのは、タクでしょー！　もう！　あたしのことも構ってよー！」\\p;",
+  "ru": "〔Рими〕«А кто в этом виноват?! Ну всё! Уделяй и мне внимание!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 62
+ },
+ {
+  "id": "script_061:0063",
+  "file": "CHLCC_RI09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "From this point forward, every step we take, we’ll take it together.{{TAG_01}}",
+  "jp": "",
+  "ru": "Отныне каждый шаг мы будем делать вместе.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 63
+ }
+]

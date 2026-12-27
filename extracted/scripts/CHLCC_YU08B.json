@@ -1,0 +1,1083 @@
+[
+ {
+  "id": "script_083:0000",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "When I come to...{{TAG_01}}",
+  "jp": "気が付くと――\\p;",
+  "ru": "Очнувшись…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 0
+ },
+ {
+  "id": "script_083:0001",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...a pale sunset sky fills my vision.{{TAG_01}}",
+  "jp": "視界に、淡い夕焼け空が映っていた。\\p;",
+  "ru": "…взор застилает бледное закатное небо.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 1
+ },
+ {
+  "id": "script_083:0002",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The air chills me, causing me to shiver.{{TAG_01}}",
+  "jp": "肌寒さに、身震いしてしまう。\\p;",
+  "ru": "От холода по коже пробегает дрожь.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 2
+ },
+ {
+  "id": "script_083:0003",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Mere moments ago, the sweltering summer heat was unbearable, but it’s completely gone now.{{TAG_01}}",
+  "jp": "ついさっきまでの、うだるような夏の蒸し暑さは、どこかへ吹き飛んでしまっていた。\\p;",
+  "ru": "Ещё мгновение назад невыносимая летняя духота — а теперь её и след простыл.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 3
+ },
+ {
+  "id": "script_083:0004",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The clear blue of the sky above has faded away, turning a murky, milky white.{{TAG_01}}",
+  "jp": "空は、透き通るような青さが消え、くすんだ乳白色になっている。\\p;",
+  "ru": "Прозрачная синева неба поблекла, сменившись мутной молочно-белой пеленой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 4
+ },
+ {
+  "id": "script_083:0005",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A sea of ruined buildings stretches off into the distance.{{TAG_01}}",
+  "jp": "遠くに、倒壊したビル群が見えた。\\p;",
+  "ru": "Вдали виднеется море разрушенных зданий.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 5
+ },
+ {
+  "id": "script_083:0006",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "They’re all skyscrapers situated in front of Shibuya Station.{{TAG_01}}",
+  "jp": "どれも渋谷駅前にある高層ビルだ。\\p;",
+  "ru": "Все они — высотки у станции Сибуя.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 6
+ },
+ {
+  "id": "script_083:0007",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I let my gaze wander around, trying to get my bearings.{{TAG_01}}",
+  "jp": "視線を巡らせて、自分の置かれた状況を確認する。\\p;",
+  "ru": "Я обвожу взглядом округу, пытаясь сориентироваться.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 7
+ },
+ {
+  "id": "script_083:0008",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "This is Shoto Park.{{TAG_01}}",
+  "jp": "ここは松濤公園。\\p;",
+  "ru": "Это парк Сёто.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 8
+ },
+ {
+  "id": "script_083:0009",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Beside me stands the old water mill.{{TAG_01}}",
+  "jp": "すぐ横には水車小屋。\\p;",
+  "ru": "Рядом — старая водяная мельница.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 9
+ },
+ {
+  "id": "script_083:0010",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The one where the water wheel at some point broke off and sank to the bottom of the pond.{{TAG_01}}",
+  "jp": "肝心の水車は倒れ、池の中に水没してしまっていた。\\p;",
+  "ru": "Правда, само колесо уже упало и ушло под воду в пруду.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 10
+ },
+ {
+  "id": "script_083:0011",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’m sitting on the nearby bench.{{TAG_01}}",
+  "jp": "僕はベンチに座っていた。\\p;",
+  "ru": "Я сижу на скамейке рядом.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 11
+ },
+ {
+  "id": "script_083:0012",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Mia is there too, right next to me.{{TAG_01}}",
+  "jp": "すぐ横には、美愛がいて。\\p;",
+  "ru": "Мия тоже здесь, прямо рядом со мной.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 12
+ },
+ {
+  "id": "script_083:0013",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The two of us are holding hands and leaning against each other.{{TAG_01}}",
+  "jp": "僕らは手を重ねて、互いに寄りかかるように身を預けていた。\\p;",
+  "ru": "Мы держимся за руки и прислонились друг к другу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 13
+ },
+ {
+  "id": "script_083:0014",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her eyes are closed.{{TAG_01}}",
+  "jp": "美愛は目を閉じている。\\p;",
+  "ru": "Её глаза закрыты.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 14
+ },
+ {
+  "id": "script_083:0015",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She looks so... peaceful...{{TAG_01}}",
+  "jp": "とても安らかな表情。\\p;",
+  "ru": "У неё такое… умиротворённое лицо…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 15
+ },
+ {
+  "id": "script_083:0016",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Is she sleeping?{{TAG_01}}",
+  "jp": "眠ってるの？\\p;",
+  "ru": "Она спит?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 16
+ },
+ {
+  "id": "script_083:0017",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Or is she...{{TAG_01}}",
+  "jp": "それとも――\\p;",
+  "ru": "Или она…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 17
+ },
+ {
+  "id": "script_083:0018",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With my free hand, I gently brush her cheek.{{TAG_01}}",
+  "jp": "空いた方の手で、美愛の頬をそっと撫でてみた。\\p;",
+  "ru": "Свободной рукой я осторожно глажу её по щеке.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 18
+ },
+ {
+  "id": "script_083:0019",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’s warm.{{TAG_01}}",
+  "jp": "温かい。\\p;",
+  "ru": "Тёплая.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 19
+ },
+ {
+  "id": "script_083:0020",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "My hand, though, is ice-cold.{{TAG_01}}",
+  "jp": "対照的に、僕の手はとても冷たくて。\\p;",
+  "ru": "А вот моя рука — ледяная.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 20
+ },
+ {
+  "id": "script_083:0021",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Nnn...!”{{TAG_01}}",
+  "jp": "〔美愛〕「ん……」\\p;",
+  "ru": "〔Мия〕«Нн…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 21
+ },
+ {
+  "id": "script_083:0022",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The chill must’ve woken her up.{{TAG_01}}",
+  "jp": "その冷たさのせいで、美愛を起こしちゃったようだった。\\p;",
+  "ru": "Видимо, от холода она и проснулась.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 22
+ },
+ {
+  "id": "script_083:0023",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Mia...”{{TAG_01}}",
+  "jp": "〔拓巳〕「美愛……」\\p;",
+  "ru": "〔Такуми〕«Мия…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 23
+ },
+ {
+  "id": "script_083:0024",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "My breath comes out in a pale, white puff.{{TAG_01}}",
+  "jp": "喋ると、自分の口から吐く息が白くなった。\\p;",
+  "ru": "Стоило заговорить, как дыхание стало белым паром.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 24
+ },
+ {
+  "id": "script_083:0025",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Nishijou-kun...?”{{TAG_01}}",
+  "jp": "〔美愛〕「西條くん……」\\p;",
+  "ru": "〔Мия〕«Нисидзё-кун…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 25
+ },
+ {
+  "id": "script_083:0026",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Oh, thank god!”{{TAG_01}}",
+  "jp": "〔美愛〕「よかった……」\\p;",
+  "ru": "〔Мия〕«Ох, слава богу!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 26
+ },
+ {
+  "id": "script_083:0027",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“You’re back! <i_block>We’re</i_block> back!”{{TAG_01}}",
+  "jp": "〔美愛〕「戻って……きたんだね……」\\p;",
+  "ru": "〔Мия〕«Ты вернулся! <i_block>Мы</i_block> вернулись!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 27
+ },
+ {
+  "id": "script_083:0028",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Yeah. And it’s all thanks to you and Seira.”{{TAG_01}}",
+  "jp": "〔拓巳〕「うん。美愛と、星来のおかげで」\\p;",
+  "ru": "〔Такуми〕«Ага. И всё благодаря тебе и Сэйре.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 28
+ },
+ {
+  "id": "script_083:0029",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Thank god...!”{{TAG_01}}",
+  "jp": "〔美愛〕「よかった……」\\p;",
+  "ru": "〔Мия〕«Слава богу…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 29
+ },
+ {
+  "id": "script_083:0030",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“*sniffle*...”{{TAG_01}}",
+  "jp": "〔美愛〕「ぐすっ……」\\p;",
+  "ru": "〔Мия〕«*шмыг*…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 30
+ },
+ {
+  "id": "script_083:0031",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“I’m so... so happy right now...!”{{TAG_01}}",
+  "jp": "〔美愛〕「本当に、よかった……」\\p;",
+  "ru": "〔Мия〕«Я так… так счастлива сейчас…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 31
+ },
+ {
+  "id": "script_083:0032",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Tears begin to stream down her face.{{TAG_01}}",
+  "jp": "美愛の目から、涙がこぼれる。\\p;",
+  "ru": "По её лицу начинают струиться слёзы.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 32
+ },
+ {
+  "id": "script_083:0033",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I wonder what happened to Rimi and the others?{{TAG_01}}",
+  "jp": "梨深たちは、どうなっただろう？\\p;",
+  "ru": "Интересно, что стало с Рими и остальными?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 33
+ },
+ {
+  "id": "script_083:0034",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Did they all return to reality when my image world collapsed?{{TAG_01}}",
+  "jp": "みんな、あの心象世界の消滅とともに、現実に戻れたのかな？\\p;",
+  "ru": "Неужели все вернулись в реальность, когда тот мир образов исчез?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 34
+ },
+ {
+  "id": "script_083:0035",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Ah...!”{{TAG_01}}",
+  "jp": "〔美愛〕「あ……」\\p;",
+  "ru": "〔Мия〕«Ах…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 35
+ },
+ {
+  "id": "script_083:0036",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“What is it?”{{TAG_01}}",
+  "jp": "〔拓巳〕「どうしたの？」\\p;",
+  "ru": "〔Такуми〕«Что такое?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 36
+ },
+ {
+  "id": "script_083:0037",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“It’s...”{{TAG_01}}",
+  "jp": "〔美愛〕「これ……」\\p;",
+  "ru": "〔Мия〕«Это…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 37
+ },
+ {
+  "id": "script_083:0038",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Mia holds out her hand, and atop her palm...{{TAG_01}}",
+  "jp": "美愛がそう言って差し出してきたのは――\\p;",
+  "ru": "Мия протягивает руку, и на её ладони…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 38
+ },
+ {
+  "id": "script_083:0039",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...is a Seira figure. The Pre-Awakening Version.{{TAG_01}}",
+  "jp": "星来のフィギュア。覚醒前バージョン。\\p;",
+  "ru": "…фигурка Сэйры. Версия до пробуждения.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 39
+ },
+ {
+  "id": "script_083:0040",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That’s when I notice something in my jacket pocket. It’s another figure.{{TAG_01}}",
+  "jp": "そこで、僕も自分の服のポケットに、フィギュアが入っていることに気付く。\\p;",
+  "ru": "Тут я замечаю, что в кармане куртки что-то есть. Ещё одна фигурка.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 40
+ },
+ {
+  "id": "script_083:0041",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But it’s not just any figure—it’s the one I lost back during the hell that was the {{TAG_01}}Third Melt{{TAG_02}}: my Post-Awakening Version Seira.{{TAG_03}}",
+  "jp": "しかも、\\c:$W(45);サードメルト\\c:0;の混乱でなくしたはずの、覚醒後バージョンだった。\\p;",
+  "ru": "Но это не просто фигурка — та самая, что я потерял в аду {{TAG_01}}Третьего Мелта{{TAG_02}}: Сэйра в версии после пробуждения.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 41
+ },
+ {
+  "id": "script_083:0042",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Both of the figures have a few dents and blemishes here and there.{{TAG_01}}",
+  "jp": "どちらも、ところどころ、傷ができているけど。\\p;",
+  "ru": "На обеих фигурках тут и там есть царапины и вмятины.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 42
+ },
+ {
+  "id": "script_083:0043",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But it doesn’t matter. All that matters is that they’ve found their way back to me.{{TAG_01}}",
+  "jp": "こうして、僕の手許に戻ってきてくれたんだ。\\p;",
+  "ru": "Но это неважно. Главное, что они вернулись ко мне.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 43
+ },
+ {
+  "id": "script_083:0044",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It almost feels like I can hear her...{{TAG_01}}",
+  "jp": "星来の声が、聞こえるような気がした。\\p;",
+  "ru": "Кажется, будто я слышу её голос…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 44
+ },
+ {
+  "id": "script_083:0045",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Or... maybe I always could.{{TAG_01}}",
+  "jp": "いや、きっといつでも、聞こえるさ。\\p;",
+  "ru": "Нет… наверное, я всегда его слышал.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 45
+ },
+ {
+  "id": "script_083:0046",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "After all, Seira is my delusion.{{TAG_01}}",
+  "jp": "だって星来は、僕の妄想。\\p;",
+  "ru": "Ведь Сэйра — моя галлюцинация.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 46
+ },
+ {
+  "id": "script_083:0047",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And now, she’s a shared delusion born from the mutual recognition between Mia and myself.{{TAG_01}}",
+  "jp": "僕と美愛の、周囲共通認識が成り立った妄想。\\p;",
+  "ru": "А теперь — общая галлюцинация, рождённая из взаимного признания между мной и Мией.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 47
+ },
+ {
+  "id": "script_083:0048",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "For that reason, I should be able to hear her voice again. Any moment now, I should be able to hear it.{{TAG_01}}",
+  "jp": "だから、すぐにまた、あの声は聞こえてくるはず。\\p;",
+  "ru": "И потому я снова должен услышать её голос. Вот-вот, ещё мгновение — и услышу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 48
+ },
+ {
+  "id": "script_083:0049",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But instead of her voice, I hear someone else. Multiple people, actually, shouting from afar.{{TAG_01}}",
+  "jp": "だけど今、星来の声の代わりに遠くから聞こえてくる声は。\\p;",
+  "ru": "Но сейчас вместо голоса Сэйры слышатся другие голоса. Несколько — кричат издалека.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 49
+ },
+ {
+  "id": "script_083:0050",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’s Rimi and the others calling our names.{{TAG_01}}",
+  "jp": "梨深たちが、僕と美愛の名前を呼ぶ声。\\p;",
+  "ru": "Это Рими и остальные зовут нас.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 50
+ },
+ {
+  "id": "script_083:0051",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Oh, thank god... Everyone made it back...{{TAG_01}}",
+  "jp": "よかった。みんな、戻ってきたんだ。\\p;",
+  "ru": "Ох, слава богу… Все вернулись…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 51
+ },
+ {
+  "id": "script_083:0052",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Mia... do you remember?”{{TAG_01}}",
+  "jp": "〔拓巳〕「美愛は……覚えてる？」\\p;",
+  "ru": "〔Такуми〕«Мия… ты помнишь?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 52
+ },
+ {
+  "id": "script_083:0053",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Back in that summer version of Shibuya... Do you... remember all the times we kissed...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「僕たちは、夏の渋谷で、何度も、キスを――」\\p;",
+  "ru": "〔Такуми〕«В том летнем Сибуе… Помнишь… как мы целовались, много раз…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 53
+ },
+ {
+  "id": "script_083:0054",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Mhm...”{{TAG_01}}",
+  "jp": "〔美愛〕「うん……」\\p;",
+  "ru": "〔Мия〕«Ага…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 54
+ },
+ {
+  "id": "script_083:0055",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Of course I do... You have no idea how freaking happy it made me...”{{TAG_01}}",
+  "jp": "〔美愛〕「すごく、幸せな気持ちだった」\\p;",
+  "ru": "〔Мия〕«Конечно помню… Ты даже не представляешь, как я была счастлива…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 55
+ },
+ {
+  "id": "script_083:0056",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“And... I still feel that way even now.”{{TAG_01}}",
+  "jp": "〔美愛〕「それは、今も」\\p;",
+  "ru": "〔Мия〕«И… я до сих пор так себя чувствую.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 56
+ },
+ {
+  "id": "script_083:0057",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Then I’ll say it clearly, right here.{{TAG_01}}",
+  "jp": "だったら、改めてこの場ではっきりと伝えよう。\\p;",
+  "ru": "Тогда скажу это чётко, прямо здесь.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 57
+ },
+ {
+  "id": "script_083:0058",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "My honest feelings.{{TAG_01}}",
+  "jp": "僕の、素直な気持ちを。\\p;",
+  "ru": "Свои настоящие чувства.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 58
+ },
+ {
+  "id": "script_083:0059",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "No trying to be tough, no hiding things out of embarrassment... Just my true feelings.{{TAG_01}}",
+  "jp": "強がったり、恥ずかしがったりしない、ありのままの気持ちを。\\p;",
+  "ru": "Без бравады, без стеснения… Просто честные, настоящие чувства.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 59
+ },
+ {
+  "id": "script_083:0060",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I’m... in love with you, Mia.”{{TAG_01}}",
+  "jp": "〔拓巳〕「僕は、美愛のことが、好きです」\\p;",
+  "ru": "〔Такуми〕«Мия… я тебя люблю.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 60
+ },
+ {
+  "id": "script_083:0061",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Please go out with me.”{{TAG_01}}",
+  "jp": "〔拓巳〕「付き合ってください……」\\p;",
+  "ru": "〔Такуми〕«Пожалуйста, встречайся со мной…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 61
+ },
+ {
+  "id": "script_083:0062",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Dude, what are you talking about?”{{TAG_01}}",
+  "jp": "〔美愛〕「違うよ」\\p;",
+  "ru": "〔Мия〕«Да не так всё, глупый.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 62
+ },
+ {
+  "id": "script_083:0063",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Huh?{{TAG_01}}",
+  "jp": "……え？\\p;",
+  "ru": "…Э?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 63
+ },
+ {
+  "id": "script_083:0064",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“We’ve already <i_block>been</i_block> boyfriend and girlfriend. Like, for a while now.”{{TAG_01}}",
+  "jp": "〔美愛〕「わたしたちは、もうとっくに、カレシカノジョでしょ」\\p;",
+  "ru": "〔Мия〕«Мы с тобой уже <i_block>давно</i_block> встречаемся. В смысле, уже какое-то время.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 64
+ },
+ {
+  "id": "script_083:0065",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Did you forget that or something, dummy?”{{TAG_01}}",
+  "jp": "〔美愛〕「……忘れちゃった？」\\p;",
+  "ru": "〔Мия〕«Ты что, забыл, что ли, дурачок?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 65
+ },
+ {
+  "id": "script_083:0066",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Of course I didn’t. In that dream-like Shibuya, the two of us already confessed our feelings for each other.{{TAG_01}}",
+  "jp": "そう。あの幻の渋谷で。すでに僕らは、お互いの気持ちを、確かめ合ったから。\\p;",
+  "ru": "Конечно, не забыл. В том призрачном Сибуе мы уже признались друг другу в чувствах.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 66
+ },
+ {
+  "id": "script_083:0067",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Still, though, thank you. For saying it again.”{{TAG_01}}",
+  "jp": "〔美愛〕「でも、ありがと。もう一度、言ってくれて」\\p;",
+  "ru": "〔Мия〕«Но всё равно — спасибо. За то, что сказал ещё раз.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 67
+ },
+ {
+  "id": "script_083:0068",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“I feel the same way. I... I love you a whole lot, Nishijou-kun.”{{TAG_01}}",
+  "jp": "〔美愛〕「わたしも、西條くんのこと、大好き……」\\p;",
+  "ru": "〔Мия〕«Я чувствую то же самое. Я… очень люблю тебя, Нисидзё-кун.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 68
+ },
+ {
+  "id": "script_083:0069",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I know...”{{TAG_01}}",
+  "jp": "〔拓巳〕「うん……」\\p;",
+  "ru": "〔Такуми〕«Ага…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 69
+ },
+ {
+  "id": "script_083:0070",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Hey, Nishijou-kun?”{{TAG_01}}",
+  "jp": "〔美愛〕「ねえ、西條くん……」\\p;",
+  "ru": "〔Мия〕«Слушай, Нисидзё-кун…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 70
+ },
+ {
+  "id": "script_083:0071",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“We should go buy another Seira-chan figure together.”{{TAG_01}}",
+  "jp": "〔美愛〕「また、一緒に星来ちゃんのフィギュアを、買いに行こうよ」\\p;",
+  "ru": "〔Мия〕«Давай снова вместе сходим за фигуркой Сэйры-тян.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 71
+ },
+ {
+  "id": "script_083:0072",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Sure, we can find some in Akiba. You ever been there?”{{TAG_01}}",
+  "jp": "〔拓巳〕「だったら、アキバだ。美愛は、行ったことある？」\\p;",
+  "ru": "〔Такуми〕«Тогда в Акибу. Ты бывала там?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 72
+ },
+ {
+  "id": "script_083:0073",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Nope. But I’d like to check it out at some point!”{{TAG_01}}",
+  "jp": "〔美愛〕「ううん。一度、行ってみたい」\\p;",
+  "ru": "〔Мия〕«Не-а. Но очень хочу как-нибудь заглянуть!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 73
+ },
+ {
+  "id": "script_083:0074",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I’ll have to preorder it—and while I’m at it, I’ll make sure to nail down an Erin one too.”{{TAG_01}}",
+  "jp": "〔拓巳〕「アキバで、星来フィギュアと、あと、エリンのフィギュアも、予約しないとね……」\\p;",
+  "ru": "〔Такуми〕«Надо оформить предзаказ — и заодно на Эрин.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 74
+ },
+ {
+  "id": "script_083:0075",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Haha, true that! Erin-chan’s so cute, she totally deserves a spot on your shelf too.”{{TAG_01}}",
+  "jp": "〔美愛〕「ふふ。そうだね。エリンちゃんも、すごくかわいかったし」\\p;",
+  "ru": "〔Мия〕«Хи-хи, точно! Эрин-тян такая милая, пусть тоже на полке постоит.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 75
+ },
+ {
+  "id": "script_083:0076",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Once summer rolls around, I’m sure they’ll both be ready to pick up.”{{TAG_01}}",
+  "jp": "〔拓巳〕「夏頃には……きっと、出てると思う」\\p;",
+  "ru": "〔Такуми〕«К лету… наверняка уже выйдут.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 76
+ },
+ {
+  "id": "script_083:0077",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Well, sounds like we’re going on a date this summer!”{{TAG_01}}",
+  "jp": "〔美愛〕「じゃあ、夏頃に」\\p;",
+  "ru": "〔Мия〕«Ну, значит, этим летом у нас свидание!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 77
+ },
+ {
+  "id": "script_083:0078",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Mia and I grasp each other’s hands once more, then squeeze them tightly.{{TAG_01}}",
+  "jp": "美愛と僕は、しっかりと手を握り直した。\\p;",
+  "ru": "Мы с Мией снова берёмся за руки и крепко сжимаем их.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 78
+ },
+ {
+  "id": "script_083:0079",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Me, Mia, and Seira.{{TAG_01}}",
+  "jp": "僕と、美愛と、星来とが。\\p;",
+  "ru": "Я, Мия и Сэйра.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 79
+ },
+ {
+  "id": "script_083:0080",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Our hands are what link us together.{{TAG_01}}",
+  "jp": "この手で、繋がっている。\\p;",
+  "ru": "Эти руки связывают нас.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 80
+ },
+ {
+  "id": "script_083:0081",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And I will never ever let go...{{TAG_01}}",
+  "jp": "だから僕はもう、離さない。\\p;",
+  "ru": "И я больше никогда их не отпущу…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 81
+ },
+ {
+  "id": "script_083:0082",
+  "file": "CHLCC_YU08B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...of the hands of the two most precious girls in the world to me.{{TAG_01}}",
+  "jp": "この、愛しくて大切なふたりのことを――\\p;",
+  "ru": "…руки двух самых дорогих мне девушек на свете.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 82
+ }
+]

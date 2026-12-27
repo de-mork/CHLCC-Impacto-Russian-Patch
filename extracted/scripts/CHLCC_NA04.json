@@ -1,0 +1,2554 @@
+[
+ {
+  "id": "script_047:0000",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "In the midst of all the chaos, the police showed up, so I grabbed Nanami and we got out of there.{{TAG_01}}",
+  "jp": "混乱の中、警察がやって来たので、七海を連れて慌てて逃げ出した。\\p;",
+  "ru": "В этой суматохе приехала полиция, так что я схватил Нанами, и мы свалили оттуда.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 0
+ },
+ {
+  "id": "script_047:0001",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But in the process, I’d lost sight of both Rimi and Kozupii.{{TAG_01}}",
+  "jp": "梨深やこずぴぃとは、逃げるときにはぐれちゃったけど。\\p;",
+  "ru": "Но при этом я потерял из виду и Рими, и Кодзупи.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 1
+ },
+ {
+  "id": "script_047:0002",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Had they been able to get away even with their clothes torn to shreds...?{{TAG_01}}",
+  "jp": "あのビリビリに破けた服のままで、ちゃんと逃げられただろうか。\\p;",
+  "ru": "Смогли ли они убежать в этой разодранной в клочья одежде...?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 2
+ },
+ {
+  "id": "script_047:0003",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Now wasn’t exactly the time to worry about them, though.{{TAG_01}}",
+  "jp": "もっとも、今の僕にふたりの心配をしている余裕なんてなかった。\\p;",
+  "ru": "Впрочем, сейчас у меня не было времени волноваться о них двоих.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 3
+ },
+ {
+  "id": "script_047:0004",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Nanami was my focus right now; the first thing I did after we got out was have her sit on a bench and show me her hands.{{TAG_01}}",
+  "jp": "ベンチに座らせた七海に、両手を開かせる。\\p;",
+  "ru": "Усадив Нанами на скамейку, я заставил её раскрыть ладони.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 4
+ },
+ {
+  "id": "script_047:0005",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There was a single clear, horizontal wound stretching across the center of both her palms.{{TAG_01}}",
+  "jp": "左右どちらの掌にも、横方向にくっきりと一本、傷ができていた。\\p;",
+  "ru": "На обеих ладонях чётко виднелось по одной горизонтальной ране.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 5
+ },
+ {
+  "id": "script_047:0006",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just the sight of her hands stained with blood made it feel as if my heart was in a vice.{{TAG_01}}",
+  "jp": "血がこびりついたその手に、僕は心臓を鷲づかみにされたかのような息苦しさを覚える。\\p;",
+  "ru": "От одного вида её окровавленных рук у меня сердце сжалось, будто в тисках.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 6
+ },
+ {
+  "id": "script_047:0007",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Big Bro...?”{{TAG_01}}",
+  "jp": "〔七海〕「おにぃ？」\\p;",
+  "ru": "〔Нанами〕«Братец...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 7
+ },
+ {
+  "id": "script_047:0008",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Dammit, Nanami, I <i_block>told</i_block> you not to be reckless...!”{{TAG_01}}",
+  "jp": "〔拓巳〕「無茶するなって、あれだけ言ったのに……！」\\p;",
+  "ru": "〔Такуми〕«Блин, Нанами, я же <i_block>говорил</i_block> тебе не лезть на рожон...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 8
+ },
+ {
+  "id": "script_047:0009",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The moment I’d seen my sister’s blood, all sense of composure left me.{{TAG_01}}",
+  "jp": "妹の血を見て、冷静でいられない。\\p;",
+  "ru": "Стоило мне увидеть кровь сестры, как всякое самообладание меня покинуло.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 9
+ },
+ {
+  "id": "script_047:0010",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Using a nearby fountain, I got my handkerchief slightly damp, then proceeded to carefully, conscientiously wipe the blood away.{{TAG_01}}",
+  "jp": "ハンカチを近くの水飲み場で濡らすと、丁寧に、慎重に、血を拭っていった。\\p;",
+  "ru": "Смочив платок у ближайшего питьевого фонтанчика, я принялся аккуратно, бережно вытирать кровь.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 10
+ },
+ {
+  "id": "script_047:0011",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The bleeding had yet to stop, but thankfully the cuts didn’t seem to be that deep.{{TAG_01}}",
+  "jp": "血はまだ止まっていないけど、幸いにもそれほど深い傷じゃないみたいだ。\\p;",
+  "ru": "Кровь ещё не остановилась, но, к счастью, порезы, похоже, были не такими уж глубокими.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 11
+ },
+ {
+  "id": "script_047:0012",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That alone brought me at least a little peace of mind.{{TAG_01}}",
+  "jp": "少しだけ、ホッとした。\\p;",
+  "ru": "Одно это принесло мне хоть немного облегчения.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 12
+ },
+ {
+  "id": "script_047:0013",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But... my chest was still unbearably tight.{{TAG_01}}",
+  "jp": "でもやっぱり、胸が痛む。\\p;",
+  "ru": "Но... в груди всё равно невыносимо ныло.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 13
+ },
+ {
+  "id": "script_047:0014",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“...”{{TAG_01}}",
+  "jp": "〔七海〕「…………」\\p;",
+  "ru": "〔Нанами〕«...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 14
+ },
+ {
+  "id": "script_047:0015",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Nanami did not protest—she simply sat there and let me care for her.{{TAG_01}}",
+  "jp": "七海は、おとなしく僕にされるがままになっている。\\p;",
+  "ru": "Нанами не возражала — просто сидела и позволяла мне за ней ухаживать.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 15
+ },
+ {
+  "id": "script_047:0016",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Does it hurt...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「痛く……ないか？」\\p;",
+  "ru": "〔Такуми〕«Тебе... не больно?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 16
+ },
+ {
+  "id": "script_047:0017",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Maybe a little bit... but I’m fine. I swear.”{{TAG_01}}",
+  "jp": "〔七海〕「ちょっと痛いけど……大丈夫だよ」\\p;",
+  "ru": "〔Нанами〕«Немножко больно... но я в порядке. Честно.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 17
+ },
+ {
+  "id": "script_047:0018",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Besides, I’ve seen worse, right?”{{TAG_01}}",
+  "jp": "〔七海〕「もっと痛い経験、したことあるし」\\p;",
+  "ru": "〔Нанами〕«К тому же, бывало и больнее, да?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 18
+ },
+ {
+  "id": "script_047:0019",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She was talking about her right hand, wasn’t she...?{{TAG_01}}",
+  "jp": "それって、右手のこと……だよな。\\p;",
+  "ru": "Она ведь про правую руку... да?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 19
+ },
+ {
+  "id": "script_047:0020",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She’d said it in a joking manner, but I hadn’t taken it that way; to me, it was as if she was reminding me exactly how bad I’d hurt her in the past.{{TAG_01}}",
+  "jp": "冗談めかした口調だったけど、僕からしてみれば責められているようにしか聞こえない。\\p;",
+  "ru": "Сказала она это шутливо, но мне послышалось только обвинение.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 20
+ },
+ {
+  "id": "script_047:0021",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Don’t you ever... summon your {{TAG_01}}DI-sword{{TAG_02}} again.”{{TAG_03}}",
+  "jp": "〔拓巳〕「もう二度と、\\c:$W(45);ディソード\\c:0;は、出すなよ……」\\p;",
+  "ru": "〔Такуми〕«Никогда больше не {{TAG_01}}вызывай Ди-Меч{{TAG_02}}.{{TAG_03}}»",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 21
+ },
+ {
+  "id": "script_047:0022",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“If you do, I swear to god, I’ll never speak to you again!”{{TAG_01}}",
+  "jp": "〔拓巳〕「出したら、許さないからな」\\p;",
+  "ru": "〔Такуми〕«Вызовешь — и, клянусь богом, больше слова с тобой не скажу!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 22
+ },
+ {
+  "id": "script_047:0023",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“But...”{{TAG_01}}",
+  "jp": "〔七海〕「……でも」\\p;",
+  "ru": "〔Нанами〕«Но...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 23
+ },
+ {
+  "id": "script_047:0024",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“D-Don’t talk back to me!”{{TAG_01}}",
+  "jp": "〔拓巳〕「く、口答えするなよぅ！」\\p;",
+  "ru": "〔Такуми〕«Н-не перечь мне!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 24
+ },
+ {
+  "id": "script_047:0025",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“For once in your goddamn life, just listen to me!”{{TAG_01}}",
+  "jp": "〔拓巳〕「たまには、僕の言うことも聞け！」\\p;",
+  "ru": "〔Такуми〕«Хоть раз в жизни послушай, что тебе говорят!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 25
+ },
+ {
+  "id": "script_047:0026",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“It’s not your job to fight! So just stop!”{{TAG_01}}",
+  "jp": "〔拓巳〕「お前は、戦ったりとか、しなくていいんだ……！」\\p;",
+  "ru": "〔Такуми〕«Не твоё это дело — сражаться! Так что прекрати!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 26
+ },
+ {
+  "id": "script_047:0027",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Grrr...”{{TAG_01}}",
+  "jp": "〔七海〕「ぅ〜〜」\\p;",
+  "ru": "〔Нанами〕«Ууу...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 27
+ },
+ {
+  "id": "script_047:0028",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“You big jerk...”{{TAG_01}}",
+  "jp": "〔七海〕「おにぃのバカ……」\\p;",
+  "ru": "〔Нанами〕«Братец-дурак...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 28
+ },
+ {
+  "id": "script_047:0029",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>You</i_block> <i_block>can</i_block> <i_block>call</i_block> <i_block>me</i_block> <i_block>a</i_block> <i_block>jerk</i_block> <i_block>or</i_block> <i_block>an</i_block> <i_block>idiot</i_block> <i_block>all</i_block> <i_block>you</i_block> <i_block>want—it</i_block> <i_block>won’t</i_block> <i_block>change</i_block> <i_block>my</i_block> <i_block>mind.</i_block>{{TAG_01}}",
+  "jp": "バカバカ言われようと、僕の考えは変わらない。\\p;",
+  "ru": "<i_block>Можешь</i_block> <i_block>называть</i_block> <i_block>меня</i_block> <i_block>дураком</i_block> <i_block>или</i_block> <i_block>идиотом</i_block> <i_block>сколько</i_block> <i_block>вздумается</i_block> — <i_block>моё</i_block> <i_block>решение</i_block> <i_block>от</i_block> <i_block>этого</i_block> <i_block>не</i_block> <i_block>изменится,</i_block> <i_block>хоть</i_block> <i_block>лопни.</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 29
+ },
+ {
+  "id": "script_047:0030",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The bleeding still hadn’t stopped.{{TAG_01}}",
+  "jp": "血はまだ止まらなかった。\\p;",
+  "ru": "Кровь всё не останавливалась.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 30
+ },
+ {
+  "id": "script_047:0031",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The handkerchief had already turned crimson from how much had seeped out of the wounds.{{TAG_01}}",
+  "jp": "すでにハンカチは、拭き取った血で真っ赤だ。\\p;",
+  "ru": "Платок уже стал багровым от того, сколько её натекло из ран.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 31
+ },
+ {
+  "id": "script_047:0032",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Dammit...</i_block> <i_block>I</i_block> <i_block>really</i_block> <i_block>wish</i_block> <i_block>I</i_block> <i_block>had</i_block> <i_block>some</i_block> <i_block>gauze</i_block> <i_block>right</i_block> <i_block>now...</i_block>{{TAG_01}}",
+  "jp": "包帯でもあればよかったんだけど。\\p;",
+  "ru": "<i_block>Чёрт...</i_block> <i_block>Вот</i_block> <i_block>бы</i_block> <i_block>сейчас</i_block> <i_block>мне</i_block> <i_block>марли</i_block> <i_block>или</i_block> <i_block>бинта</i_block> <i_block>под</i_block> <i_block>рукой...</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 32
+ },
+ {
+  "id": "script_047:0033",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Should</i_block> <i_block>I</i_block> <i_block>take</i_block> <i_block>her</i_block> <i_block>to</i_block> <i_block>the</i_block> <i_block>hospital?</i_block>{{TAG_01}}",
+  "jp": "今からでも、病院に連れていくべきかな？\\p;",
+  "ru": "<i_block>Может,</i_block> <i_block>отвезти</i_block> <i_block>её</i_block> <i_block>в</i_block> <i_block>больницу</i_block> <i_block>прямо</i_block> <i_block>сейчас?</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 33
+ },
+ {
+  "id": "script_047:0034",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Hey, Big Bro...?”{{TAG_01}}",
+  "jp": "〔七海〕「ねえ、おにぃ……」\\p;",
+  "ru": "〔Нанами〕«Слушай, братец...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 34
+ },
+ {
+  "id": "script_047:0035",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Wh-What is it?”{{TAG_01}}",
+  "jp": "〔拓巳〕「な、なんだよ」\\p;",
+  "ru": "〔Такуми〕«Ч-чего?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 35
+ },
+ {
+  "id": "script_047:0036",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“If there’s one thing I can’t stand, it’s being useless... I wanna be someone you can count on, y’know? I always have.”{{TAG_01}}",
+  "jp": "〔七海〕「ナナは、おにぃの役に立ちたいって、いつも思ってるんだよ？」\\p;",
+  "ru": "〔Нанами〕«Нана терпеть не может быть бесполезной... Она всегда хочет быть нужной братцу, понимаешь? Давно уже.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 36
+ },
+ {
+  "id": "script_047:0037",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Huh?{{TAG_01}}",
+  "jp": "……へ？\\p;",
+  "ru": "...А?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 37
+ },
+ {
+  "id": "script_047:0038",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That’d come out of nowhere. What did that even mean?{{TAG_01}}",
+  "jp": "こいつはなにを言い出したんだ？\\p;",
+  "ru": "С чего это она вдруг? Что это вообще значит?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 38
+ },
+ {
+  "id": "script_047:0039",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Were my delusions making her say that?{{TAG_01}}",
+  "jp": "僕の妄想が、七海にこれを言わせているのか？\\p;",
+  "ru": "Это мои галлюцинации заставили её это сказать?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 39
+ },
+ {
+  "id": "script_047:0040",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I had no clue.{{TAG_01}}",
+  "jp": "分からない。\\p;",
+  "ru": "Я не понял.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 40
+ },
+ {
+  "id": "script_047:0041",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“And if I wanna be that for you, I’ve gotta be strong.”{{TAG_01}}",
+  "jp": "〔七海〕「ナナがしっかりしなくちゃって」\\p;",
+  "ru": "〔Нанами〕«И если я хочу быть для тебя такой, мне надо стать сильной.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 41
+ },
+ {
+  "id": "script_047:0042",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“That’s part of the reason why I even came here in the first place.”{{TAG_01}}",
+  "jp": "〔七海〕「この世界にだって、そのために来たんだし」\\p;",
+  "ru": "〔Нанами〕«Вот и сюда я в том числе поэтому и пришла.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 42
+ },
+ {
+  "id": "script_047:0043",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“That’s why I wanna fight like Rimi-san and the other girls.”{{TAG_01}}",
+  "jp": "〔七海〕「だから、梨深さんたちみたいに、ちゃんと戦えるようになりたかったの」\\p;",
+  "ru": "〔Нанами〕«Поэтому я и хотела по-настоящему сражаться, как Рими-сан и остальные девчонки.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 43
+ },
+ {
+  "id": "script_047:0044",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“But even though all I wanna do is help... all I ever do is just make you worry about me...”{{TAG_01}}",
+  "jp": "〔七海〕「なのに、逆に心配かけちゃったね」\\p;",
+  "ru": "〔Нанами〕«А в итоге я только заставила тебя за меня волноваться...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 44
+ },
+ {
+  "id": "script_047:0045",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“I can’t do anything right, huh...?”{{TAG_01}}",
+  "jp": "〔七海〕「ダメだなぁ、ナナは……」\\p;",
+  "ru": "〔Нанами〕«Ничего у меня не выходит, да...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 45
+ },
+ {
+  "id": "script_047:0046",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“I really am useless... I can’t even help you when it matters most...”{{TAG_01}}",
+  "jp": "〔七海〕「いざって言うときに限って、おにぃの役に立ててないよ」\\p;",
+  "ru": "〔Нанами〕«В самый нужный момент я тебе совсем не помогаю.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 46
+ },
+ {
+  "id": "script_047:0047",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I-I never needed you to do that.”{{TAG_01}}",
+  "jp": "〔拓巳〕「お、お前は、そんなこと、気にしなくていいんだよ」\\p;",
+  "ru": "〔Такуми〕«Т-ты... тебе не надо об этом думать.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 47
+ },
+ {
+  "id": "script_047:0048",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“And besides...”{{TAG_01}}",
+  "jp": "〔拓巳〕「それに――」\\p;",
+  "ru": "〔Такуми〕«И вообще...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 48
+ },
+ {
+  "id": "script_047:0049",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“...?”{{TAG_01}}",
+  "jp": "〔七海〕「……？」\\p;",
+  "ru": "〔Нанами〕«...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 49
+ },
+ {
+  "id": "script_047:0050",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was entirely possible that the only reason why Nanami was thinking such nice things about me was because my delusions were manipulating her emotions.{{TAG_01}}",
+  "jp": "七海がそんな風に健気なことを思ってくれるのも、所詮は僕の妄想によって感情が操作された影響かもしれないんだ。\\p;",
+  "ru": "То, что Нанами думает обо мне так по-доброму, вполне могло быть лишь следствием того, что её эмоциями управляют мои бредни.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 50
+ },
+ {
+  "id": "script_047:0051",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“And besides, what?”{{TAG_01}}",
+  "jp": "〔七海〕「それに、なに？」\\p;",
+  "ru": "〔Нанами〕«И вообще — что?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 51
+ },
+ {
+  "id": "script_047:0052",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I stopped actively wiping away her blood.{{TAG_01}}",
+  "jp": "ハンカチで血を拭く手を止める。\\p;",
+  "ru": "Я перестал вытирать платком её кровь.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 52
+ },
+ {
+  "id": "script_047:0053",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It seemed now was finally the time to actually bring it up with her.{{TAG_01}}",
+  "jp": "これは、七海にはきちんと言っておくべきなんだろう。\\p;",
+  "ru": "Похоже, сейчас наконец настал момент сказать ей об этом честно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 53
+ },
+ {
+  "id": "script_047:0054",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Even if telling her meant she’d end up hating me.{{TAG_01}}",
+  "jp": "例え、話すことで嫌われてしまうとしても。\\p;",
+  "ru": "Даже если после этих слов она возненавидит меня.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 54
+ },
+ {
+  "id": "script_047:0055",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Big Bro?”{{TAG_01}}",
+  "jp": "〔七海〕「おにぃ？」\\p;",
+  "ru": "〔Нанами〕«Братец?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 55
+ },
+ {
+  "id": "script_047:0056",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With a single gulp, I said it.{{TAG_01}}",
+  "jp": "ゴクリと、息を呑んで。僕は――\\p;",
+  "ru": "Сглотнув, я произнёс:{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 56
+ },
+ {
+  "id": "script_047:0057",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I’m... manipulating your emotions, Nanami. My delusions... They’re making you think exactly what I want you to think.”{{TAG_01}}",
+  "jp": "〔拓巳〕「七海の感情は、僕の妄想のせいで、僕に都合のいいように操作されてるんだ」\\p;",
+  "ru": "〔Такуми〕«Твоими эмоциями... управляю я, Нанами. Мои бредни... заставляют тебя думать именно так, как я хочу.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 57
+ },
+ {
+  "id": "script_047:0058",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Wh-What...?”{{TAG_01}}",
+  "jp": "〔七海〕「そ、操作？」\\p;",
+  "ru": "〔Нанами〕«У-управляешь?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 58
+ },
+ {
+  "id": "script_047:0059",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You wanting to help me so badly, you wanting to fight and be strong for my sake... It’s all fake.”{{TAG_01}}",
+  "jp": "〔拓巳〕「お前が、僕の役に立ちたいとか、僕のために頑張らなきゃって思う気持ちは、まやかしってことさ」\\p;",
+  "ru": "〔Такуми〕«То, что ты так хочешь мне помочь, стать сильной ради меня... всё это фальшь.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 59
+ },
+ {
+  "id": "script_047:0060",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Huh...?”{{TAG_01}}",
+  "jp": "〔七海〕「え……」\\p;",
+  "ru": "〔Нанами〕«Э...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 60
+ },
+ {
+  "id": "script_047:0061",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“The same applies for when we kissed...”{{TAG_01}}",
+  "jp": "〔拓巳〕「この前キスしたことだって、そうだよ……」\\p;",
+  "ru": "〔Такуми〕«И то, что мы тогда поцеловались... тоже.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 61
+ },
+ {
+  "id": "script_047:0062",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“There’s no actual meaning behind what you’ve been thinking. It doesn’t matter what it is...”{{TAG_01}}",
+  "jp": "〔拓巳〕「七海が、あのことをどう思ってるかは、意味がないんだ」\\p;",
+  "ru": "〔Такуми〕«Не имеет значения, что ты об этом думаешь.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 62
+ },
+ {
+  "id": "script_047:0063",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Every thought you’ve had is just because of my delusions—my interference with—”{{TAG_01}}",
+  "jp": "〔拓巳〕「僕の妄想が、干渉した影響でしかないんだから――」\\p;",
+  "ru": "〔Такуми〕«Это всё лишь следствие вмешательства моих бредней —»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 63
+ },
+ {
+  "id": "script_047:0064",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“I-It’s not that simple!”{{TAG_01}}",
+  "jp": "〔七海〕「そ、そんな簡単なものじゃないもん！」\\p;",
+  "ru": "〔Нанами〕«В-всё не так просто!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 64
+ },
+ {
+  "id": "script_047:0065",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Suddenly, Nanami shook my hand away and shot up from the bench.{{TAG_01}}",
+  "jp": "いきなり七海が手を振り払って、立ち上がった。\\p;",
+  "ru": "Внезапно Нанами вырвала руку и вскочила со скамейки.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 65
+ },
+ {
+  "id": "script_047:0066",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Nanami...”{{TAG_01}}",
+  "jp": "〔拓巳〕「七海……」\\p;",
+  "ru": "〔Такуми〕«Нанами...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 66
+ },
+ {
+  "id": "script_047:0067",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Gazing up at her, I saw something unexpected.{{TAG_01}}",
+  "jp": "見上げた僕は、気付く。\\p;",
+  "ru": "Подняв на неё взгляд, я заметил...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 67
+ },
+ {
+  "id": "script_047:0068",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I looked straight into her eyes; she looked straight into mine.{{TAG_01}}",
+  "jp": "僕をまっすぐに見つめている七海の目から――\\p;",
+  "ru": "...что из глаз Нанами, смотревшей прямо на меня, —{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 68
+ },
+ {
+  "id": "script_047:0069",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“*sniffle*... *sob*...”{{TAG_01}}",
+  "jp": "〔七海〕「う……ぐすっ……」\\p;",
+  "ru": "〔Нанами〕«У... хнык...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 69
+ },
+ {
+  "id": "script_047:0070",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Teardrops were falling from her face.{{TAG_01}}",
+  "jp": "涙が、ポロポロとこぼれ落ちていることに。\\p;",
+  "ru": "катятся слёзы.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 70
+ },
+ {
+  "id": "script_047:0071",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Likely angry and frustrated with herself for crying, she bit her lip.{{TAG_01}}",
+  "jp": "悔しそうに唇を噛みしめながらも、泣いていることに。\\p;",
+  "ru": "Она с досадой кусала губы, злясь на себя за то, что плачет.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 71
+ },
+ {
+  "id": "script_047:0072",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“My feelings aren’t so simple...! They’ve <i_block>never</i_block> been so simple...!”{{TAG_01}}",
+  "jp": "〔七海〕「ナナのこの気持ちは、そんな簡単なものじゃ、ないんだから！」\\p;",
+  "ru": "〔Нанами〕«Моё чувство — <i_block>вовсе не</i_block> такое простое...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 72
+ },
+ {
+  "id": "script_047:0073",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“By feelings... what do you... mean, exactly...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「気持ち……って、お前、なにを……」\\p;",
+  "ru": "〔Такуми〕«Чувства... ты о чём вообще...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 73
+ },
+ {
+  "id": "script_047:0074",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“I’ve felt this way ever since I was a little girl...”{{TAG_01}}",
+  "jp": "〔七海〕「ずっと昔、ナナが小さかった頃から、そう思ってたんだもん！」\\p;",
+  "ru": "〔Нанами〕«Я так чувствовала ещё с тех пор, когда была совсем маленькой!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 74
+ },
+ {
+  "id": "script_047:0075",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“I’ve <i_block>always</i_block> wanted to be someone you can rely on! I’ve never ever not wanted to help you however I can...”{{TAG_01}}",
+  "jp": "〔七海〕「ナナは、本気でおにぃの役に立ちたいのに！」\\p;",
+  "ru": "〔Нанами〕«Я же <i_block>всерьёз</i_block> хочу быть тебе полезной!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 75
+ },
+ {
+  "id": "script_047:0076",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Do you have any idea how much I worry about you? When I wake up, before I go to sleep... I swear to god, sometimes, you’re all I think about...!”{{TAG_01}}",
+  "jp": "〔七海〕「心配で心配で、いつも寝る前に、おにぃのことばっか考えてるのに！」\\p;",
+  "ru": "〔Нанами〕«Я так за тебя переживаю, что перед сном только о тебе и думаю!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 76
+ },
+ {
+  "id": "script_047:0077",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“So don’t you dare freaking tell me my feelings don’t mean anything...!”{{TAG_01}}",
+  "jp": "〔七海〕「なのに、そんなナナの気持ちに“意味がない”とか、勝手に決めないで！」\\p;",
+  "ru": "〔Нанами〕«Так что не смей, чёрт возьми, решать за меня, что мои чувства “ничего не значат”...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 77
+ },
+ {
+  "id": "script_047:0078",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“My last brother did the same thing, and I hate it...!”{{TAG_01}}",
+  "jp": "〔七海〕「“前のおにぃ”も、そうだったよ！」\\p;",
+  "ru": "〔Нанами〕«“Прежний братец” тоже так делал!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 78
+ },
+ {
+  "id": "script_047:0079",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“All I wanted was for him to confide in me—to lean on me, even just the tiniest bit—but he might as well have pretended I didn’t exist...! And in the end... he just left me...!”{{TAG_01}}",
+  "jp": "〔七海〕「なんの相談もしてくれずに、ナナを置いてひとりでいなくなっちゃうんだ……！」\\p;",
+  "ru": "〔Нанами〕«Он ни о чём со мной не советовался и просто взял и исчез, оставив меня одну...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 79
+ },
+ {
+  "id": "script_047:0080",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“And... if you leave me too...”{{TAG_01}}",
+  "jp": "〔七海〕「ひとりで取り残されたら――」\\p;",
+  "ru": "〔Нанами〕«И… если ты тоже меня бросишь…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 80
+ },
+ {
+  "id": "script_047:0081",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“If you leave me too... I don’t know <i_block>what</i_block> I’ll do!”{{TAG_01}}",
+  "jp": "〔七海〕「おにぃにそんなことされたら、ナナは、どうすればいいか分かんないじゃん！」\\p;",
+  "ru": "〔Нанами〕«Если ты тоже меня бросишь… я не знаю, <i_block>что</i_block> мне делать!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 81
+ },
+ {
+  "id": "script_047:0082",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“B-But... I’m not even your real brother!”{{TAG_01}}",
+  "jp": "〔拓巳〕「で、でも僕は、お前のホントの兄貴じゃないんだぞ！」\\p;",
+  "ru": "〔Такуми〕«Н-но… я ведь тебе не настоящий брат!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 82
+ },
+ {
+  "id": "script_047:0083",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Even she herself had just admitted that—she’d called “Shogun” her “last brother,” after all.{{TAG_01}}",
+  "jp": "今、七海自身が“前のおにぃ”と言った通りだ。\\p;",
+  "ru": "Она сама только что это признала — назвала Сёгуна «прежним братцем».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 83
+ },
+ {
+  "id": "script_047:0084",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So in her eyes, “he” and I were different entities.{{TAG_01}}",
+  "jp": "七海にとっては、僕と“彼”は別の存在。\\p;",
+  "ru": "Значит, в её глазах «он» и я — разные.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 84
+ },
+ {
+  "id": "script_047:0085",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“The ‘big bro’ you love so much? That’s not me, that’s ‘him’! And guess what? He’s gone n—”{{TAG_01}}",
+  "jp": "〔拓巳〕「お前が好きな“おにぃ”は、僕じゃなくて、今はもういない“彼”の方であって――」\\p;",
+  "ru": "〔Такуми〕«Тот “братец”, которого ты так любишь, — не я, а “он”, которого уже нет—»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 85
+ },
+ {
+  "id": "script_047:0086",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“We’re only siblings when it’s convenient for you, and then we’re not when it isn’t! Do you have any idea how selfish that is?!”{{TAG_01}}",
+  "jp": "〔七海〕「都合のいいように、兄妹だって言ったり、違うって言ったり、勝手だよ！」\\p;",
+  "ru": "〔Нанами〕«Когда тебе удобно — мы брат и сестра, когда неудобно — нет! Ты хоть понимаешь, как это эгоистично?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 86
+ },
+ {
+  "id": "script_047:0087",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“To me, you’re just as much my brother as he was!”{{TAG_01}}",
+  "jp": "〔七海〕「ナナにとっては、おにぃもおにぃなの！」\\p;",
+  "ru": "〔Нанами〕«Для меня ты такой же брат, как и он!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 87
+ },
+ {
+  "id": "script_047:0088",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...!”{{TAG_01}}",
+  "jp": "〔拓巳〕「……っ！」\\p;",
+  "ru": "〔Такуми〕«…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 88
+ },
+ {
+  "id": "script_047:0089",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Nanami’s cry of sorrow overwhelmed me—so much so that I swallowed back all the words I’d planned to throw at her.{{TAG_01}}",
+  "jp": "七海の悲痛な叫びに、僕は圧倒されて言葉を呑み込んでしまった。\\p;",
+  "ru": "Горестный крик Нанами подавил меня — я проглотил все слова, которые собирался ей выпалить.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 89
+ },
+ {
+  "id": "script_047:0090",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“I already told you, stupid...”{{TAG_01}}",
+  "jp": "〔七海〕「前に、そう言ったよね？」\\p;",
+  "ru": "〔Нанами〕«Я же тебе уже говорила, дурак…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 90
+ },
+ {
+  "id": "script_047:0091",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Don’t you remember what I said to you? Back when we found each other again after Shibuya got destroyed by the earthquake?”{{TAG_01}}",
+  "jp": "〔七海〕「あのボロボロの渋谷で再会したときに、ナナは、そう言ったよね？」\\p;",
+  "ru": "〔Нанами〕«Ты разве не помнишь, что я сказала? Когда мы снова встретились в разрушенной Сибуе?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 91
+ },
+ {
+  "id": "script_047:0092",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...”{{TAG_01}}",
+  "jp": "〔拓巳〕「…………」\\p;",
+  "ru": "〔Такуми〕«…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 92
+ },
+ {
+  "id": "script_047:0093",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“You’re my big bro... but you’re not just like any other brother.”{{TAG_01}}",
+  "jp": "〔七海〕「おにぃは、ただのおにぃじゃないの」\\p;",
+  "ru": "〔Нанами〕«Ты мне брат… но не просто брат.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 93
+ },
+ {
+  "id": "script_047:0094",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“You’ve always been pretty helpless... and honestly, kind of a jerk...”{{TAG_01}}",
+  "jp": "〔七海〕「いつもはどうしようもない、バカおにぃだけど――」\\p;",
+  "ru": "〔Нанами〕«Ты всегда такой беспомощный… и, честно, порядочный козёл…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 94
+ },
+ {
+  "id": "script_047:0095",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“But at the end of the day, you’re family, and that’s everything to me... And whenever things seem like they’re at their absolute worst, you’re always there to rescue me... You mean the world to me...!”{{TAG_01}}",
+  "jp": "〔七海〕「大事な家族で、ナナがピンチのときに助けてくれる、大切なおにぃで……」\\p;",
+  "ru": "〔Нанами〕«Но ты моя семья, и для меня это всё… И когда всё совсем плохо, ты всегда приходишь меня спасать… Ты для меня весь мир…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 95
+ },
+ {
+  "id": "script_047:0096",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“That’s why...”{{TAG_01}}",
+  "jp": "〔七海〕「だから……」\\p;",
+  "ru": "〔Нанами〕«Поэтому…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 96
+ },
+ {
+  "id": "script_047:0097",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“I know you said you regretted it, but...”{{TAG_01}}",
+  "jp": "〔七海〕「あのキスのことだって……」\\p;",
+  "ru": "〔Нанами〕«Я знаю, ты сказал, что жалеешь об этом, но…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 97
+ },
+ {
+  "id": "script_047:0098",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“When we kissed...”{{TAG_01}}",
+  "jp": "〔七海〕「おにぃは、後悔してるって言ったけど、ナナは……」\\p;",
+  "ru": "〔Нанами〕«Когда мы поцеловались…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 98
+ },
+ {
+  "id": "script_047:0099",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“...I was the happiest freaking girl in the world...!”{{TAG_01}}",
+  "jp": "〔七海〕「ナナは、すごく、嬉しかったんだもん……」\\p;",
+  "ru": "〔Нанами〕«…я была самой счастливой девчонкой на свете…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 99
+ },
+ {
+  "id": "script_047:0100",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She’d been... happy...?{{TAG_01}}",
+  "jp": "嬉しかった……だと……？\\p;",
+  "ru": "Она была… счастлива…?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 100
+ },
+ {
+  "id": "script_047:0101",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“*sob, sob*...”{{TAG_01}}",
+  "jp": "〔七海〕「うぅぅ……」\\p;",
+  "ru": "〔Нанами〕«Ууу…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 101
+ },
+ {
+  "id": "script_047:0102",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Nanami repeatedly wiped away her tears with the backs of her hands.{{TAG_01}}",
+  "jp": "七海は手の甲で、何度も涙を拭う。\\p;",
+  "ru": "Нанами раз за разом вытирала слёзы тыльной стороной ладони.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 102
+ },
+ {
+  "id": "script_047:0103",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But in spite of her efforts, one after another, they continued to fall from her eyes and splash on the ground.{{TAG_01}}",
+  "jp": "それでも、次から次へと熱い滴は止めどなく溢れてきていた。\\p;",
+  "ru": "Но, несмотря на все старания, слёзы одна за другой всё лились из глаз и капали на землю.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 103
+ },
+ {
+  "id": "script_047:0104",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Seeing Nanami in tears...{{TAG_01}}",
+  "jp": "泣きじゃくる七海の姿を見て。\\p;",
+  "ru": "Глядя на плачущую Нанами…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 104
+ },
+ {
+  "id": "script_047:0105",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Before I could even realize, all the fog that had taken hold in my heart had dissipated.{{TAG_01}}",
+  "jp": "僕の心の中でモヤモヤとしていた気持ちは、いつの間にか、晴れていた。\\p;",
+  "ru": "Я и не заметил, как вся муть, что засела у меня в сердце, рассеялась.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 105
+ },
+ {
+  "id": "script_047:0106",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Why had I kissed Nanami back then?{{TAG_01}}",
+  "jp": "僕は、どうしてあのとき、七海とキスをしたのか。\\p;",
+  "ru": "Почему тогда я поцеловал Нанами?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 106
+ },
+ {
+  "id": "script_047:0107",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d tried telling myself that it’d just been an accident. A crime of passion. I’d come up with so many different ways to justify it...{{TAG_01}}",
+  "jp": "自分では、単なる事故、魔が差したせいだと思ってた。思おうとしていた。\\p;",
+  "ru": "Я пытался убедить себя, что это просто случайность, что бес попутал. Я придумал кучу оправданий…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 107
+ },
+ {
+  "id": "script_047:0108",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But none of them had been the real reason.{{TAG_01}}",
+  "jp": "でも、違う。\\p;",
+  "ru": "Но ни одно из них не было настоящей причиной.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 108
+ },
+ {
+  "id": "script_047:0109",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The actual reason...{{TAG_01}}",
+  "jp": "僕は――\\p;",
+  "ru": "Настоящая причина…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 109
+ },
+ {
+  "id": "script_047:0110",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“When I... kissed you back then...”{{TAG_01}}",
+  "jp": "〔拓巳〕「あのとき、キスしたのは――」\\p;",
+  "ru": "〔Такуми〕«Когда я… тогда поцеловал тебя…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 110
+ },
+ {
+  "id": "script_047:0111",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“It was because, as a sister, you mean the world to me, too.”{{TAG_01}}",
+  "jp": "〔拓巳〕「七海が、大切な妹だからだ」\\p;",
+  "ru": "〔Такуми〕«Это потому, что ты для меня, как сестра, тоже весь мир.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 111
+ },
+ {
+  "id": "script_047:0112",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Oh...”{{TAG_01}}",
+  "jp": "〔七海〕「……そう、だね」\\p;",
+  "ru": "〔Нанами〕«Вот, значит, как…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 112
+ },
+ {
+  "id": "script_047:0113",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“So at the end of the day, that’s all we are, huh...?”{{TAG_01}}",
+  "jp": "〔七海〕「あくまで、兄と、妹だよね」\\p;",
+  "ru": "〔Нанами〕«Значит, всё-таки только брат и сестра, да…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 113
+ },
+ {
+  "id": "script_047:0114",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Sorry... I shouldn’t have said all that weird stuff...”{{TAG_01}}",
+  "jp": "〔七海〕「ごめん、変なこと言って……」\\p;",
+  "ru": "〔Нанами〕«Прости… не надо было говорить всей этой ерунды…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 114
+ },
+ {
+  "id": "script_047:0115",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Don’t apologize! That’s not what I meant at all!”{{TAG_01}}",
+  "jp": "〔拓巳〕「謝るな！　そうじゃないんだ！」\\p;",
+  "ru": "〔Такуми〕«Не извиняйся! Я совсем не это имел в виду!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 115
+ },
+ {
+  "id": "script_047:0116",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Huh...?”{{TAG_01}}",
+  "jp": "〔七海〕「え……？」\\p;",
+  "ru": "〔Нанами〕«А…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 116
+ },
+ {
+  "id": "script_047:0117",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Nanami, you don’t get it.”{{TAG_01}}",
+  "jp": "〔拓巳〕「七海は、分かってない」\\p;",
+  "ru": "〔Такуми〕«Нанами, ты не понимаешь.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 117
+ },
+ {
+  "id": "script_047:0118",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "After what had happened with her right hand...{{TAG_01}}",
+  "jp": "あの右手の件があって。\\p;",
+  "ru": "После того случая с правой рукой…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 118
+ },
+ {
+  "id": "script_047:0119",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d realized something.{{TAG_01}}",
+  "jp": "僕は思い知ったんだ。\\p;",
+  "ru": "Я осознал кое-что.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 119
+ },
+ {
+  "id": "script_047:0120",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d realized just how important she was to me, and all that she meant.{{TAG_01}}",
+  "jp": "七海が、僕にとってどれだけ大切な存在なのかを。\\p;",
+  "ru": "Я осознал, насколько она мне важна и что она для меня значит.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 120
+ },
+ {
+  "id": "script_047:0121",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Making sure to do so in a way that wouldn’t irritate the wounds—in a way that wouldn’t cause her any more pain...{{TAG_01}}",
+  "jp": "僕は七海の手に、自分の両手をそっと重ねた。\\p;",
+  "ru": "Так, чтобы не потревожить рану — чтобы ей не было ещё больнее…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 121
+ },
+ {
+  "id": "script_047:0122",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...I gently placed both my hands atop Nanami’s.{{TAG_01}}",
+  "jp": "傷を刺激しないように。七海が痛がらないように。\\p;",
+  "ru": "…Я осторожно накрыл своими ладонями руку Нанами.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 122
+ },
+ {
+  "id": "script_047:0123",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The bleeding had already stopped.{{TAG_01}}",
+  "jp": "傷からの出血は、もう止まっていた。\\p;",
+  "ru": "Кровь из раны уже остановилась.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 123
+ },
+ {
+  "id": "script_047:0124",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Nanami... you’re my little sister, and you mean the world to me.”{{TAG_01}}",
+  "jp": "〔拓巳〕「七海は、僕の、大切な妹だ」\\p;",
+  "ru": "〔Такуми〕«Нанами… ты моя младшая сестра, и ты для меня — весь мир.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 124
+ },
+ {
+  "id": "script_047:0125",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“To me, that’s a bond that’s way, way more significant than the kind I’d ever have with a girlfriend.”{{TAG_01}}",
+  "jp": "〔拓巳〕「恋人とか、そんなものよりずっとずっと、大切なんだ」\\p;",
+  "ru": "〔Такуми〕«Для меня это связь куда, куда важнее всего того, что бывает с девушкой.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 125
+ },
+ {
+  "id": "script_047:0126",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You’ve always been by my side, supporting me.”{{TAG_01}}",
+  "jp": "〔拓巳〕「ずっとそばにいて、僕を支えてくれた」\\p;",
+  "ru": "〔Такуми〕«Ты всегда была рядом и поддерживала меня.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 126
+ },
+ {
+  "id": "script_047:0127",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I can’t lose you. And I never want you to feel such awful pain ever again.”{{TAG_01}}",
+  "jp": "〔拓巳〕「絶対に失いたくない。二度と、痛い思いをさせたくない」\\p;",
+  "ru": "〔Такуми〕«Я не могу тебя потерять. И больше никогда не хочу, чтобы ты испытывала такую боль.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 127
+ },
+ {
+  "id": "script_047:0128",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I want to protect you.”{{TAG_01}}",
+  "jp": "〔拓巳〕「守りたい」\\p;",
+  "ru": "〔Такуми〕«Я хочу тебя защищать.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 128
+ },
+ {
+  "id": "script_047:0129",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You’re irreplaceable to me. You’re the reason why I can keep calling myself Nishijou Takumi. Without you, I would be a fundamentally different person.”{{TAG_01}}",
+  "jp": "〔拓巳〕「僕が、西條拓巳として存在を固定するために、なくてはならないのが、お前なんだ」\\p;",
+  "ru": "〔Такуми〕«Ты для меня незаменима. Без тебя я бы не смог оставаться Нисидзё Такуми. Без тебя я был бы совсем другим человеком.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 129
+ },
+ {
+  "id": "script_047:0130",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You’re like my other half.”{{TAG_01}}",
+  "jp": "〔拓巳〕「僕の、半身のようなもの」\\p;",
+  "ru": "〔Такуми〕«Ты — как вторая половина меня самого.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 130
+ },
+ {
+  "id": "script_047:0131",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You mean more to me than anyone else.”{{TAG_01}}",
+  "jp": "〔拓巳〕「誰よりも大切なんだ」\\p;",
+  "ru": "〔Такуми〕«Ты для меня важнее всех на свете.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 131
+ },
+ {
+  "id": "script_047:0132",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I don’t want you in anyone else’s arms but my own.”{{TAG_01}}",
+  "jp": "〔拓巳〕「誰にも渡したくないんだ」\\p;",
+  "ru": "〔Такуми〕«Я никому не хочу тебя отдавать.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 132
+ },
+ {
+  "id": "script_047:0133",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I want you by my side, always.”{{TAG_01}}",
+  "jp": "〔拓巳〕「ずっとそばにいてほしいんだ」\\p;",
+  "ru": "〔Такуми〕«Я хочу, чтобы ты всегда была рядом.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 133
+ },
+ {
+  "id": "script_047:0134",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I want you to be my very own little sister, and only mine...!”{{TAG_01}}",
+  "jp": "〔拓巳〕「僕だけの妹でいてほしいんだ」\\p;",
+  "ru": "〔Такуми〕«Я хочу, чтобы ты была только моей младшей сестрой…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 134
+ },
+ {
+  "id": "script_047:0135",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I’ll do anything to make you happy...!”{{TAG_01}}",
+  "jp": "〔拓巳〕「お前が幸せになれるなら、僕は、なんだってする」\\p;",
+  "ru": "〔Такуми〕«Если ради твоего счастья — я сделаю что угодно…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 135
+ },
+ {
+  "id": "script_047:0136",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I’d rather die than see you hurt again!”{{TAG_01}}",
+  "jp": "〔拓巳〕「お前が傷付いていたら、僕も死にたくなる」\\p;",
+  "ru": "〔Такуми〕«Если тебе будет больно — я сам сдохнуть захочу!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 136
+ },
+ {
+  "id": "script_047:0137",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“No one can replace you!”{{TAG_01}}",
+  "jp": "〔拓巳〕「なににも替えられない」\\p;",
+  "ru": "〔Такуми〕«Тебя никем не заменить!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 137
+ },
+ {
+  "id": "script_047:0138",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Nothing ever could!”{{TAG_01}}",
+  "jp": "〔拓巳〕「替えられるわけ、ない」\\p;",
+  "ru": "〔Такуми〕«Да и не заменишь!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 138
+ },
+ {
+  "id": "script_047:0139",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It had all come out at once...{{TAG_01}}",
+  "jp": "一気にまくし立てて。\\p;",
+  "ru": "Я выпалил всё это разом…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 139
+ },
+ {
+  "id": "script_047:0140",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...and the moment it was finished, I took a deep breath.{{TAG_01}}",
+  "jp": "僕は息をついた。\\p;",
+  "ru": "…и, закончив, перевёл дух.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 140
+ },
+ {
+  "id": "script_047:0141",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Whether the Nanami before me was truly real or just a delusion... it didn’t even matter.{{TAG_01}}",
+  "jp": "ここにいる七海が、“本物”なのか、妄想なのかは関係ない。\\p;",
+  "ru": "Настоящая ли Нанами передо мной или просто бредовая галлюцинация — не важно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 141
+ },
+ {
+  "id": "script_047:0142",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It didn’t matter whether I’d manipulated her emotions or not.{{TAG_01}}",
+  "jp": "七海の感情が僕に操作されているかどうかも関係ない。\\p;",
+  "ru": "Не важно и то, управляю ли я её чувствами.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 142
+ },
+ {
+  "id": "script_047:0143",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The only thing that mattered was that she meant more to me than anyone or anything else.{{TAG_01}}",
+  "jp": "僕が、七海のことをなによりも誰よりも大切だと思っていること。\\p;",
+  "ru": "Важно лишь одно: для меня Нанами дороже всех и вся.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 143
+ },
+ {
+  "id": "script_047:0144",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d finally realized this.{{TAG_01}}",
+  "jp": "そのことに、気付けたということ。\\p;",
+  "ru": "И то, что я наконец это осознал.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 144
+ },
+ {
+  "id": "script_047:0145",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I didn’t care if all this sounded unreasonable or absurd.{{TAG_01}}",
+  "jp": "難しい理屈とか、どうでもいいんだ。\\p;",
+  "ru": "Дурацкие умствования — да плевать на них.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 145
+ },
+ {
+  "id": "script_047:0146",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "These reasons, together with so many more, were why I never wished to let go of Nanami again—be she truly there or just a mere delusion.{{TAG_01}}",
+  "jp": "だから僕は、目の前にいる七海が例え妄想でも離したくないし――\\p;",
+  "ru": "Поэтому я не хочу отпускать Нанами, что бы там ни было — пусть даже она всего лишь плод моего воображения…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 146
+ },
+ {
+  "id": "script_047:0147",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And if the Nanami I reunited with once I woke up in reality was different from the one before me now, then I wouldn’t let go of her, either.{{TAG_01}}",
+  "jp": "現実へと目覚めたときに再会するであろう七海が、目の前の七海とは別人だったとしたら、その七海も離したくない。\\p;",
+  "ru": "А если та Нанами, с которой я встречусь, когда очнусь в реальности, окажется совсем другой — ту я тоже не отпущу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 147
+ },
+ {
+  "id": "script_047:0148",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I didn’t want to let go of <i_block>any</i_block> Nanami. No one else could have her, period.{{TAG_01}}",
+  "jp": "すべての七海を、僕は、誰にも渡したくない。\\p;",
+  "ru": "Я не хочу отдавать никому <i_block>ни одну</i_block> Нанами. И точка.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 148
+ },
+ {
+  "id": "script_047:0149",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I knew just how self-centered that was.{{TAG_01}}",
+  "jp": "なんてエゴ。\\p;",
+  "ru": "Какой же это эгоизм.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 149
+ },
+ {
+  "id": "script_047:0150",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...And completely {{TAG_01}}chuuni{{TAG_02}} as well.{{TAG_03}}",
+  "jp": "なんて\\c:$W(45);中二病\\c:0;。\\p;",
+  "ru": "…И к тому же {{TAG_01}}тюни{{TAG_02}} в чистом виде.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 150
+ },
+ {
+  "id": "script_047:0151",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Clearly, being her big brother had gone straight to my head.{{TAG_01}}",
+  "jp": "僕は明らかに、兄だからって調子に乗ってる。\\p;",
+  "ru": "Я, похоже, совсем зазнался оттого, что я её старший брат.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 151
+ },
+ {
+  "id": "script_047:0152",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "All Nanami ever did was worry about me, and here I was repaying her by forcing my own selfishness on her.{{TAG_01}}",
+  "jp": "健気に僕のことを心配してくれる七海に、ワガママを押し付けている。\\p;",
+  "ru": "Нанами только о меня и переживает, а я плачу ей тем, что навязываю свой эгоизм.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 152
+ },
+ {
+  "id": "script_047:0153",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I acknowledged all of those flaws.{{TAG_01}}",
+  "jp": "そんなの全部分かってる。\\p;",
+  "ru": "Всё это я прекрасно понимаю.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 153
+ },
+ {
+  "id": "script_047:0154",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But none of those flaws were enough to change how I felt. Out of everything that existed in the world, be it real or delusion... Nanami was the one I valued the most.{{TAG_01}}",
+  "jp": "それでも僕は、この世――それが現実だろうが妄想だろうが――のあらゆるものの中で、なによりも七海が大切なんだ。\\p;",
+  "ru": "И всё же… во всём этом мире — будь он реальность или вымысел — для меня нет ничего дороже Нанами.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 154
+ },
+ {
+  "id": "script_047:0155",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Big Bro...”{{TAG_01}}",
+  "jp": "〔七海〕「おにぃ……」\\p;",
+  "ru": "〔Нанами〕«Братец…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 155
+ },
+ {
+  "id": "script_047:0156",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Nanami took the fingers I had draped atop her hand and lightly squeezed them.{{TAG_01}}",
+  "jp": "と、七海が、僕の指を、軽く握ってきた。\\p;",
+  "ru": "Тут Нанами легонько сжала мои пальцы, лежавшие на её руке.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 156
+ },
+ {
+  "id": "script_047:0157",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I lifted up my head.{{TAG_01}}",
+  "jp": "顔を上げる。\\p;",
+  "ru": "Я поднял голову.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 157
+ },
+ {
+  "id": "script_047:0158",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Our gazes met.{{TAG_01}}",
+  "jp": "七海と目が合う。\\p;",
+  "ru": "Наши взгляды встретились.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 158
+ },
+ {
+  "id": "script_047:0159",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With eyes still filled with tears, Nanami smiled at me.{{TAG_01}}",
+  "jp": "瞳を濡らした七海が微笑む。\\p;",
+  "ru": "Нанами, всё ещё с мокрыми от слёз глазами, улыбнулась мне.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 159
+ },
+ {
+  "id": "script_047:0160",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was then that I realized just how long it had been since I had last seen my sister smile.{{TAG_01}}",
+  "jp": "妹の笑みを、なんだか久々に見た気がした。\\p;",
+  "ru": "И только тогда я понял, как давно не видел улыбки сестры.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 160
+ },
+ {
+  "id": "script_047:0161",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“You really... feel so strongly about me...?”{{TAG_01}}",
+  "jp": "〔七海〕「そこまで、思っててくれたんだ……」\\p;",
+  "ru": "〔Нанами〕«Ты правда… так сильно обо мне думал…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 161
+ },
+ {
+  "id": "script_047:0162",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“I... I love you just as much, Big Bro...!”{{TAG_01}}",
+  "jp": "〔七海〕「ナナも……おにぃのこと、大好き……」\\p;",
+  "ru": "〔Нанами〕«Нана… тоже очень любит тебя, братец…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 162
+ },
+ {
+  "id": "script_047:0163",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“I really, really love you!”{{TAG_01}}",
+  "jp": "〔七海〕「大好きなんだよ……」\\p;",
+  "ru": "〔Нанами〕«Очень-очень люблю!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 163
+ },
+ {
+  "id": "script_047:0164",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“My ‘real’ brother is gone, I know that...”{{TAG_01}}",
+  "jp": "〔七海〕「“ホントのおにぃ”は、もういないけど……」\\p;",
+  "ru": "〔Нанами〕«“Настоящего братца” уже нет, я знаю…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 164
+ },
+ {
+  "id": "script_047:0165",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“But you’re my brother too, and I love you more than anything... You’re my big bro, and you’ve always supported me...”{{TAG_01}}",
+  "jp": "〔七海〕「おにぃは、ナナのおにぃで、ナナの大好きな人で、ナナの支えなの」\\p;",
+  "ru": "〔Нанами〕«Но ты тоже мой братец, и я люблю тебя больше всех… Ты мой онии-тян, ты всегда меня поддерживал…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 165
+ },
+ {
+  "id": "script_047:0166",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“I don’t want you to ever leave me... I don’t want you to ever let me go...”{{TAG_01}}",
+  "jp": "〔七海〕「離さないで。置いていかないで」\\p;",
+  "ru": "〔Нанами〕«Не бросай меня… Не отпускай меня…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 166
+ },
+ {
+  "id": "script_047:0167",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“I wanna be by your side, forever and ever.”{{TAG_01}}",
+  "jp": "〔七海〕「そばにいさせて」\\p;",
+  "ru": "〔Нанами〕«Я хочу быть рядом с тобой. Всегда-всегда.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 167
+ },
+ {
+  "id": "script_047:0168",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“I want to be with you, Big Bro.”{{TAG_01}}",
+  "jp": "〔七海〕「おにぃと、一緒にいたい」\\p;",
+  "ru": "〔Нанами〕«Я хочу быть с тобой, братец.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 168
+ },
+ {
+  "id": "script_047:0169",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Hey... Do you think... you could... hug me...?”{{TAG_01}}",
+  "jp": "〔七海〕「ねえ、ナナのこと、抱きしめて……」\\p;",
+  "ru": "〔Нанами〕«Эй… ты можешь… обнять Нана?..»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 169
+ },
+ {
+  "id": "script_047:0170",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“When you hug me... it makes me feel safe...”{{TAG_01}}",
+  "jp": "〔七海〕「おにぃに抱きしめられると、安心できるの」\\p;",
+  "ru": "〔Нанами〕«Когда ты меня обнимаешь… мне так спокойно…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 170
+ },
+ {
+  "id": "script_047:0171",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was hard for me to even believe. Nanami had been thinking such sweet things about me... just like I had been with her...{{TAG_01}}",
+  "jp": "七海も僕のことをそんなにも想ってくれていた。\\p;",
+  "ru": "У меня в голове не укладывалось. Нанами думала обо мне такие нежные вещи… точно так же, как и я о ней…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 171
+ },
+ {
+  "id": "script_047:0172",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Whether or not that was caused by my delusions didn’t matter anymore.{{TAG_01}}",
+  "jp": "それが、僕の妄想のせいなのかどうかなんて、もう、どうでもよくて。\\p;",
+  "ru": "Из-за моих ли галлюцинаций это было или нет — уже не имело значения.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 172
+ },
+ {
+  "id": "script_047:0173",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I just felt happy—like I had been granted salvation from all the sadness and heartbreak that had surrounded me for so long.{{TAG_01}}",
+  "jp": "ただただ、嬉しくて、救われた気分で。\\p;",
+  "ru": "Я просто был счастлив — будто меня спасли от всей той печали и сердечной боли, что меня окружали.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 173
+ },
+ {
+  "id": "script_047:0174",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Nanami... I-I can’t believe you said all that to me... You’re gonna make me fucking cry...”{{TAG_01}}",
+  "jp": "〔拓巳〕「七海が……そ、そんな、しおらしいことを言うなんて……。涙腺崩壊しそうです……」\\p;",
+  "ru": "〔Такуми〕«Нанами… Т-ты впервые говоришь такое… Я сейчас внатуре расплачусь…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 174
+ },
+ {
+  "id": "script_047:0175",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Yeah, well, be careful... You and I both know I can get pretty needy, so...”{{TAG_01}}",
+  "jp": "〔七海〕「ナナはホントは甘えん坊だって、知ってるくせに……」\\p;",
+  "ru": "〔Нанами〕«Ну да… осторожнее. Ты же знаешь, что я ужасная плакса-липучка, так что…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 175
+ },
+ {
+  "id": "script_047:0176",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Nanami pouted slightly.{{TAG_01}}",
+  "jp": "七海はわずかに唇を尖らせる。\\p;",
+  "ru": "Нанами слегка надула губки.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 176
+ },
+ {
+  "id": "script_047:0177",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Right... Back before I—or rather, the original Nishijou Takumi—had become physically ill and ended up hospitalized...{{TAG_01}}",
+  "jp": "そう。僕が――正確にはオリジナルの西條拓巳が――身体に変調を来し、入院する以前の話だ。\\p;",
+  "ru": "Да. Ещё до того, как я — точнее, настоящий Нисидзё Такуми — слёг из-за болезни и угодил в больницу…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 177
+ },
+ {
+  "id": "script_047:0178",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Nanami had always been the needy, spoiled little sister who never left her brother’s side.{{TAG_01}}",
+  "jp": "幼い頃の七海は、兄の後ろを付いて回る、甘えん坊の妹だった。\\p;",
+  "ru": "…Нанами всегда была плаксивой, избалованной сестрёнкой, которая ни на шаг не отходила от брата.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 178
+ },
+ {
+  "id": "script_047:0179",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Without her big brother, she had been completely helpless.{{TAG_01}}",
+  "jp": "兄がいなければ、なにもできなかった。\\p;",
+  "ru": "Без старшего брата она была совершенно беспомощной.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 179
+ },
+ {
+  "id": "script_047:0180",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "In that regard, nothing had really changed, I supposed.{{TAG_01}}",
+  "jp": "本質は、変わっていないんだな。\\p;",
+  "ru": "В этом смысле, пожалуй, ничего и не изменилось.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 180
+ },
+ {
+  "id": "script_047:0181",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She had only been acting tough because she’d felt she needed to. Because she’d felt she had to be strong.{{TAG_01}}",
+  "jp": "“しっかりしなくちゃ”って、気丈に振る舞っていただけなんだ。\\p;",
+  "ru": "Она просто держалась молодцом, потому что считала, что иначе нельзя. Потому что думала, что должна быть сильной.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 181
+ },
+ {
+  "id": "script_047:0182",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Doing as she asked, I brought Nanami close to me, hugging her.{{TAG_01}}",
+  "jp": "そんな七海の身体を、僕は言われた通りに抱きしめた。\\p;",
+  "ru": "Я сделал так, как она просила: притянул Нанами к себе и обнял.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 182
+ },
+ {
+  "id": "script_047:0183",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Big Bro...”{{TAG_01}}",
+  "jp": "〔七海〕「おにぃ……」\\p;",
+  "ru": "〔Нанами〕«Братец…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 183
+ },
+ {
+  "id": "script_047:0184",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I took Nanami’s hand in mine...{{TAG_01}}",
+  "jp": "抱きしめたまま、七海の手を取る。\\p;",
+  "ru": "Не выпуская её, я взял Нанами за руку…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 184
+ },
+ {
+  "id": "script_047:0185",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...and brought it to my cheek.{{TAG_01}}",
+  "jp": "僕の頬へと、その手を持って来る。\\p;",
+  "ru": "…и прижал её к своей щеке.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 185
+ },
+ {
+  "id": "script_047:0186",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The wound etched into her palm cried out to me.{{TAG_01}}",
+  "jp": "傷が刻まれた掌。\\p;",
+  "ru": "Рана на ладони словно криком кричала мне.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 186
+ },
+ {
+  "id": "script_047:0187",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There was still some dried blood clinging to it.{{TAG_01}}",
+  "jp": "まだ少し、血がこびりついている。\\p;",
+  "ru": "К ней всё ещё присохла кровь.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 187
+ },
+ {
+  "id": "script_047:0188",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her wounds had come from her putting everything she’d had into fighting for me.{{TAG_01}}",
+  "jp": "僕のために頑張ったことで、付いてしまった傷。\\p;",
+  "ru": "Эта рана появилась, когда она изо всех сил бросалась на борьбу ради меня.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 188
+ },
+ {
+  "id": "script_047:0189",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "They looked so painful... but at the same time, there was an immense beauty to them.{{TAG_01}}",
+  "jp": "とても痛々しく。とても愛おしい傷。\\p;",
+  "ru": "Она выглядела такой больной… но в то же время такой невероятно прекрасной.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 189
+ },
+ {
+  "id": "script_047:0190",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Reveling in that beauty—<i_block>her</i_block> beauty—I found myself pressing my lips to it.{{TAG_01}}",
+  "jp": "その傷に、僕は口づけをした。\\p;",
+  "ru": "Восхищаясь этой красотой — <i_block>её</i_block> красотой, — я вдруг прижался губами к ране.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 190
+ },
+ {
+  "id": "script_047:0191",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“I love you, Big Bro...!”{{TAG_01}}",
+  "jp": "〔七海〕「大好き、おにぃ……」\\p;",
+  "ru": "〔Нанами〕«Люблю тебя, братец…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 191
+ },
+ {
+  "id": "script_047:0192",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Me too... I love you too, Nanami...”{{TAG_01}}",
+  "jp": "〔拓巳〕「僕も、七海のことが、大好きだよ」\\p;",
+  "ru": "〔Такуми〕«Я тоже… я тоже люблю тебя, Нанами…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 192
+ },
+ {
+  "id": "script_047:0193",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "We, two siblings who were maybe a little bit more than that...{{TAG_01}}",
+  "jp": "これからも、ずっと一緒だ。\\p;",
+  "ru": "Мы — двое братьев и сестёр, которые, пожалуй, были чуть больше, чем просто родня…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 193
+ },
+ {
+  "id": "script_047:0194",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "From this point forward, we would never be apart.{{TAG_01}}",
+  "jp": "兄妹以上の存在として。\\p;",
+  "ru": "С этого дня мы никогда не расстанемся.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 194
+ },
+ {
+  "id": "script_047:0195",
+  "file": "CHLCC_NA04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I would never let go of my dear sister ever again.{{TAG_01}}",
+  "jp": "もう、この愛しい妹を離さない。\\p;",
+  "ru": "Я больше никогда не отпущу свою любимую сестрёнку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 195
+ }
+]

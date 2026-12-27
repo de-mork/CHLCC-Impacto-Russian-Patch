@@ -1,0 +1,559 @@
+[
+ {
+  "id": "script_086:0000",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "",
+  "jp": "",
+  "ru": "",
+  "tags": {},
+  "line": 0
+ },
+ {
+  "id": "script_086:0001",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}【Rimi】{{TAG_02}} cleared",
+  "jp": "\\c:31;【梨深】\\c:0; クリア",
+  "ru": "{{TAG_01}}【Рими】{{TAG_02}} пройдено",
+  "tags": {
+   "{{TAG_01}}": "\\c:31;",
+   "{{TAG_02}}": "\\c:0;"
+  },
+  "line": 1
+ },
+ {
+  "id": "script_086:0002",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}【Rimi】{{TAG_02}} cleared",
+  "jp": "\\c:1;【梨深】\\c:0; クリア",
+  "ru": "{{TAG_01}}【Рими】{{TAG_02}} пройдено",
+  "tags": {
+   "{{TAG_01}}": "\\c:1;",
+   "{{TAG_02}}": "\\c:0;"
+  },
+  "line": 2
+ },
+ {
+  "id": "script_086:0003",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "",
+  "jp": "",
+  "ru": "",
+  "tags": {},
+  "line": 3
+ },
+ {
+  "id": "script_086:0004",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "",
+  "jp": "",
+  "ru": "",
+  "tags": {},
+  "line": 4
+ },
+ {
+  "id": "script_086:0005",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}【Sena】{{TAG_02}} cleared",
+  "jp": "\\c:31;【セナ】\\c:0; クリア",
+  "ru": "{{TAG_01}}【Сэна】{{TAG_02}} пройдено",
+  "tags": {
+   "{{TAG_01}}": "\\c:31;",
+   "{{TAG_02}}": "\\c:0;"
+  },
+  "line": 5
+ },
+ {
+  "id": "script_086:0006",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}【Sena】{{TAG_02}} cleared",
+  "jp": "\\c:1;【セナ】\\c:0; クリア",
+  "ru": "{{TAG_01}}【Сэна】{{TAG_02}} пройдено",
+  "tags": {
+   "{{TAG_01}}": "\\c:1;",
+   "{{TAG_02}}": "\\c:0;"
+  },
+  "line": 6
+ },
+ {
+  "id": "script_086:0007",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "",
+  "jp": "",
+  "ru": "",
+  "tags": {},
+  "line": 7
+ },
+ {
+  "id": "script_086:0008",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "",
+  "jp": "",
+  "ru": "",
+  "tags": {},
+  "line": 8
+ },
+ {
+  "id": "script_086:0009",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}【Yua】{{TAG_02}} cleared",
+  "jp": "\\c:31;【優愛】\\c:0; クリア",
+  "ru": "{{TAG_01}}【Юа】{{TAG_02}} пройдено",
+  "tags": {
+   "{{TAG_01}}": "\\c:31;",
+   "{{TAG_02}}": "\\c:0;"
+  },
+  "line": 9
+ },
+ {
+  "id": "script_086:0010",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}【Yua】{{TAG_02}} cleared",
+  "jp": "\\c:1;【優愛】\\c:0; クリア",
+  "ru": "{{TAG_01}}【Юа】{{TAG_02}} пройдено",
+  "tags": {
+   "{{TAG_01}}": "\\c:1;",
+   "{{TAG_02}}": "\\c:0;"
+  },
+  "line": 10
+ },
+ {
+  "id": "script_086:0011",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "",
+  "jp": "",
+  "ru": "",
+  "tags": {},
+  "line": 11
+ },
+ {
+  "id": "script_086:0012",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "",
+  "jp": "",
+  "ru": "",
+  "tags": {},
+  "line": 12
+ },
+ {
+  "id": "script_086:0013",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}【Mia】{{TAG_02}} cleared",
+  "jp": "\\c:31;【美愛】\\c:0; クリア",
+  "ru": "{{TAG_01}}【Мия】{{TAG_02}} пройдено",
+  "tags": {
+   "{{TAG_01}}": "\\c:31;",
+   "{{TAG_02}}": "\\c:0;"
+  },
+  "line": 13
+ },
+ {
+  "id": "script_086:0014",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}【Mia】{{TAG_02}} cleared",
+  "jp": "\\c:1;【美愛】\\c:0; クリア",
+  "ru": "{{TAG_01}}【Мия】{{TAG_02}} пройдено",
+  "tags": {
+   "{{TAG_01}}": "\\c:1;",
+   "{{TAG_02}}": "\\c:0;"
+  },
+  "line": 14
+ },
+ {
+  "id": "script_086:0015",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "",
+  "jp": "",
+  "ru": "",
+  "tags": {},
+  "line": 15
+ },
+ {
+  "id": "script_086:0016",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "",
+  "jp": "",
+  "ru": "",
+  "tags": {},
+  "line": 16
+ },
+ {
+  "id": "script_086:0017",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}【Kozue】{{TAG_02}} cleared",
+  "jp": "\\c:31;【梢】\\c:0; クリア",
+  "ru": "{{TAG_01}}【Кодзуэ】{{TAG_02}} пройдено",
+  "tags": {
+   "{{TAG_01}}": "\\c:31;",
+   "{{TAG_02}}": "\\c:0;"
+  },
+  "line": 17
+ },
+ {
+  "id": "script_086:0018",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}【Kozue】{{TAG_02}} cleared",
+  "jp": "\\c:1;【梢】\\c:0; クリア",
+  "ru": "{{TAG_01}}【Кодзуэ】{{TAG_02}} пройдено",
+  "tags": {
+   "{{TAG_01}}": "\\c:1;",
+   "{{TAG_02}}": "\\c:0;"
+  },
+  "line": 18
+ },
+ {
+  "id": "script_086:0019",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "",
+  "jp": "",
+  "ru": "",
+  "tags": {},
+  "line": 19
+ },
+ {
+  "id": "script_086:0020",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "",
+  "jp": "",
+  "ru": "",
+  "tags": {},
+  "line": 20
+ },
+ {
+  "id": "script_086:0021",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}【Ayase】{{TAG_02}} cleared",
+  "jp": "\\c:31;【あやせ】\\c:0; クリア",
+  "ru": "{{TAG_01}}【Аясэ】{{TAG_02}} пройдено",
+  "tags": {
+   "{{TAG_01}}": "\\c:31;",
+   "{{TAG_02}}": "\\c:0;"
+  },
+  "line": 21
+ },
+ {
+  "id": "script_086:0022",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}【Ayase】{{TAG_02}} cleared",
+  "jp": "\\c:1;【あやせ】\\c:0; クリア",
+  "ru": "{{TAG_01}}【Аясэ】{{TAG_02}} пройдено",
+  "tags": {
+   "{{TAG_01}}": "\\c:1;",
+   "{{TAG_02}}": "\\c:0;"
+  },
+  "line": 22
+ },
+ {
+  "id": "script_086:0023",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "",
+  "jp": "",
+  "ru": "",
+  "tags": {},
+  "line": 23
+ },
+ {
+  "id": "script_086:0024",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "",
+  "jp": "",
+  "ru": "",
+  "tags": {},
+  "line": 24
+ },
+ {
+  "id": "script_086:0025",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}【Nanami】{{TAG_02}} cleared",
+  "jp": "\\c:31;【七海】\\c:0; クリア",
+  "ru": "{{TAG_01}}【Нанами】{{TAG_02}} пройдено",
+  "tags": {
+   "{{TAG_01}}": "\\c:31;",
+   "{{TAG_02}}": "\\c:0;"
+  },
+  "line": 25
+ },
+ {
+  "id": "script_086:0026",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}【Nanami】{{TAG_02}} cleared",
+  "jp": "\\c:1;【七海】\\c:0; クリア",
+  "ru": "{{TAG_01}}【Нанами】{{TAG_02}} пройдено",
+  "tags": {
+   "{{TAG_01}}": "\\c:1;",
+   "{{TAG_02}}": "\\c:0;"
+  },
+  "line": 26
+ },
+ {
+  "id": "script_086:0027",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "",
+  "jp": "",
+  "ru": "",
+  "tags": {},
+  "line": 27
+ },
+ {
+  "id": "script_086:0028",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "",
+  "jp": "",
+  "ru": "",
+  "tags": {},
+  "line": 28
+ },
+ {
+  "id": "script_086:0029",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}【Seira】{{TAG_02}} cleared",
+  "jp": "\\c:31;【星来】\\c:0; クリア",
+  "ru": "{{TAG_01}}【Сэйра】{{TAG_02}} пройдено",
+  "tags": {
+   "{{TAG_01}}": "\\c:31;",
+   "{{TAG_02}}": "\\c:0;"
+  },
+  "line": 29
+ },
+ {
+  "id": "script_086:0030",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}【Seira】{{TAG_02}} cleared",
+  "jp": "\\c:1;【星来】\\c:0; クリア",
+  "ru": "{{TAG_01}}【Сэйра】{{TAG_02}} пройдено",
+  "tags": {
+   "{{TAG_01}}": "\\c:1;",
+   "{{TAG_02}}": "\\c:0;"
+  },
+  "line": 30
+ },
+ {
+  "id": "script_086:0031",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "",
+  "jp": "",
+  "ru": "",
+  "tags": {},
+  "line": 31
+ },
+ {
+  "id": "script_086:0032",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}CG LIBRARY",
+  "jp": "\\c:0;『ＥＸＴＲＡ』メニューに",
+  "ru": "{{TAG_01}}Галерея CG",
+  "tags": {
+   "{{TAG_01}}": "\\c:31;"
+  },
+  "line": 32
+ },
+ {
+  "id": "script_086:0033",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}was added to ",
+  "jp": "\\c:31;ＣＧ ＬＩＢＲＡＲＹ",
+  "ru": "{{TAG_01}}добавлена в",
+  "tags": {
+   "{{TAG_01}}": "\\c:0;"
+  },
+  "line": 33
+ },
+ {
+  "id": "script_086:0034",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}the “EXTRA” menu.",
+  "jp": "\\c:0;が追加されました。",
+  "ru": "{{TAG_01}}меню «EXTRA».",
+  "tags": {
+   "{{TAG_01}}": "\\c:0;"
+  },
+  "line": 34
+ },
+ {
+  "id": "script_086:0035",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}MUSIC LIBRARY",
+  "jp": "\\c:0;『ＥＸＴＲＡ』メニューに",
+  "ru": "{{TAG_01}}Фонотека",
+  "tags": {
+   "{{TAG_01}}": "\\c:31;"
+  },
+  "line": 35
+ },
+ {
+  "id": "script_086:0036",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}was added to ",
+  "jp": "\\c:31;ＭＵＳＩＣ ＬＩＢＲＡＲＹ",
+  "ru": "{{TAG_01}}добавлена в",
+  "tags": {
+   "{{TAG_01}}": "\\c:0;"
+  },
+  "line": 36
+ },
+ {
+  "id": "script_086:0037",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}the “EXTRA” menu.",
+  "jp": "\\c:0;が追加されました。",
+  "ru": "{{TAG_01}}меню «EXTRA».",
+  "tags": {
+   "{{TAG_01}}": "\\c:0;"
+  },
+  "line": 37
+ },
+ {
+  "id": "script_086:0038",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}MOVIE LIBRARY",
+  "jp": "\\c:0;『ＥＸＴＲＡ』メニューに",
+  "ru": "{{TAG_01}}Галерея видео",
+  "tags": {
+   "{{TAG_01}}": "\\c:31;"
+  },
+  "line": 38
+ },
+ {
+  "id": "script_086:0039",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}was added to ",
+  "jp": "\\c:31;ＭＯＶＩＥ ＬＩＢＲＡＲＹ",
+  "ru": "{{TAG_01}}добавлена в",
+  "tags": {
+   "{{TAG_01}}": "\\c:0;"
+  },
+  "line": 39
+ },
+ {
+  "id": "script_086:0040",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}the “EXTRA” menu.",
+  "jp": "\\c:0;が追加されました。",
+  "ru": "{{TAG_01}}меню «EXTRA».",
+  "tags": {
+   "{{TAG_01}}": "\\c:0;"
+  },
+  "line": 40
+ },
+ {
+  "id": "script_086:0041",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}An {{TAG_02}}EXTRA STORY",
+  "jp": "\\c:0;『ＥＸＴＲＡ』メニューに",
+  "ru": "{{TAG_01}}Новая {{TAG_02}}доп. история",
+  "tags": {
+   "{{TAG_01}}": "\\c:0;",
+   "{{TAG_02}}": "\\c:31;"
+  },
+  "line": 41
+ },
+ {
+  "id": "script_086:0042",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}was added to ",
+  "jp": "\\c:31;ＥＸＴＲＡ ＳＴＯＲＹ",
+  "ru": "{{TAG_01}}добавлена в",
+  "tags": {
+   "{{TAG_01}}": "\\c:0;"
+  },
+  "line": 42
+ },
+ {
+  "id": "script_086:0043",
+  "file": "CLRFLG.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}the “EXTRA” menu.",
+  "jp": "\\c:0;が追加されました。",
+  "ru": "{{TAG_01}}меню «EXTRA».",
+  "tags": {
+   "{{TAG_01}}": "\\c:0;"
+  },
+  "line": 43
+ }
+]

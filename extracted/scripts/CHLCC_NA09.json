@@ -1,0 +1,786 @@
+[
+ {
+  "id": "script_052:0000",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’m currently standing in front of my parents’ house.{{TAG_01}}",
+  "jp": "僕は今、西條の家の前に立っている。\\p;",
+  "ru": "Сейчас я стою перед домом своих родителей.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 0
+ },
+ {
+  "id": "script_052:0001",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "This place used to be impossible to reach not too long ago, but now, it’s an easy walk. It honestly feels super anticlimactic.{{TAG_01}}",
+  "jp": "かつて、どうあがいてもたどり着けなかったこの家に、こうして、拍子抜けするほどあっさりと来ることができた。\\p;",
+  "ru": "Ещё совсем недавно это место казалось недостижимым, а теперь до него — рукой подать. Честно говоря, даже как-то обломно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 1
+ },
+ {
+  "id": "script_052:0002",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It kind of threw me for a bit how easy it was.{{TAG_01}}",
+  "jp": "それは僕の中で、ちょっとした衝撃だった。\\p;",
+  "ru": "То, как легко я сюда добрался, слегка выбило меня из колеи.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 2
+ },
+ {
+  "id": "script_052:0003",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Like, so much so that I had to take a moment and let it sink in that the place actually existed.{{TAG_01}}",
+  "jp": "ホントにあったんだ、という感想さえ抱いたくらいだった。\\p;",
+  "ru": "Настолько, что мне пришлось перевести дух и осознать: это место и правда существует.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 3
+ },
+ {
+  "id": "script_052:0004",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The damage caused by the {{TAG_01}}Third Melt{{TAG_02}} a week ago was way more major than I anticipated.{{TAG_03}}",
+  "jp": "１週間前の\\c:$W(45);サードメルト\\c:0;の被害は、僕が予想していたよりもずっと甚大だった。\\p;",
+  "ru": "Ущерб от {{TAG_01}}Третьего расплава{{TAG_02}}, случившегося неделю назад, оказался куда серьёзнее, чем я предполагал.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 4
+ },
+ {
+  "id": "script_052:0005",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Shibuya is completely nonfunctional as a city now, and where it’s currently at, it’s much closer to some remote island than it is the bustling city it used to be.{{TAG_01}}",
+  "jp": "渋谷の街としての機能は、いまや完全に失われ、ちょっとした陸の孤島状態となっている。\\p;",
+  "ru": "Сибуя как город теперь полностью парализована — сейчас это скорее какой-то забытый остров, чем оживлённый мегаполис, каким он был раньше.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 5
+ },
+ {
+  "id": "script_052:0006",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Of course, the KURENAI building I lived in didn’t survive the damage.{{TAG_01}}",
+  "jp": "もちろん、僕が住んでいたＫＵＲＥＮＡＩビルも、その被害からは逃れられなかった。\\p;",
+  "ru": "Разумеется, здание KURENAI, где я жил, тоже не пережило ту катастрофу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 6
+ },
+ {
+  "id": "script_052:0007",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It hadn’t completely collapsed, but it was in such awful condition that the officials opted to demolish it.{{TAG_01}}",
+  "jp": "完全倒壊はしていなかったけど、かなり危うい状態だったため、結局取り壊しが決まった。\\p;",
+  "ru": "Оно не рухнуло целиком, но было в таком плачевном состоянии, что власти решили его снести.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 7
+ },
+ {
+  "id": "script_052:0008",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "In other words, I no longer had anywhere to live.{{TAG_01}}",
+  "jp": "僕の住む場所が、なくなったことになる。\\p;",
+  "ru": "Иными словами, жить мне больше негде.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 8
+ },
+ {
+  "id": "script_052:0009",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Hence me coming back home now.{{TAG_01}}",
+  "jp": "だから、こうして実家に戻ってきた。\\p;",
+  "ru": "Вот почему я и вернулся домой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 9
+ },
+ {
+  "id": "script_052:0010",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I decided to do so shortly after I snapped back to reality.{{TAG_01}}",
+  "jp": "昨日の夜に目が覚めてから、梨深たちと合流して、避難所にもなっている学校で一晩過ごして、出した結論。\\p;",
+  "ru": "Я решил так, как только очнулся вчера вечером.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 10
+ },
+ {
+  "id": "script_052:0011",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And besides, I promised Nanami I would come back.{{TAG_01}}",
+  "jp": "それに、ここに戻って暮らすことは、七海との約束でもあったから。\\p;",
+  "ru": "К тому же, вернуться сюда и жить здесь — это был мой уговор с Нанами.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 11
+ },
+ {
+  "id": "script_052:0012",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But now that I’m actually standing at the door... I’m hesitating. A lot.{{TAG_01}}",
+  "jp": "だけど、いざ家を前にして、僕はその先へ進むことを躊躇してしまっていた。\\p;",
+  "ru": "Но теперь, когда я стою прямо перед дверью... я колеблюсь. Очень сильно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 12
+ },
+ {
+  "id": "script_052:0013",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Even though it’s wintertime, sweat starts trickling down my forehead.{{TAG_01}}",
+  "jp": "冬だって言うのに、額からじんわりと汗がにじみ出てくる。\\p;",
+  "ru": "Хоть и зима, а по лбу уже начинает катиться пот.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 13
+ },
+ {
+  "id": "script_052:0014",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I look down at the Seira figure I’m holding.{{TAG_01}}",
+  "jp": "僕は、手に持っている星来のフィギュアに目を落とした。\\p;",
+  "ru": "Я опускаю взгляд на фигурку Сэйры в своей руке.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 14
+ },
+ {
+  "id": "script_052:0015",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I salvaged it from my {{TAG_01}}base{{TAG_02}} yesterday.{{TAG_03}}",
+  "jp": "これは、昨日\\c:$W(45);ベース\\c:0;から回収してきたものだ。\\p;",
+  "ru": "Я вытащил её вчера из своего {{TAG_01}}бейса{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 15
+ },
+ {
+  "id": "script_052:0016",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sadly, it took a little damage here and there, but that doesn’t really matter to me.{{TAG_01}}",
+  "jp": "残念ながらところどころ破損していたけど、それでも構わなかった。\\p;",
+  "ru": "Увы, она местами немного пострадала, но мне-то плевать.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 16
+ },
+ {
+  "id": "script_052:0017",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Seira’s figure smiles and gazes up at me like she’s happy to be back in my hands.{{TAG_01}}",
+  "jp": "再び僕の手の中に戻ってきたことが嬉しいのか、フィギュアの星来はにこやかな笑みを浮かべて、僕を見ている。\\p;",
+  "ru": "Кажется, фигурка рада вернуться в мои руки: Сэйра улыбается и смотрит на меня.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 17
+ },
+ {
+  "id": "script_052:0018",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Seira...</i_block> <i_block>Please,</i_block> <i_block>grant</i_block> <i_block>me</i_block> <i_block>courage.</i_block>{{TAG_01}}",
+  "jp": "――星来。僕に、勇気をください。\\p;",
+  "ru": "<i_block>Сэйра...</i_block> <i_block>Пожалуйста,</i_block> <i_block>дай</i_block> <i_block>мне</i_block> <i_block>смелости.</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 18
+ },
+ {
+  "id": "script_052:0019",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Big Bro? You okay?”{{TAG_01}}",
+  "jp": "〔七海〕「おにぃ。大丈夫？」\\p;",
+  "ru": "〔Нанами〕«Братец? Ты в порядке?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 19
+ },
+ {
+  "id": "script_052:0020",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Nanami peers at me from beside me.{{TAG_01}}",
+  "jp": "七海が、横から僕の顔をのぞき込んできた。\\p;",
+  "ru": "Нанами заглядывает мне в лицо сбоку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 20
+ },
+ {
+  "id": "script_052:0021",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Mom and Dad are waiting, y’know.”{{TAG_01}}",
+  "jp": "〔七海〕「お父さんとお母さん、おにぃのこと待ってるよ」\\p;",
+  "ru": "〔Нанами〕«Мамка с батяней тебя ждут, знаешь ли».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 21
+ },
+ {
+  "id": "script_052:0022",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“So c’mon, get your butt inside already!”{{TAG_01}}",
+  "jp": "〔七海〕「早く入ろうよ」\\p;",
+  "ru": "〔Нанами〕«Так что давай уже, заходи!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 22
+ },
+ {
+  "id": "script_052:0023",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Easy</i_block> <i_block>for</i_block> <i_block>you</i_block> <i_block>to</i_block> <i_block>say...</i_block>{{TAG_01}}",
+  "jp": "簡単に言ってくれるよ……。\\p;",
+  "ru": "<i_block>Легко</i_block> <i_block>тебе</i_block> <i_block>говорить...</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 23
+ },
+ {
+  "id": "script_052:0024",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Obviously, this is Nishijou Takumi’s parents’ house—that’s a fact.{{TAG_01}}",
+  "jp": "もちろん、ここが西條拓巳にとっての実家であることは間違いない。\\p;",
+  "ru": "Разумеется, это дом родителей Нисидзё Такуми — тут сомнений нет.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 24
+ },
+ {
+  "id": "script_052:0025",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And obviously that means that the people living in it are Nishijou Takumi’s parents—that’s also a fact.{{TAG_01}}",
+  "jp": "ここに住んでいるのが、西條拓巳の両親であることも、間違いない。\\p;",
+  "ru": "И, разумеется, живущие в нём люди — родители Нисидзё Такуми, тоже факт.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 25
+ },
+ {
+  "id": "script_052:0026",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I have memories of living here too.{{TAG_01}}",
+  "jp": "ここで暮らした記憶も、持っている。\\p;",
+  "ru": "Воспоминания о жизни здесь у меня тоже есть.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 26
+ },
+ {
+  "id": "script_052:0027",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But still, this is the first time “I” have come to this house.{{TAG_01}}",
+  "jp": "だけど、“僕”は、この家に初めて来たんだ。\\p;",
+  "ru": "Но всё же “я” пришёл в этот дом впервые.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 27
+ },
+ {
+  "id": "script_052:0028",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And it’s the first time “I” get to meet my parents.{{TAG_01}}",
+  "jp": "“僕”は、両親とは初めて会うんだ。\\p;",
+  "ru": "И “я” встречаюсь с родителями впервые.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 28
+ },
+ {
+  "id": "script_052:0029",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Will “my” parents recognize me as their son?{{TAG_01}}",
+  "jp": "果たして、両親は、“僕”のことを息子だと認識するだろうか。\\p;",
+  "ru": "Признают ли меня родители своим сыном?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 29
+ },
+ {
+  "id": "script_052:0030",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If they don’t, I’ll have nowhere to go.{{TAG_01}}",
+  "jp": "もし認識されなかったら、僕は帰るところがなくなってしまう。\\p;",
+  "ru": "Если нет, то идти мне будет некуда.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 30
+ },
+ {
+  "id": "script_052:0031",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I would also have to abandon the name Nishijou Takumi.{{TAG_01}}",
+  "jp": "西條拓巳という名前も、捨てなくちゃいけなくなるだろう。\\p;",
+  "ru": "Придётся тогда распрощаться и с именем Нисидзё Такуми.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 31
+ },
+ {
+  "id": "script_052:0032",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "On the other hand, though, if they <i_block>do</i_block> recognize me, it wouldn’t quite feel like home—I’d be lying to them, after all.{{TAG_01}}",
+  "jp": "逆にもし認識されたとしても、自分が両親にウソをついているような感じがして、居心地が悪くなりそうだ。\\p;",
+  "ru": "С другой стороны, если <i_block>всё же</i_block> признают, дома я не почувствую себя как дома — всё-таки я им вру.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 32
+ },
+ {
+  "id": "script_052:0033",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Aw, you’re nervous, aren’t you?”{{TAG_01}}",
+  "jp": "〔七海〕「緊張してるんだ？」\\p;",
+  "ru": "〔Нанами〕«Ой, да ты же нервничаешь?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 33
+ },
+ {
+  "id": "script_052:0034",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Your hands are all sweaty.”{{TAG_01}}",
+  "jp": "〔七海〕「手が、汗だらけだよ」\\p;",
+  "ru": "〔Нанами〕«Ладони все мокрые».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 34
+ },
+ {
+  "id": "script_052:0035",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Nanami takes a handkerchief out of her bag and wipes away the sweat from my palms.{{TAG_01}}",
+  "jp": "七海は自分のバッグからハンカチを取り出すと、僕の掌の汗を拭ってくれた。\\p;",
+  "ru": "Нанами достаёт из сумки платок и вытирает пот с моих ладоней.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 35
+ },
+ {
+  "id": "script_052:0036",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Hey, Big Bro?”{{TAG_01}}",
+  "jp": "〔七海〕「ねえ、おにぃ」\\p;",
+  "ru": "〔Нанами〕«Слушай, братец...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 36
+ },
+ {
+  "id": "script_052:0037",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“If you wanna keep on living as my brother—as Nishijou Takumi—I think you shouldn’t run away from this.”{{TAG_01}}",
+  "jp": "〔七海〕「これから先、おにぃが西條拓巳として生きていくためには、ここで逃げちゃ、いけないと思う」\\p;",
+  "ru": "〔Нанами〕«Если ты собираешься дальше жить как мой брат — как Нисидзё Такуми, — то, по-моему, бежать отсюда нельзя».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 37
+ },
+ {
+  "id": "script_052:0038",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“My last brother gave you his name. He trusted you with it.”{{TAG_01}}",
+  "jp": "〔七海〕「前のおにぃは、西條拓巳っていう名前を、おにぃに託してくれたんだから」\\p;",
+  "ru": "〔Нанами〕«Прежний братец доверил тебе имя Нисидзё Такуми».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 38
+ },
+ {
+  "id": "script_052:0039",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“So that’s why you’ve gotta put everything you’ve got into being the best Takumi you can be. Yeah?”{{TAG_01}}",
+  "jp": "〔七海〕「だからおにぃは、精一杯、西條拓巳として生きていかなきゃ。ね？」\\p;",
+  "ru": "〔Нанами〕«Так что ты должен изо всех сил жить как Нисидзё Такуми. Ладно?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 39
+ },
+ {
+  "id": "script_052:0040",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Yeah... I guess so...”{{TAG_01}}",
+  "jp": "〔拓巳〕「うん。そうだな……」\\p;",
+  "ru": "〔Такуми〕«Ага... Пожалуй, так...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 40
+ },
+ {
+  "id": "script_052:0041",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Yeah, well, I <i_block>know</i_block> so!”{{TAG_01}}",
+  "jp": "〔七海〕「そうだよ」\\p;",
+  "ru": "〔Нанами〕«Ну да, я-то <i_block>точно</i_block> знаю!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 41
+ },
+ {
+  "id": "script_052:0042",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“And also, it would really freaking suck if you weren’t you, you know. A sis needs her bro.”{{TAG_01}}",
+  "jp": "〔七海〕「それに、おにぃがおにぃじゃなきゃ、ナナもイヤだもん」\\p;",
+  "ru": "〔Нанами〕«И вообще, если бы ты был не ты, Нане было бы паршиво. Сестре нужен брат.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 42
+ },
+ {
+  "id": "script_052:0043",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Nanami wraps her arms around one of mine.{{TAG_01}}",
+  "jp": "七海が僕の腕に手を絡ませてきた。\\p;",
+  "ru": "Нанами обвила руками мою руку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 43
+ },
+ {
+  "id": "script_052:0044",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Don’t worry. I’ll be with you every step of the way.”{{TAG_01}}",
+  "jp": "〔七海〕「大丈夫。ナナも一緒に付いてくから」\\p;",
+  "ru": "〔Нанами〕«Не бойся. Нана с тобой на каждом шагу.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 44
+ },
+ {
+  "id": "script_052:0045",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Funny, coming from the most needy person I know.”{{TAG_01}}",
+  "jp": "〔拓巳〕「甘えん坊のくせに、よく言うよ」\\p;",
+  "ru": "〔Такуми〕«Хорошо говорит та, кто без меня шагу ступить не может.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 45
+ },
+ {
+  "id": "script_052:0046",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Sh-Shut it...”{{TAG_01}}",
+  "jp": "〔七海〕「う、うるさいなぁ」\\p;",
+  "ru": "〔Нанами〕«Д-да замолчи ты...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 46
+ },
+ {
+  "id": "script_052:0047",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Pouting, Nanami turns her head away from me.{{TAG_01}}",
+  "jp": "七海は、唇を尖らせてそっぽを向いてしまった。\\p;",
+  "ru": "Надувшись, Нанами отвернулась от меня.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 47
+ },
+ {
+  "id": "script_052:0048",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A wry smile automatically rises to my face.{{TAG_01}}",
+  "jp": "思わず苦笑してしまう。\\p;",
+  "ru": "Невольно на лице появляется кривая усмешка.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 48
+ },
+ {
+  "id": "script_052:0049",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Yeah... What is there to worry about? I have my sister by my side. My irreplaceable little sister.{{TAG_01}}",
+  "jp": "そうだ。僕にはこのかけがえのない妹がいる。\\p;",
+  "ru": "Да... О чём тут переживать? Со мной моя сестра. Моя незаменимая младшая сестричка.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 49
+ },
+ {
+  "id": "script_052:0050",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As long as I have her with me, there’s nothing to be afraid of.{{TAG_01}}",
+  "jp": "七海が一緒なら、なにも怖くない。どんな辛いことも乗り越えていける。\\p;",
+  "ru": "Пока она рядом, мне ничего не страшно. Любые трудности преодолеем.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 50
+ },
+ {
+  "id": "script_052:0051",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“C’mon, let’s go!”{{TAG_01}}",
+  "jp": "〔七海〕「ほら、行こっ」\\p;",
+  "ru": "〔Нанами〕«Ну, пошли!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 51
+ },
+ {
+  "id": "script_052:0052",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With my sister beside me, I ready myself for what I’m about to do.{{TAG_01}}",
+  "jp": "僕は覚悟を決めて、七海とともに玄関ドアの前に立った。\\p;",
+  "ru": "С сестрой рядом я собрался с духом и встал вместе с ней перед входной дверью.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 52
+ },
+ {
+  "id": "script_052:0053",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Nanami reaches to open the door...{{TAG_01}}",
+  "jp": "七海が開けようとするのを制して。\\p;",
+  "ru": "Нанами тянется открыть дверь...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 53
+ },
+ {
+  "id": "script_052:0054",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...but I beat her to it. I’m the one to turn the doorknob.{{TAG_01}}",
+  "jp": "自分の手で、ドアノブを回す。\\p;",
+  "ru": "...но я её опережаю. Я сам поворачиваю ручку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 54
+ },
+ {
+  "id": "script_052:0055",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Slowly, I open the door before me.{{TAG_01}}",
+  "jp": "ゆっくりと、ドアを開けて。\\p;",
+  "ru": "Медленно открываю дверь перед собой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 55
+ },
+ {
+  "id": "script_052:0056",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...I’m home.”{{TAG_01}}",
+  "jp": "〔拓巳〕「……ただいま」\\p;",
+  "ru": "〔Такуми〕«...Я дома.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 56
+ },
+ {
+  "id": "script_052:0057",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And then, with those words, I call out to my family—not just as me, but as Nishijou Takumi.{{TAG_01}}",
+  "jp": "西條拓巳として、家の中にそう声をかけた――\\p;",
+  "ru": "И этими словами я окликаю свою семью — уже не просто как себя, а как Нисидзё Такуми.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 57
+ },
+ {
+  "id": "script_052:0058",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "After I woke up, I met up with Rimi and the others, and we spent the entire night at Suimei—which is currently acting as an evacuation shelter.{{TAG_01}}",
+  "jp": "",
+  "ru": "Очнувшись, я встретился с Рими и остальными, и мы провели всю ночь в Суймэе — который сейчас служит убежищем.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 58
+ },
+ {
+  "id": "script_052:0059",
+  "file": "CHLCC_NA09.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "No matter how hard things may get in the future, as long as we’re together, there’s nothing we can’t overcome.{{TAG_01}}",
+  "jp": "",
+  "ru": "Как бы тяжело ни было дальше, пока мы вместе, нам всё по плечу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 59
+ }
+]

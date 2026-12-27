@@ -1,0 +1,3404 @@
+[
+ {
+  "id": "script_073:0000",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I was feeling pretty tired, and considering how I’d barely gotten any sleep last night, that only made sense.{{TAG_01}}",
+  "jp": "昨日はあまり寝付けなかったせいか、すごく眠い。\\p;",
+  "ru": "Вчера я почти не спал, так что немудрено — сейчас меня просто вырубает.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 0
+ },
+ {
+  "id": "script_073:0001",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d thought about skipping first period, but, somehow, I’d managed to summon enough willpower to come to school on time—something that was very much a step-up from my old self.{{TAG_01}}",
+  "jp": "１限目はサボろうかと思ったけど、なんだかんだでこうして遅刻せずに学校に来たのは、以前の僕からは信じられないほどの進歩だよね。\\p;",
+  "ru": "Думал прогулять первый урок, но кое-как собрал волю в кулак и пришёл в школу вовремя — по сравнению с прежним мной это огромный шаг вперёд.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 1
+ },
+ {
+  "id": "script_073:0002",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As per usual, I saw tons of students walking around by the time I had reached the school gate.{{TAG_01}}",
+  "jp": "例によって、校門までたどり着く頃には多くの生徒が歩いているのが目に入ってきた。\\p;",
+  "ru": "Как обычно, к тому моменту, как я добрался до школьных ворот, на улице уже шаталась куча народу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 2
+ },
+ {
+  "id": "script_073:0003",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Them, Seira, Mia, and the others...{{TAG_01}}",
+  "jp": "彼らと、星来と、美愛たちと。\\p;",
+  "ru": "Они, Сэйра, Мия и остальные...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 3
+ },
+ {
+  "id": "script_073:0004",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What was the difference between any of them, really?{{TAG_01}}",
+  "jp": "なにが違うって言うんだろう。\\p;",
+  "ru": "А в чём, собственно, разница?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 4
+ },
+ {
+  "id": "script_073:0005",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ultimately, it was best to think that every single one of them was a delusion of mine, each with a personality of their own.{{TAG_01}}",
+  "jp": "結局のところ、全員が僕の妄想で、人格がそれぞれ独り歩きしていると考えるのが、一番しっくり来る。\\p;",
+  "ru": "В конечном счёте удобнее всего считать, что все они — мои галлюцинации, у каждой из которых собственная личность.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 5
+ },
+ {
+  "id": "script_073:0006",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If I ever tried to catalog the personalities and actions of everyone in Shibuya all on my own, my head would’ve probably exploded...{{TAG_01}}",
+  "jp": "そもそも、僕ひとりでこの渋谷にいる全員の人格やら言動を妄想しようとしたら、頭がパンクしちゃいそうだし。\\p;",
+  "ru": "Если бы я в одиночку попытался выдумать личности и поступки всех жителей Сибуи, у меня бы, наверное, башка лопнула...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 6
+ },
+ {
+  "id": "script_073:0007",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Wait a fucking second, why was I going with Erin’s bullshit narrative from yesterday?!{{TAG_01}}",
+  "jp": "……って、なんで僕は、エリンの昨日の言葉を肯定するようなこと考えてるんだよ！\\p;",
+  "ru": "...Погоди-ка, какого хуя я вообще развиваю бредни Эрин со вчерашнего дня?!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 7
+ },
+ {
+  "id": "script_073:0008",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I violently shook my head in an attempt to dispel those thoughts.{{TAG_01}}",
+  "jp": "今の考えを振り払うように、首を左右に振った。\\p;",
+  "ru": "Я яростно затряс головой, стараясь выкинуть эти мысли.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 8
+ },
+ {
+  "id": "script_073:0009",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Nishijou-kun!”{{TAG_01}}",
+  "jp": "〔美愛〕「西條くん！」\\p;",
+  "ru": "〔Мия〕«Нисидзё-кун!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 9
+ },
+ {
+  "id": "script_073:0010",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Looking over, I saw Mia walking toward the gate.{{TAG_01}}",
+  "jp": "美愛が、校門の向こうから歩いてくるのが見えた。\\p;",
+  "ru": "Я обернулся и увидел Мию, идущую к воротам.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 10
+ },
+ {
+  "id": "script_073:0011",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Or at least, it <i_block>looked</i_block> like walking, but it seemed like she was <i_block>trying</i_block> to run?{{TAG_01}}",
+  "jp": "いや、歩いているように見えるけど、あれでも走っているつもりらしい。\\p;",
+  "ru": "Вернее, это <i_block>выглядело</i_block> как ходьба, но, похоже, она <i_block>пыталась</i_block> бежать?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 11
+ },
+ {
+  "id": "script_073:0012",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She was even slower than me, and I sucked <i_block>ass</i_block> at exercising...{{TAG_01}}",
+  "jp": "運動が苦手な僕より、走るの遅そうだ……。\\p;",
+  "ru": "Она даже медленнее меня, а я в спорте полный <i_block>ноль</i_block>...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 12
+ },
+ {
+  "id": "script_073:0013",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Huff, huff... *gasp*...! Huff...”{{TAG_01}}",
+  "jp": "〔美愛〕「はあ、はあ、ふう、はあ……」\\p;",
+  "ru": "〔Мия〕«Ха... ха... *вдох*...! Ха...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 13
+ },
+ {
+  "id": "script_073:0014",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“A... Are you okay?”{{TAG_01}}",
+  "jp": "〔拓巳〕「だ、大丈夫？」\\p;",
+  "ru": "〔Такуми〕«Т... ты в порядке?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 14
+ },
+ {
+  "id": "script_073:0015",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Huff... Um, yeah, no... Huff... I’ve been better...”{{TAG_01}}",
+  "jp": "〔美愛〕「はぁ、あ、ううん、はぁ、はぁ、あんまり……」\\p;",
+  "ru": "〔Мия〕«Ха... эм, да, нет... ха... бывало и лучше...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 15
+ },
+ {
+  "id": "script_073:0016",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“What’s got you in such a hurry?”{{TAG_01}}",
+  "jp": "〔拓巳〕「そんなに急いで、どうしたの？」\\p;",
+  "ru": "〔Такуми〕«Ты куда так спешишь?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 16
+ },
+ {
+  "id": "script_073:0017",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Mia wiped the sweat from her brow, then turned to stare directly at me.{{TAG_01}}",
+  "jp": "美愛は額の汗を拭いつつ、正面からまっすぐに僕を見つめてきた。\\p;",
+  "ru": "Мия вытерла пот со лба и уставилась прямо на меня.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 17
+ },
+ {
+  "id": "script_073:0018",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I couldn’t keep myself from averting my eyes.{{TAG_01}}",
+  "jp": "たまらず、僕は目を逸らしてしまう。\\p;",
+  "ru": "Я не смог удержаться и отвёл взгляд.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 18
+ },
+ {
+  "id": "script_073:0019",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Dammit...{{TAG_01}}",
+  "jp": "くそ……。\\p;",
+  "ru": "Чёрт...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 19
+ },
+ {
+  "id": "script_073:0020",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What Erin had said was clearly still influencing me.{{TAG_01}}",
+  "jp": "エリンに言われたことを、明らかに引きずっている。\\p;",
+  "ru": "Слова Эрин всё ещё явно на меня давили.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 20
+ },
+ {
+  "id": "script_073:0021",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I couldn’t even look Mia in the eye...{{TAG_01}}",
+  "jp": "まともに美愛の顔を見られない。\\p;",
+  "ru": "Я даже Мие в глаза не мог посмотреть...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 21
+ },
+ {
+  "id": "script_073:0022",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d always been terrible at making eye contact with 3D girls whenever I talked to them, but... it wasn’t the same.{{TAG_01}}",
+  "jp": "元々、三次元女子の目を見て話すのは苦手だったけど……。\\p;",
+  "ru": "Мне всегда было трудно смотреть в глаза трёхмерным девчонкам при разговоре, но... сейчас было другое.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 22
+ },
+ {
+  "id": "script_073:0023",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Right now... it felt like I could barely breathe.{{TAG_01}}",
+  "jp": "それとは違う意味での、息苦しさのようなものを感じる。\\p;",
+  "ru": "Сейчас... казалось, что я едва дышу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 23
+ },
+ {
+  "id": "script_073:0024",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Dammit... I had to stop thinking about this shit...{{TAG_01}}",
+  "jp": "意識しちゃ、ダメなのに……。\\p;",
+  "ru": "Чёрт... надо прекращать об этом думать...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 24
+ },
+ {
+  "id": "script_073:0025",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“What?”{{TAG_01}}",
+  "jp": "〔美愛〕「なに？」\\p;",
+  "ru": "〔Мия〕«Что?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 25
+ },
+ {
+  "id": "script_073:0026",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I-It’s nothing. ...S-So?”{{TAG_01}}",
+  "jp": "〔拓巳〕「な、なんでもない……っ。そ、それで？」\\p;",
+  "ru": "〔Такуми〕«Н-ничего. ...Т-так что?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 26
+ },
+ {
+  "id": "script_073:0027",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Oh, right, right.”{{TAG_01}}",
+  "jp": "〔美愛〕「あ、そうそう」\\p;",
+  "ru": "〔Мия〕«А, да-да»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 27
+ },
+ {
+  "id": "script_073:0028",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Mia was holding her personal laptop under her arm.{{TAG_01}}",
+  "jp": "美愛は、脇に愛用のノートＰＣを抱えている。\\p;",
+  "ru": "Мия держала под мышкой свой личный ноутбук.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 28
+ },
+ {
+  "id": "script_073:0029",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“For several days now, I’ve been looking into Seira-chan’s movements.”{{TAG_01}}",
+  "jp": "〔美愛〕「今日も朝から、星来ちゃんのこと調べてたんだけど」\\p;",
+  "ru": "〔Мия〕«Я с утра опять собирала информацию о Сэйре-тян»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 29
+ },
+ {
+  "id": "script_073:0030",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“And earlier today, I might’ve actually found us a lead.”{{TAG_01}}",
+  "jp": "〔美愛〕「手がかり、つかめたよ」\\p;",
+  "ru": "〔Мия〕«И, кажется, напала на след»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 30
+ },
+ {
+  "id": "script_073:0031",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Huh?”{{TAG_01}}",
+  "jp": "〔拓巳〕「えっ？」\\p;",
+  "ru": "〔Такуми〕«Э?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 31
+ },
+ {
+  "id": "script_073:0032",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I hadn’t expected that at all.{{TAG_01}}",
+  "jp": "それは予想外の申し出だった。\\p;",
+  "ru": "Я такого совсем не ожидал.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 32
+ },
+ {
+  "id": "script_073:0033",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She hadn’t told me about any breaks in the case the day prior, so an actual lead was even more surprising.{{TAG_01}}",
+  "jp": "昨日は、そこまで進展してるなんて言ってなかったのに。\\p;",
+  "ru": "Вчера она не говорила, что дело так продвинулось.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 33
+ },
+ {
+  "id": "script_073:0034",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Could you come with me? We can talk as we go.”{{TAG_01}}",
+  "jp": "〔美愛〕「一緒に付いてきてくれる？　歩きながら話すから」\\p;",
+  "ru": "〔Мия〕«Пойдёшь со мной? Поговорим по дороге»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 34
+ },
+ {
+  "id": "script_073:0035",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She seemed to be heading for Shibuya Station.{{TAG_01}}",
+  "jp": "美愛は、渋谷駅へ行くつもりらしかった。\\p;",
+  "ru": "Она, похоже, собиралась к станции Сибуя.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 35
+ },
+ {
+  "id": "script_073:0036",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She started by running at first, but after what I’d seen earlier, I figured her running and walking were about the same speed anyway, so I suggested we just walk.{{TAG_01}}",
+  "jp": "最初は走ろうとしてたけど、さっきの様子を見る限り、走っても歩いてもあまり速さは変わらない気がしたので、僕が“歩こう”と提案した。\\p;",
+  "ru": "Сначала она пыталась бежать, но, судя по увиденному, скорость бега и ходьбы у неё примерно одинаковая, так что я предложил просто пойти пешком.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 36
+ },
+ {
+  "id": "script_073:0037",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“You remember the map I showed you yesterday? It lists all the places Seira-chan has been spotted.”{{TAG_01}}",
+  "jp": "〔美愛〕「昨日、見せたよね？　星来ちゃんの目撃情報をマーキングした地図」\\p;",
+  "ru": "〔Мия〕«Помнишь карту, которую я тебе вчера показывала? Где отмечены места, где видели Сэйру-тян»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 37
+ },
+ {
+  "id": "script_073:0038",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As the two of us walked, Mia opened up her laptop and pointed at the screen.{{TAG_01}}",
+  "jp": "歩きながら、美愛がＰＣを広げてモニタを見せてくれる。\\p;",
+  "ru": "Мы шли вдвоём, и Мия открыла ноутбук, показав мне экран.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 38
+ },
+ {
+  "id": "script_073:0039",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Oh, uh... yeah.”{{TAG_01}}",
+  "jp": "〔拓巳〕「あ、うん……」\\p;",
+  "ru": "〔Такуми〕«А, эм... ага»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 39
+ },
+ {
+  "id": "script_073:0040",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“As I went through all the info I found and checked each thing one by one, I came to one conclusion.”{{TAG_01}}",
+  "jp": "〔美愛〕「その情報をひとつひとつ、調べ直してみて、確信したの」\\p;",
+  "ru": "〔Мия〕«Я проверила все данные, что нашла, одно за другим — и убедилась».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 40
+ },
+ {
+  "id": "script_073:0041",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Mia rapidly put her laptop back in her bag, then turned to face me. Her expression was deadly serious.{{TAG_01}}",
+  "jp": "美愛はすぐにＰＣをバッグにしまい、真剣な顔を僕に向けた。\\p;",
+  "ru": "Мия быстро убрала ноутбук в сумку и повернулась ко мне. Лицо у неё было предельно серьёзным.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 41
+ },
+ {
+  "id": "script_073:0042",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Within Shibuya, the most likely place for Seira-chan to appear...”{{TAG_01}}",
+  "jp": "〔美愛〕「この渋谷で、星来ちゃんが現れる確率が一番高い場所は――」\\p;",
+  "ru": "〔Мия〕«В Сибуе место, где Сэйра-тян вероятнее всего появится...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 42
+ },
+ {
+  "id": "script_073:0043",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“...is Shibuya Station’s subway platform.”{{TAG_01}}",
+  "jp": "〔美愛〕「渋谷駅の地下鉄ホームで間違いないよ」\\p;",
+  "ru": "〔Мия〕«...это платформа метро на станции Сибуя».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 43
+ },
+ {
+  "id": "script_073:0044",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“It is...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「地下鉄……」\\p;",
+  "ru": "〔Такуми〕«Метро...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 44
+ },
+ {
+  "id": "script_073:0045",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She <i_block>had</i_block> said yesterday that Seira had been spotted an abnormally high number of times at the station.{{TAG_01}}",
+  "jp": "確かに昨日、渋谷駅では星来の目撃情報が極端に多いと言ってたな。\\p;",
+  "ru": "Она ведь <i_block>и правда</i_block> говорила вчера, что Сэйру аномально часто видели на станции.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 45
+ },
+ {
+  "id": "script_073:0046",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“But you said that the spike in reports was just because of how many people use the station.”{{TAG_01}}",
+  "jp": "〔拓巳〕「でも目撃数が多いのは、単純に駅を利用する人が多いからだって……」\\p;",
+  "ru": "〔Такуми〕«Но ты же говорила, что всплеск сообщений — просто потому, что станцию посещает много народу».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 46
+ },
+ {
+  "id": "script_073:0047",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“The total number of reports isn’t what I went off here.”{{TAG_01}}",
+  "jp": "〔美愛〕「目撃された回数だけじゃない」\\p;",
+  "ru": "〔Мия〕«Я не по общему числу сообщений судила».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 47
+ },
+ {
+  "id": "script_073:0048",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“There’ve been sightings in that one spot on at least five different days.”{{TAG_01}}",
+  "jp": "〔美愛〕「その場所では、これまでに最低でも５回、別々の日に目撃証言があったんだ」\\p;",
+  "ru": "〔Мия〕«В этом самом месте её видели как минимум пять раз в разные дни».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 48
+ },
+ {
+  "id": "script_073:0049",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I supposed that did imply she was appearing there at a higher frequency.{{TAG_01}}",
+  "jp": "それだけ、その場所での出現頻度が高いっていうことか。\\p;",
+  "ru": "Выходит, она и впрямь появляется там чаще.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 49
+ },
+ {
+  "id": "script_073:0050",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“It only happens at this particular station.”{{TAG_01}}",
+  "jp": "〔美愛〕「あくまで、地下鉄の駅なんだよ」\\p;",
+  "ru": "〔Мия〕«Это именно станция метро».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 50
+ },
+ {
+  "id": "script_073:0051",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Once you get to the Yamanote Line platform up on the surface, the number of eyewitness reports drops drastically.”{{TAG_01}}",
+  "jp": "〔美愛〕「地上にある山手線のホームだと、目撃情報は極端に減るから」\\p;",
+  "ru": "〔Мия〕«А на платформе линии Яманотэ, что наверху, число свидетельств резко падает».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 51
+ },
+ {
+  "id": "script_073:0052",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“When I showed you the map yesterday, I assumed the reports were all from the same locations—but obviously that led to a few blind spots.”{{TAG_01}}",
+  "jp": "〔美愛〕「昨日見せた地図だと、同じ場所ばっかに見えちゃうけど。それが盲点だった」\\p;",
+  "ru": "〔Мия〕«На вчерашней карте выходило, будто все сообщения в одном месте. Вот это и было слепым пятном».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 52
+ },
+ {
+  "id": "script_073:0053",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Huh...”{{TAG_01}}",
+  "jp": "〔拓巳〕「……そう」\\p;",
+  "ru": "〔Такуми〕«...Вот как».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 53
+ },
+ {
+  "id": "script_073:0054",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I might actually be able to see Seira again...{{TAG_01}}",
+  "jp": "星来に、会えるかもしれない。\\p;",
+  "ru": "Может, я всё-таки снова увижу Сэйру...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 54
+ },
+ {
+  "id": "script_073:0055",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Maybe today was the day I’d finally get to escape this world.{{TAG_01}}",
+  "jp": "今日こそ、この世界からの脱出を果たせるかも。\\p;",
+  "ru": "Быть может, именно сегодня я наконец вырвусь из этого мира.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 55
+ },
+ {
+  "id": "script_073:0056",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...”{{TAG_01}}",
+  "jp": "〔拓巳〕「…………」\\p;",
+  "ru": "〔Такуми〕«...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 56
+ },
+ {
+  "id": "script_073:0057",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Once we arrived in front of the station, Mia stopped.{{TAG_01}}",
+  "jp": "駅前まで来たところで、美愛が立ち止まった。\\p;",
+  "ru": "Когда мы подошли к станции, Мия остановилась.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 57
+ },
+ {
+  "id": "script_073:0058",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Oh shoot, I almost forgot.”{{TAG_01}}",
+  "jp": "〔美愛〕「うっかりしてた」\\p;",
+  "ru": "〔Мия〕«Ой, чуть не забыла».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 58
+ },
+ {
+  "id": "script_073:0059",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“I’ve gotta get ahold of the others. The only person besides you who knows where we’re going is Kishimoto-san.”{{TAG_01}}",
+  "jp": "〔美愛〕「他の人にも、連絡しないと。まだ、西條くん以外でこのことを話したのは、岸本さんだけだから」\\p;",
+  "ru": "〔Мия〕«Надо связаться с остальными. Кроме тебя, о наших планах знает только Кисимото-сан».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 59
+ },
+ {
+  "id": "script_073:0060",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You told Ayase?”{{TAG_01}}",
+  "jp": "〔拓巳〕「あやせに？」\\p;",
+  "ru": "〔Такуми〕«Ты сказала Аясэ?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 60
+ },
+ {
+  "id": "script_073:0061",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Yeah. Before I met up with you, I passed by her in the hall at school not too long ago.”{{TAG_01}}",
+  "jp": "〔美愛〕「さっき、西條くんに会う前に、たまたますれ違って」\\p;",
+  "ru": "〔Мия〕«Ага. Перед встречей с тобой я случайно столкнулась с ней в школьном коридоре».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 61
+ },
+ {
+  "id": "script_073:0062",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“She said she’d go on ahead and meet us at the station.”{{TAG_01}}",
+  "jp": "〔美愛〕「先に駅に行ってみる、って」\\p;",
+  "ru": "〔Мия〕«Она сказала, что пойдёт вперёд и встретит нас на станции».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 62
+ },
+ {
+  "id": "script_073:0063",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I’ll help you call them—that’ll get them here quicker.”{{TAG_01}}",
+  "jp": "〔拓巳〕「他のみんなには、手分けして連絡しよう」\\p;",
+  "ru": "〔Такуми〕«Давай разделим, кто кому позвонит — быстрее выйдет».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 63
+ },
+ {
+  "id": "script_073:0064",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "After deciding who would contact whom, we started reaching out to Rimi and the others.{{TAG_01}}",
+  "jp": "僕と美愛は、手分けして梨深たちにケータイで連絡を入れた。\\p;",
+  "ru": "Разделив, кто кому звонит, мы принялись обзванивать Рими и остальных.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 64
+ },
+ {
+  "id": "script_073:0065",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Once we were done with that, we headed for the subway platform.{{TAG_01}}",
+  "jp": "地下鉄のホームへ向かう。\\p;",
+  "ru": "Покончив с этим, мы направились на платформу метро.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 65
+ },
+ {
+  "id": "script_073:0066",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "To be clear, even though we’d found a decent lead, it didn’t mean Seira was just gonna be there waiting for us.{{TAG_01}}",
+  "jp": "手がかり、と言っても、そのホームで常に星来が待ち構えているというわけじゃない。\\p;",
+  "ru": "К слову, даже с этой зацепкой Сэйра вовсе не ждала нас там.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 66
+ },
+ {
+  "id": "script_073:0067",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It wasn’t a guarantee at all; as Mia had said earlier, at best it was just the most likely place for her to appear.{{TAG_01}}",
+  "jp": "せいぜい“他の場所よりも、現れる可能性が高い”程度のものだと、美愛は説明してくれた。\\p;",
+  "ru": "Как и говорила Мия, это в лучшем случае «вероятнее, чем в других местах».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 67
+ },
+ {
+  "id": "script_073:0068",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "In any case, I had the sinking feeling we were gonna have to stay camped out down there for days—if not weeks—waiting for her to <i_block>maybe</i_block> show up. It wasn’t like we had any other options, after all.{{TAG_01}}",
+  "jp": "いずれにせよ、今は他に打つ手がないんだから、数日でも数週間でも、そこで張り込んでみるのがいいような気がする。\\p;",
+  "ru": "Так или иначе, других вариантов у нас не было, и я чувствовал, что придётся торчать там днями, а то и неделями, в надежде, что она <i_block>может быть</i_block> появится.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 68
+ },
+ {
+  "id": "script_073:0069",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Even if we did run into her though, there was still another problem.{{TAG_01}}",
+  "jp": "とは言え、星来に遭遇できたとしても、次の問題が出てくるんだけど……。\\p;",
+  "ru": "Но даже если мы на неё наткнёмся, оставалась ещё одна проблема.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 69
+ },
+ {
+  "id": "script_073:0070",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“If we do find Seira... how exactly do you plan on killing her?”{{TAG_01}}",
+  "jp": "〔拓巳〕「もし星来と会えたとして、どうやって殺す……？」\\p;",
+  "ru": "〔Такуми〕«Если мы найдём Сэйру... как ты собираешься её убить?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 70
+ },
+ {
+  "id": "script_073:0071",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“...”{{TAG_01}}",
+  "jp": "〔美愛〕「…………」\\p;",
+  "ru": "〔Мия〕«...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 71
+ },
+ {
+  "id": "script_073:0072",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Sounds like Sakihata-san and Aoi-san are working something out for that.”{{TAG_01}}",
+  "jp": "〔美愛〕「その辺は、咲畑さんや蒼井さんが、なにか考えてるみたい」\\p;",
+  "ru": "〔Мия〕«Кажется, над этим думают Сакихата-сан и Аои-сан».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 72
+ },
+ {
+  "id": "script_073:0073",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Since my powers were gone, there wasn’t anything I myself could do.{{TAG_01}}",
+  "jp": "力を失ってしまった僕では、星来と会ってもなにもできない。\\p;",
+  "ru": "Раз я лишился силы, то даже встретив Сэйру, ничего не смогу сделать.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 73
+ },
+ {
+  "id": "script_073:0074",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I had no choice but to rely on Rimi and the others.{{TAG_01}}",
+  "jp": "結局、梨深たちに頼るしかないのか。\\p;",
+  "ru": "Остаётся только полагаться на Рими и остальных.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 74
+ },
+ {
+  "id": "script_073:0075",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“...?”{{TAG_01}}",
+  "jp": "〔美愛〕「……？」\\p;",
+  "ru": "〔Мия〕«...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 75
+ },
+ {
+  "id": "script_073:0076",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Nishijou-kun. Over there.”{{TAG_01}}",
+  "jp": "〔美愛〕「西條くん、あれ」\\p;",
+  "ru": "〔Мия〕«Нисидзё-кун, вон там».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 76
+ },
+ {
+  "id": "script_073:0077",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Mia pointed ahead of us.{{TAG_01}}",
+  "jp": "美愛が前方を指差した。\\p;",
+  "ru": "Мия указала вперёд.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 77
+ },
+ {
+  "id": "script_073:0078",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her finger was aimed directly at the stairs leading to the platform below.{{TAG_01}}",
+  "jp": "下のホームへ繋がる階段。\\p;",
+  "ru": "Её палец был нацелен прямо на лестницу, ведущую к платформе внизу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 78
+ },
+ {
+  "id": "script_073:0079",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was then that a horde of people suddenly exploded out from the inside and came sprinting up the stairs.{{TAG_01}}",
+  "jp": "そこから、たくさんの人が一斉に駆け上がってきた。\\p;",
+  "ru": "И тут оттуда разом вывалила толпа людей и бегом поднялась по ступеням.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 79
+ },
+ {
+  "id": "script_073:0080",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Every single one of them looked terrified.{{TAG_01}}",
+  "jp": "みんな、血相を変えている。\\p;",
+  "ru": "Все до единого выглядели перепуганными.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 80
+ },
+ {
+  "id": "script_073:0081",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There was only one conclusion to be drawn from this.{{TAG_01}}",
+  "jp": "その光景は、どう見ても――\\p;",
+  "ru": "Такая картина могла означать только одно…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 81
+ },
+ {
+  "id": "script_073:0082",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Something was happening down there. Something bad.{{TAG_01}}",
+  "jp": "“下でなにかがあって、そこから逃げてきた”\\p;",
+  "ru": "«Внизу что-то случилось, и они оттуда бегут».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 82
+ },
+ {
+  "id": "script_073:0083",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "People wouldn’t have been running away otherwise. It was the only possible interpretation.{{TAG_01}}",
+  "jp": "としか思えない。\\p;",
+  "ru": "Иначе люди не побежали бы. Другого объяснения нет.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 83
+ },
+ {
+  "id": "script_073:0084",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Oh no... Did something happen to Kishimoto-san?!”{{TAG_01}}",
+  "jp": "〔美愛〕「まさか、岸本さんになにかが……？」\\p;",
+  "ru": "〔Мия〕«Неужели с Кисимото-сан что-то случилось…?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 84
+ },
+ {
+  "id": "script_073:0085",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There was no reason for her to be acting like it was anything but obvious what was going on down there.{{TAG_01}}",
+  "jp": "なにか、とかそんな曖昧な言い方をする必要なんてない。\\p;",
+  "ru": "Незачем было так туманно говорить «что-то».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 85
+ },
+ {
+  "id": "script_073:0086",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There could’ve only been one reason behind all this chaos.{{TAG_01}}",
+  "jp": "騒ぎになる理由なんて、ひとつだ。\\p;",
+  "ru": "Причина такого переполоха могла быть только одна.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 86
+ },
+ {
+  "id": "script_073:0087",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Seira had appeared...!{{TAG_01}}",
+  "jp": "星来が、現れたんだ……！\\p;",
+  "ru": "Появилась Сэйра…!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 87
+ },
+ {
+  "id": "script_073:0088",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Did this count as really good timing or really bad timing?{{TAG_01}}",
+  "jp": "これが最高のタイミングなのか、最悪なタイミングなのか。\\p;",
+  "ru": "Это было везение или полное невезение?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 88
+ },
+ {
+  "id": "script_073:0089",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That was impossible to judge right now.{{TAG_01}}",
+  "jp": "その判断は、難しいけど。\\p;",
+  "ru": "Но судить об этом сейчас было трудно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 89
+ },
+ {
+  "id": "script_073:0090",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Wh-What do we do?”{{TAG_01}}",
+  "jp": "〔拓巳〕「ど、どうしよう……」\\p;",
+  "ru": "〔Такуми〕«Ч-что же делать?..»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 90
+ },
+ {
+  "id": "script_073:0091",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi, Sena, and the others had still been at school when we’d called them a few minutes prior.{{TAG_01}}",
+  "jp": "梨深やセナは、さっき連絡したとき、まだ学校にいた。\\p;",
+  "ru": "Когда мы несколько минут назад звонили, Рими, Сэна и остальные ещё были в школе.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 91
+ },
+ {
+  "id": "script_073:0092",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "They most likely hadn’t arrived yet.{{TAG_01}}",
+  "jp": "きっと、まだここには到着していないはず。\\p;",
+  "ru": "Наверняка они ещё не добрались.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 92
+ },
+ {
+  "id": "script_073:0093",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And I’d lost my powers.{{TAG_01}}",
+  "jp": "僕に力はない。\\p;",
+  "ru": "А я лишился своих сил.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 93
+ },
+ {
+  "id": "script_073:0094",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Shit...! That meant Ayase and Mia were the only ones who could do anything here...!{{TAG_01}}",
+  "jp": "あやせと美愛のふたりだけで、なんとかしてもらうしか……！\\p;",
+  "ru": "Чёрт…! Значит, здесь могут что-то сделать только Аясэ и Мия…!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 94
+ },
+ {
+  "id": "script_073:0095",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I turned my gaze to Mia.{{TAG_01}}",
+  "jp": "美愛に視線を送る。\\p;",
+  "ru": "Я перевёл взгляд на Мию.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 95
+ },
+ {
+  "id": "script_073:0096",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Wait right here, Nishijou-kun.”{{TAG_01}}",
+  "jp": "〔美愛〕「……西條くんは、ここで待ってて」\\p;",
+  "ru": "〔Мия〕«…Нисидзё-кун, подожди здесь».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 96
+ },
+ {
+  "id": "script_073:0097",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Then, Mia began to walk down the stairs, making her way through the ginormous mob.{{TAG_01}}",
+  "jp": "美愛はそう言うと、人だかりをかき分けて、階段を下りていった。\\p;",
+  "ru": "С этими словами Мия стала проталкиваться сквозь толпу и спускаться по лестнице.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 97
+ },
+ {
+  "id": "script_073:0098",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As for me... I knew she’d told me to wait, but...{{TAG_01}}",
+  "jp": "……待っていて、と言われたけど。\\p;",
+  "ru": "…Мне сказали подождать, но…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 98
+ },
+ {
+  "id": "script_073:0099",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "My ultimate goal was to attain {{TAG_01}}normie{{TAG_02}}hood.{{TAG_03}}",
+  "jp": "僕は\\c:$W(45);リア充\\c:0;を目指しているんだぞ。\\p;",
+  "ru": "Я ведь стремлюсь стать {{TAG_01}}норми{{TAG_02}}!{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 99
+ },
+ {
+  "id": "script_073:0100",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And besides, this whole situation was just as much my problem as it was anybody else’s.{{TAG_01}}",
+  "jp": "それにこれは僕の問題でもある。\\p;",
+  "ru": "К тому же всё это — и моя проблема тоже.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 100
+ },
+ {
+  "id": "script_073:0101",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "For those reasons, despite what she’d told me, I found myself following behind Mia.{{TAG_01}}",
+  "jp": "というわけで、僕も美愛の後に続いた。\\p;",
+  "ru": "И потому, вопреки её словам, я пошёл следом за Мией.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 101
+ },
+ {
+  "id": "script_073:0102",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Although all I could do right now was watch from a distance...{{TAG_01}}",
+  "jp": "今の僕にできるのは、せいぜい離れたところで見ていることぐらいだけど。\\p;",
+  "ru": "Хотя сейчас я мог лишь наблюдать издалека…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 102
+ },
+ {
+  "id": "script_073:0103",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I looked around at the state of the Shibuya Station platform.{{TAG_01}}",
+  "jp": "朝の渋谷駅ホーム。\\p;",
+  "ru": "Я оглядел платформу станции Сибуя.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 103
+ },
+ {
+  "id": "script_073:0104",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Under normal circumstances, the place would’ve been packed, but right now, it was almost entirely deserted.{{TAG_01}}",
+  "jp": "本来なら人でごった返しているのに、今は閑散としていた。\\p;",
+  "ru": "Обычно здесь было бы не протолкнуться, а сейчас — почти безлюдно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 104
+ },
+ {
+  "id": "script_073:0105",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And when I turned to look at the bottom of the stairs... I saw her.{{TAG_01}}",
+  "jp": "階段を下りた先。\\p;",
+  "ru": "А когда я взглянул вниз с лестницы… я увидел её.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 105
+ },
+ {
+  "id": "script_073:0106",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Seira.{{TAG_01}}",
+  "jp": "正面に、星来が立っていた。\\p;",
+  "ru": "Сэйру.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 106
+ },
+ {
+  "id": "script_073:0107",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Lying right next to her was Ayase, unconscious.{{TAG_01}}",
+  "jp": "しかもその星来のすぐ傍には、力なく倒れているあやせの姿。\\p;",
+  "ru": "Рядом с ней без сознания лежала Аясэ.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 107
+ },
+ {
+  "id": "script_073:0108",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As had become routine, her clothes had been torn to shreds.{{TAG_01}}",
+  "jp": "例によって、服がビリビリに引き裂かれている。\\p;",
+  "ru": "Как обычно, её одежда была разодрана в клочья.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 108
+ },
+ {
+  "id": "script_073:0109",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She’d gotten destroyed...{{TAG_01}}",
+  "jp": "やられたのか……。\\p;",
+  "ru": "Неужели её победили…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 109
+ },
+ {
+  "id": "script_073:0110",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Seira...”{{TAG_01}}",
+  "jp": "〔拓巳〕「星来……」\\p;",
+  "ru": "〔Такуми〕«Сэйра…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 110
+ },
+ {
+  "id": "script_073:0111",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "When I murmured that, it had been so quiet that no one could have possibly heard me—and yet, somehow, Seira seemed to notice and immediately turned in my direction.{{TAG_01}}",
+  "jp": "誰にも聞こえないほどの小声で呟いたのに、星来が声に気付いたかのように、僕の方を振り返った。\\p;",
+  "ru": "Я прошептал так тихо, что никто не должен был услышать, — но Сэйра будто уловила и тут же обернулась ко мне.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 111
+ },
+ {
+  "id": "script_073:0112",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Mia then leapt between the two of us, {{TAG_01}}DI-sword{{TAG_02}} at the ready.{{TAG_03}}",
+  "jp": "僕と星来の間に、\\c:$W(45);ディソード\\c:0;を構えた美愛が割って入る。\\p;",
+  "ru": "Мия тут же вклинилась между нами, выставив {{TAG_01}}DI-меч{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 112
+ },
+ {
+  "id": "script_073:0113",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Get behind me, Nishijou-kun.”{{TAG_01}}",
+  "jp": "〔美愛〕「西條くん、下がって」\\p;",
+  "ru": "〔Мия〕«Нисидзё-кун, назад!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 113
+ },
+ {
+  "id": "script_073:0114",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She seemed to want to protect me, but I could hear just how badly her voice was trembling.{{TAG_01}}",
+  "jp": "僕を庇おうとしているみたいだけど、その美愛の声は震えていた。\\p;",
+  "ru": "Казалось, она хочет меня защитить, но голос её дрожал.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 114
+ },
+ {
+  "id": "script_073:0115",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There was no getting around it—she was clearly getting cold feet. She wasn’t ready for this.{{TAG_01}}",
+  "jp": "それに、どう見ても腰が引けてしまっている。\\p;",
+  "ru": "И это было очевидно — она трусила. Она не была готова.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 115
+ },
+ {
+  "id": "script_073:0116",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Even her stance with her {{TAG_01}}DI-sword{{TAG_02}} was stiff as could be, especially compared to Sena or Rimi.{{TAG_03}}",
+  "jp": "\\c:$W(45);ディソード\\c:0;の構えも、梨深やセナに比べるとぎこちない。\\p;",
+  "ru": "И стойка с {{TAG_01}}DI-мечом{{TAG_02}} была до того скованной, особенно по сравнению с Сэной или Рими.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 116
+ },
+ {
+  "id": "script_073:0117",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I knew—there was no reality out there where she could kill Seira.{{TAG_01}}",
+  "jp": "ダメだ……。\\p;",
+  "ru": "Всё, это конец…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 117
+ },
+ {
+  "id": "script_073:0118",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It just wasn’t gonna happen.{{TAG_01}}",
+  "jp": "美愛じゃ、星来を殺すことなんてできっこない。\\p;",
+  "ru": "Мия не сможет убить Сэйру.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 118
+ },
+ {
+  "id": "script_073:0119",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And once I realized that, it was all I could think about.{{TAG_01}}",
+  "jp": "そう思ってしまった。\\p;",
+  "ru": "И я не мог перестать об этом думать.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 119
+ },
+ {
+  "id": "script_073:0120",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The smarter play now was to just try and buy some time while we waited for Rimi and the others to get here.{{TAG_01}}",
+  "jp": "なんとか時間を稼いで、梨深たちが来るまで待った方がよさそうだ。\\p;",
+  "ru": "Умнее сейчас — потянуть время, пока не подоспеют Рими и остальные.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 120
+ },
+ {
+  "id": "script_073:0121",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But how were we gonna do that?{{TAG_01}}",
+  "jp": "でも、時間を稼ぐって言ってもどうやって？\\p;",
+  "ru": "Но как именно мы это сделаем?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 121
+ },
+ {
+  "id": "script_073:0122",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Here in my image world, Seira could vanish from this place in the blink of an eye if she wanted to.{{TAG_01}}",
+  "jp": "この心象世界における星来は、逃げようと思えば、一瞬でこの場から消えることだってできるはず。\\p;",
+  "ru": "В моём мысленном мире Сэйра, если захочет, может исчезнуть отсюда в мгновение ока.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 122
+ },
+ {
+  "id": "script_073:0123",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I had no clue what was going through her head.{{TAG_01}}",
+  "jp": "星来がなにを考えているかなんて、僕にはさっぱり分からない。\\p;",
+  "ru": "Я понятия не имел, что у неё в голове.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 123
+ },
+ {
+  "id": "script_073:0124",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The Seira that stood before me wasn’t the Seira I knew. What could she possibly be thinking?{{TAG_01}}",
+  "jp": "目の前にいる星来は、僕の知ってる星来じゃないんだ。\\p;",
+  "ru": "Стоящая передо мной Сэйра — не та Сэйра, которую я знал. О чём она только думает?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 124
+ },
+ {
+  "id": "script_073:0125",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Mia... You should probably back off.”{{TAG_01}}",
+  "jp": "〔拓巳〕「美愛……、こっちから手を出さない方がいいよ」\\p;",
+  "ru": "〔Такуми〕«Мия... тебе лучше отступить».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 125
+ },
+ {
+  "id": "script_073:0126",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“I can’t! If I back off, she’ll get away!”{{TAG_01}}",
+  "jp": "〔美愛〕「でも、それだと逃げられるよ……」\\p;",
+  "ru": "〔Мия〕«Не могу! Если я отступлю, она сбежит!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 126
+ },
+ {
+  "id": "script_073:0127",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“I should be able to handle this. I’m a {{TAG_01}}Gigalomaniac{{TAG_02}} too, after all.”{{TAG_03}}",
+  "jp": "〔美愛〕「大丈夫。わたしも、\\c:$W(45);ギガロマニアックス\\c:0;なんだから」\\p;",
+  "ru": "〔Мия〕«Я должна справиться сама. Я ведь тоже {{TAG_01}}гигаломаньяк{{TAG_02}}».{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 127
+ },
+ {
+  "id": "script_073:0128",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“I can’t just do nothing here. If I don’t stop this craziness, you’ll be in danger...!”{{TAG_01}}",
+  "jp": "〔美愛〕「わたしがなんとかしないと、西條くんが危ない……！」\\p;",
+  "ru": "〔Мия〕«Я не могу просто стоять в стороне. Если я это не остановлю, ты в опасности...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 128
+ },
+ {
+  "id": "script_073:0129",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Huh...? I would be in danger?{{TAG_01}}",
+  "jp": "危ない……？　僕が？\\p;",
+  "ru": "А...? Я в опасности?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 129
+ },
+ {
+  "id": "script_073:0130",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What did she mean by that?{{TAG_01}}",
+  "jp": "どういうことだ？\\p;",
+  "ru": "Что она имеет в виду?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 130
+ },
+ {
+  "id": "script_073:0131",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was she trying to say that Seira was trying to kill me?{{TAG_01}}",
+  "jp": "星来が、僕を狙ってるとでも言うの？\\p;",
+  "ru": "Она хочет сказать, что Сэйра нацелилась на меня?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 131
+ },
+ {
+  "id": "script_073:0132",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That she would go after me next?{{TAG_01}}",
+  "jp": "僕を殺すつもりだって言うの？\\p;",
+  "ru": "Что она собирается меня убить?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 132
+ },
+ {
+  "id": "script_073:0133",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There was no way that was true.{{TAG_01}}",
+  "jp": "そんなはずはない。\\p;",
+  "ru": "Не может быть.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 133
+ },
+ {
+  "id": "script_073:0134",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Even if Seira <i_block>was</i_block> gunning for me, she’d want me alive, not dead. She’d just capture me.{{TAG_01}}",
+  "jp": "星来が僕を狙うとしたら、殺すよりも生け捕りにしたいはず。\\p;",
+  "ru": "Даже если Сэйра <i_block>и</i_block> нацелилась на меня, ей нужен я живым, а не мёртвым. Она просто меня схватит.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 134
+ },
+ {
+  "id": "script_073:0135",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If she did that, she’d be able to ensure that this world keeps on existing.{{TAG_01}}",
+  "jp": "そうして、この世界を“維持”させようとするに違いない。\\p;",
+  "ru": "Тогда она сможет обеспечить существование этого мира.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 135
+ },
+ {
+  "id": "script_073:0136",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So there was no way in hell she wanted me dead. It made no sense.{{TAG_01}}",
+  "jp": "だから、星来が僕を殺そうとしているなんて、有り得ない。\\p;",
+  "ru": "Так что она ни за что не хочет моей смерти. Это бессмысленно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 136
+ },
+ {
+  "id": "script_073:0137",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...But I knew just as well that all of that was nothing but speculation.{{TAG_01}}",
+  "jp": "……所詮、僕の単なる憶測だけど。\\p;",
+  "ru": "...Но я так же хорошо понимал, что всё это лишь мои домыслы.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 137
+ },
+ {
+  "id": "script_073:0138",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Hup!”{{TAG_01}}",
+  "jp": "〔美愛〕「っ……！」\\p;",
+  "ru": "〔Мия〕«Ух...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 138
+ },
+ {
+  "id": "script_073:0139",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As I was mulling everything over, Mia started walking toward Seira.{{TAG_01}}",
+  "jp": "と、僕が考え込んでいる間に、美愛がヨタヨタと星来に向かって歩き出した。\\p;",
+  "ru": "Пока я размышлял, Мия заковыляла к Сэйре.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 139
+ },
+ {
+  "id": "script_073:0140",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Wait, uh... I supposed she wasn’t actually walking...{{TAG_01}}",
+  "jp": "いや、違う。あれは歩いてるんじゃない――\\p;",
+  "ru": "Погоди, э... кажется, она не шла...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 140
+ },
+ {
+  "id": "script_073:0141",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She was... <i_block>technically</i_block> running...? Like, from Mia’s perspective, she was definitely running, but...{{TAG_01}}",
+  "jp": "美愛にしてみれば、走ってるつもりなんだ……！\\p;",
+  "ru": "Она... <i_block>технически</i_block> бежала...? То есть с точки зрения Мии она точно бежала, но...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 141
+ },
+ {
+  "id": "script_073:0142",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She was slow. Like, really, <i_block>really</i_block> slow.{{TAG_01}}",
+  "jp": "遅い。遅すぎる。\\p;",
+  "ru": "Она медленная. Прямо очень, <i_block>очень</i_block> медленная.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 142
+ },
+ {
+  "id": "script_073:0143",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I couldn’t believe she thought she could 1v1 Seira with such a low speed stat.{{TAG_01}}",
+  "jp": "そんなざまで、星来と１対１で渡り合おうなんて。\\p;",
+  "ru": "Не верилось, что она надеялась одолеть Сэйру один на один с таким низким показателем скорости.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 143
+ },
+ {
+  "id": "script_073:0144",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Show Seira a little respect...{{TAG_01}}",
+  "jp": "星来ナメんな。\\p;",
+  "ru": "Прояви хоть немного уважения к Сэйре...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 144
+ },
+ {
+  "id": "script_073:0145",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I could already picture her getting K.O.’d with one clean hit from the Samurai☆Condenser.{{TAG_01}}",
+  "jp": "サムライ☆コンデンサでぶん殴られて、試合終了になるのが目に見えている。\\p;",
+  "ru": "Я уже видел, как её вырубают одним ударом «Самурай☆Конденсора».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 145
+ },
+ {
+  "id": "script_073:0146",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Mia, stop!”{{TAG_01}}",
+  "jp": "〔拓巳〕「やめろ、美愛――」\\p;",
+  "ru": "〔Такуми〕«Мия, стой!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 146
+ },
+ {
+  "id": "script_073:0147",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Hiyaaah!”{{TAG_01}}",
+  "jp": "〔美愛〕「やあぁっ」\\p;",
+  "ru": "〔Мия〕«Хия-а-а!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 147
+ },
+ {
+  "id": "script_073:0148",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But even though Mia was coming straight for her, Seira didn’t budge.{{TAG_01}}",
+  "jp": "星来は美愛が迫ってきてもまるで動かず。\\p;",
+  "ru": "Но хотя Мия шла прямо на неё, Сэйра даже не шевельнулась.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 148
+ },
+ {
+  "id": "script_073:0149",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Regardless, the moment Mia was within range, she swung her {{TAG_01}}DI-sword{{TAG_02}} straight at Seira...!{{TAG_03}}",
+  "jp": "間合いに入った美愛が、\\c:$W(45);ディソード\\c:0;を振りかぶった――\\p;",
+  "ru": "И вот, едва Мия оказалась в зоне досягаемости, она замахнулась своим {{TAG_01}}ди-мечом{{TAG_02}} прямо на Сэйру...!{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 149
+ },
+ {
+  "id": "script_073:0150",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Only to miss. Because the sword had flown right out of her hands.{{TAG_01}}",
+  "jp": "と思ったら、手からすっぽ抜けた。\\p;",
+  "ru": "...И промахнулась. Потому что меч просто вылетел у неё из рук.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 150
+ },
+ {
+  "id": "script_073:0151",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“...!”{{TAG_01}}",
+  "jp": "〔美愛〕「っ……」\\p;",
+  "ru": "〔Мия〕«...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 151
+ },
+ {
+  "id": "script_073:0152",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her sword tumbled violently across the floor.{{TAG_01}}",
+  "jp": "剣はホームの床を転がった。\\p;",
+  "ru": "Меч с грохотом покатился по полу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 152
+ },
+ {
+  "id": "script_073:0153",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You didn’t progress at all...”{{TAG_01}}",
+  "jp": "〔拓巳〕「まるで成長してない……」\\p;",
+  "ru": "〔Такуми〕«Ты вообще не выросла...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 153
+ },
+ {
+  "id": "script_073:0154",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She’d made the same mistake during her last fight with Seira.{{TAG_01}}",
+  "jp": "前に星来と遭遇したときも、同じミスをしてたよな。\\p;",
+  "ru": "В прошлый раз, когда она столкнулась с Сэйрой, она совершила ту же ошибку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 154
+ },
+ {
+  "id": "script_073:0155",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Granted, she’d been Yua at that point.{{TAG_01}}",
+  "jp": "あのときは優愛だったけど。\\p;",
+  "ru": "Правда, тогда это была Юа.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 155
+ },
+ {
+  "id": "script_073:0156",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was actually impressive just how horribly unathletic she was.{{TAG_01}}",
+  "jp": "美愛の運動音痴っぷりは、むしろ尊敬に値するレベル。\\p;",
+  "ru": "Её неуклюжесть, если честно, заслуживает уважения.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 156
+ },
+ {
+  "id": "script_073:0157",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It took skill to be that bad. She could never defeat Air Man...{{TAG_01}}",
+  "jp": "なんだか泣けてきた。\\p;",
+  "ru": "Такая криворукость — это талант. Air Man ей никогда не одолеть...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 157
+ },
+ {
+  "id": "script_073:0158",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Seira didn’t move an inch.{{TAG_01}}",
+  "jp": "星来は微動だにしない。\\p;",
+  "ru": "Сэйра не сдвинулась ни на дюйм.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 158
+ },
+ {
+  "id": "script_073:0159",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And I meant that literally. She did not take even a single step.{{TAG_01}}",
+  "jp": "文字通り、一歩も動いていない。\\p;",
+  "ru": "И я имею в виду буквально. Она не сделала ни шагу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 159
+ },
+ {
+  "id": "script_073:0160",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“It was over before it even started.”{{TAG_01}}",
+  "jp": "〔拓巳〕「始まる前に、終わってた」\\p;",
+  "ru": "〔Такуми〕«Всё кончилось, не успев начаться».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 160
+ },
+ {
+  "id": "script_073:0161",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just as I’d figured, Mia was in way, way over her head.{{TAG_01}}",
+  "jp": "やっぱり、美愛じゃ荷が重すぎたんだ。\\p;",
+  "ru": "Как я и думал, для Мии это оказалось слишком тяжёлой ношей.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 161
+ },
+ {
+  "id": "script_073:0162",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“L-Let me at her again!”{{TAG_01}}",
+  "jp": "〔美愛〕「ま、まだ……！」\\p;",
+  "ru": "〔Мия〕«Е-ещё...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 162
+ },
+ {
+  "id": "script_073:0163",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Suddenly, I realized that the entire floor was covered in a sea of cords, each one squirming and wriggling around like a snake.{{TAG_01}}",
+  "jp": "ふと気付くと、ホームの床を、いくつものコードがまるでヘビのように這い回っていた。\\p;",
+  "ru": "Вдруг я заметил, что весь пол утопает в море проводов — они ползли и извивались, словно змеи.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 163
+ },
+ {
+  "id": "script_073:0164",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "They wrapped themselves around Seira’s ankles.{{TAG_01}}",
+  "jp": "それが星来の両足首に巻き付く。\\p;",
+  "ru": "Они обвились вокруг лодыжек Сэйры.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 164
+ },
+ {
+  "id": "script_073:0165",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Perfect...!”{{TAG_01}}",
+  "jp": "〔美愛〕「よし……！」\\p;",
+  "ru": "〔Мия〕«Отлично...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 165
+ },
+ {
+  "id": "script_073:0166",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Oh shit... Was Mia trying a delusional attack?!{{TAG_01}}",
+  "jp": "まさか、あれって美愛の妄想攻撃！？\\p;",
+  "ru": "Вот блядь... Мия что, применяет атаку воображением?!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 166
+ },
+ {
+  "id": "script_073:0167",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Had she actually gotten her?!{{TAG_01}}",
+  "jp": "星来を捕まえた！？\\p;",
+  "ru": "Неужели она её поймала?!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 167
+ },
+ {
+  "id": "script_073:0168",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Impressive. Most impressive. I hadn’t doubted her for even a second.{{TAG_01}}",
+  "jp": "よくやった。僕は美愛はできる子だって信じてたよ。\\p;",
+  "ru": "Впечатляет. Весьма. Я в ней ни секунды не сомневался.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 168
+ },
+ {
+  "id": "script_073:0169",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Took a real <i_block>artiste</i_block> to go straight for the tentacle play!{{TAG_01}}",
+  "jp": "そのまま触手プレイに持ち込むんだ！\\p;",
+  "ru": "Настоящий <i_block>художник</i_block> — сразу перейти к тентаклям!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 169
+ },
+ {
+  "id": "script_073:0170",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Granted, I’d always thought games with {{TAG_01}}tentacle porn{{TAG_02}} kinda sucked...{{TAG_03}}",
+  "jp": "いやまあ、僕は触手ゲーは嫌いだけど。\\p;",
+  "ru": "Правда, я всегда считал, что игры с {{TAG_01}}тентаклями{{TAG_02}} так себе...{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 170
+ },
+ {
+  "id": "script_073:0171",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Seira-chan, I want you to listen to me. If you don’t stop right now, I’m gonna...”{{TAG_01}}",
+  "jp": "〔美愛〕「星来ちゃん、おとなしくして。わたしは、あなたを……」\\p;",
+  "ru": "〔Мия〕«Сэйра-тян, послушай меня. Если ты не остановишься сейчас же, я...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 171
+ },
+ {
+  "id": "script_073:0172",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Seira",
+  "speaker_jp": "星来",
+  "en": "〔Seira〕“...”{{TAG_01}}",
+  "jp": "〔星来〕「…………」\\p;",
+  "ru": "〔Сэйра〕«……»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 172
+ },
+ {
+  "id": "script_073:0173",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“...?!”{{TAG_01}}",
+  "jp": "〔美愛〕「……！？」\\p;",
+  "ru": "〔Мия〕«...?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 173
+ },
+ {
+  "id": "script_073:0174",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Something was wrong.{{TAG_01}}",
+  "jp": "様子が変だ。\\p;",
+  "ru": "Что-то не так.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 174
+ },
+ {
+  "id": "script_073:0175",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With the cords wrapped around her ankles, Seira shouldn’t have been able to move.{{TAG_01}}",
+  "jp": "コードが足首に巻き付いたことで、星来は動きを封じられたはず。\\p;",
+  "ru": "С проводами на лодыжках Сэйра не должна была двигаться.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 175
+ },
+ {
+  "id": "script_073:0176",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And yet... they had no effect on her whatsoever.{{TAG_01}}",
+  "jp": "なのに、何事もなかったように平然と。\\p;",
+  "ru": "И всё же... они на неё никак не подействовали.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 176
+ },
+ {
+  "id": "script_073:0177",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Seira took one step toward Mia, then another.{{TAG_01}}",
+  "jp": "星来は、美愛へと一歩、二歩と歩み寄ってきた。\\p;",
+  "ru": "Сэйра шагнула к Мие, потом ещё шаг.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 177
+ },
+ {
+  "id": "script_073:0178",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The cords that should have rendered her immobile weren’t even touching her. They never had been.{{TAG_01}}",
+  "jp": "巻き付いたように見えたコードは、実は星来に触れてさえいなかったんだ。\\p;",
+  "ru": "Провода, которые должны были её сковать, даже не касались её. И никогда не касались.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 178
+ },
+ {
+  "id": "script_073:0179",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was just like when Rimi and Mia had fought her...!{{TAG_01}}",
+  "jp": "これは、前に梨深と美愛が星来と戦ったときと同じ……！\\p;",
+  "ru": "Всё как тогда, когда Рими и Мия с ней сражались...!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 179
+ },
+ {
+  "id": "script_073:0180",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It still wasn’t clear whether or not Seira actually had substance, but the evidence was starting to pile up.{{TAG_01}}",
+  "jp": "やっぱり星来には、実体があるのかないのか、判然としない。\\p;",
+  "ru": "До сих пор неясно, есть ли у Сэйры плоть, но доказательств всё больше.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 180
+ },
+ {
+  "id": "script_073:0181",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If she didn’t, that was why she couldn’t be caught.{{TAG_01}}",
+  "jp": "だから、捉えられないんだ。\\p;",
+  "ru": "Если нет — вот почему её не поймать.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 181
+ },
+ {
+  "id": "script_073:0182",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "We were completely at her mercy.{{TAG_01}}",
+  "jp": "これじゃ、こっちは手も足も出ない。\\p;",
+  "ru": "Мы были полностью в её власти.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 182
+ },
+ {
+  "id": "script_073:0183",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“...!”{{TAG_01}}",
+  "jp": "〔美愛〕「……っ」\\p;",
+  "ru": "〔Мия〕«...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 183
+ },
+ {
+  "id": "script_073:0184",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Though Mia had been thrown off, she’d managed to distance herself from Seira. Now, she was standing right next to her DI-sword.{{TAG_01}}",
+  "jp": "美愛はふらつきながらも、星来から距離を取った。\\p;",
+  "ru": "Мия хоть и пошатнулась, но сумела отскочить от Сэйры. Теперь она стояла прямо рядом со своим Ди-мечом.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 184
+ },
+ {
+  "id": "script_073:0185",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Picking it up from the floor, she moved forward with it...{{TAG_01}}",
+  "jp": "ちょうど足下に転がっていた\\c:$W(45);ディソード\\c:0;を拾い上げて――\\p;",
+  "ru": "Подняв его с пола, она двинулась вперёд...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 185
+ },
+ {
+  "id": "script_073:0186",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Oh, shoot...!”{{TAG_01}}",
+  "jp": "〔美愛〕「あ、しまったっ」\\p;",
+  "ru": "〔Мия〕«Ой, блин...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 186
+ },
+ {
+  "id": "script_073:0187",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...only to immediately drop it again. She must’ve been panicking.{{TAG_01}}",
+  "jp": "焦りすぎたのか、また落とした。\\p;",
+  "ru": "...но тут же снова его уронила. Видно, запаниковала.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 187
+ },
+ {
+  "id": "script_073:0188",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Staggered, Mia rushed to pick up her {{TAG_01}}DI-sword{{TAG_02}} once again.{{TAG_03}}",
+  "jp": "あたふたしながら、美愛は改めて\\c:$W(45);ディソード\\c:0;を拾い上げる。\\p;",
+  "ru": "Пошатываясь, Мия бросилась поднимать свой {{TAG_01}}Ди-меч{{TAG_02}} снова.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 188
+ },
+ {
+  "id": "script_073:0189",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Tch...”{{TAG_01}}",
+  "jp": "〔美愛〕「…………くっ」\\p;",
+  "ru": "〔Мия〕«Тц...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 189
+ },
+ {
+  "id": "script_073:0190",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Hiyah...!”{{TAG_01}}",
+  "jp": "〔美愛〕「はあっ！」\\p;",
+  "ru": "〔Мия〕«Хаа!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 190
+ },
+ {
+  "id": "script_073:0191",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With a decent amount of energy behind it, she finally swung at Seira.{{TAG_01}}",
+  "jp": "かなり気合いを入れて、ようやく星来に斬りつけた。\\p;",
+  "ru": "Вложив в удар изрядно сил, она наконец рубанула по Сэйре.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 191
+ },
+ {
+  "id": "script_073:0192",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But instead of doing anything to her, the sword phased right through her without so much as a scratch.{{TAG_01}}",
+  "jp": "けれど剣は星来を傷付けるどころか、なんの手応えもなくすり抜けてしまい――\\p;",
+  "ru": "Но меч не причинил ей вреда — прошёл сквозь, не оставив ни царапины.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 192
+ },
+ {
+  "id": "script_073:0193",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The sword slipped out of her hands yet again, although this time, it went straight up in the air and embedded itself in the ceiling.{{TAG_01}}",
+  "jp": "またすっぽ抜けて、今度は天井に突き刺さった。\\p;",
+  "ru": "Меч снова выскользнул у неё из рук, и на этот раз взмыл вверх и вонзился в потолок.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 193
+ },
+ {
+  "id": "script_073:0194",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Aahh...!”{{TAG_01}}",
+  "jp": "〔美愛〕「ああっ……！」\\p;",
+  "ru": "〔Мия〕«Ааах...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 194
+ },
+ {
+  "id": "script_073:0195",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Wh-What the hell is wrong with you, butterfingers?! Stop letting go of the damn thing!”{{TAG_01}}",
+  "jp": "〔拓巳〕「ちゃ、ちゃんと握っとけよ！　どんだけ握力ないんだよ！」\\p;",
+  "ru": "〔Такуми〕«Ты чё творишь, рукожопая?! Хватит его ронять!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 195
+ },
+ {
+  "id": "script_073:0196",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}<i_block>This</i_block> <i_block>girl’s</i_block> <i_block>hopeless.</i_block> <i_block>Better</i_block> <i_block>do</i_block> <i_block>something</i_block> <i_block>quick.</i_block>{{TAG_02}}{{TAG_03}}",
+  "jp": "ダメだこいつ。早くなんとかしないと。\\p;",
+  "ru": "{{TAG_01}}<i_block>Эта</i_block> <i_block>девка</i_block> <i_block>безнадёжна.</i_block> <i_block>Надо</i_block> <i_block>срочно</i_block> <i_block>что-то</i_block> <i_block>делать.</i_block>{{TAG_02}}{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 196
+ },
+ {
+  "id": "script_073:0197",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Mia’s shitty reflexes and even shittier skills were really starting to aggravate me.{{TAG_01}}",
+  "jp": "美愛のあまりの鈍くささに、僕の方が苛ついてきた。\\p;",
+  "ru": "Убогие рефлексы и ещё более убогие навыки Мии уже начали меня бесить.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 197
+ },
+ {
+  "id": "script_073:0198",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Mia just stood there like a deer in the headlights; it was then that Seira started to approach her.{{TAG_01}}",
+  "jp": "オロオロしている美愛に、星来が迫る。\\p;",
+  "ru": "Мия стояла как олень в свете фар; и тут Сэйра двинулась к ней.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 198
+ },
+ {
+  "id": "script_073:0199",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Seira",
+  "speaker_jp": "星来",
+  "en": "〔Seira〕“...”{{TAG_01}}",
+  "jp": "〔星来〕「…………」\\p;",
+  "ru": "〔Сэйра〕«……»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 199
+ },
+ {
+  "id": "script_073:0200",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A gust of wind blew against my cheek.{{TAG_01}}",
+  "jp": "頬に風を感じた。\\p;",
+  "ru": "Щеки коснулся порыв ветра.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 200
+ },
+ {
+  "id": "script_073:0201",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But it wasn’t coming from a train pulling into the station.{{TAG_01}}",
+  "jp": "電車がホームに入ってくるときのものじゃない。\\p;",
+  "ru": "Но это был не ветер от поезда, входящего на станцию.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 201
+ },
+ {
+  "id": "script_073:0202",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Mia! Invisible attack incoming!”{{TAG_01}}",
+  "jp": "〔拓巳〕「“見えない攻撃”だ、美愛……！」\\p;",
+  "ru": "〔Такуми〕«Мия! Это “невидимая атака”!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 202
+ },
+ {
+  "id": "script_073:0203",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“...!”{{TAG_01}}",
+  "jp": "〔美愛〕「……！」\\p;",
+  "ru": "〔Мия〕«…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 203
+ },
+ {
+  "id": "script_073:0204",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I prepared to see Mia’s clothes get shredded to pieces.{{TAG_01}}",
+  "jp": "美愛の服がボロボロに引き裂かれるのを、僕は覚悟していた。\\p;",
+  "ru": "Я уже готовился увидеть, как одежда Мии разлетится в клочья.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 204
+ },
+ {
+  "id": "script_073:0205",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But...{{TAG_01}}",
+  "jp": "でも――\\p;",
+  "ru": "Но…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 205
+ },
+ {
+  "id": "script_073:0206",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What happened next betrayed my expectations.{{TAG_01}}",
+  "jp": "その期待は裏切られた。\\p;",
+  "ru": "Ожидания мои не оправдались.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 206
+ },
+ {
+  "id": "script_073:0207",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Oh, er, to be clear, I wasn’t saying “betrayed” because I was <i_block>disappointed</i_block>—just that I couldn’t have predicted what happened next.{{TAG_01}}",
+  "jp": "あ、いや、期待じゃなくて、惨事は免れた。\\p;",
+  "ru": "Ой, э-э, уточню: “не оправдались” — не потому, что я <i_block>расстроился</i_block>, просто я не мог предугадать, что будет дальше.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 207
+ },
+ {
+  "id": "script_073:0208",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Somehow, the disaster had been averted.{{TAG_01}}",
+  "jp": "確かに“見えない攻撃”はあったはず。\\p;",
+  "ru": "Так или иначе, катастрофы удалось избежать.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 208
+ },
+ {
+  "id": "script_073:0209",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d been convinced an invisible attack had been coming... I’d very clearly felt the movement of the air around us.{{TAG_01}}",
+  "jp": "空気の動きが、僕にもはっきり伝わってきたから。\\p;",
+  "ru": "Я был уверен, что “невидимая атака” надвигается… Движение воздуха я ощутил очень отчётливо.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 209
+ },
+ {
+  "id": "script_073:0210",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "However, even though Mia was still standing there in total shock, her clothes were in perfect condition.{{TAG_01}}",
+  "jp": "だけど、身を竦ませ立ち尽くしている美愛の服は、どこも破れていない。\\p;",
+  "ru": "Однако, хоть Мия так и стояла, застыв от шока, одежда её была в полном порядке.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 210
+ },
+ {
+  "id": "script_073:0211",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And then, Seira disappeared.{{TAG_01}}",
+  "jp": "そして、星来の姿は消えていた。\\p;",
+  "ru": "А потом Сэйра исчезла.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 211
+ },
+ {
+  "id": "script_073:0212",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Had she escaped again?{{TAG_01}}",
+  "jp": "……また、逃げられた？\\p;",
+  "ru": "…Опять сбежала?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 212
+ },
+ {
+  "id": "script_073:0213",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She’d ripped Ayase’s clothes to shreds, but hadn’t touched Mia’s... Why?{{TAG_01}}",
+  "jp": "あやせの服はビリビリにしたのに、どうして美愛には手出ししなかったんだろう？\\p;",
+  "ru": "Одежду Аясэ она изорвала в клочья, а Мию не тронула… Почему?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 213
+ },
+ {
+  "id": "script_073:0214",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Mia?! Are you okay?”{{TAG_01}}",
+  "jp": "〔拓巳〕「美愛、無事……？」\\p;",
+  "ru": "〔Такуми〕«Мия?! Ты цела?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 214
+ },
+ {
+  "id": "script_073:0215",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Not letting my guard down just yet, I looked all around us as I called out to Mia.{{TAG_01}}",
+  "jp": "まだ星来が潜んでいるかもしれない。\\p;",
+  "ru": "Не расслабляя бдительности, я огляделся по сторонам и окликнул Мию.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 215
+ },
+ {
+  "id": "script_073:0216",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Seira could still have been lurking in the shadows somewhere.{{TAG_01}}",
+  "jp": "慎重に周囲を見回しつつ、美愛に声をかけてみる。\\p;",
+  "ru": "Сэйра всё ещё могла где-нибудь скрываться.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 216
+ },
+ {
+  "id": "script_073:0217",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“I’m sorry... I couldn’t do anything to her...”{{TAG_01}}",
+  "jp": "〔美愛〕「ごめん、なにもできなかった……」\\p;",
+  "ru": "〔Мия〕«Прости… Я ничего не смогла ей сделать…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 217
+ },
+ {
+  "id": "script_073:0218",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With a small, sad sigh, Mia dispelled her {{TAG_01}}DI-sword{{TAG_02}} that was still stuck in the ceiling.{{TAG_03}}",
+  "jp": "美愛は小さくため息をつくと、天井に刺さった\\c:$W(45);ディソード\\c:0;を消した。\\p;",
+  "ru": "Тихонько вздохнув, Мия растворила свой {{TAG_01}}ДИ-меч{{TAG_02}}, всё ещё торчавший в потолке.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 218
+ },
+ {
+  "id": "script_073:0219",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She didn’t seem to be hurt.{{TAG_01}}",
+  "jp": "どうやらケガはないらしい。\\p;",
+  "ru": "Кажется, она не пострадала.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 219
+ },
+ {
+  "id": "script_073:0220",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Had that last invisible attack failed after all?{{TAG_01}}",
+  "jp": "最後の“見えない攻撃”は、やっぱり不発だったんだろうか。\\p;",
+  "ru": "Неужели последняя “невидимая атака” всё-таки не сработала?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 220
+ },
+ {
+  "id": "script_073:0221",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I rushed over to check on Ayase next.{{TAG_01}}",
+  "jp": "僕はあやせの元へ駆け寄った。\\p;",
+  "ru": "Затем я бросился к Аясэ.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 221
+ },
+ {
+  "id": "script_073:0222",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her clothes were all torn up, but she didn’t seem to have any actual injuries.{{TAG_01}}",
+  "jp": "服は破れてるけど、外傷はないみたいだ。\\p;",
+  "ru": "Одежда вся изорвана, но серьёзных ран вроде бы нет.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 222
+ },
+ {
+  "id": "script_073:0223",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I started shaking her shoulder, and she quickly regained consciousness.{{TAG_01}}",
+  "jp": "肩を揺すってみると、あやせはすぐに気が付いた。\\p;",
+  "ru": "Я потряс её за плечо, и она быстро пришла в себя.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 223
+ },
+ {
+  "id": "script_073:0224",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“...Takumi...”{{TAG_01}}",
+  "jp": "〔あやせ〕「拓巳……」\\p;",
+  "ru": "〔Аясэ〕«…Такуми…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 224
+ },
+ {
+  "id": "script_073:0225",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Wherever did Seira go?”{{TAG_01}}",
+  "jp": "〔あやせ〕「星来は……？」\\p;",
+  "ru": "〔Аясэ〕«Куда делась Сэйра?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 225
+ },
+ {
+  "id": "script_073:0226",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“She got away.”{{TAG_01}}",
+  "jp": "〔拓巳〕「逃げられた……」\\p;",
+  "ru": "〔Такуми〕«Сбежала…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 226
+ },
+ {
+  "id": "script_073:0227",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“I see...”{{TAG_01}}",
+  "jp": "〔あやせ〕「そう……」\\p;",
+  "ru": "〔Аясэ〕«Вот как…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 227
+ },
+ {
+  "id": "script_073:0228",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ough... It wasn’t exactly safe to look at her right now...{{TAG_01}}",
+  "jp": "ううーむ、目のやり場に困る。\\p;",
+  "ru": "У-ух… Смотреть на неё сейчас как-то неловко…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 228
+ },
+ {
+  "id": "script_073:0229",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Mia, could you get Ayase something to wear?”{{TAG_01}}",
+  "jp": "〔拓巳〕「美愛、あやせに、なにか、羽織らせるようなものを……」\\p;",
+  "ru": "〔Такуми〕«Мия, принеси Аясэ что-нибудь накинуть…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 229
+ },
+ {
+  "id": "script_073:0230",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Oh! Yeah, sure!”{{TAG_01}}",
+  "jp": "〔美愛〕「あ、うん！」\\p;",
+  "ru": "〔Мия〕«А! Ага, конечно!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 230
+ },
+ {
+  "id": "script_073:0231",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The very next moment, a shawl-like article of clothing appeared in Mia’s hand.{{TAG_01}}",
+  "jp": "そう思った直後には、すでに美愛の手にショールのようなものが握られていた。\\p;",
+  "ru": "В следующее мгновение в руке Мии уже было что-то вроде шали.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 231
+ },
+ {
+  "id": "script_073:0232",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She’d turned a delusion into reality.{{TAG_01}}",
+  "jp": "どうやら妄想を現実化させたらしい。\\p;",
+  "ru": "Похоже, она материализовала бред.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 232
+ },
+ {
+  "id": "script_073:0233",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Here, this should work.”{{TAG_01}}",
+  "jp": "〔美愛〕「これを」\\p;",
+  "ru": "〔Мия〕«Вот, должно подойти.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 233
+ },
+ {
+  "id": "script_073:0234",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As Mia came running toward us with the shawl, I felt something... strange.{{TAG_01}}",
+  "jp": "そう言いながら僕らのところに走り寄ってきた美愛に、僕は違和感を覚えた。\\p;",
+  "ru": "Когда Мия с шалью подбежала к нам, я почувствовал что-то… странное.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 234
+ },
+ {
+  "id": "script_073:0235",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What was I sensing here...?{{TAG_01}}",
+  "jp": "なんだろう、この感じ……。\\p;",
+  "ru": "Что же это за ощущение…?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 235
+ },
+ {
+  "id": "script_073:0236",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Something was off.{{TAG_01}}",
+  "jp": "なにかがおかしい。\\p;",
+  "ru": "Что-то было не так.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 236
+ },
+ {
+  "id": "script_073:0237",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Boing!</i_block> <i_block>Boing!</i_block> <i_block>BA-WOOOOONG!</i_block>{{TAG_01}}",
+  "jp": "たゆんたゆんばいんばいん。\\p;",
+  "ru": "<i_block>Бойнг!</i_block> <i_block>Бойнг!</i_block> <i_block>БА-БО-О-ОЙНГ!</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 237
+ },
+ {
+  "id": "script_073:0238",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If there were SFX right now, that was what they would’ve been.{{TAG_01}}",
+  "jp": "擬音で例えるのなら、そんな感じ。\\p;",
+  "ru": "Если бы сейчас были звуковые эффекты, звучали бы именно они.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 238
+ },
+ {
+  "id": "script_073:0239",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Mia’s tits were actively bouncing up and down.{{TAG_01}}",
+  "jp": "美愛のおっぱいが、揺れすぎている……。\\p;",
+  "ru": "Сиськи Мии прямо-таки ходили ходуном.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 239
+ },
+ {
+  "id": "script_073:0240",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That shouldn’t have been possible.{{TAG_01}}",
+  "jp": "そんなはずはない。\\p;",
+  "ru": "Такого быть не могло.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 240
+ },
+ {
+  "id": "script_073:0241",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sure, Mia definitely had big tits—out of the six {{TAG_01}}Gigalo{{TAG_02}} girls, she easily boasted the biggest—but that wasn’t the problem.{{TAG_03}}",
+  "jp": "美愛は確かに巨乳だ。\\c:$W(45);ギガロマニアックス\\c:0;ガールズ６人衆の中でもダントツのトップサイズを誇る。\\p;",
+  "ru": "Конечно, у Мии и впрямь большая грудь — среди шести девчонок {{TAG_01}}Гигаломаньякс{{TAG_02}} у неё бесспорно самый крупный размер — но дело было не в этом.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 241
+ },
+ {
+  "id": "script_073:0242",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "They were bouncing way, way beyond reason.{{TAG_01}}",
+  "jp": "だとしても、揺れすぎだ。\\p;",
+  "ru": "И всё же они тряслись слишком, слишком уж сильно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 242
+ },
+ {
+  "id": "script_073:0243",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Being the long-revered tit expert I was, it didn’t take me long at all to realize the cause.{{TAG_01}}",
+  "jp": "おっぱいマイスターである僕は、すぐにその原因に気付いた。\\p;",
+  "ru": "Как истинный магистр сисек, я мигом вычислил причину.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 243
+ },
+ {
+  "id": "script_073:0244",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There was no doubt in my mind now—that strange feeling could’ve only indicated one thing:{{TAG_01}}",
+  "jp": "この違和感は、間違いない。\\p;",
+  "ru": "Теперь сомнений не осталось — это странное ощущение могло значить лишь одно:{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 244
+ },
+ {
+  "id": "script_073:0245",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "SHE WASN’T WEARING A BRA!{{TAG_01}}",
+  "jp": "ノーブラだ！\\p;",
+  "ru": "ОНА БЕЗ ЛИФЧИКА!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 245
+ },
+ {
+  "id": "script_073:0246",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But wait. I hadn’t felt that strange feeling until just a few moments prior.{{TAG_01}}",
+  "jp": "だけどさっきまでは、そんな違和感はなかった。\\p;",
+  "ru": "Но погоди. Ещё пару мгновений назад никакого странного ощущения не было.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 246
+ },
+ {
+  "id": "script_073:0247",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Yeah... It wasn’t like she would’ve just suddenly lost her bra out of nowhere like that.{{TAG_01}}",
+  "jp": "そうだ、いきなりノーブラになるわけがないんだ。\\p;",
+  "ru": "Ага... не мог же у неё бюстгальтер взять вот так и внезапно исчезнуть.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 247
+ },
+ {
+  "id": "script_073:0248",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“No way...”{{TAG_01}}",
+  "jp": "〔拓巳〕「まさか……」\\p;",
+  "ru": "〔Такуми〕«Да не может быть...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 248
+ },
+ {
+  "id": "script_073:0249",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was this because of Seira’s invisible attack?!{{TAG_01}}",
+  "jp": "さっきの、星来の“見えない攻撃”の影響！？\\p;",
+  "ru": "Это что, из-за невидимой атаки Сэйры?!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 249
+ },
+ {
+  "id": "script_073:0250",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Likely noticing where my gaze was pointed, Mia’s own line of sight fell to her chest.{{TAG_01}}",
+  "jp": "僕の視線に気付いたのか、美愛が自身の胸に目を落とした。\\p;",
+  "ru": "Похоже, Мия заметила, куда направлен мой взгляд, и опустила глаза на свою грудь.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 250
+ },
+ {
+  "id": "script_073:0251",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“Ah...!”{{TAG_01}}",
+  "jp": "〔美愛〕「あ……！」\\p;",
+  "ru": "〔Мия〕«А...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 251
+ },
+ {
+  "id": "script_073:0252",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Then, stopping dead on the spot, Mia sank slowly and weakly down to her knees.{{TAG_01}}",
+  "jp": "と、美愛はへなへなとその場にしゃがみ込んでしまった。\\p;",
+  "ru": "И тут Мия так и обмякла на месте, медленно, беспомощно оседая.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 252
+ },
+ {
+  "id": "script_073:0253",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She wrapped her arms around her chest, gripping herself tight as could be.{{TAG_01}}",
+  "jp": "両手で自身の身体を抱きしめている。\\p;",
+  "ru": "Она обхватила себя руками, сжалась изо всех сил.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 253
+ },
+ {
+  "id": "script_073:0254",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Are you... not wearing a bra?”{{TAG_01}}",
+  "jp": "〔拓巳〕「……ノーブラ？」\\p;",
+  "ru": "〔Такуми〕«Ты... без бюстгальтера?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 254
+ },
+ {
+  "id": "script_073:0255",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“N-N... No, I am!”{{TAG_01}}",
+  "jp": "〔美愛〕「ち、違うよっ」\\p;",
+  "ru": "〔Мия〕«Н-нет, я в нём!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 255
+ },
+ {
+  "id": "script_073:0256",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Mia",
+  "speaker_jp": "美愛",
+  "en": "〔Mia〕“M-My stupid bra hook... came undone...!”{{TAG_01}}",
+  "jp": "〔美愛〕「ブ、ブラのホック、外れてた……」\\p;",
+  "ru": "〔Мия〕«Мой д-дурацкий крючок... расстегнулся...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 256
+ },
+ {
+  "id": "script_073:0257",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“So it <i_block>was</i_block> Seira’s attack!”{{TAG_01}}",
+  "jp": "〔拓巳〕「……それが、星来の攻撃だったんだ！」\\p;",
+  "ru": "〔Такуми〕«Значит, это <i_block>и была</i_block> атака Сэйры!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 257
+ },
+ {
+  "id": "script_073:0258",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Seira... {{TAG_01}}GJ{{TAG_02}}!{{TAG_03}}",
+  "jp": "星来……\\c:$W(45);\\rs;ＧＪ\\rt;グッジョブ\\re;\\c:0;！\\p;",
+  "ru": "Сэйра... {{TAG_01}}GJ{{TAG_02}}!{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 258
+ },
+ {
+  "id": "script_073:0259",
+  "file": "CHLCC_YU03B.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Unable to control myself, in appreciation of this act of service, I struck a pose just like Rimi’s salute.{{TAG_01}}",
+  "jp": "僕は反射的に、梨深のように敬礼のポーズを決めていた。\\p;",
+  "ru": "Не сдержавшись, в знак благодарности за такую услугу я вскинул руку в салюте, точь-в-точь как Рими.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 259
+ }
+]

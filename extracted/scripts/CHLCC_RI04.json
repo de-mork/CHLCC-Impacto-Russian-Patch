@@ -1,0 +1,3798 @@
+[
+ {
+  "id": "script_056:0000",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "After Ayase had left, I got a call from Yua.{{TAG_01}}",
+  "jp": "あやせが帰ったあと、僕のケータイに優愛から電話がかかってきた。\\p;",
+  "ru": "После ухода Аясэ мне позвонила Юа.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 0
+ },
+ {
+  "id": "script_056:0001",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "For the record, Yua wasn’t the only one with my phone number—I’d given it to all six girls who had synchronized with my image world after we’d figured it would’ve made it easier to report any leads.{{TAG_01}}",
+  "jp": "星来に関する手がかりを得たときにすぐ連絡できるよう、優愛だけじゃなくてこの心象世界に妄想シンクロしてきた６人とは全員、番号を交換してある。\\p;",
+  "ru": "К слову, номер моего телефона был не только у Юа — я дал его всем шести девушкам, синхронизировавшимся с моим миром воображения, чтобы проще было сообщать о зацепках.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 1
+ },
+ {
+  "id": "script_056:0002",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I quickly picked up.{{TAG_01}}",
+  "jp": "急いで電話を取った。\\p;",
+  "ru": "Я быстро взял трубку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 2
+ },
+ {
+  "id": "script_056:0003",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Hello?”{{TAG_01}}",
+  "jp": "〔拓巳〕「もしもしっ」\\p;",
+  "ru": "〔Такуми〕«Алло?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 3
+ },
+ {
+  "id": "script_056:0004",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Nishijou-kun. I have a lead on Seira-chan’s whereabouts.”{{TAG_01}}",
+  "jp": "〔優愛〕「西條くん、星来ちゃんの手がかりがつかめました」\\p;",
+  "ru": "〔Юа〕«Нисидзё-кун. У меня есть зацепка насчёт Сэйры-тян».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 4
+ },
+ {
+  "id": "script_056:0005",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Oh shit...!{{TAG_01}}",
+  "jp": "やっぱり……！\\p;",
+  "ru": "Вот чёрт...!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 5
+ },
+ {
+  "id": "script_056:0006",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Where is she?”{{TAG_01}}",
+  "jp": "〔拓巳〕「どこ？」\\p;",
+  "ru": "〔Такуми〕«Где она?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 6
+ },
+ {
+  "id": "script_056:0007",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“It’s the subway platform at Shibuya Station.”{{TAG_01}}",
+  "jp": "〔優愛〕「渋谷駅の、地下鉄のホームです」\\p;",
+  "ru": "〔Юа〕«На платформе метро станции Сибуя».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 7
+ },
+ {
+  "id": "script_056:0008",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Having combed through the data available to me, according to firsthand accounts, there have been at least five different sightings on five different days in that area.”{{TAG_01}}",
+  "jp": "〔優愛〕「過去のデータを調べてみたら、その場所では、これまでに最低でも５回、別々の日に目撃証言がありました」\\p;",
+  "ru": "〔Юа〕«Я изучила доступные данные: по свидетельствам очевидцев, в этом месте её видели как минимум пять раз в разные дни».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 8
+ },
+ {
+  "id": "script_056:0009",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So the subway of Shibuya Station was the top contender for sightings.{{TAG_01}}",
+  "jp": "つまり、地下鉄渋谷駅が、一番出現頻度が高い、っていうことか。\\p;",
+  "ru": "Значит, подземная станция Сибуя — лидер по частоте появлений.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 9
+ },
+ {
+  "id": "script_056:0010",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“I’ve already contacted Aoi-san and Orihara-san. They’re on their way there right now.”{{TAG_01}}",
+  "jp": "〔優愛〕「蒼井さんと折原さんには、もう連絡済みです。ふたりには先に向かってもらっています」\\p;",
+  "ru": "〔Юа〕«Я уже связалась с Аои-сан и Орихарой-сан. Они уже направляются туда».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 10
+ },
+ {
+  "id": "script_056:0011",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Okay. Rimi and I’ll meet you there.”{{TAG_01}}",
+  "jp": "〔拓巳〕「分かった、僕は、梨深と一緒に、これから向かうよ」\\p;",
+  "ru": "〔Такуми〕«Ладно. Мы с Рими тоже туда идём».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 11
+ },
+ {
+  "id": "script_056:0012",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“All right. Be safe.”{{TAG_01}}",
+  "jp": "〔優愛〕「はい、お願いします」\\p;",
+  "ru": "〔Юа〕«Хорошо. Будьте осторожны».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 12
+ },
+ {
+  "id": "script_056:0013",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Is it Seira-chan?!”{{TAG_01}}",
+  "jp": "〔梨深〕「星来ちゃんが現れたの？」\\p;",
+  "ru": "〔Рими〕«Это Сэйра-тян?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 13
+ },
+ {
+  "id": "script_056:0014",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase’s remark from before had left Rimi in a depressive state, but she seemed to have perked right back up after seeing I got a call.{{TAG_01}}",
+  "jp": "さっきのあやせの発言によってヘコんでいた梨深だったけど、今の電話で完全に気持ちを切り替えたみたいだった。\\p;",
+  "ru": "После слов Аясэ Рими была совсем подавлена, но звонок, похоже, разом вернул ей настроение.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 14
+ },
+ {
+  "id": "script_056:0015",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I told her everything Yua had told me, and the two of us left my {{TAG_01}}base{{TAG_02}} immediately after.{{TAG_03}}",
+  "jp": "僕は、今の電話の内容を説明すると、梨深と一緒に\\c:$W(45);ベース\\c:0;を出た。\\p;",
+  "ru": "Я пересказал ей всё, что узнал от Юа, и мы с Рими тут же вышли из {{TAG_01}}базы{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 15
+ },
+ {
+  "id": "script_056:0016",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "We moved quickly toward Shibuya Station.{{TAG_01}}",
+  "jp": "早足で、渋谷駅へ向かう。\\p;",
+  "ru": "Мы быстрым шагом двинулись к станции Сибуя.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 16
+ },
+ {
+  "id": "script_056:0017",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“If we do run into Seira...”{{TAG_01}}",
+  "jp": "〔拓巳〕「もし、星来と会えたとして……」\\p;",
+  "ru": "〔Такуми〕«Если мы всё-таки встретим Сэйру...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 17
+ },
+ {
+  "id": "script_056:0018",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“How are we supposed to avoid those invisible attacks?”{{TAG_01}}",
+  "jp": "〔拓巳〕「あの、見えない攻撃は、どうやって回避すればいいんだろう？」\\p;",
+  "ru": "〔Такуми〕«Как нам уворачиваться от тех невидимых атак?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 18
+ },
+ {
+  "id": "script_056:0019",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi looked pretty unhappy.{{TAG_01}}",
+  "jp": "梨深は浮かない顔だ。\\p;",
+  "ru": "Рими выглядела удручённой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 19
+ },
+ {
+  "id": "script_056:0020",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Slashing her with our {{TAG_01}}DI-swords{{TAG_02}} didn’t work, and our delusionary attacks didn’t do a thing, either.”{{TAG_03}}",
+  "jp": "〔梨深〕「\\c:$W(45);ディソード\\c:0;で斬ってもダメだったし、妄想攻撃も効かなかった」\\p;",
+  "ru": "〔Рими〕«{{TAG_01}}Ди-мечами{{TAG_02}} её не разрубить, и бредовые атаки тоже не подействовали».{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 20
+ },
+ {
+  "id": "script_056:0021",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Her invisible attacks made it so I couldn’t even get close.”{{TAG_01}}",
+  "jp": "〔梨深〕「あの見えない攻撃のせいで、近寄ることもできなかった」\\p;",
+  "ru": "〔Рими〕«Из-за этих невидимых атак я даже приблизиться не смогла».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 21
+ },
+ {
+  "id": "script_056:0022",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That was the thing... Seira never launched those attacks unprovoked.{{TAG_01}}",
+  "jp": "でも、星来は自分から仕掛けてくることはない。\\p;",
+  "ru": "Вот в чём штука... Сэйра никогда не нападала первой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 22
+ },
+ {
+  "id": "script_056:0023",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Every time she’d attacked us, it had only been to fight off those who’d gotten close to her.{{TAG_01}}",
+  "jp": "あくまで、近寄ろうとした相手に反撃するだけだ。\\p;",
+  "ru": "Каждый раз она только отвечала тем, кто пытался к ней приблизиться.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 23
+ },
+ {
+  "id": "script_056:0024",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And after she’d thwarted whomever was coming after her, she would disappear without saying a word.{{TAG_01}}",
+  "jp": "そしてなにも言わず、すぐにいなくなってしまう。\\p;",
+  "ru": "А потом, ничего не сказав, тут же исчезала.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 24
+ },
+ {
+  "id": "script_056:0025",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“But hey, Aoi-san and the rest of us came up with a possible countermeasure!”{{TAG_01}}",
+  "jp": "〔梨深〕「でもね、一応、蒼井さんたちと対策は考えたんだ」\\p;",
+  "ru": "〔Рими〕«Но знаешь, мы с Аои-сан и остальными кое-что придумали!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 25
+ },
+ {
+  "id": "script_056:0026",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“I’m not really sure if it’ll actually work, though...”{{TAG_01}}",
+  "jp": "〔梨深〕「うまく行くかは、分からないけど」\\p;",
+  "ru": "〔Рими〕«Правда, не уверена, что сработает...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 26
+ },
+ {
+  "id": "script_056:0027",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“What is it?”{{TAG_01}}",
+  "jp": "〔拓巳〕「対策って？」\\p;",
+  "ru": "〔Такуми〕«Что за план?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 27
+ },
+ {
+  "id": "script_056:0028",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“We’ll all work together to take over her mind and body completely.”{{TAG_01}}",
+  "jp": "〔梨深〕「みんなで協力して、星来ちゃんを乗っ取るの」\\p;",
+  "ru": "〔Рими〕«Мы все объединимся и полностью захватим её тело и разум».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 28
+ },
+ {
+  "id": "script_056:0029",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Wait, like... to override her? Was something like that even possible?{{TAG_01}}",
+  "jp": "乗っ取る……。そんなこと、できるのか？\\p;",
+  "ru": "Захватим... Неужели такое возможно?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 29
+ },
+ {
+  "id": "script_056:0030",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“The core of the plan basically is: one of us will start a delusion synchro and take over her sense of personhood.”{{TAG_01}}",
+  "jp": "〔梨深〕「私たちの誰かが妄想シンクロして、人格を上書きしちゃう、みたいな」\\p;",
+  "ru": "〔Рими〕«Суть в том, что кто-то из нас запустит синхро бреда и перезапишет её личность».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 30
+ },
+ {
+  "id": "script_056:0031",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“So if it was me, for example, it’d be Seira-chan on the outside, but me on the inside.”{{TAG_01}}",
+  "jp": "〔梨深〕「そうすると、例えば身体は星来ちゃんで、心はあたし、みたいな状態になるはず」\\p;",
+  "ru": "〔Рими〕«То есть, например, снаружи будет Сэйра-тян, а внутри — я».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 31
+ },
+ {
+  "id": "script_056:0032",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“After that, all I have to do is release the synchro with you and we should be able to leave.”{{TAG_01}}",
+  "jp": "〔梨深〕「後は、あたしがタクとのシンクロを解いて、この世界から出て行けば……」\\p;",
+  "ru": "〔Рими〕«А потом я просто разорву синхро с тобой и выйду из этого мира...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 32
+ },
+ {
+  "id": "script_056:0033",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Does that mean it counts as killing her...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「それは、星来を殺したのと同じになるのか……」\\p;",
+  "ru": "〔Такуми〕«Это ведь будет всё равно что убить её...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 33
+ },
+ {
+  "id": "script_056:0034",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Maybe. But we don’t even know if we can overwrite her personhood at all until we try.”{{TAG_01}}",
+  "jp": "〔梨深〕「そもそも人格を上書きできるのかどうかも、やってみないと分からないんだけどね……」\\p;",
+  "ru": "〔Рими〕«Может быть. Но мы даже не знаем, можно ли вообще перезаписать личность, пока не попробуем».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 34
+ },
+ {
+  "id": "script_056:0035",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So even if we did find Seira, we didn’t know if we could actually kill her.{{TAG_01}}",
+  "jp": "星来に会えても、殺せるかどうかは未知数、っていうことか。\\p;",
+  "ru": "Значит, даже найдя Сэйру, мы не знаем, сможем ли её убить.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 35
+ },
+ {
+  "id": "script_056:0036",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Probably best not to be too optimistic, then...{{TAG_01}}",
+  "jp": "楽観的な考えはしない方がよさそう。\\p;",
+  "ru": "Наверное, лучше не питать особых надежд...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 36
+ },
+ {
+  "id": "script_056:0037",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "We weaved our way through the crowds and arrived in front of the station.{{TAG_01}}",
+  "jp": "人混みをかいくぐって、駅前まで到達した。\\p;",
+  "ru": "Мы пробрались сквозь толпу и добрались до станции.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 37
+ },
+ {
+  "id": "script_056:0038",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was as packed as ever.{{TAG_01}}",
+  "jp": "相変わらず駅前はすごい人だ。\\p;",
+  "ru": "Как всегда, народу было полно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 38
+ },
+ {
+  "id": "script_056:0039",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just setting foot near the place was enough to make me want to freak out.{{TAG_01}}",
+  "jp": "ここまで来るだけでうんざりしてしまう。\\p;",
+  "ru": "Одно только приближение к этому месту уже выматывало.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 39
+ },
+ {
+  "id": "script_056:0040",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Hello? Aoi-san?”{{TAG_01}}",
+  "jp": "〔梨深〕「もしもし、蒼井さん？」\\p;",
+  "ru": "〔Рими〕«Алло? Аои-сан?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 40
+ },
+ {
+  "id": "script_056:0041",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Huh? Seira-chan’s there?!”{{TAG_01}}",
+  "jp": "〔梨深〕「え？　星来ちゃんがいたの！？」\\p;",
+  "ru": "〔Рими〕«А? Сэйра-тян там?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 41
+ },
+ {
+  "id": "script_056:0042",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi started shouting loudly into the cell phone she was holding up to her ear.{{TAG_01}}",
+  "jp": "梨深がケータイを耳に添えたまま大声を上げた。\\p;",
+  "ru": "Рими, прижимая телефон к уху, громко закричала.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 42
+ },
+ {
+  "id": "script_056:0043",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The people around her didn’t pay any attention to her, though.{{TAG_01}}",
+  "jp": "周囲の人々は、そんな梨深の声にもまったく注目することはない。\\p;",
+  "ru": "Впрочем, окружающие не обращали на неё никакого внимания.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 43
+ },
+ {
+  "id": "script_056:0044",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "In fact, her loud voice just blended right in with all the other incessant noise.{{TAG_01}}",
+  "jp": "それどころか、梨深の声もすぐに、多くの雑音に埋もれていく。\\p;",
+  "ru": "Более того, её голос тут же тонул в общем гуле.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 44
+ },
+ {
+  "id": "script_056:0045",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Despite that, however, I’d been able to hear what she’d said very clearly.{{TAG_01}}",
+  "jp": "でも僕には、梨深がなにを言ったかははっきり聞こえた。\\p;",
+  "ru": "И всё же я отчётливо слышал, что она сказала.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 45
+ },
+ {
+  "id": "script_056:0046",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Seira was down in the subway.{{TAG_01}}",
+  "jp": "星来が、現れたんだ。\\p;",
+  "ru": "Сэйра объявилась.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 46
+ },
+ {
+  "id": "script_056:0047",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Yua’s hypothesis had turned out to be correct.{{TAG_01}}",
+  "jp": "優愛の調査は正しかったわけだ。\\p;",
+  "ru": "Догадка Юа оказалась верной.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 47
+ },
+ {
+  "id": "script_056:0048",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi ended the call and ran up to where I was waiting for her.{{TAG_01}}",
+  "jp": "ケータイを切った梨深が、立ち止まって待つ僕に駆け寄ってくる。\\p;",
+  "ru": "Рими закончила разговор и подбежала ко мне, ожидавшему на месте.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 48
+ },
+ {
+  "id": "script_056:0049",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Aoi-san, Orihara-san, and Kishimoto-san are all down there fighting Seira-chan!”{{TAG_01}}",
+  "jp": "〔梨深〕「今、下で蒼井さんと折原さんと岸本さんが、星来ちゃんと戦ってるって」\\p;",
+  "ru": "〔Рими〕«Там внизу Аои-сан, Орихара-сан и Кисимото-сан сражаются с Сэйрой-тян!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 49
+ },
+ {
+  "id": "script_056:0050",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“We need to move.”{{TAG_01}}",
+  "jp": "〔拓巳〕「急ごう」\\p;",
+  "ru": "〔Такуми〕«Скорее.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 50
+ },
+ {
+  "id": "script_056:0051",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If all three of them were actually fighting her, surely this was gonna be awesome. I was gonna go down there, and then I’d get to watch a flashy, epic battle straight out of some {{TAG_01}}chuuni{{TAG_02}} anime.{{TAG_03}}",
+  "jp": "あの３人が本気を出したら、それこそ\\c:$W(45);中二病\\c:0;アニメのど派手な戦闘みたいになるはず。\\p;",
+  "ru": "Если те трое взялись всерьёз, будет круто. Спущусь и посмотрю эпичную битву, как из {{TAG_01}}тюни{{TAG_02}}-аниме.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 51
+ },
+ {
+  "id": "script_056:0052",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I went on ahead and ran down the stairs to the ticket gates.{{TAG_01}}",
+  "jp": "僕は先に立って、地下鉄の改札へ向かう階段を駆け下りた。\\p;",
+  "ru": "Я побежал вперёд, вниз по лестнице к турникетам метро.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 52
+ },
+ {
+  "id": "script_056:0053",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "For a second I wondered how we were gonna get through the gates, but Rimi somehow already had tickets for us, so we just used those.{{TAG_01}}",
+  "jp": "改札をどうすり抜けようかと、一瞬考えたけど、梨深がなぜか“すでに切符を持っていた”から、それを使った。\\p;",
+  "ru": "Я на миг задумался, как пройти турникеты, но у Рими откуда-то уже были билеты — мы прошли по ним.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 53
+ },
+ {
+  "id": "script_056:0054",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The platform where Seira had appeared was for a new line that had recently been built; it was the deepest platform in all of Shibuya Station.{{TAG_01}}",
+  "jp": "星来が現れたというホームは、最近になってできた新しい路線のホームだ。そのため、渋谷駅でも一番深いところにある。\\p;",
+  "ru": "Платформа, где появилась Сэйра, — новой линии; она самая глубокая на станции Сибуя.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 54
+ },
+ {
+  "id": "script_056:0055",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I ran down the long, moving escalator all in one burst.{{TAG_01}}",
+  "jp": "そのホームへ続く長いエスカレータを、一気に駆け下りた。\\p;",
+  "ru": "Я одним духом сбежал по длинному эскалатору.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 55
+ },
+ {
+  "id": "script_056:0056",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Aah...!”{{TAG_01}}",
+  "jp": "〔梨深〕「キャッ……！」\\p;",
+  "ru": "〔Рими〕«Кя...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 56
+ },
+ {
+  "id": "script_056:0057",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I heard Rimi scream from behind me.{{TAG_01}}",
+  "jp": "背後で梨深の悲鳴。\\p;",
+  "ru": "Сзади раздался крик Рими.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 57
+ },
+ {
+  "id": "script_056:0058",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And when I turned around...{{TAG_01}}",
+  "jp": "振り返ると――\\p;",
+  "ru": "А когда я обернулся…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 58
+ },
+ {
+  "id": "script_056:0059",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...I was suddenly hit by some huge mass with incredible force.{{TAG_01}}",
+  "jp": "いきなり、なにか大きな塊が、すごい勢いでぶつかってきた。\\p;",
+  "ru": "…в меня на полном ходу врезалось что-то большое.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 59
+ },
+ {
+  "id": "script_056:0060",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "My body shot backward, and I landed flat on the ground.{{TAG_01}}",
+  "jp": "僕はもんどり打って倒れる。\\p;",
+  "ru": "Я кувырком полетел на землю.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 60
+ },
+ {
+  "id": "script_056:0061",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I must’ve hit the back of my head, because I’d very nearly lost consciousness for a second.{{TAG_01}}",
+  "jp": "後頭部を打ったらしく、一瞬、意識が飛びかけた。\\p;",
+  "ru": "Кажется, я ударился затылком — на миг сознание почти отключилось.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 61
+ },
+ {
+  "id": "script_056:0062",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "My vision had gone completely white from the impact.{{TAG_01}}",
+  "jp": "衝撃のせいで、視界は真っ白。\\p;",
+  "ru": "От удара в глазах стало белым-бело.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 62
+ },
+ {
+  "id": "script_056:0063",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Oh god, I can’t breathe...!{{TAG_01}}",
+  "jp": "というか、息ができない……！\\p;",
+  "ru": "…Боже, не могу дышать…!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 63
+ },
+ {
+  "id": "script_056:0064",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Fuck, it hurts...!{{TAG_01}}",
+  "jp": "苦しい……！\\p;",
+  "ru": "Бля, как же больно…!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 64
+ },
+ {
+  "id": "script_056:0065",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Something was pressing down on my face.{{TAG_01}}",
+  "jp": "なにかが、僕の顔面を圧迫している。\\p;",
+  "ru": "Что-то давило мне на лицо.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 65
+ },
+ {
+  "id": "script_056:0066",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was I being attacked?{{TAG_01}}",
+  "jp": "攻撃されたのか？\\p;",
+  "ru": "На меня напали?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 66
+ },
+ {
+  "id": "script_056:0067",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Rimi,</i_block> <i_block>save</i_block> <i_block>me...!</i_block>{{TAG_01}}",
+  "jp": "梨深、助けてくれ……！\\p;",
+  "ru": "<i_block>Рими,</i_block> <i_block>спаси</i_block> <i_block>меня</i_block>…<i_block>!</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 67
+ },
+ {
+  "id": "script_056:0068",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I started to struggle frantically, my arms and legs whipping around every which way.{{TAG_01}}",
+  "jp": "手足をばたつかせる。\\p;",
+  "ru": "Я отчаянно забарахтался, замахал руками и ногами.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 68
+ },
+ {
+  "id": "script_056:0069",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Thank god—at least I could still move them.{{TAG_01}}",
+  "jp": "大丈夫、動かせる。\\p;",
+  "ru": "Слава богу, хотя бы двигаться я могу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 69
+ },
+ {
+  "id": "script_056:0070",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "My mind was gradually becoming less and less foggy.{{TAG_01}}",
+  "jp": "だんだん、意識が明晰になってきた。\\p;",
+  "ru": "В голове постепенно прояснялось.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 70
+ },
+ {
+  "id": "script_056:0071",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But I still couldn’t breathe.{{TAG_01}}",
+  "jp": "でもまだ息ができない……。\\p;",
+  "ru": "Но дышать всё ещё не получалось…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 71
+ },
+ {
+  "id": "script_056:0072",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I tried to speak, but something was pressing down on me, making it so I couldn’t open my mouth.{{TAG_01}}",
+  "jp": "声を上げようとしても、なにかが押し付けられていて、口を開けられない。\\p;",
+  "ru": "Я пытался закричать, но что-то прижималось к лицу, не давая открыть рот.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 72
+ },
+ {
+  "id": "script_056:0073",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Whatever it was, it felt very squishy... and warm, too.{{TAG_01}}",
+  "jp": "そのなにかは、やけに弾力があり、それに温かい。\\p;",
+  "ru": "Это что-то было мягким… и тёплым.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 73
+ },
+ {
+  "id": "script_056:0074",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I tried to reach out so I could somehow relieve the pressure on my face.{{TAG_01}}",
+  "jp": "なんとか、顔を圧迫しているそれをどかそうと、手を伸ばす。\\p;",
+  "ru": "Я протянул руку, пытаясь убрать то, что давило на лицо.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 74
+ },
+ {
+  "id": "script_056:0075",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Wah...”{{TAG_01}}",
+  "jp": "〔梨深〕「あうっ……」\\p;",
+  "ru": "〔Рими〕«Ау…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 75
+ },
+ {
+  "id": "script_056:0076",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Huh? Was that Rimi’s voice?{{TAG_01}}",
+  "jp": "ん？　梨深の声？\\p;",
+  "ru": "А? Это голос Рими?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 76
+ },
+ {
+  "id": "script_056:0077",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As I continued trying to investigate with my hands, it became clear that someone’s clothed body was right on top of me.{{TAG_01}}",
+  "jp": "なおも手で探ってみると、それは明らかに、服を着た人の身体だった。\\p;",
+  "ru": "Я продолжал шарить руками и понял: это было чьё-то тело в одежде.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 77
+ },
+ {
+  "id": "script_056:0078",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Wait... Was <i_block>Rimi</i_block> on top of me?{{TAG_01}}",
+  "jp": "まさか梨深か？\\p;",
+  "ru": "Неужели… это <i_block>Рими</i_block>?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 78
+ },
+ {
+  "id": "script_056:0079",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "My vision finally returned to me.{{TAG_01}}",
+  "jp": "視界がようやく戻ってきた。\\p;",
+  "ru": "Зрение наконец вернулось.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 79
+ },
+ {
+  "id": "script_056:0080",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>God,</i_block> <i_block>this</i_block> <i_block>hurts...!</i_block> <i_block>Hurry</i_block> <i_block>up</i_block> <i_block>and</i_block> <i_block>get</i_block> <i_block>off</i_block> <i_block>of</i_block> <i_block>me...!</i_block>{{TAG_01}}",
+  "jp": "苦しい。早くどいてくれ。\\p;",
+  "ru": "<i_block>Боже,</i_block> <i_block>как</i_block> <i_block>же</i_block> <i_block>больно...!</i_block> <i_block>Давай</i_block> <i_block>быстро</i_block> <i_block>уже</i_block> <i_block>слезай</i_block> <i_block>же</i_block> <i_block>с</i_block> <i_block>меня...!</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 80
+ },
+ {
+  "id": "script_056:0081",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I was gonna suffocate.{{TAG_01}}",
+  "jp": "窒息してしまう。\\p;",
+  "ru": "Я сейчас задохнусь.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 81
+ },
+ {
+  "id": "script_056:0082",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What the hell was happening?!{{TAG_01}}",
+  "jp": "いったい、どうなってるんだ！？\\p;",
+  "ru": "Какого чёрта вообще происходит?!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 82
+ },
+ {
+  "id": "script_056:0083",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I opened my eyes.{{TAG_01}}",
+  "jp": "僕は目を開いた。\\p;",
+  "ru": "Я открыл глаза.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 83
+ },
+ {
+  "id": "script_056:0084",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“—?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「……！？」\\p;",
+  "ru": "〔Такуми〕«…?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 84
+ },
+ {
+  "id": "script_056:0085",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Th-The hell was I looking at?!{{TAG_01}}",
+  "jp": "な、なんぞこれ！？\\p;",
+  "ru": "Ч-что это такое?!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 85
+ },
+ {
+  "id": "script_056:0086",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "How I was seeing what I was seeing was a total mystery to me.{{TAG_01}}",
+  "jp": "それは、不思議な光景だった。\\p;",
+  "ru": "То, что я видел, было полной загадкой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 86
+ },
+ {
+  "id": "script_056:0087",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As for what it was, specifically...{{TAG_01}}",
+  "jp": "見えるものと言えば。\\p;",
+  "ru": "А именно...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 87
+ },
+ {
+  "id": "script_056:0088",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi’s face.{{TAG_01}}",
+  "jp": "梨深の顔。\\p;",
+  "ru": "Лицо Рими.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 88
+ },
+ {
+  "id": "script_056:0089",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi’s chest.{{TAG_01}}",
+  "jp": "梨深の胸。\\p;",
+  "ru": "Грудь Рими.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 89
+ },
+ {
+  "id": "script_056:0090",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi’s skirt.{{TAG_01}}",
+  "jp": "梨深のスカート。\\p;",
+  "ru": "Юбка Рими.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 90
+ },
+ {
+  "id": "script_056:0091",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And Rimi’s... panties...!{{TAG_01}}",
+  "jp": "梨深の……パンツ。\\p;",
+  "ru": "А ещё... трусики Рими...!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 91
+ },
+ {
+  "id": "script_056:0092",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I was looking up at all of it from beneath her.{{TAG_01}}",
+  "jp": "それらすべてを、“下から”見上げていた。\\p;",
+  "ru": "Я смотрел на всё это снизу вверх.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 92
+ },
+ {
+  "id": "script_056:0093",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was my first time ever seeing a girl from an angle like that.{{TAG_01}}",
+  "jp": "こんなアングルは、初めてだ。\\p;",
+  "ru": "Такой ракурс — впервые в жизни.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 93
+ },
+ {
+  "id": "script_056:0094",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d never seen anything like it.{{TAG_01}}",
+  "jp": "いまだかつて、見たことがない。\\p;",
+  "ru": "Ничего подобного я никогда не видел.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 94
+ },
+ {
+  "id": "script_056:0095",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Ow, ow, owww...”{{TAG_01}}",
+  "jp": "〔梨深〕「いたた……」\\p;",
+  "ru": "〔Рими〕«Ой, ай, ой-ой...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 95
+ },
+ {
+  "id": "script_056:0096",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi was too busy grimacing to pay any attention to me.{{TAG_01}}",
+  "jp": "梨深は僕を見向きもせず、顔をしかめている。\\p;",
+  "ru": "Рими, морщась от боли, не обращала на меня внимания.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 96
+ },
+ {
+  "id": "script_056:0097",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She was massaging the top of her head. She must’ve hit it.{{TAG_01}}",
+  "jp": "頭を打ったみたいで、しきりに頭頂部をさすっていた。\\p;",
+  "ru": "Она всё тёрла макушку. Видимо, стукнулась.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 97
+ },
+ {
+  "id": "script_056:0098",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Oh. Now it made sense.{{TAG_01}}",
+  "jp": "ああ、そっか。\\p;",
+  "ru": "Ах, вот оно что.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 98
+ },
+ {
+  "id": "script_056:0099",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I understood everything now.{{TAG_01}}",
+  "jp": "分かったぞ。\\p;",
+  "ru": "Теперь мне всё стало ясно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 99
+ },
+ {
+  "id": "script_056:0100",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The thing that had been pressed against my face this entire time... was Rimi’s crotch.{{TAG_01}}",
+  "jp": "僕の顔面に押し付けられているのは、梨深の股間だったんだ。\\p;",
+  "ru": "То, что упиралось мне в лицо всё это время... было промежностью Рими.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 100
+ },
+ {
+  "id": "script_056:0101",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "No wonder why it felt oddly... humid in here. Ahahahaha. Ehehehehehe.{{TAG_01}}",
+  "jp": "どうりで、ちょっとムレムレなわけだよ。あはははは。うふふふふ。\\p;",
+  "ru": "То-то там было так... душно. Ахахахаха. Уфуфуфу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 101
+ },
+ {
+  "id": "script_056:0102",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...{{TAG_01}}",
+  "jp": "…………。\\p;",
+  "ru": "…………{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 102
+ },
+ {
+  "id": "script_056:0103",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...{{TAG_01}}",
+  "jp": "……………………。\\p;",
+  "ru": "……………………{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 103
+ },
+ {
+  "id": "script_056:0104",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>...Phew.</i_block>{{TAG_01}}",
+  "jp": "……ふぅ。\\p;",
+  "ru": "…<i_block>Уф.</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 104
+ },
+ {
+  "id": "script_056:0105",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The amount of time I could hold my breath for was reaching its limit.{{TAG_01}}",
+  "jp": "息苦しさは限界に達しつつあった。\\p;",
+  "ru": "Удушье уже подступало к пределу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 105
+ },
+ {
+  "id": "script_056:0106",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I frantically tapped her waist with my hand.{{TAG_01}}",
+  "jp": "僕は手で、梨深の腰あたりをタップする。\\p;",
+  "ru": "Я в панике застучал рукой по её боку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 106
+ },
+ {
+  "id": "script_056:0107",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>How</i_block> <i_block>long...</i_block> <i_block>do</i_block> <i_block>you</i_block> <i_block>plan</i_block> <i_block>to...</i_block> <i_block>stay</i_block> <i_block>on</i_block> <i_block>top</i_block> <i_block>of</i_block> <i_block>me...</i_block> <i_block>you</i_block> <i_block>dumb</i_block> <i_block>slut...?!</i_block>{{TAG_01}}",
+  "jp": "いつまで、乗ってるんだ、このビッチめ……！\\p;",
+  "ru": "<i_block>Сколько</i_block> <i_block>ещё</i_block> <i_block>ты</i_block> <i_block>будешь</i_block> <i_block>на</i_block> <i_block>мне</i_block> <i_block>сидеть...!</i_block> <i_block>Ты</i_block> <i_block>ж</i_block> <i_block>тупая</i_block> <i_block>блядь...!</i_block> <i_block>Да</i_block> <i_block>ну</i_block> <i_block>же...!</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 107
+ },
+ {
+  "id": "script_056:0108",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>I’m</i_block> <i_block>gonna</i_block> <i_block>die...!</i_block>{{TAG_01}}",
+  "jp": "死んじゃうだろ……！\\p;",
+  "ru": "<i_block>Я</i_block> <i_block>же</i_block> <i_block>сдохну...!</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 108
+ },
+ {
+  "id": "script_056:0109",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Who’s... tapping me? That tickles!”{{TAG_01}}",
+  "jp": "〔梨深〕「この手、なんなの……？　くすぐったい……」\\p;",
+  "ru": "〔Рими〕«Чья это рука...? Щекотно же...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 109
+ },
+ {
+  "id": "script_056:0110",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As she brushed my hand away, Rimi looked down—and therefore, at me.{{TAG_01}}",
+  "jp": "僕の手を払いのけつつ、梨深が下を――つまり僕を見た。\\p;",
+  "ru": "Оттолкнув мою руку, Рими глянула вниз — то есть на меня.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 110
+ },
+ {
+  "id": "script_056:0111",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“...”{{TAG_01}}",
+  "jp": "〔梨深〕「…………」\\p;",
+  "ru": "〔Рими〕«…………»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 111
+ },
+ {
+  "id": "script_056:0112",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Our eyes met.{{TAG_01}}",
+  "jp": "目が合った。\\p;",
+  "ru": "Наши взгляды встретились.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 112
+ },
+ {
+  "id": "script_056:0113",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Huh? Wh—?! Taku?!”{{TAG_01}}",
+  "jp": "〔梨深〕「え？　あ、タク……！？」\\p;",
+  "ru": "〔Рими〕«Э? А, Таку...!?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 113
+ },
+ {
+  "id": "script_056:0114",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Am I on top of you?!”{{TAG_01}}",
+  "jp": "〔梨深〕「もしかしてあたし、タクを踏んでるの！？」\\p;",
+  "ru": "〔Рими〕«Я что, стою на тебе?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 114
+ },
+ {
+  "id": "script_056:0115",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Aaaahh! I’m getting off, I’m getting off!”{{TAG_01}}",
+  "jp": "〔梨深〕「あわわ、す、すぐどくから！」\\p;",
+  "ru": "〔Рими〕«А-а-а! Слезаю, слезаю!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 115
+ },
+ {
+  "id": "script_056:0116",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi finally got off of me.{{TAG_01}}",
+  "jp": "ようやく梨深が僕の上からどいてくれた。\\p;",
+  "ru": "Наконец Рими слезла с меня.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 116
+ },
+ {
+  "id": "script_056:0117",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The intense pressure on my face disappeared, and I desperately gasped for air.{{TAG_01}}",
+  "jp": "顔面の圧迫感が消え、僕は必死で空気を吸い込む。\\p;",
+  "ru": "Давление на лицо исчезло, и я жадно глотал воздух.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 117
+ },
+ {
+  "id": "script_056:0118",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“*gasp*...! Huff, huff... huff...! *hack*...!”{{TAG_01}}",
+  "jp": "〔拓巳〕「はぁ、はぁ、はふぅ、ぜひぃ……」\\p;",
+  "ru": "〔Такуми〕«Хаа, хаа, хафу... кхе-кхе...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 118
+ },
+ {
+  "id": "script_056:0119",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d genuinely thought I was gonna die.{{TAG_01}}",
+  "jp": "本気で、死ぬかと思った。\\p;",
+  "ru": "Я и правда думал, что умру.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 119
+ },
+ {
+  "id": "script_056:0120",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Then again, literally drowning in poon probably wouldn’t have been the worst way to go. Fuhihi.{{TAG_01}}",
+  "jp": "まあ、あれで死ねたら、ある意味で本望なのかもしれないけどね。ふひひ。\\p;",
+  "ru": "Впрочем, утонуть в писе — не самый плохой способ умереть. Фухихи.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 120
+ },
+ {
+  "id": "script_056:0121",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“I’m so sorry, Taku!”{{TAG_01}}",
+  "jp": "〔梨深〕「タク、ごめん……」\\p;",
+  "ru": "〔Рими〕«Таку, прости…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 121
+ },
+ {
+  "id": "script_056:0122",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi bowed her head apologetically. Her face was beet red.{{TAG_01}}",
+  "jp": "梨深は顔を真っ赤にしながら、頭を下げる。\\p;",
+  "ru": "Рими виновато опустила голову. Лицо у неё пылало, как свёкла.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 122
+ },
+ {
+  "id": "script_056:0123",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“I lost my footing when I was getting off the escalator...”{{TAG_01}}",
+  "jp": "〔梨深〕「エスカレータで、足を踏み外しちゃって……」\\p;",
+  "ru": "〔Рими〕«Я оступилась, когда с эскалатора сходила…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 123
+ },
+ {
+  "id": "script_056:0124",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“What, are you trying to be the clumsy one now?! {{TAG_01}}FOAD{{TAG_02}}!”{{TAG_03}}",
+  "jp": "〔拓巳〕「ドジっ娘のつもりか、\\c:$W(45);氏ね\\c:0;！」\\p;",
+  "ru": "〔Такуми〕«Чё, теперь изображаешь неуклюжую?! {{TAG_01}}Сдохни{{TAG_02}}!»{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 124
+ },
+ {
+  "id": "script_056:0125",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Honestly, I was just whining for the sake of it. I wasn’t really all that upset.{{TAG_01}}",
+  "jp": "それは形ばかりの文句だ。\\p;",
+  "ru": "Честно, я просто ныл для вида. Не то чтобы я прям расстроился.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 125
+ },
+ {
+  "id": "script_056:0126",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Now that the danger had passed, I could finally admit it:{{TAG_01}}",
+  "jp": "助かった今なら言える。\\p;",
+  "ru": "Теперь, когда опасность миновала, я мог наконец признаться:{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 126
+ },
+ {
+  "id": "script_056:0127",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Good</i_block> <i_block>work,</i_block> <i_block>Rimi.</i_block> <i_block>Now</i_block> <i_block>more.</i_block> <i_block>MOAR!</i_block> {{TAG_01}}<i_block>Lel</i_block>{{TAG_02}}{{TAG_03}}",
+  "jp": "梨深いいぞもっとやれ\\c:$W(45);ｗ\\c:0;\\p;",
+  "ru": "<i_block>Молодец,</i_block> <i_block>Рими!</i_block> <i_block>Давай</i_block> <i_block>ещё,</i_block> <i_block>ещё,</i_block> <i_block>ЕЩЁ!</i_block> {{TAG_01}}<i_block>Ахах</i_block>{{TAG_02}}{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 127
+ },
+ {
+  "id": "script_056:0128",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“W-Well, thanks to you using me as a pillow, you saved yourself from getting hurt...”{{TAG_01}}",
+  "jp": "〔拓巳〕「ま、まあ、僕がクッションになってあげたおかげで、梨深はケガひとつ、ないわけだから」\\p;",
+  "ru": "〔Такуми〕«Н-ну, благодаря тому, что я стал тебе подушкой, ты отделалась без единой царапины…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 128
+ },
+ {
+  "id": "script_056:0129",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Th-The least you could do is thank me...”{{TAG_01}}",
+  "jp": "〔拓巳〕「す、少しは、感謝してくれよ……」\\p;",
+  "ru": "〔Такуми〕«Х-хоть бы спасибо сказала…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 129
+ },
+ {
+  "id": "script_056:0130",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“I’m really sorry...”{{TAG_01}}",
+  "jp": "〔梨深〕「ゴメン」\\p;",
+  "ru": "〔Рими〕«Прости»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 130
+ },
+ {
+  "id": "script_056:0131",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“I’ve done nothing but cause problems for you this whole time, haven’t I...?”{{TAG_01}}",
+  "jp": "〔梨深〕「あたし、タクに迷惑かけてばっかりだね」\\p;",
+  "ru": "〔Рими〕«Я тебе всё время только проблемы создаю, да…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 131
+ },
+ {
+  "id": "script_056:0132",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Oh boy, she was going all expresso depresso again. She was just getting worse and worse at this point.{{TAG_01}}",
+  "jp": "梨深のヤツ、だんだんしょんぼりしてきてるぞ。\\p;",
+  "ru": "Ох, опять она раскисла. Дальше — хуже.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 132
+ },
+ {
+  "id": "script_056:0133",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...For the record, you smelled really good.”{{TAG_01}}",
+  "jp": "〔拓巳〕「……梨深は、良い匂いだったよ」\\p;",
+  "ru": "〔Такуми〕«…К слову, от тебя очень приятно пахло.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 133
+ },
+ {
+  "id": "script_056:0134",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Wh—?!”{{TAG_01}}",
+  "jp": "〔梨深〕「な……！」\\p;",
+  "ru": "〔Рими〕«Что…?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 134
+ },
+ {
+  "id": "script_056:0135",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Taku...! How could you just say something like that?! I’m gonna get youuuuu...!”{{TAG_01}}",
+  "jp": "〔梨深〕「タクぅ！　よくもそんな、スケベなことを〜〜！」\\p;",
+  "ru": "〔Рими〕«Такуу! Ну как можно говорить такие пошлости!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 135
+ },
+ {
+  "id": "script_056:0136",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Suddenly, before I could even react, Rimi had me in a sleeper hold!{{TAG_01}}",
+  "jp": "いきなりスリーパーホールドをかましてきた！\\p;",
+  "ru": "Внезапно, не успев среагировать, я оказался в удушающем захвате Рими!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 136
+ },
+ {
+  "id": "script_056:0137",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Wh-Wh— Don’t...! Ghkkkh...!”{{TAG_01}}",
+  "jp": "〔拓巳〕「ちょ、おまっ……ぐるじ……！」\\p;",
+  "ru": "〔Такуми〕«П-погодь, ты чё…! Кхх…х…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 137
+ },
+ {
+  "id": "script_056:0138",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Now’s not... the time for this...!”{{TAG_01}}",
+  "jp": "〔拓巳〕「今は、ごんな、こと、じでる場合じゃ、ないだろ……！」\\p;",
+  "ru": "〔Такуми〕«Щас не… время… такой хернёй… страдать…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 138
+ },
+ {
+  "id": "script_056:0139",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Oh, shoot! You’re right!”{{TAG_01}}",
+  "jp": "〔梨深〕「あ、そうだった！」\\p;",
+  "ru": "〔Рими〕«Ой, точно!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 139
+ },
+ {
+  "id": "script_056:0140",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi released her stranglehold on me and summoned her {{TAG_01}}DI-sword{{TAG_02}}.{{TAG_03}}",
+  "jp": "梨深は絞め技を解くと、\\c:$W(45);ディソード\\c:0;を出現させた。\\p;",
+  "ru": "Рими разжала хватку и призвала свой {{TAG_01}}ДИ-меч{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 140
+ },
+ {
+  "id": "script_056:0141",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Taku, you stay behind and keep an eye out. I’ll go on ahead.”{{TAG_01}}",
+  "jp": "〔梨深〕「タクは離れて様子を見てて。あたしは先に行くから」\\p;",
+  "ru": "〔Рими〕«Таку, оставайся сзади и смотри в оба. Я пойду вперёд.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 141
+ },
+ {
+  "id": "script_056:0142",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And with that, she left me behind as she sped toward the platform.{{TAG_01}}",
+  "jp": "僕を置いて、さっさとホームの方へと向かっていった。\\p;",
+  "ru": "И, оставив меня, она быстро направилась к платформе.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 142
+ },
+ {
+  "id": "script_056:0143",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There was a crowd of people gathered around the corridor on that side.{{TAG_01}}",
+  "jp": "そっちの通路には、人だかりができている。\\p;",
+  "ru": "В том конце коридора собралась толпа.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 143
+ },
+ {
+  "id": "script_056:0144",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Everyone was looking at the platform anxiously.{{TAG_01}}",
+  "jp": "誰もが、不安げな表情でホームの方を見ていた。\\p;",
+  "ru": "Все тревожно смотрели в сторону платформы.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 144
+ },
+ {
+  "id": "script_056:0145",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The battle was starting...!{{TAG_01}}",
+  "jp": "戦いが、始まっている……！\\p;",
+  "ru": "Битва начинается…!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 145
+ },
+ {
+  "id": "script_056:0146",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I made my way through the crowd and emerged on the platform.{{TAG_01}}",
+  "jp": "人混みをかき分けつつ、ホームに出た。\\p;",
+  "ru": "Я пробрался сквозь толпу и выбрался на платформу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 146
+ },
+ {
+  "id": "script_056:0147",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...!”{{TAG_01}}",
+  "jp": "〔拓巳〕「……！」\\p;",
+  "ru": "〔Такуми〕«…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 147
+ },
+ {
+  "id": "script_056:0148",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was Seira! She really was down here!{{TAG_01}}",
+  "jp": "星来だ！　ホントに星来が現れている。\\p;",
+  "ru": "Это Сэйра! Она и правда здесь!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 148
+ },
+ {
+  "id": "script_056:0149",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She was currently facing Rimi.{{TAG_01}}",
+  "jp": "今、星来は梨深と対峙していた。\\p;",
+  "ru": "Сейчас Сэйра стояла напротив Рими.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 149
+ },
+ {
+  "id": "script_056:0150",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi had already realbooted her {{TAG_01}}DI-sword{{TAG_02}} and was ready to throw down.{{TAG_03}}",
+  "jp": "梨深は\\c:$W(45);ディソード\\c:0;をリアルブートして、すでに臨戦態勢。\\p;",
+  "ru": "Рими уже реализовала {{TAG_01}}ДИ-меч{{TAG_02}} и была готова к бою.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 150
+ },
+ {
+  "id": "script_056:0151",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Where were Sena, Kozupii, and Ayase?{{TAG_01}}",
+  "jp": "セナとこずぴぃとあやせは――？\\p;",
+  "ru": "А где Сэна, Кодзупи и Аясэ?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 151
+ },
+ {
+  "id": "script_056:0152",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I looked around the platform.{{TAG_01}}",
+  "jp": "ホームを見回す。\\p;",
+  "ru": "Я осмотрелся на платформе.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 152
+ },
+ {
+  "id": "script_056:0153",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There they were! They were spread out all over the place: Sena was hunched down, Kozupii was hiding behind a pillar, and Ayase was slumped over on the ground.{{TAG_01}}",
+  "jp": "それぞれ離れた場所で、セナはしゃがみ込み、こずぴぃは柱の陰に隠れ、あやせはへたり込んでいる。\\p;",
+  "ru": "Вот они! Они были в разных местах: Сэна присела, Кодзупи спряталась за колонной, а Аясэ осела на землю.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 153
+ },
+ {
+  "id": "script_056:0154",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "All three of their clothes had been torn to shreds—so much so that I could almost see their underwear.{{TAG_01}}",
+  "jp": "３人とも、着ている服がビリビリに切り裂かれ、下着が見えそう。\\p;",
+  "ru": "Одежда у всех троих была изорвана в клочья — того и гляди бельё увидишь.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 154
+ },
+ {
+  "id": "script_056:0155",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Had they been hit by Seira’s invisible attacks?{{TAG_01}}",
+  "jp": "星来の“見えない攻撃”にやられたのか……。\\p;",
+  "ru": "Неужели их задело «невидимой атакой» Сэйры?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 155
+ },
+ {
+  "id": "script_056:0156",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With this many people around, there was no way they could’ve fought her at full strength in their current state. Sure, they might’ve all been insane in their own right, but they at least had the minimum amount of decency a girl should’ve had to not go parading around half-naked.{{TAG_01}}",
+  "jp": "この人の多さじゃ、あんな状態にされてまともに戦えるわけもないよな。３人とも変人とは言え、女子としての最低限の恥じらいは持ち合わせているらしい。\\p;",
+  "ru": "При таком скоплении народа они не смогут драться с ней в полную силу в таком виде. Все трое, конечно, чудачки, но минимальное женское приличие у них, похоже, всё же есть.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 156
+ },
+ {
+  "id": "script_056:0157",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And on that note, it was time for me to get a nice eyeful...{{TAG_01}}",
+  "jp": "というわけでしばし視姦してみた。\\p;",
+  "ru": "И, воспользовавшись моментом, я как следует поглазел…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 157
+ },
+ {
+  "id": "script_056:0158",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Wait, no, this wasn’t the time for that!{{TAG_01}}",
+  "jp": "って、そんなことしてる場合じゃないだろ！\\p;",
+  "ru": "Стой, нет, не время для этого!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 158
+ },
+ {
+  "id": "script_056:0159",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Chill</i_block> <i_block>out!</i_block> <i_block>Just</i_block> <i_block>chill</i_block> <i_block>out,</i_block> <i_block>Takumi!</i_block>{{TAG_01}}",
+  "jp": "自重しろ！　自重しろ僕！\\p;",
+  "ru": "<i_block>Возьми</i_block> <i_block>себя</i_block> <i_block>в руки!</i_block> <i_block>Возьми</i_block> <i_block>себя</i_block> <i_block>в руки, Такуми!</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 159
+ },
+ {
+  "id": "script_056:0160",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I shook my head violently to expel those thoughts from my mind.{{TAG_01}}",
+  "jp": "頭を激しく振って、気持ちを切り替えた。\\p;",
+  "ru": "Я яростно тряхнул головой, выкидывая эти мысли из башки.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 160
+ },
+ {
+  "id": "script_056:0161",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi and Seira had been in this standoff for what felt like forever now.{{TAG_01}}",
+  "jp": "梨深と星来は、さっきから向かい合ったまま動かない。\\p;",
+  "ru": "Рими и Сэйра стояли друг напротив друга, кажется, уже целую вечность.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 161
+ },
+ {
+  "id": "script_056:0162",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Neither one of them had moved. Seira was just staying right where she was...{{TAG_01}}",
+  "jp": "星来はただその場にたたずんでいるだけだけど。\\p;",
+  "ru": "Ни одна из них не двигалась. Сэйра просто стояла на месте…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 162
+ },
+ {
+  "id": "script_056:0163",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...and Rimi was doing the exact same thing.{{TAG_01}}",
+  "jp": "梨深は、迂闊に動けない、っていう感じだ。\\p;",
+  "ru": "…и Рими делала точно то же самое.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 163
+ },
+ {
+  "id": "script_056:0164",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It seemed to me that the reason Rimi hadn’t moved was because she didn’t want to do anything careless; if she made a single wrong move, she would’ve ended up just like Sena and the rest.{{TAG_01}}",
+  "jp": "下手に仕掛ければ、セナたちの二の舞。\\p;",
+  "ru": "Похоже, Рими не двигалась потому, что не хотела делать что-то опрометчивое: одно неверное движение — и она кончит так же, как Сэна и остальные.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 164
+ },
+ {
+  "id": "script_056:0165",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But at the same time, if she just stayed right where she was and did nothing, Seira was going to get away again...{{TAG_01}}",
+  "jp": "かといって、このまま動かずにいればまた逃げられてしまう。\\p;",
+  "ru": "Но с другой стороны, если она так и будет стоять и ничего не делать, Сэйра снова сбежит…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 165
+ },
+ {
+  "id": "script_056:0166",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What about me? Was there anything I could do...?{{TAG_01}}",
+  "jp": "僕に、なにかできることはないのか……。\\p;",
+  "ru": "А я? Могу ли я хоть что-нибудь сделать…?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 166
+ },
+ {
+  "id": "script_056:0167",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I looked down at my hands.{{TAG_01}}",
+  "jp": "自分の掌を見つめてみる。\\p;",
+  "ru": "Я посмотрел на свои ладони.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 167
+ },
+ {
+  "id": "script_056:0168",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Who was I kidding?{{TAG_01}}",
+  "jp": "無理だ……。\\p;",
+  "ru": "…Кого я обманываю?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 168
+ },
+ {
+  "id": "script_056:0169",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I had lost my powers.{{TAG_01}}",
+  "jp": "\\c:$W(45);ギガロマニアックス\\c:0;としての力は失われてしまった。\\p;",
+  "ru": "Сил Гигаломаньяка я лишился.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 169
+ },
+ {
+  "id": "script_056:0170",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "They had basically been IRL {{TAG_01}}cheat{{TAG_02}} codes, but I couldn’t use them anymore.{{TAG_03}}",
+  "jp": "僕にはもう、あの\\c:$W(45);チート\\c:0;並みの力は使えない。\\p;",
+  "ru": "По сути, они были {{TAG_01}}читерскими кодами{{TAG_02}} в реальной жизни, но пользоваться ими я больше не мог.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 170
+ },
+ {
+  "id": "script_056:0171",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So if I was to jump into the fray to try and help, I would only get in Rimi’s way.{{TAG_01}}",
+  "jp": "だから、今ここで飛び出していっても、梨深の邪魔になるだけだ。\\p;",
+  "ru": "Так что если я сейчас влезу в драку, то только помешаю Рими.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 171
+ },
+ {
+  "id": "script_056:0172",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What about Yua and Nanami?{{TAG_01}}",
+  "jp": "優愛と七海は、どうしているんだろう？\\p;",
+  "ru": "А как же Юа и Нанами?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 172
+ },
+ {
+  "id": "script_056:0173",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Were they also on their way here?{{TAG_01}}",
+  "jp": "あのふたりもここに向かっているのかな。\\p;",
+  "ru": "Они тоже сюда направляются?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 173
+ },
+ {
+  "id": "script_056:0174",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If so, then counting Rimi, we would’ve had three people to take on Seira.{{TAG_01}}",
+  "jp": "そうすれば梨深に加えて３人になる。\\p;",
+  "ru": "Если так, то вместе с Рими нас было бы трое против Сэйры.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 174
+ },
+ {
+  "id": "script_056:0175",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...But what did it matter?{{TAG_01}}",
+  "jp": "……３人になったから、どうだって言うんだ？\\p;",
+  "ru": "…И что с того, что трое?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 175
+ },
+ {
+  "id": "script_056:0176",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena, Kozupii, and Ayase had all fought her together, but even though it had been a blatant 3v1, they had all been swatted like flies.{{TAG_01}}",
+  "jp": "セナとこずぴぃとあやせの３人が軽くあしらわれたのに。\\p;",
+  "ru": "Сэна, Кодзупи и Аясэ нападали на неё втроём, но их всех размазали, как мух.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 176
+ },
+ {
+  "id": "script_056:0177",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I doubted that the new three were going to fare any better, especially considering the fact that Yua and Nanami were both far less experienced {{TAG_01}}Gigalomaniacs{{TAG_02}}.{{TAG_03}}",
+  "jp": "その３人より、\\c:$W(45);ギガロマニアックス\\c:0;としての経験がずっと劣る優愛や七海が加わったところで、星来を殺せるとは思えない。\\p;",
+  "ru": "Даже если к ним добавятся Юа и Нанами, куда менее опытные как {{TAG_01}}Гигаломаньяки{{TAG_02}}, убить Сэйру всё равно не выйдет.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 177
+ },
+ {
+  "id": "script_056:0178",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“...”{{TAG_01}}",
+  "jp": "〔梨深〕「…………」\\p;",
+  "ru": "〔Рими〕«…………»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 178
+ },
+ {
+  "id": "script_056:0179",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...!”{{TAG_01}}",
+  "jp": "〔拓巳〕「あ……」\\p;",
+  "ru": "〔Такуми〕«А…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 179
+ },
+ {
+  "id": "script_056:0180",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That was when I noticed something.{{TAG_01}}",
+  "jp": "ふと気付いた。\\p;",
+  "ru": "Тут я кое-что заметил.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 180
+ },
+ {
+  "id": "script_056:0181",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The glass lines on Rimi’s {{TAG_01}}DI-sword{{TAG_02}}...{{TAG_03}}",
+  "jp": "梨深の\\c:$W(45);ディソード\\c:0;のガラスライン。\\p;",
+  "ru": "{{TAG_01}}Стеклянные линии{{TAG_02}} Ди-меча Рими…{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 181
+ },
+ {
+  "id": "script_056:0182",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There was a new red glow on them that was flickering violently.{{TAG_01}}",
+  "jp": "その赤い輝きが、激しく明滅している。\\p;",
+  "ru": "На них появилось новое красное свечение, яростно мерцающее.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 182
+ },
+ {
+  "id": "script_056:0183",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "No... it wasn’t just Rimi’s...!{{TAG_01}}",
+  "jp": "いや……梨深だけじゃない！\\p;",
+  "ru": "Нет… не только у Рими…!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 183
+ },
+ {
+  "id": "script_056:0184",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The {{TAG_01}}DI-swords{{TAG_02}} that Sena and the others were holding were flickering as well.{{TAG_03}}",
+  "jp": "へたり込んでいたセナたちが握りしめている\\c:$W(45);ディソード\\c:0;も、同じように明滅していた。\\p;",
+  "ru": "{{TAG_01}}Ди-мечи{{TAG_02}}, которые держали Сэна и остальные, тоже мерцали.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 184
+ },
+ {
+  "id": "script_056:0185",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "They were setting up the delusion synchro that Rimi had been telling me about earlier! The one where they were gonna overwrite Seira’s personhood!{{TAG_01}}",
+  "jp": "さっき話してた、星来の人格を乗っ取る妄想シンクロを仕掛けるつもりだ！\\p;",
+  "ru": "Они собираются запустить ту самую синхронизацию иллюзий, о которой говорила Рими! Ту, что перепишет личность Сэйры!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 185
+ },
+ {
+  "id": "script_056:0186",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Suddenly, in a single instant, it felt as though a burst of static had flashed across my vision.{{TAG_01}}",
+  "jp": "一瞬、視界にノイズが走ったかのような感覚があった。\\p;",
+  "ru": "Внезапно на миг мне показалось, будто по зрению пробежал шум.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 186
+ },
+ {
+  "id": "script_056:0187",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A slight sense of dizziness hit me.{{TAG_01}}",
+  "jp": "わずかな目眩を覚える。\\p;",
+  "ru": "Меня слегка замутило.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 187
+ },
+ {
+  "id": "script_056:0188",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "My legs wobbled unsteadily.{{TAG_01}}",
+  "jp": "足下がフワフワしているような。\\p;",
+  "ru": "Ноги стали ватными.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 188
+ },
+ {
+  "id": "script_056:0189",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I rubbed my eyes.{{TAG_01}}",
+  "jp": "目を擦った。\\p;",
+  "ru": "Я потёр глаза.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 189
+ },
+ {
+  "id": "script_056:0190",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi looked... blurry.{{TAG_01}}",
+  "jp": "梨深の姿が、ぼやけていた。\\p;",
+  "ru": "Рими выглядела… размытой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 190
+ },
+ {
+  "id": "script_056:0191",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was she disappearing?!{{TAG_01}}",
+  "jp": "消えかけている……！？\\p;",
+  "ru": "Она что, исчезает?!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 191
+ },
+ {
+  "id": "script_056:0192",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But why would that happen?{{TAG_01}}",
+  "jp": "なんで？\\p;",
+  "ru": "Но с чего бы?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 192
+ },
+ {
+  "id": "script_056:0193",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Did that mean she was the delusion instead?{{TAG_01}}",
+  "jp": "梨深の方が、妄想だったとでも言うの？\\p;",
+  "ru": "Выходит, иллюзией была именно Рими?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 193
+ },
+ {
+  "id": "script_056:0194",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Or was this just what a delusion synchro looked like?{{TAG_01}}",
+  "jp": "あるいは、僕は今、妄想シンクロを視覚的に捉えているのか？\\p;",
+  "ru": "Или так и выглядит синхронизация иллюзий?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 194
+ },
+ {
+  "id": "script_056:0195",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As these thoughts ran through my head, Rimi still refused to move an inch.{{TAG_01}}",
+  "jp": "相変わらず梨深は一歩も動かない。\\p;",
+  "ru": "Пока я думал обо всём этом, Рими так и не сдвинулась с места.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 195
+ },
+ {
+  "id": "script_056:0196",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But it wasn’t just her anymore.{{TAG_01}}",
+  "jp": "梨深だけじゃない。\\p;",
+  "ru": "Но теперь дело было не только в ней.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 196
+ },
+ {
+  "id": "script_056:0197",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena... the others...{{TAG_01}}",
+  "jp": "セナたちも。\\p;",
+  "ru": "Сэна… остальные…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 197
+ },
+ {
+  "id": "script_056:0198",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...the curious onlookers watching from afar...{{TAG_01}}",
+  "jp": "それを遠巻きに見ている野次馬たちも。\\p;",
+  "ru": "…зеваки, наблюдавшие издалека…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 198
+ },
+ {
+  "id": "script_056:0199",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...and Seira...{{TAG_01}}",
+  "jp": "星来も。\\p;",
+  "ru": "…и Сэйра…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 199
+ },
+ {
+  "id": "script_056:0200",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...were all no longer moving.{{TAG_01}}",
+  "jp": "動かない。\\p;",
+  "ru": "…больше не двигались.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 200
+ },
+ {
+  "id": "script_056:0201",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Wait...{{TAG_01}}",
+  "jp": "いや――\\p;",
+  "ru": "Погоди…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 201
+ },
+ {
+  "id": "script_056:0202",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Even though she wasn’t moving, she seemed to be... getting closer to Seira...{{TAG_01}}",
+  "jp": "動いていないけど、梨深は、星来に近付いているように見える。\\p;",
+  "ru": "Хотя она и не двигалась, казалось, что… она приближается к Сэйре…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 202
+ },
+ {
+  "id": "script_056:0203",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Every time the static appeared, the distance between the two of them shrank.{{TAG_01}}",
+  "jp": "ノイズが走るたび、ふたりの距離が縮まっていく。\\p;",
+  "ru": "С каждым всплеском помех расстояние между ними сокращалось.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 203
+ },
+ {
+  "id": "script_056:0204",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And at the same time...{{TAG_01}}",
+  "jp": "同時に――\\p;",
+  "ru": "И одновременно с этим…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 204
+ },
+ {
+  "id": "script_056:0205",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi’s form was becoming thinner and thinner.{{TAG_01}}",
+  "jp": "梨深の姿はますます薄く――\\p;",
+  "ru": "Фигура Рими становилась всё более призрачной…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 205
+ },
+ {
+  "id": "script_056:0206",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The boundary between the two of them was becoming more and more blurred.{{TAG_01}}",
+  "jp": "ふたりの容姿の境界が、徐々に曖昧になっていく。\\p;",
+  "ru": "Граница между их обликами становилась всё более размытой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 206
+ },
+ {
+  "id": "script_056:0207",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The two of them were blending together.{{TAG_01}}",
+  "jp": "ふたりが、混ざり合っていく。\\p;",
+  "ru": "Двое сливались воедино.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 207
+ },
+ {
+  "id": "script_056:0208",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Their clothes. Their hairstyles. The color of their eyes. The shape of their faces. The size of their breasts. How tall they were.{{TAG_01}}",
+  "jp": "服も。髪型も。肌の色も。瞳の色も。顔の形も。胸の大きさも。背の高さも。\\p;",
+  "ru": "Одежда. Причёски. Цвет кожи. Цвет глаз. Форма лица. Размер груди. Рост.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 208
+ },
+ {
+  "id": "script_056:0209",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It wasn’t a perfect match yet or anything...{{TAG_01}}",
+  "jp": "まだ、完璧に一致しているわけじゃない。\\p;",
+  "ru": "Пока что они не совпадали полностью…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 209
+ },
+ {
+  "id": "script_056:0210",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But it felt like they were getting closer and closer to it.{{TAG_01}}",
+  "jp": "だけど、どんどん近付いている気がする。\\p;",
+  "ru": "Но казалось, что сходство всё растёт и растёт.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 210
+ },
+ {
+  "id": "script_056:0211",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I couldn’t tell which one was Rimi and which one was Seira.{{TAG_01}}",
+  "jp": "どちらが梨深で、どちらが星来か、認識できなくなりつつある――\\p;",
+  "ru": "Я уже не мог различить, кто из них Рими, а кто Сэйра…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 211
+ },
+ {
+  "id": "script_056:0212",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The delusion was...{{TAG_01}}",
+  "jp": "妄想が――\\p;",
+  "ru": "Иллюзия…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 212
+ },
+ {
+  "id": "script_056:0213",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi was...{{TAG_01}}",
+  "jp": "梨深が――\\p;",
+  "ru": "Рими…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 213
+ },
+ {
+  "id": "script_056:0214",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...synchronizing with Seira.{{TAG_01}}",
+  "jp": "星来にシンクロする――\\p;",
+  "ru": "…синхронизировалась с Сэйрой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 214
+ },
+ {
+  "id": "script_056:0215",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...”{{TAG_01}}",
+  "jp": "〔拓巳〕「…………」\\p;",
+  "ru": "〔Такуми〕«…………»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 215
+ },
+ {
+  "id": "script_056:0216",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Then, right as I snapped back to my senses...{{TAG_01}}",
+  "jp": "そして、僕が我に返ったときには。\\p;",
+  "ru": "А когда я пришёл в себя…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 216
+ },
+ {
+  "id": "script_056:0217",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I realized that Rimi’s figure had disappeared.{{TAG_01}}",
+  "jp": "梨深の姿が、かき消えてしまっていた。\\p;",
+  "ru": "…то понял, что фигура Рими исчезла.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 217
+ },
+ {
+  "id": "script_056:0218",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A thunderous roar sounded as a train arrived at the platform.{{TAG_01}}",
+  "jp": "電車が轟音とともにホーム内に入ってきた。\\p;",
+  "ru": "С грохотом на платформу въехал поезд.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 218
+ },
+ {
+  "id": "script_056:0219",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The wind pressure made me stumble around wildly.{{TAG_01}}",
+  "jp": "風圧で、たまらずよろけてしまう。\\p;",
+  "ru": "От давления ветра я не удержался и пошатнулся.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 219
+ },
+ {
+  "id": "script_056:0220",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Had she... Had she done it?{{TAG_01}}",
+  "jp": "梨深は……成功したんだろうか？\\p;",
+  "ru": "Неужели… у неё получилось?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 220
+ },
+ {
+  "id": "script_056:0221",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Had she been able to establish a delusion synchro and take over Seira?{{TAG_01}}",
+  "jp": "妄想シンクロをして、星来の人格を乗っ取ることができたんだろうか？\\p;",
+  "ru": "Смогла ли она провести синхронизацию иллюзий и захватить личность Сэйры?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 221
+ },
+ {
+  "id": "script_056:0222",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was she inside Seira’s body?{{TAG_01}}",
+  "jp": "あの星来の身体の中には、梨深がいるんだろうか？\\p;",
+  "ru": "Неужели теперь она внутри тела Сэйры?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 222
+ },
+ {
+  "id": "script_056:0223",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The static came once again.{{TAG_01}}",
+  "jp": "再びノイズが走る。\\p;",
+  "ru": "Снова пробежали помехи.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 223
+ },
+ {
+  "id": "script_056:0224",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A stabbing pain shot through my temples.{{TAG_01}}",
+  "jp": "こめかみに、刺すような痛みを感じるまでになった。\\p;",
+  "ru": "В висках ощутилась колющая боль.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 224
+ },
+ {
+  "id": "script_056:0225",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The incoming train stopped.{{TAG_01}}",
+  "jp": "入ってきた電車が止まる。\\p;",
+  "ru": "Прибывший поезд остановился.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 225
+ },
+ {
+  "id": "script_056:0226",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But the doors didn’t open; the conductor must have noticed something was wrong on the platform.{{TAG_01}}",
+  "jp": "車掌がホームの異変に気付いたのか、電車のドアは開かなかった。\\p;",
+  "ru": "Но двери не открылись: машинист, видимо, заметил странность на платформе.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 226
+ },
+ {
+  "id": "script_056:0227",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Once again, the platform was blanketed in silence.{{TAG_01}}",
+  "jp": "再び、静寂が訪れて。\\p;",
+  "ru": "И снова на платформе воцарилась тишина.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 227
+ },
+ {
+  "id": "script_056:0228",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...Rimi...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「梨深……？」\\p;",
+  "ru": "〔Такуми〕«…Рими…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 228
+ },
+ {
+  "id": "script_056:0229",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I called out to her...{{TAG_01}}",
+  "jp": "僕が呼びかけたのと。\\p;",
+  "ru": "Я окликнул её…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 229
+ },
+ {
+  "id": "script_056:0230",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...and at the exact same time...{{TAG_01}}",
+  "jp": "星来が、わずかに唇を歪めたのは。\\p;",
+  "ru": "…и в тот же самый миг…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 230
+ },
+ {
+  "id": "script_056:0231",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Seira’s lips ever-so-slightly twisted.{{TAG_01}}",
+  "jp": "――同時だった。\\p;",
+  "ru": "…губы Сэйры едва заметно искривились.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 231
+ },
+ {
+  "id": "script_056:0232",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“*cough*...!”{{TAG_01}}",
+  "jp": "〔梨深〕「がはっ……」\\p;",
+  "ru": "〔Рими〕«Гха…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 232
+ },
+ {
+  "id": "script_056:0233",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "When had they gotten there...?{{TAG_01}}",
+  "jp": "いつ、その姿が現れたのか。\\p;",
+  "ru": "Когда только появился этот силуэт…?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 233
+ },
+ {
+  "id": "script_056:0234",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’d happened far too instantaneously for me to know.{{TAG_01}}",
+  "jp": "あまりにも刹那のことだったので、はっきりと分からなかった。\\p;",
+  "ru": "Это произошло слишком мгновенно, чтобы я успел понять.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 234
+ },
+ {
+  "id": "script_056:0235",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi was clinging to Seira’s leg, and her entire body was soaked from head to toe.{{TAG_01}}",
+  "jp": "全身ずぶ濡れになった梨深が、星来の足にすがりついていて。\\p;",
+  "ru": "Промокшая с головы до ног Рими цеплялась за ногу Сэйры.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 235
+ },
+ {
+  "id": "script_056:0236",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“It failed?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「失敗！？」\\p;",
+  "ru": "〔Такуми〕«Не вышло?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 236
+ },
+ {
+  "id": "script_056:0237",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Seira crouched down in front of Rimi.{{TAG_01}}",
+  "jp": "星来はその梨深の前にしゃがみ込む。\\p;",
+  "ru": "Сэйра присела перед ней на корточки.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 237
+ },
+ {
+  "id": "script_056:0238",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She cupped her cheeks with both hands.{{TAG_01}}",
+  "jp": "梨深の頬を両手で包み込み。\\p;",
+  "ru": "Обеими руками обхватила её щёки.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 238
+ },
+ {
+  "id": "script_056:0239",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And then, with a sad expression on her face, she brought her lips to hers.{{TAG_01}}",
+  "jp": "悲しげな表情のまま、口づけをした。\\p;",
+  "ru": "И с печальным выражением лица поцеловала её в губы.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 239
+ },
+ {
+  "id": "script_056:0240",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...”{{TAG_01}}",
+  "jp": "〔拓巳〕「…………」\\p;",
+  "ru": "〔Такуми〕«……»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 240
+ },
+ {
+  "id": "script_056:0241",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I couldn’t move. I had no idea what was happening.{{TAG_01}}",
+  "jp": "なにが起きているのか分からず、僕は身動きが取れない。\\p;",
+  "ru": "Я не мог пошевелиться. Не понимал, что вообще происходит.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 241
+ },
+ {
+  "id": "script_056:0242",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I wanted to run over to Rimi that exact second, but my legs refused to move. It was like they were rooted to the ground.{{TAG_01}}",
+  "jp": "今すぐ梨深に駆け寄りたいけど、足が地面に根を張ったみたいに動いてくれない。\\p;",
+  "ru": "Мне хотелось сию же секунду броситься к Рими, но ноги будто вросли в землю и не слушались.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 242
+ },
+ {
+  "id": "script_056:0243",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena, Kozupii, and Ayase seemed to be experiencing the same thing.{{TAG_01}}",
+  "jp": "それはセナやこずぴぃやあやせも同様のようだった。\\p;",
+  "ru": "Похоже, с Сэной, Кодзупи и Аясэ творилось то же самое.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 243
+ },
+ {
+  "id": "script_056:0244",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "All we could do was just sit back and watch with bated breath.{{TAG_01}}",
+  "jp": "僕らはただ、固唾を呑んで見守るだけ。\\p;",
+  "ru": "Нам оставалось лишь затаив дыхание наблюдать.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 244
+ },
+ {
+  "id": "script_056:0245",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Ngh...”{{TAG_01}}",
+  "jp": "〔梨深〕「う……」\\p;",
+  "ru": "〔Рими〕«У…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 245
+ },
+ {
+  "id": "script_056:0246",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "When their lips finally parted, Rimi collapsed to the ground as if all life had left her body.{{TAG_01}}",
+  "jp": "星来に口づけをされた梨深は、事切れたようにその場に倒れた。\\p;",
+  "ru": "Когда их губы наконец разомкнулись, Рими рухнула на землю, словно из неё ушла вся жизнь.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 246
+ },
+ {
+  "id": "script_056:0247",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "In fierce contrast to that, Seira quickly stood up straight.{{TAG_01}}",
+  "jp": "対照的に、星来はスッと姿勢良く立ち上がる。\\p;",
+  "ru": "В противовес этому Сэйра проворно выпрямилась.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 247
+ },
+ {
+  "id": "script_056:0248",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She then looked at me again.{{TAG_01}}",
+  "jp": "そしてまた、僕を見た。\\p;",
+  "ru": "И снова посмотрела на меня.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 248
+ },
+ {
+  "id": "script_056:0249",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Who... are you...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「君は、誰だ？」\\p;",
+  "ru": "〔Такуми〕«Ты… кто?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 249
+ },
+ {
+  "id": "script_056:0250",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was it Rimi? Or Seira?{{TAG_01}}",
+  "jp": "梨深なのか？　星来なのか？\\p;",
+  "ru": "Рими? Или Сэйра?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 250
+ },
+ {
+  "id": "script_056:0251",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Which one was it?{{TAG_01}}",
+  "jp": "いったい、どっちなんだ？\\p;",
+  "ru": "Кто же из них это был?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 251
+ },
+ {
+  "id": "script_056:0252",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But Seira didn’t answer my question. Instead, she turned her back to me... and then, she disappeared in the blink of an eye.{{TAG_01}}",
+  "jp": "けれど星来はその問いに答えず、僕に背を向けると、まばたきをするほどの間に、消え失せてしまった。\\p;",
+  "ru": "Но Сэйра не ответила на вопрос — отвернулась от меня… и в мгновение ока исчезла.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 252
+ },
+ {
+  "id": "script_056:0253",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Nishijou!”{{TAG_01}}",
+  "jp": "〔セナ〕「西條！」\\p;",
+  "ru": "〔Сэна〕«Нисидзё!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 253
+ },
+ {
+  "id": "script_056:0254",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Huh?”{{TAG_01}}",
+  "jp": "〔拓巳〕「え……？」\\p;",
+  "ru": "〔Такуми〕«Э…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 254
+ },
+ {
+  "id": "script_056:0255",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena was the first to rush straight over to Rimi.{{TAG_01}}",
+  "jp": "セナが真っ先に梨深に駆け寄った。\\p;",
+  "ru": "Сэна первой бросилась прямо к Рими.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 255
+ },
+ {
+  "id": "script_056:0256",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her uniform that had been torn to pieces had already been replaced with a new one.{{TAG_01}}",
+  "jp": "さっきまでビリビリだった制服は、すでに新品に替わっている。\\p;",
+  "ru": "Её форму, ещё недавно разодранную в клочья, уже заменили на новую.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 256
+ },
+ {
+  "id": "script_056:0257",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The same was true with Kozupii and Ayase.{{TAG_01}}",
+  "jp": "こずぴぃやあやせも同じだった。\\p;",
+  "ru": "С Кодзупи и Аясэ было то же самое.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 257
+ },
+ {
+  "id": "script_056:0258",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Give me a hand here!”{{TAG_01}}",
+  "jp": "〔セナ〕「手を貸せ！」\\p;",
+  "ru": "〔Сэна〕«Помоги!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 258
+ },
+ {
+  "id": "script_056:0259",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena lent her shoulder to Rimi in an effort to help her stand.{{TAG_01}}",
+  "jp": "セナは梨深に肩を貸して、立ち上がらせようとしている。\\p;",
+  "ru": "Сэна подставила Рими плечо, пытаясь поставить её на ноги.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 259
+ },
+ {
+  "id": "script_056:0260",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The onlookers that had been watching the whole thing started to buzz among themselves.{{TAG_01}}",
+  "jp": "一部始終を見ていた野次馬連中が、ついにざわつき始めた。\\p;",
+  "ru": "Зеваки, наблюдавшие всю эту сцену, наконец начали перешёптываться.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 260
+ },
+ {
+  "id": "script_056:0261",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If we didn’t put a stop to that somehow, it would’ve only taken a few minutes for it to turn into an uproar.{{TAG_01}}",
+  "jp": "このままだと、あと数分もしないうちに大騒ぎになるだろう。\\p;",
+  "ru": "Если не остановить это сейчас, через пару минут начнётся настоящий переполох.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 261
+ },
+ {
+  "id": "script_056:0262",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Doing as Sena had asked, I ran over to Rimi and helped her up.{{TAG_01}}",
+  "jp": "僕はセナの指示通りに梨深に走り寄り、梨深を助け起こすのを手伝った。\\p;",
+  "ru": "Как велела Сэна, я подбежал к Рими и помог её поднять.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 262
+ },
+ {
+  "id": "script_056:0263",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "For some reason, her body was blurry.{{TAG_01}}",
+  "jp": "なぜか、梨深の身体は不鮮明だった。\\p;",
+  "ru": "Почему-то её тело было размытым.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 263
+ },
+ {
+  "id": "script_056:0264",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She looked almost like she herself was an illusion.{{TAG_01}}",
+  "jp": "まるで幻かのように見える。\\p;",
+  "ru": "Казалось, будто она сама — иллюзия.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 264
+ },
+ {
+  "id": "script_056:0265",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Considering I could touch her, she was definitely physically there, but...{{TAG_01}}",
+  "jp": "確かにそこにいるし、触ることもできる。\\p;",
+  "ru": "Она точно была здесь, и я мог её коснуться.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 265
+ },
+ {
+  "id": "script_056:0266",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "When I looked at her, it felt as if her very existence itself had become blurred.{{TAG_01}}",
+  "jp": "でも、目で見ると、存在そのものがぼやけているかのように感じた。\\p;",
+  "ru": "Но когда я смотрел на неё, казалось, будто само её существование расплывается.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 266
+ },
+ {
+  "id": "script_056:0267",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“What happened to her?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「梨深は、どうなったの？」\\p;",
+  "ru": "〔Такуми〕«Что с ней?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 267
+ },
+ {
+  "id": "script_056:0268",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“The synchro... It failed...!”{{TAG_01}}",
+  "jp": "〔セナ〕「妄想シンクロは、失敗だ……！」\\p;",
+  "ru": "〔Сэна〕«Синхро… не удалось…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 268
+ },
+ {
+  "id": "script_056:0269",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With a resentful, frustrated expression on her face, Sena clicked her tongue.{{TAG_01}}",
+  "jp": "苦々しい表情で、セナは舌打ちした。\\p;",
+  "ru": "С горьким, раздосадованным лицом Сэна цокнула языком.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 269
+ },
+ {
+  "id": "script_056:0270",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It had failed...{{TAG_01}}",
+  "jp": "失敗……。\\p;",
+  "ru": "Не удалось…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 270
+ },
+ {
+  "id": "script_056:0271",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If that method hadn’t worked either, did that mean... we were out of ways to kill Seira?{{TAG_01}}",
+  "jp": "この方法も通用しないとなれば、もう、星来を殺す方法なんて存在しないんじゃないか？\\p;",
+  "ru": "Если и этот способ не сработал, значит… способа убить Сэйру больше нет?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 271
+ },
+ {
+  "id": "script_056:0272",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "No, now wasn’t the time to think about that. Now was the time to worry about Rimi.{{TAG_01}}",
+  "jp": "いや、今は星来を殺すことより、梨深の心配をしよう。\\p;",
+  "ru": "Нет, сейчас не об этом. Сейчас надо беспокоиться о Рими.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 272
+ },
+ {
+  "id": "script_056:0273",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She looked very weak, but she didn’t seem to be injured.{{TAG_01}}",
+  "jp": "梨深は衰弱している様子だったけど、ケガなどはしていないみたいだ。\\p;",
+  "ru": "Она выглядела измождённой, но ран вроде не было.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 273
+ },
+ {
+  "id": "script_056:0274",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“I’m sorry... Takumi...”{{TAG_01}}",
+  "jp": "〔梨深〕「ゴメン……、タクミ……」\\p;",
+  "ru": "〔Рими〕«Прости… Такуми…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 274
+ },
+ {
+  "id": "script_056:0275",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A murmur.{{TAG_01}}",
+  "jp": "そのつぶやきは。\\p;",
+  "ru": "Этот шёпот.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 275
+ },
+ {
+  "id": "script_056:0276",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "One that was almost too quiet for anyone to hear.{{TAG_01}}",
+  "jp": "ほとんど誰にも聞こえないほどの。\\p;",
+  "ru": "Почти никем не услышанный.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 276
+ },
+ {
+  "id": "script_056:0277",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A mild, unconscious murmur that had drifted from her mouth in her delirious state.{{TAG_01}}",
+  "jp": "自覚もなく無意識につぶやいたであろう、うわごとのようなもの。\\p;",
+  "ru": "Бредовый шёпот, безотчётно сорвавшийся с её губ в забытьи.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 277
+ },
+ {
+  "id": "script_056:0278",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But that was exactly why...{{TAG_01}}",
+  "jp": "だからこそ。\\p;",
+  "ru": "Именно поэтому…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 278
+ },
+ {
+  "id": "script_056:0279",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...a dark, pitch-black emotion formed in the depths of my heart.{{TAG_01}}",
+  "jp": "心の中に、どす黒い感情が生まれてしまって。\\p;",
+  "ru": "…в глубине моего сердца родилось тёмное, чёрное чувство.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 279
+ },
+ {
+  "id": "script_056:0280",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I remembered what Erin had said to me.{{TAG_01}}",
+  "jp": "以前、エリンに言われた言葉を思い出す。\\p;",
+  "ru": "Я вспомнил, что когда-то сказала мне Эрин.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 280
+ },
+ {
+  "id": "script_056:0281",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Erin",
+  "speaker_jp": "エリン",
+  "en": "〔Erin〕{{TAG_01}}{{TAG_02}}“Her fondness for you is yet another delusion.”{{TAG_03}}",
+  "jp": "〔エリン〕\\lf:288;\\lc;『ビシビシ女の、おぬしへの好意もまた、妄想なのじゃ』\\pe;",
+  "ru": "〔Эрин〕{{TAG_01}}{{TAG_02}}«Привязанность той девицы к тебе — равным образом лишь пустая выдумка».{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\lf:288;",
+   "{{TAG_02}}": "\\lc;",
+   "{{TAG_03}}": "\\pe;"
+  },
+  "line": 281
+ },
+ {
+  "id": "script_056:0282",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "Erin",
+  "speaker_jp": "エリン",
+  "en": "〔Erin〕{{TAG_01}}{{TAG_02}}“In fact, it goes one step further than that—for I believe she possesses a fondness for another man.”{{TAG_03}}",
+  "jp": "〔エリン〕\\lf:288;\\lc;『そもそもあの女は、別の男を好きである疑惑もある』\\pe;",
+  "ru": "〔Эрин〕{{TAG_01}}{{TAG_02}}«И вовсе не всё так просто — ибо, полагаю я, она питает нежные чувства к другому мужчине».{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\lf:288;",
+   "{{TAG_02}}": "\\lc;",
+   "{{TAG_03}}": "\\pe;"
+  },
+  "line": 282
+ },
+ {
+  "id": "script_056:0283",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I couldn’t even bring myself to look at her anymore.{{TAG_01}}",
+  "jp": "僕は、まともに梨深の顔を見ることができなくなった。\\p;",
+  "ru": "Я уже не мог заставить себя взглянуть на неё.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 283
+ },
+ {
+  "id": "script_056:0284",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And with that doubt came another.{{TAG_01}}",
+  "jp": "そして同時に。\\p;",
+  "ru": "И вместе с тем.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 284
+ },
+ {
+  "id": "script_056:0285",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Another delusion suddenly appeared in my mind.{{TAG_01}}",
+  "jp": "別の妄想が、僕の頭の中にふと思い浮かんだ。\\p;",
+  "ru": "В моей голове вдруг всплыло другое заблуждение.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 285
+ },
+ {
+  "id": "script_056:0286",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was the Rimi here with me now... actually real?{{TAG_01}}",
+  "jp": "ここにいる梨深は、本当に、現実なのか？\\p;",
+  "ru": "Та Рими, что сейчас здесь… и вправду настоящая?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 286
+ },
+ {
+  "id": "script_056:0287",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Wasn’t everything supposed to be my delusion?{{TAG_01}}",
+  "jp": "すべてが、妄想なんじゃないか？\\p;",
+  "ru": "Разве всё это не было всего лишь моим бредом?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 287
+ },
+ {
+  "id": "script_056:0288",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Maybe... Maybe the only thing that was actually real here... was Seira.{{TAG_01}}",
+  "jp": "あるいは、“星来こそが”現実なんじゃないのか？\\p;",
+  "ru": "А может… может, единственное, что здесь было настоящим… — это Сэйра.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 288
+ },
+ {
+  "id": "script_056:0289",
+  "file": "CHLCC_RI04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As I stood with Rimi’s arm over my shoulder, a labyrinth of doubt threatened to swallow me whole.{{TAG_01}}",
+  "jp": "そんな猜疑心の迷宮に落ち込んでしまいそうだった。\\p;",
+  "ru": "С рукой Рими на своём плече я погружался в лабиринт сомнений, готовый поглотить меня целиком.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 289
+ }
+]

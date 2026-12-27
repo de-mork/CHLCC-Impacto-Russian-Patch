@@ -1,0 +1,3913 @@
+[
+ {
+  "id": "script_027:0000",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The following day, I decided to skip school entirely.{{TAG_01}}",
+  "jp": "翌日は、学校をサボってしまった。\\p;",
+  "ru": "На следующий день я решил вообще забить на школу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 0
+ },
+ {
+  "id": "script_027:0001",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I didn’t have it in me to face Rimi and the others.{{TAG_01}}",
+  "jp": "梨深たちと、どうにも顔を合わせづらい。\\p;",
+  "ru": "Не было у меня сил смотреть в глаза Рими и остальным.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 1
+ },
+ {
+  "id": "script_027:0002",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I couldn’t shake the feeling that if I ran into them, I’d start doubting pretty much anything and everything they’d say, then I’d say something stupid, then they’d get defensive, and then everything would go to shit.{{TAG_01}}",
+  "jp": "もし会ったときに、疑心暗鬼に陥ってバカなことを口走っちゃうんじゃないかと思うと、とてもじゃないけど呑気に学校なんて行けなかった。\\p;",
+  "ru": "Я был уверен: встреться мы — я начну сомневаться во всём, что они говорят, ляпну какую-нибудь глупость, они начнут обороняться, и всё полетит к чертям. Так что нет, спокойно пойти в школу я не мог.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 2
+ },
+ {
+  "id": "script_027:0003",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And this <i_block>especially</i_block> applied to Ayase.{{TAG_01}}",
+  "jp": "特に、あやせだ。\\p;",
+  "ru": "И <i_block>особенно</i_block> это касалось Аясэ.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 3
+ },
+ {
+  "id": "script_027:0004",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I had no idea how to act around her, given how she was practically blinding me with her insane hyper-love beams. So no, I couldn’t just casually go to school under these conditions.{{TAG_01}}",
+  "jp": "僕に対して、特に強いラブラブ光線を出しているあやせと、どんな顔をして話せばいいのか……。\\p;",
+  "ru": "Я понятия не имел, как с ней себя вести — она буквально слепила меня своими безумными лучами гиперлюбви. Так что нет, вот так запросто пойти в школу я не мог.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 4
+ },
+ {
+  "id": "script_027:0005",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“There is no longer a life for me without you.”{{TAG_01}}",
+  "jp": "〔あやせ〕「もう、キミ無しでは生きられないわ」\\p;",
+  "ru": "〔Аясэ〕«Без тебя мне больше незачем жить».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 5
+ },
+ {
+  "id": "script_027:0006",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“My wicked heart is no longer mine; you dominate it in its entirety.”{{TAG_01}}",
+  "jp": "〔あやせ〕「私の邪心は、キミに、支配されてしまった」\\p;",
+  "ru": "〔Аясэ〕«Моё нечистое сердце уже не моё — ты правишь им целиком».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 6
+ },
+ {
+  "id": "script_027:0007",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“My love is yours.”{{TAG_01}}",
+  "jp": "〔あやせ〕「愛しているの」\\p;",
+  "ru": "〔Аясэ〕«Моя любовь принадлежит тебе».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 7
+ },
+ {
+  "id": "script_027:0008",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was that really how she felt? Did she actually want me that badly?{{TAG_01}}",
+  "jp": "あの言葉は、僕が捏造した妄想なのか。\\p;",
+  "ru": "Так это действительно её чувства? Она правда так сильно меня хочет?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 8
+ },
+ {
+  "id": "script_027:0009",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Or had those words been nothing more than a delusion I’d cooked up?{{TAG_01}}",
+  "jp": "それとも、あやせの心からの想いなのか。\\p;",
+  "ru": "Или те слова были всего лишь моей выдуманной бредовой фантазией?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 9
+ },
+ {
+  "id": "script_027:0010",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So long as that doubt lingered in my mind, it was impossible for me to be upfront with her.{{TAG_01}}",
+  "jp": "どちらなのかと疑っている時点で、僕はあやせと誠実に向き合えていない気がする。\\p;",
+  "ru": "Пока в моей голове жило это сомнение, искренне вести себя с ней было невозможно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 10
+ },
+ {
+  "id": "script_027:0011",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I didn’t even know how I felt about her in the first place.{{TAG_01}}",
+  "jp": "そもそも僕は、あやせのことをどう思ってるんだろう。\\p;",
+  "ru": "Я и сам не знал, что чувствую к ней.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 11
+ },
+ {
+  "id": "script_027:0012",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She had poured her heart out to me, but I hadn’t even given her a single word in response...{{TAG_01}}",
+  "jp": "あやせがあそこまで言ってくれたのに、僕はまだ、あやせに一言も自分の気持ちを伝えていない。\\p;",
+  "ru": "Она излила мне душу, а я не ответил ей ни единым словом…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 12
+ },
+ {
+  "id": "script_027:0013",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Dammit... Why was I such a little bitch...?{{TAG_01}}",
+  "jp": "卑怯だよな……。\\p;",
+  "ru": "Чёрт… Ну и тряпка же я…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 13
+ },
+ {
+  "id": "script_027:0014",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "God, who knew being a normie was this fucking complicated?{{TAG_01}}",
+  "jp": "くそぅ、\\c:$W(45);リア充\\c:0;っていうのはこんなに大変だったのか。\\p;",
+  "ru": "Господи, кто бы знал, что быть нормисом — это так, блядь, сложно?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 14
+ },
+ {
+  "id": "script_027:0015",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "At my wits’ end, I held my head in my hands. That was when my phone decided to go off.{{TAG_01}}",
+  "jp": "頭を抱えてうなっていると、ケータイが鳴った。\\p;",
+  "ru": "Доведённый до отчаяния, я схватился за голову. И тут зазвонил телефон.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 15
+ },
+ {
+  "id": "script_027:0016",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I checked the display. It was Yua.{{TAG_01}}",
+  "jp": "ディスプレイには、優愛の名前が表示されている。\\p;",
+  "ru": "Я глянул на экран. Это была Юа.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 16
+ },
+ {
+  "id": "script_027:0017",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d given the six of them my contact info so they could get in touch with me the second they found any clues on Seira.{{TAG_01}}",
+  "jp": "星来に関する手がかりを得たときにすぐ連絡できるよう、優愛だけじゃなくてこの心象世界に妄想シンクロしてきた６人とは全員、番号を交換しておいたんだ。\\p;",
+  "ru": "Я дал им всем шестерым свой номер, чтобы они сразу связались со мной, как только найдут зацепку насчёт Сэйры.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 17
+ },
+ {
+  "id": "script_027:0018",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Hello?”{{TAG_01}}",
+  "jp": "〔拓巳〕「もしもし……」\\p;",
+  "ru": "〔Такуми〕«Алло?..»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 18
+ },
+ {
+  "id": "script_027:0019",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Nishijou-kun, it’s Yua speaking. Might I ask where you are?”{{TAG_01}}",
+  "jp": "〔優愛〕「西條くん、今、どこです？」\\p;",
+  "ru": "〔Юа〕«Нисидзё-кун, это Юа. Могу я узнать, где вы находитесь?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 19
+ },
+ {
+  "id": "script_027:0020",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...Outside the station.”{{TAG_01}}",
+  "jp": "〔拓巳〕「……駅前」\\p;",
+  "ru": "〔Такуми〕«…У станции».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 20
+ },
+ {
+  "id": "script_027:0021",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I made something up on the spot.{{TAG_01}}",
+  "jp": "とっさにウソをついてしまった。\\p;",
+  "ru": "Я с ходу соврал.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 21
+ },
+ {
+  "id": "script_027:0022",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“I’ll cut to the chase: I’ve located a clue regarding Seira-chan’s whereabouts.”{{TAG_01}}",
+  "jp": "〔優愛〕「実は、星来ちゃんの手がかりがつかめたんです」\\p;",
+  "ru": "〔Юа〕«Сразу к делу: я нашла зацепку насчёт местонахождения Сэйры-тян».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 22
+ },
+ {
+  "id": "script_027:0023",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Huh?!{{TAG_01}}",
+  "jp": "え……！\\p;",
+  "ru": "Э…!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 23
+ },
+ {
+  "id": "script_027:0024",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“It’s the subway platform at Shibuya Station.”{{TAG_01}}",
+  "jp": "〔優愛〕「渋谷駅の、地下鉄のホームです」\\p;",
+  "ru": "〔Юа〕«Платформа метро на станции Сибуя».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 24
+ },
+ {
+  "id": "script_027:0025",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Having combed through the data available to me, according to firsthand accounts, there have been at least five different sightings on five different days in that area.”{{TAG_01}}",
+  "jp": "〔優愛〕「過去のデータを調べてみたら、その場所では、これまでに最低でも５回、別々の日に目撃証言がありました」\\p;",
+  "ru": "〔Юа〕«Порывшись в доступных мне данных, я обнаружила, что там зафиксировано как минимум пять свидетельств очевидцев в пять разных дней».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 25
+ },
+ {
+  "id": "script_027:0026",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So the subway of Shibuya Station was the top contender for sightings.{{TAG_01}}",
+  "jp": "つまり、地下鉄渋谷駅が、一番出現頻度が高い、っていうことか。\\p;",
+  "ru": "Значит, подземка станции Сибуя — самое частое место появлений.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 26
+ },
+ {
+  "id": "script_027:0027",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...Are you sure?”{{TAG_01}}",
+  "jp": "〔拓巳〕「……ホントなの？」\\p;",
+  "ru": "〔Такуми〕«…Точно?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 27
+ },
+ {
+  "id": "script_027:0028",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Well, according to the limited amount of data I perused, yes, that is what I’ve found.”{{TAG_01}}",
+  "jp": "〔優愛〕「あくまで、わたしの調べたデータでは、ですけど」\\p;",
+  "ru": "〔Юа〕«Ну, насколько позволяют данные, которые я проверила, — да, выходит так».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 28
+ },
+ {
+  "id": "script_027:0029",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“No, like... Are you sure you’re... telling me this of your own volition? Like... by your own will?”{{TAG_01}}",
+  "jp": "〔拓巳〕「そうじゃなくて、優愛は、僕に、自分の意志で話してる？」\\p;",
+  "ru": "〔Такуми〕«Нет, я о… Ты… говоришь мне это по своей воле? Ну… сама?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 29
+ },
+ {
+  "id": "script_027:0030",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“...Come again? I’m not sure I understand.”{{TAG_01}}",
+  "jp": "〔優愛〕「……はい？　どういうことですか？」\\p;",
+  "ru": "〔Юа〕«…Простите? Не совсем понимаю, о чём вы».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 30
+ },
+ {
+  "id": "script_027:0031",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Oh, uh, it’s nothing... Just forget it.”{{TAG_01}}",
+  "jp": "〔拓巳〕「あ、いや……。なんでもない……」\\p;",
+  "ru": "〔Такуми〕«А, нет… Не важно…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 31
+ },
+ {
+  "id": "script_027:0032",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Jesus Christ, why had I asked that...? I really wasn’t myself right now.{{TAG_01}}",
+  "jp": "ダメだ、やっぱり今の僕はどうかしてる。\\p;",
+  "ru": "Чёрт, зачем я вообще это спросил?.. Я сам на себя не похож.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 32
+ },
+ {
+  "id": "script_027:0033",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Erin had me right where she wanted me.{{TAG_01}}",
+  "jp": "エリンに踊らされてるんだ。\\p;",
+  "ru": "Эрин крутит мной как хочет.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 33
+ },
+ {
+  "id": "script_027:0034",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Erm, Nishijou-kun? Are you all right?”{{TAG_01}}",
+  "jp": "〔優愛〕「ええと、大丈夫ですか？」\\p;",
+  "ru": "〔Юа〕«Э-эм, Нисидзё-кун? С вами всё в порядке?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 34
+ },
+ {
+  "id": "script_027:0035",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I-I’m fine... What else you got?”{{TAG_01}}",
+  "jp": "〔拓巳〕「へ、平気。……それで？」\\p;",
+  "ru": "〔Такуми〕«Н-нормально… А дальше что?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 35
+ },
+ {
+  "id": "script_027:0036",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“I also bumped into Kishimoto-san by pure coincidence just a few moments ago, so I informed her of my findings as well.”{{TAG_01}}",
+  "jp": "〔優愛〕「岸本さんには、さっき偶然会ったので、そのことを伝えました」\\p;",
+  "ru": "〔Юа〕«Ещё я буквально только что случайно встретила Кисимото-сан и тоже рассказала ей о своих находках».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 36
+ },
+ {
+  "id": "script_027:0037",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“I’ve had her go on ahead.”{{TAG_01}}",
+  "jp": "〔優愛〕「先に向かってもらっています」\\p;",
+  "ru": "〔Юа〕«Я отправила её вперёд».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 37
+ },
+ {
+  "id": "script_027:0038",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Wait, she’d sent Ayase on ahead...?{{TAG_01}}",
+  "jp": "あやせが……。\\p;",
+  "ru": "Погоди, она отправила Аясэ вперёд…?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 38
+ },
+ {
+  "id": "script_027:0039",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“I’ll go ahead and contact the others next.”{{TAG_01}}",
+  "jp": "〔優愛〕「他の人にも、これから連絡します」\\p;",
+  "ru": "〔Юа〕«Сейчас свяжусь с остальными».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 39
+ },
+ {
+  "id": "script_027:0040",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Okay. I’ll head there too when I get a minute.”{{TAG_01}}",
+  "jp": "〔拓巳〕「分かった、僕も、頃合いを見て、行ってみる」\\p;",
+  "ru": "〔Такуми〕«Ладно. Я тоже схожу туда, когда будет минутка».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 40
+ },
+ {
+  "id": "script_027:0041",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Understood. ...Oh, and Nishijou-kun? Please keep yourself safe.”{{TAG_01}}",
+  "jp": "〔優愛〕「はい。でも、西條くんは無理はしないでくださいね」\\p;",
+  "ru": "〔Юа〕«Хорошо. Только, Нисидзё-кун, не перенапрягайтесь, ладно?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 41
+ },
+ {
+  "id": "script_027:0042",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Seira might show up if I went.{{TAG_01}}",
+  "jp": "星来が現れるかもしれない。\\p;",
+  "ru": "Если я пойду, может появиться Сэйра.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 42
+ },
+ {
+  "id": "script_027:0043",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If she did, I needed to use her to break free from this world ASAP.{{TAG_01}}",
+  "jp": "こうなったら、一刻も早くこの世界から抜け出すべきだ。\\p;",
+  "ru": "И тогда я должен как можно скорее воспользоваться ею, чтобы вырваться из этого мира.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 43
+ },
+ {
+  "id": "script_027:0044",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was the best, most surefire way to get rid of all this doubt.{{TAG_01}}",
+  "jp": "今の疑心暗鬼状態を解消するには、それが最善の方法なんだ。\\p;",
+  "ru": "Это лучший и самый верный способ развеять все сомнения.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 44
+ },
+ {
+  "id": "script_027:0045",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I quickly changed clothes then made my way toward the station.{{TAG_01}}",
+  "jp": "僕は急いで着替えると、駅へと向かった。\\p;",
+  "ru": "Я быстро переоделся и направился к станции.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 45
+ },
+ {
+  "id": "script_027:0046",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The subway platform was pretty deep into the station.{{TAG_01}}",
+  "jp": "地下鉄のホームは、深いところにある。\\p;",
+  "ru": "Платформа метро находится глубоко под станцией.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 46
+ },
+ {
+  "id": "script_027:0047",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was at the end of a long series of escalators that went down, then down, then down some more.{{TAG_01}}",
+  "jp": "長いエスカレータを何度も下っていった先だ。\\p;",
+  "ru": "Она в конце длинной череды эскалаторов — вниз, вниз и ещё ниже.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 47
+ },
+ {
+  "id": "script_027:0048",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Even with Shibuya Station being on average the third-busiest train station in the country, there really weren’t that many people around once you got that deep.{{TAG_01}}",
+  "jp": "そこまで行くと、１日の平均乗降客数で全国３位を誇る渋谷駅でも、人の姿はかなり少なくなる。\\p;",
+  "ru": "Даже в Сибуе, третьей по загруженности станции страны, на такой глубине людей совсем немного.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 48
+ },
+ {
+  "id": "script_027:0049",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Fuck. I’d just had to go and jinx it.{{TAG_01}}",
+  "jp": "――と思った矢先に。\\p;",
+  "ru": "…Твою мать. Только я это подумал.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 49
+ },
+ {
+  "id": "script_027:0050",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I could hear a wave of commotion coming from past the bottommost escalator.{{TAG_01}}",
+  "jp": "地下鉄ホームへ下りるための最後の階段。\\p;",
+  "ru": "Последняя лестница вниз, к платформе метро. И оттуда — шум.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 50
+ },
+ {
+  "id": "script_027:0051",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And the moment I did, a gigantic wave of people came exploding out from the inside toward me.{{TAG_01}}",
+  "jp": "そこをたくさんの人々が駆け上がってくる。\\p;",
+  "ru": "И тут по ней навстречу мне вырвалась огромная волна людей.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 51
+ },
+ {
+  "id": "script_027:0052",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "They stampeded and scrambled up the escalator back to the surface.{{TAG_01}}",
+  "jp": "我先にと、地上へ続くエスカレーターへ走っていく。\\p;",
+  "ru": "Они, обгоняя друг друга, неслись по эскалатору наверх, к выходу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 52
+ },
+ {
+  "id": "script_027:0053",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was a literal sea of people—I couldn’t see where it ended, let alone where it began.{{TAG_01}}",
+  "jp": "人の波は途切れない。\\p;",
+  "ru": "Людской поток не прекращался. Ему не было ни конца, ни края.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 53
+ },
+ {
+  "id": "script_027:0054",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The only thing I could see on their faces was desperation and fear.{{TAG_01}}",
+  "jp": "誰も彼も、必死の形相だ。\\p;",
+  "ru": "На всех лицах читались лишь отчаяние и страх.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 54
+ },
+ {
+  "id": "script_027:0055",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Several of the women were even screaming.{{TAG_01}}",
+  "jp": "女性の中には、悲鳴を上げている人もいた。\\p;",
+  "ru": "Некоторые женщины истошно кричали.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 55
+ },
+ {
+  "id": "script_027:0056",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Oh shit...!{{TAG_01}}",
+  "jp": "まさか……！\\p;",
+  "ru": "Неужели…!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 56
+ },
+ {
+  "id": "script_027:0057",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Had Seira appeared?!{{TAG_01}}",
+  "jp": "星来が現れた！？\\p;",
+  "ru": "Сэйра появилась?!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 57
+ },
+ {
+  "id": "script_027:0058",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Did I just have really good timing? What were the odds of that?{{TAG_01}}",
+  "jp": "こんなにタイミングよく現れたりするものだろうか。\\p;",
+  "ru": "Неужели я так удачно зашёл? Бывает же такое?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 58
+ },
+ {
+  "id": "script_027:0059",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Either way, Ayase should’ve been down there somewhere, if Yua’s call from earlier had been anything to go by.{{TAG_01}}",
+  "jp": "そう言えば、さっきの優愛の電話によれば、ここにはあやせが先に到着してるはずだけど……。\\p;",
+  "ru": "Кстати, судя по звонку Юа, Аясэ уже должна быть там, внизу…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 59
+ },
+ {
+  "id": "script_027:0060",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Fighting back my fear with every step I took, I pushed my way through the raging crowd and made my way down.{{TAG_01}}",
+  "jp": "不安になり、僕は人波に逆らって階段を下った。\\p;",
+  "ru": "Превозмогая страх, я протиснулся сквозь беснующуюся толпу и спустился вниз.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 60
+ },
+ {
+  "id": "script_027:0061",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Eventually, I somehow managed to survive being nearly trampled alive and arrived at the subway platform.{{TAG_01}}",
+  "jp": "もみくちゃにされながらも、なんとかホームにたどり着く。\\p;",
+  "ru": "Меня чуть не затоптали, но я всё же кое-как добрался до платформы.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 61
+ },
+ {
+  "id": "script_027:0062",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I immediately surveyed my surroundings.{{TAG_01}}",
+  "jp": "すぐに周囲を見回した。\\p;",
+  "ru": "Я тут же огляделся.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 62
+ },
+ {
+  "id": "script_027:0063",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Not that there was any real need to.{{TAG_01}}",
+  "jp": "――見回す必要もなかった。\\p;",
+  "ru": "Хотя оглядываться не было нужды.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 63
+ },
+ {
+  "id": "script_027:0064",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Even with it being a weekday afternoon, the platform was practically empty.{{TAG_01}}",
+  "jp": "平日の午後にもかかわらず、人がまったくいなくなってしまった駅のホーム。\\p;",
+  "ru": "Платформа в будний день после полудня была практически пуста.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 64
+ },
+ {
+  "id": "script_027:0065",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There were only two people there, and they were both looking directly at each other.{{TAG_01}}",
+  "jp": "ふたりの女の子が、対峙しているのが見えた。\\p;",
+  "ru": "Там стояли лишь две девушки, и они смотрели друг на друга.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 65
+ },
+ {
+  "id": "script_027:0066",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "One of them was Ayase. And the other was...{{TAG_01}}",
+  "jp": "あやせと――\\p;",
+  "ru": "Одна — Аясэ. А вторая…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 66
+ },
+ {
+  "id": "script_027:0067",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Seira...”{{TAG_01}}",
+  "jp": "〔拓巳〕「星来……」\\p;",
+  "ru": "〔Такуми〕«Сэйра…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 67
+ },
+ {
+  "id": "script_027:0068",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I had only murmured that to myself, and yet...{{TAG_01}}",
+  "jp": "僕の、独り言にも近いつぶやき。\\p;",
+  "ru": "Я всего лишь пробормотал это себе под нос.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 68
+ },
+ {
+  "id": "script_027:0069",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Seira immediately turned to look at me, almost as if she’d heard it.{{TAG_01}}",
+  "jp": "それが聞こえたかのように、星来が視線を向けてくる。\\p;",
+  "ru": "…Но Сэйра, словно услышав, тут же обернулась ко мне.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 69
+ },
+ {
+  "id": "script_027:0070",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Seira",
+  "speaker_jp": "星来",
+  "en": "〔Seira〕“...”{{TAG_01}}",
+  "jp": "〔星来〕「…………」\\p;",
+  "ru": "〔Сэйра〕«…………»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 70
+ },
+ {
+  "id": "script_027:0071",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Those eyes again... Those sad, wistful eyes...{{TAG_01}}",
+  "jp": "まただ。また、そんな悲しげな目をして……。\\p;",
+  "ru": "Опять этот взгляд. Такой печальный…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 71
+ },
+ {
+  "id": "script_027:0072",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And once again, she didn’t say even a single word.{{TAG_01}}",
+  "jp": "そして、やっぱりなにも言おうとしない。\\p;",
+  "ru": "И снова она не сказала ни слова.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 72
+ },
+ {
+  "id": "script_027:0073",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The Seira in my delusions wasn’t exactly the strong, silent type—if anything, she was as chatty as you could get. And not just chatty, but catty, too.{{TAG_01}}",
+  "jp": "僕の妄想が創り出した星来は、本来、とても饒舌――というか毒舌――だったはずなのに。\\p;",
+  "ru": "Сэйра из моих галлюцинаций была очень разговорчивой — точнее, язвительной.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 73
+ },
+ {
+  "id": "script_027:0074",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The Seira from this world and the Seira I knew had next to nothing in common.{{TAG_01}}",
+  "jp": "この世界での星来は、僕の知ってる星来とは全然違う。\\p;",
+  "ru": "Сэйра из этого мира и та Сэйра, которую я знал, — совершенно разные.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 74
+ },
+ {
+  "id": "script_027:0075",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As for Ayase, she remained completely motionless as she stared Seira down.{{TAG_01}}",
+  "jp": "一方のあやせは、星来を前にして立ち尽くしているように見えた。\\p;",
+  "ru": "Аясэ же стояла неподвижно, сверля Сэйру взглядом.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 75
+ },
+ {
+  "id": "script_027:0076",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But there was something different about her.{{TAG_01}}",
+  "jp": "でも違う。\\p;",
+  "ru": "Но что-то в ней было не так.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 76
+ },
+ {
+  "id": "script_027:0077",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That characteristic lack of expression—the part of her that made it practically impossible to tell what she was thinking—was completely gone, replaced by pure, unwavering determination.{{TAG_01}}",
+  "jp": "いつも無表情でなにを考えているのか分からないあやせが、緊張感をみなぎらせている。\\p;",
+  "ru": "Вечно бесстрастная, непонятно о чём думающая Аясэ сейчас прямо-таки лучилась напряжением.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 77
+ },
+ {
+  "id": "script_027:0078",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She had already drawn her {{TAG_01}}DI-sword{{TAG_02}}. Tension gripped the air as she gripped its hilt.{{TAG_03}}",
+  "jp": "手にはすでに\\c:$W(45);ディソード\\c:0;が握られていた。\\p;",
+  "ru": "В руке она уже сжимала {{TAG_01}}ДИ-меч{{TAG_02}}. Воздух звенел от напряжения.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 78
+ },
+ {
+  "id": "script_027:0079",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Could she handle this on her own?{{TAG_01}}",
+  "jp": "あやせひとりに任せていいんだろうか。\\p;",
+  "ru": "Можно ли оставить это одной Аясэ?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 79
+ },
+ {
+  "id": "script_027:0080",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I mean, even if she couldn’t, it wasn’t like there was anything I could do here—my powers were gone.{{TAG_01}}",
+  "jp": "そうは思ったものの、いまや\\c:$W(45);ギガロマニアックス\\c:0;としての力を失ってしまった僕には、どうすることもできない。\\p;",
+  "ru": "Хотя так я и думал, но я, лишившийся силы Гигаломаньяка, ничего не мог поделать.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 80
+ },
+ {
+  "id": "script_027:0081",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If Rimi, Sena, or whoever, really, could make it down here, then we’d at least have a fighting chance—but that was assuming Seira hadn’t already escaped by then. If she did, it’d all be for nothing.{{TAG_01}}",
+  "jp": "せめて梨深やセナたちの到着を待つべきじゃないだろうかとも思ったけど、その間に星来に逃げられたら元も子もない。\\p;",
+  "ru": "Может, стоило хотя бы дождаться Рими или Сэны? Но если за это время Сэйра сбежит, всё пойдёт прахом.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 81
+ },
+ {
+  "id": "script_027:0082",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So with all that in mind, could Ayase take her solo?{{TAG_01}}",
+  "jp": "とは言え、あやせだけで倒せるのか？\\p;",
+  "ru": "Так что, если рассуждать здраво... сможет ли Аясэ справиться в одиночку?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 82
+ },
+ {
+  "id": "script_027:0083",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "When Rimi and Yua had encountered Seira previously, neither physical nor delusional attacks had managed to even so much as scratch her.{{TAG_01}}",
+  "jp": "以前、梨深と優愛が星来と遭遇したときは、物理的攻撃も妄想攻撃も通用しなかったんだぞ。\\p;",
+  "ru": "Когда Рими и Юа в прошлый раз столкнулись с Сэйрой, ни физические, ни галлюцинаторные атаки не смогли даже оцарапать её.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 83
+ },
+ {
+  "id": "script_027:0084",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>What</i_block> <i_block>do</i_block> <i_block>we</i_block> <i_block>do...?</i_block>{{TAG_01}}",
+  "jp": "どうする……？\\p;",
+  "ru": "<i_block>Что</i_block> <i_block>же</i_block> <i_block>нам</i_block> <i_block>делать...?</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 84
+ },
+ {
+  "id": "script_027:0085",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>What</i_block> <i_block>are</i_block> <i_block>you</i_block> <i_block>gonna</i_block> <i_block>do,</i_block> <i_block>Ayase...?</i_block>{{TAG_01}}",
+  "jp": "どうするつもりなんだ、あやせ……。\\p;",
+  "ru": "<i_block>Что</i_block> <i_block>ты</i_block> <i_block>будешь</i_block> <i_block>делать,</i_block> <i_block>Аясэ...?</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 85
+ },
+ {
+  "id": "script_027:0086",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Takumi. Stand back.”{{TAG_01}}",
+  "jp": "〔あやせ〕「拓巳……離れていて」\\p;",
+  "ru": "〔Аясэ〕«Такуми... отойди.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 86
+ },
+ {
+  "id": "script_027:0087",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Without turning to look at me, Ayase warned me to stay clear.{{TAG_01}}",
+  "jp": "あやせが僕を見ずにそう言った。\\p;",
+  "ru": "Не глядя на меня, Аясэ сказала это.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 87
+ },
+ {
+  "id": "script_027:0088",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And then, the very next moment, an incredibly shrill, high-pitched frequency tore through the air.{{TAG_01}}",
+  "jp": "直後、僕の耳を、高周波のような不快な音がつんざいた。\\p;",
+  "ru": "И в следующее мгновение мой слух пронзил отвратительный высокочастотный писк.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 88
+ },
+ {
+  "id": "script_027:0089",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I instinctively threw up my hands to cover both ears.{{TAG_01}}",
+  "jp": "たまらず両耳を手で押さえる。\\p;",
+  "ru": "Я невольно зажал оба уха ладонями.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 89
+ },
+ {
+  "id": "script_027:0090",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d heard this sound before...{{TAG_01}}",
+  "jp": "これは――\\p;",
+  "ru": "Это же...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 90
+ },
+ {
+  "id": "script_027:0091",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The sound of something being realbooted.{{TAG_01}}",
+  "jp": "以前にも聞いたことがある。リアルブートの音だ。\\p;",
+  "ru": "Я уже слышал его раньше. Звук РеалБута.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 91
+ },
+ {
+  "id": "script_027:0092",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was coming from Ayase’s DI-sword.{{TAG_01}}",
+  "jp": "この音は、あやせの\\c:$W(45);ディソード\\c:0;から発せられている。\\p;",
+  "ru": "Звук исходил от Ди-сворда Аясэ.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 92
+ },
+ {
+  "id": "script_027:0093",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A curved sword that resembled a spaceship of some kind.{{TAG_01}}",
+  "jp": "宇宙船にも似た曲線状の剣。\\p;",
+  "ru": "Изогнутый меч, похожий на какой-то космический корабль.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 93
+ },
+ {
+  "id": "script_027:0094",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The lines of glass streaking down its body changed from blue to red in the blink of an eye.{{TAG_01}}",
+  "jp": "そのガラスラインの色が、青から赤へと変化していた。\\p;",
+  "ru": "Стеклянные линии на его теле в мгновение ока сменили цвет с синего на красный.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 94
+ },
+ {
+  "id": "script_027:0095",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But even still, Seira did not move—whether that was a show of confidence or a signal of defeat, I had no idea.{{TAG_01}}",
+  "jp": "星来は、余裕を見せているのか、諦めているのか、その場から微動だにしない。\\p;",
+  "ru": "Но даже так Сэйра не двинулась с места — то ли показывала уверенность, то ли уже смирилась, я не понял.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 95
+ },
+ {
+  "id": "script_027:0096",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase likewise made no push toward her.{{TAG_01}}",
+  "jp": "同様にあやせも、星来に近寄ろうとはしなかった。\\p;",
+  "ru": "Аясэ тоже не делала попыток приблизиться к ней.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 96
+ },
+ {
+  "id": "script_027:0097",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That was when I saw it: in the corner of my eye was a single violet miasma.{{TAG_01}}",
+  "jp": "ふと、視界の端に紫色の靄が見えた。\\p;",
+  "ru": "И тут я увидел: в углу поля зрения клубилась фиолетовая дымка.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 97
+ },
+ {
+  "id": "script_027:0098",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What was that...?{{TAG_01}}",
+  "jp": "なんだろう？\\p;",
+  "ru": "Что это...?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 98
+ },
+ {
+  "id": "script_027:0099",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And then, something equally strange happened. I could hear the sound of some kind of bell.{{TAG_01}}",
+  "jp": "不思議と、鈴のような妙な音も聞こえる。\\p;",
+  "ru": "И странное дело — ещё и колокольчик какой-то слышался.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 99
+ },
+ {
+  "id": "script_027:0100",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was I just hearing things? Or was this...?{{TAG_01}}",
+  "jp": "これは幻聴？　それとも――\\p;",
+  "ru": "Это слуховая галлюцинация? Или...?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 100
+ },
+ {
+  "id": "script_027:0101",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Farfalla.”{{TAG_01}}",
+  "jp": "〔あやせ〕「ファルファッラ……」\\p;",
+  "ru": "〔Аясэ〕«Фарфалла...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 101
+ },
+ {
+  "id": "script_027:0102",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase muttered one enigmatic word.{{TAG_01}}",
+  "jp": "あやせが、謎の言葉をつぶやいた。\\p;",
+  "ru": "Аясэ пробормотала одно загадочное слово.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 102
+ },
+ {
+  "id": "script_027:0103",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And with that word as their cue...{{TAG_01}}",
+  "jp": "その一言をきっかけとして――\\p;",
+  "ru": "И это слово стало сигналом —{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 103
+ },
+ {
+  "id": "script_027:0104",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「……！？」\\p;",
+  "ru": "〔Такуми〕«...?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 104
+ },
+ {
+  "id": "script_027:0105",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...then came the butterflies.{{TAG_01}}",
+  "jp": "それは……蝶。\\p;",
+  "ru": "Это были... бабочки.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 105
+ },
+ {
+  "id": "script_027:0106",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "An endless swarm of violet butterflies—which by every right shouldn’t have been real—were shimmering in the air.{{TAG_01}}",
+  "jp": "現実にはいるはずがない、紫色に輝く蝶。\\p;",
+  "ru": "Бесчисленный рой фиолетовых бабочек — которых на самом деле быть не могло — мерцал в воздухе.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 106
+ },
+ {
+  "id": "script_027:0107",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "They overwhelmed the subway platform sitting deep underground.{{TAG_01}}",
+  "jp": "この地下深く、地下鉄のホームで。\\p;",
+  "ru": "Они заполонили платформу метро глубоко под землёй.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 107
+ },
+ {
+  "id": "script_027:0108",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A sea of butterflies overtook my vision, fluttering and dancing wildly through the air. There were so many, I couldn’t even count them...!{{TAG_01}}",
+  "jp": "無数の蝶が……乱舞している……！\\p;",
+  "ru": "Море бабочек затопило мой взгляд, бешено порхая и кружась в воздухе. Их было столько, что не сосчитать...!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 108
+ },
+ {
+  "id": "script_027:0109",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Wait. No. They weren’t just in the air anymore.{{TAG_01}}",
+  "jp": "いや、それだけじゃない。\\p;",
+  "ru": "Нет, погоди. Они были уже не только в воздухе.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 109
+ },
+ {
+  "id": "script_027:0110",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The walls.{{TAG_01}}",
+  "jp": "壁を。\\p;",
+  "ru": "Стены.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 110
+ },
+ {
+  "id": "script_027:0111",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The ceiling.{{TAG_01}}",
+  "jp": "天井を。\\p;",
+  "ru": "Потолок.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 111
+ },
+ {
+  "id": "script_027:0112",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Everything. Everything was covered in violet.{{TAG_01}}",
+  "jp": "紫色に塗り潰してしまっているそれは。\\p;",
+  "ru": "Всё. Всё было залито фиолетовым.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 112
+ },
+ {
+  "id": "script_027:0113",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Butterflies as far as the eye could see; butterflies were <i_block>all</i_block> the eye could see.{{TAG_01}}",
+  "jp": "すべてが蝶だ――\\p;",
+  "ru": "Куда ни глянь — бабочки; бабочки были <i_block>всем</i_block>, что видел глаз.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 113
+ },
+ {
+  "id": "script_027:0114",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Innumerable scales fluttered about, enveloping the platform in a mystical, yet venomous hue.{{TAG_01}}",
+  "jp": "鱗粉が舞い、このホームが神秘的な――けれど毒々しい色で包まれる。\\p;",
+  "ru": "Чешуйки порхали в воздухе, окутывая платформу мистическим, но ядовитым оттенком.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 114
+ },
+ {
+  "id": "script_027:0115",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was this a delusional attack?!{{TAG_01}}",
+  "jp": "妄想攻撃か！？\\p;",
+  "ru": "Неужели это галлюцинаторная атака?!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 115
+ },
+ {
+  "id": "script_027:0116",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The moment I guessed that, I looked over at Ayase.{{TAG_01}}",
+  "jp": "そう気付いてあやせを見た。\\p;",
+  "ru": "Как только я это понял, я взглянул на Аясэ.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 116
+ },
+ {
+  "id": "script_027:0117",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And in that ephemeral moment—in the blink of an eye...{{TAG_01}}",
+  "jp": "まさにその刹那。\\p;",
+  "ru": "И именно в этот миг — в мгновение ока...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 117
+ },
+ {
+  "id": "script_027:0118",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Ayase’s hand slowly rose up... and pointed toward Seira.{{TAG_01}}",
+  "jp": "あやせの手が、ゆっくりと星来を指し示す。\\p;",
+  "ru": "...рука Аясэ медленно поднялась... и указала на Сэйру.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 118
+ },
+ {
+  "id": "script_027:0119",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Responding to the call of her fingertip, the butterflies moved accordingly.{{TAG_01}}",
+  "jp": "その指先に呼応するかのように、蝶の動きに変化が現れる。\\p;",
+  "ru": "Словно отвечая на зов её пальца, бабочки изменили движение.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 119
+ },
+ {
+  "id": "script_027:0120",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "All at once, the horde simultaneously surged and swelled as it charged <i_block>directly</i_block> <i_block>toward</i_block> <i_block>Seira</i_block>...!{{TAG_01}}",
+  "jp": "うねるような動きで、一斉に星来へと群がっていく……！\\p;",
+  "ru": "Вся орда разом всколыхнулась и хлынула <i_block>прямо</i_block> <i_block>на</i_block> <i_block>Сэйру</i_block>...!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 120
+ },
+ {
+  "id": "script_027:0121",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Aah... aaah...!”{{TAG_01}}",
+  "jp": "〔拓巳〕「あ……あ……」\\p;",
+  "ru": "〔Такуми〕«Аа... аа...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 121
+ },
+ {
+  "id": "script_027:0122",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I was at a loss for words.{{TAG_01}}",
+  "jp": "絶句するしかない。\\p;",
+  "ru": "Я мог лишь онеметь.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 122
+ },
+ {
+  "id": "script_027:0123",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just like that, the swarm of innumerable butterflies had swallowed up Seira in her entirety.{{TAG_01}}",
+  "jp": "大量の蝶は、あっという間に星来の全身を覆ってしまった。\\p;",
+  "ru": "И вот так стая бесчисленных бабочек вмиг поглотила Сэйру целиком.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 123
+ },
+ {
+  "id": "script_027:0124",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She was gone. There wasn’t even a trace of her left.{{TAG_01}}",
+  "jp": "それはもはや星来ではなく。\\p;",
+  "ru": "Её больше не было. Даже следа не осталось.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 124
+ },
+ {
+  "id": "script_027:0125",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "All that remained was a violet, humanoid mass.{{TAG_01}}",
+  "jp": "人の形をした、紫色の塊。\\p;",
+  "ru": "Оставалась лишь фиолетовая масса, похожая на человеческую фигуру.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 125
+ },
+ {
+  "id": "script_027:0126",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just looking at how all the countless butterflies squirmed and wriggled their wings independently of one another made me want to puke.{{TAG_01}}",
+  "jp": "無数の蝶たちが、それぞれに一貫性なく羽を蠢かせる様は、吐き気すらもよおす醜怪さだった。\\p;",
+  "ru": "От того, как бесчисленные бабочки беспорядочно трепыхали крыльями, меня мутило — зрелище было омерзительное.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 126
+ },
+ {
+  "id": "script_027:0127",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But...{{TAG_01}}",
+  "jp": "でも――\\p;",
+  "ru": "Но...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 127
+ },
+ {
+  "id": "script_027:0128",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "We had her. We’d finally caught hold of the untouchable Seira.{{TAG_01}}",
+  "jp": "これまで触れることすらできなかった星来を、捕らえた。\\p;",
+  "ru": "Мы её поймали. Наконец-то мы схватили неуловимую Сэйру.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 128
+ },
+ {
+  "id": "script_027:0129",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She should’ve been completely immobilized now.{{TAG_01}}",
+  "jp": "あれじゃあ、身動きすら取れないはず。\\p;",
+  "ru": "Теперь она точно не должна была даже шевельнуться.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 129
+ },
+ {
+  "id": "script_027:0130",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“...!”{{TAG_01}}",
+  "jp": "〔あやせ〕「……っ」\\p;",
+  "ru": "〔Аясэ〕«...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 130
+ },
+ {
+  "id": "script_027:0131",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But even still, Ayase didn’t move from where she stood. Instead, she lowered herself further to the ground.{{TAG_01}}",
+  "jp": "あやせが相変わらずその場から動くことなく、腰を低く落とした。\\p;",
+  "ru": "Но Аясэ так и не сдвинулась с места. Вместо этого она ещё ниже присела к земле.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 131
+ },
+ {
+  "id": "script_027:0132",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Strike...”{{TAG_01}}",
+  "jp": "〔あやせ〕「杭を――」\\p;",
+  "ru": "〔Аясэ〕«Кол...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 132
+ },
+ {
+  "id": "script_027:0133",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Holding her {{TAG_01}}DI-sword{{TAG_02}} aloft, she pointed the tip directly at Seira.{{TAG_03}}",
+  "jp": "\\c:$W(45);ディソード\\c:0;を水平に突き出し、切っ先を星来へ向ける。\\p;",
+  "ru": "Подняв свой {{TAG_01}}ДИ-меч{{TAG_02}}, она направила остриё прямо на Сэйру.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 133
+ },
+ {
+  "id": "script_027:0134",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And then... she let go.{{TAG_01}}",
+  "jp": "あやせがその柄から手を離した。\\p;",
+  "ru": "И тогда... она отпустила.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 134
+ },
+ {
+  "id": "script_027:0135",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But something unexpected happened. Fluttering in the air...{{TAG_01}}",
+  "jp": "ゆらりと。\\p;",
+  "ru": "Но случилось неожиданное. В воздухе...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 135
+ },
+ {
+  "id": "script_027:0136",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...the sword remained exactly where it was.{{TAG_01}}",
+  "jp": "剣は空中で静止して。\\p;",
+  "ru": "...меч так и остался на месте.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 136
+ },
+ {
+  "id": "script_027:0137",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“...the stake.”{{TAG_01}}",
+  "jp": "〔あやせ〕「打て」\\p;",
+  "ru": "〔Аясэ〕«...Пронзи.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 137
+ },
+ {
+  "id": "script_027:0138",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A blinding flash of light ripped past me like a bolt of electricity.{{TAG_01}}",
+  "jp": "電撃にも似たまばゆい閃光。\\p;",
+  "ru": "Ослепительная вспышка света полоснула мимо меня, словно разряд электричества.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 138
+ },
+ {
+  "id": "script_027:0139",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The very air around us whipped and shook.{{TAG_01}}",
+  "jp": "空気を震わせる衝撃。\\p;",
+  "ru": "Сам воздух вокруг нас дрогнул и содрогнулся.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 139
+ },
+ {
+  "id": "script_027:0140",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I frantically shot my arms in front of my face, bracing myself so I didn’t get blown away.{{TAG_01}}",
+  "jp": "吹っ飛ばされそうになるのを、僕は必死で踏ん張った。\\p;",
+  "ru": "Я отчаянно вскинул руки перед лицом, упёршись, чтобы меня не снесло.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 140
+ },
+ {
+  "id": "script_027:0141",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Everything had happened in a fraction of a second.{{TAG_01}}",
+  "jp": "それはまばたき一度の間の出来事。\\p;",
+  "ru": "Всё произошло за долю секунды.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 141
+ },
+ {
+  "id": "script_027:0142",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase’s {{TAG_01}}DI-sword{{TAG_02}} had penetrated Seira at what must’ve been the speed of sound.{{TAG_03}}",
+  "jp": "\\c:$W(45);ディソード\\c:0;が音速とも思える速度で、星来を貫いていた。\\p;",
+  "ru": "{{TAG_01}}ДИ-меч{{TAG_02}} Аясэ пронзил Сэйру со скоростью, казалось, равной скорости звука.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 142
+ },
+ {
+  "id": "script_027:0143",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The butterflies and their violet scales shot outward from the mass like spatters of blood.{{TAG_01}}",
+  "jp": "蝶と、紫の鱗粉が、血しぶきのごとく舞い散る。\\p;",
+  "ru": "Бабочки и фиолетовая пыльца разлетелись в стороны, словно брызги крови.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 143
+ },
+ {
+  "id": "script_027:0144",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Did you... kill her...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「殺……した……？」\\p;",
+  "ru": "〔Такуми〕«Ты... убила её...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 144
+ },
+ {
+  "id": "script_027:0145",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Had she killed Seira...?{{TAG_01}}",
+  "jp": "星来を、殺したのか……？\\p;",
+  "ru": "Она убила Сэйру...?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 145
+ },
+ {
+  "id": "script_027:0146",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“No...”{{TAG_01}}",
+  "jp": "〔あやせ〕「ダメ……」\\p;",
+  "ru": "〔Аясэ〕«Не вышло...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 146
+ },
+ {
+  "id": "script_027:0147",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase’s voice was quieter than a whisper.{{TAG_01}}",
+  "jp": "あやせがぼそりとつぶやいた。\\p;",
+  "ru": "Аясэ пробормотала себе под нос.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 147
+ },
+ {
+  "id": "script_027:0148",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her eyes refused to budge from the spot Seira had been in.{{TAG_01}}",
+  "jp": "その目は、星来がいたあたりを凝視したまま。\\p;",
+  "ru": "Её глаза не отрывались от места, где была Сэйра.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 148
+ },
+ {
+  "id": "script_027:0149",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“There was no effect.”{{TAG_01}}",
+  "jp": "〔あやせ〕「手応えがないわ」\\p;",
+  "ru": "〔Аясэ〕«Никакого отклика.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 149
+ },
+ {
+  "id": "script_027:0150",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Huh?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「え……！？」\\p;",
+  "ru": "〔Такуми〕«А...?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 150
+ },
+ {
+  "id": "script_027:0151",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Following her gaze, I looked right at where Seira was supposed to be.{{TAG_01}}",
+  "jp": "改めて僕も、星来がいた位置へ目を戻す。\\p;",
+  "ru": "Следуя за её взглядом, я снова посмотрел туда, где должна была быть Сэйра.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 151
+ },
+ {
+  "id": "script_027:0152",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The flock of butterflies was still too large for me to gauge what had become of her.{{TAG_01}}",
+  "jp": "大量の蝶が舞っていて、これじゃ星来がどうなったのか分からない。\\p;",
+  "ru": "Стая бабочек всё ещё была слишком густой — я не мог разобрать, что с ней стало.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 152
+ },
+ {
+  "id": "script_027:0153",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A violet vortex shimmered and swirled in the air where she had originally stood.{{TAG_01}}",
+  "jp": "淡い紫の輝きは、さながら竜巻のように渦を巻いていく。\\p;",
+  "ru": "В воздухе там, где она стояла, мерцал и кружился фиолетовый вихрь, точно торнадо.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 153
+ },
+ {
+  "id": "script_027:0154",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But soon enough, the glowing mass dissipated altogether.{{TAG_01}}",
+  "jp": "やがてそれは弾けるようにして消滅した。\\p;",
+  "ru": "Но вскоре светящаяся масса рассеялась, словно лопнула.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 154
+ },
+ {
+  "id": "script_027:0155",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And what I saw after that...{{TAG_01}}",
+  "jp": "後に残ったのは――\\p;",
+  "ru": "А то, что я увидел потом...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 155
+ },
+ {
+  "id": "script_027:0156",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Seira",
+  "speaker_jp": "星来",
+  "en": "〔Seira〕“...”{{TAG_01}}",
+  "jp": "〔星来〕「…………」\\p;",
+  "ru": "〔Сэйра〕«...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 156
+ },
+ {
+  "id": "script_027:0157",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...was Seira, completely unscathed.{{TAG_01}}",
+  "jp": "無傷の星来。\\p;",
+  "ru": "...была Сэйра, целая и невредимая.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 157
+ },
+ {
+  "id": "script_027:0158",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She had taken a direct hit from a {{TAG_01}}DI-sword{{TAG_02}}...{{TAG_03}}",
+  "jp": "\\c:$W(45);ディソード\\c:0;の直撃を受けたはずだった。\\p;",
+  "ru": "Она же приняла прямое попадание {{TAG_01}}ДИ-меча{{TAG_02}}...{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 158
+ },
+ {
+  "id": "script_027:0159",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Yet there she stood without even a single blemish on her.{{TAG_01}}",
+  "jp": "それなのに、傷ひとつ負っていない。\\p;",
+  "ru": "И всё же стояла перед нами без единой царапины.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 159
+ },
+ {
+  "id": "script_027:0160",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She simply looked at us with that same anguished expression on her face, as if nothing had even happened.{{TAG_01}}",
+  "jp": "まるで何事もなかったように、憂いのある表情で僕らを見つめている。\\p;",
+  "ru": "Она просто смотрела на нас с тем же скорбным выражением, будто ничего и не случилось.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 160
+ },
+ {
+  "id": "script_027:0161",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“So be it. Again.”{{TAG_01}}",
+  "jp": "〔あやせ〕「それなら、次――」\\p;",
+  "ru": "〔Аясэ〕«Что ж. Тогда — следующее...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 161
+ },
+ {
+  "id": "script_027:0162",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“—?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「――！？」\\p;",
+  "ru": "〔Такуми〕«—?!{{TAG_01}}»",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 162
+ },
+ {
+  "id": "script_027:0163",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A sea of discordant static erupted within my head.{{TAG_01}}",
+  "jp": "頭の中にノイズがかかったような錯覚。\\p;",
+  "ru": "В голове возникло ощущение, будто на неё наложили помехи.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 163
+ },
+ {
+  "id": "script_027:0164",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I knew it was an illusion—but whether it was happening just for a moment, or for a near-infinite length of time, I had no idea.{{TAG_01}}",
+  "jp": "それは一瞬のことだったのか、あるいは無限にも近い長大な時間だったのか。\\p;",
+  "ru": "Я знал, что это иллюзия — но длилось ли это мгновение или почти бесконечную вечность, я не понял.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 164
+ },
+ {
+  "id": "script_027:0165",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Then, I suddenly snapped back to my senses.{{TAG_01}}",
+  "jp": "我に返る。\\p;",
+  "ru": "И тут я внезапно пришёл в себя.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 165
+ },
+ {
+  "id": "script_027:0166",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>What</i_block> <i_block>just</i_block> <i_block>happened...?</i_block>{{TAG_01}}",
+  "jp": "今、なにが起きた？\\p;",
+  "ru": "<i_block>Что</i_block> <i_block>сейчас</i_block> <i_block>произошло...?</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 166
+ },
+ {
+  "id": "script_027:0167",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With a gulp, I looked around.{{TAG_01}}",
+  "jp": "ゴクリと息を呑み、周囲を見回す。\\p;",
+  "ru": "Сглотнув, я огляделся.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 167
+ },
+ {
+  "id": "script_027:0168",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But not a single thing had changed.{{TAG_01}}",
+  "jp": "けれどなにも変わっていなかった。\\p;",
+  "ru": "Но ничего не изменилось.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 168
+ },
+ {
+  "id": "script_027:0169",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase and Seira were still facing each other.{{TAG_01}}",
+  "jp": "あやせと星来が対峙している。\\p;",
+  "ru": "Аясэ и Сэйра всё ещё стояли друг напротив друга.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 169
+ },
+ {
+  "id": "script_027:0170",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There was nobody else here.{{TAG_01}}",
+  "jp": "他には誰もいない。\\p;",
+  "ru": "Больше здесь никого не было.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 170
+ },
+ {
+  "id": "script_027:0171",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The two of them were standing exactly as they had been just before.{{TAG_01}}",
+  "jp": "ふたりの立ち位置もまったく同じ。\\p;",
+  "ru": "Они стояли в точности так, как и мгновение назад.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 171
+ },
+ {
+  "id": "script_027:0172",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Actually, one thing had changed: Ayase’s {{TAG_01}}DI-sword{{TAG_02}} was back in her hand.{{TAG_03}}",
+  "jp": "いや、唯一変化していたのは、あやせの手許に\\c:$W(45);ディソード\\c:0;が戻ってきているということ。\\p;",
+  "ru": "Хотя нет, одно изменилось: в руке Аясэ снова был {{TAG_01}}DI-меч{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 172
+ },
+ {
+  "id": "script_027:0173",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That was when I saw it: in the corner of my eye was a single violet miasma.{{TAG_01}}",
+  "jp": "ふと、視界の端に紫色の靄が見えた。\\p;",
+  "ru": "Тут я заметил: на самом краю зрения — фиолетовая дымка.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 173
+ },
+ {
+  "id": "script_027:0174",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What was that...?{{TAG_01}}",
+  "jp": "なんだろう？\\pnc;",
+  "ru": "Что это...?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\pnc;"
+  },
+  "line": 174
+ },
+ {
+  "id": "script_027:0175",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Wait. “What was that...?”{{TAG_01}}",
+  "jp": "“なんだろう？”だと？\\p;",
+  "ru": "Погоди. «Что это...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 175
+ },
+ {
+  "id": "script_027:0176",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Why had I just asked myself that?{{TAG_01}}",
+  "jp": "なぜ僕は今、“なんだろう？”と思ったんだ？\\p;",
+  "ru": "Почему я вообще об этом спросил?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 176
+ },
+ {
+  "id": "script_027:0177",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}I mean, I already knew the answer.{{TAG_02}}",
+  "jp": "\\lf:76;答えは分かりきっているじゃないか。\\p;",
+  "ru": "{{TAG_01}}Да ответ же очевиден.{{TAG_02}}",
+  "tags": {
+   "{{TAG_01}}": "\\lf:76;",
+   "{{TAG_02}}": "\\p;"
+  },
+  "line": 177
+ },
+ {
+  "id": "script_027:0178",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}...But how would I know?{{TAG_02}}",
+  "jp": "\\lf:76;……なんで分かりきっているんだ？\\pnc;",
+  "ru": "{{TAG_01}}...Но откуда я это знаю?{{TAG_02}}",
+  "tags": {
+   "{{TAG_01}}": "\\lf:76;",
+   "{{TAG_02}}": "\\pnc;"
+  },
+  "line": 178
+ },
+ {
+  "id": "script_027:0179",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And then, something equally strange happened. I could hear the sound of some kind of bell.{{TAG_01}}",
+  "jp": "不思議と、鈴のような妙な音も聞こえる。\\p;",
+  "ru": "И тут странное дело — послышался звон, будто от колокольчика.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 179
+ },
+ {
+  "id": "script_027:0180",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was I just hearing things?{{TAG_01}}",
+  "jp": "これは幻聴？\\pnc;",
+  "ru": "Это слуховая галлюцинация?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\pnc;"
+  },
+  "line": 180
+ },
+ {
+  "id": "script_027:0181",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That was when Ayase murmured that one word: farfalla.{{TAG_01}}",
+  "jp": "あやせが、ファルファッラとつぶやく。\\pnc;",
+  "ru": "Тогда Аясэ прошептала одно слово: «фарфалла».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\pnc;"
+  },
+  "line": 181
+ },
+ {
+  "id": "script_027:0182",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Farfalla.”{{TAG_01}}",
+  "jp": "〔あやせ〕「ファルファッラ……」\\pnc;",
+  "ru": "〔Аясэ〕«Фарфалла...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\pnc;"
+  },
+  "line": 182
+ },
+ {
+  "id": "script_027:0183",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase muttered one enigmatic word.{{TAG_01}}",
+  "jp": "あやせが、謎の言葉をつぶやいた。\\pnc;",
+  "ru": "Аясэ пробормотала загадочное слово.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\pnc;"
+  },
+  "line": 183
+ },
+ {
+  "id": "script_027:0184",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Things weren’t making any sense. My own thoughts weren’t making any sense.{{TAG_01}}",
+  "jp": "自分の思考に、困惑する。\\p;",
+  "ru": "Мои же мысли сбивали меня с толку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 184
+ },
+ {
+  "id": "script_027:0185",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It felt like there was someone else living inside my head.{{TAG_01}}",
+  "jp": "まるで頭の中にもうひとりの自分がいるような感じ。\\pnc;",
+  "ru": "Будто в голове у меня жил кто-то ещё.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\pnc;"
+  },
+  "line": 185
+ },
+ {
+  "id": "script_027:0186",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And with that one word from Ayase as their cue...{{TAG_01}}",
+  "jp": "あやせの一言をきっかけとして――\\p;",
+  "ru": "И по сигналу — этому слову Аясэ...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 186
+ },
+ {
+  "id": "script_027:0187",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「……！？」\\p;",
+  "ru": "〔Такуми〕«...?!{{TAG_01}}»",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 187
+ },
+ {
+  "id": "script_027:0188",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...then came the butterflies by way of Ayase’s delusion.{{TAG_01}}",
+  "jp": "それは……『あやせの妄想による』蝶。\\p;",
+  "ru": "...явились бабочки — «порождённые заблуждением Аясэ».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 188
+ },
+ {
+  "id": "script_027:0189",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "An endless swarm of violet butterflies—which by every right shouldn’t have been real—were shimmering in the air.{{TAG_01}}",
+  "jp": "現実にはいるはずがない、紫色に輝く蝶。\\p;",
+  "ru": "Бесчисленный рой фиолетовых бабочек — которых в реальности быть не могло — переливался в воздухе.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 189
+ },
+ {
+  "id": "script_027:0190",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "They overwhelmed the subway platform sitting deep underground.{{TAG_01}}",
+  "jp": "この地下深く、地下鉄のホームで。\\p;",
+  "ru": "Они заполонили платформу в глубоком подземелье метро.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 190
+ },
+ {
+  "id": "script_027:0191",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A sea of butterflies overtook my vision, fluttering and dancing wildly through the air. There were so many, I couldn’t even count them...!{{TAG_01}}",
+  "jp": "無数の蝶が……乱舞している……！\\p;",
+  "ru": "Бесчисленные бабочки... кружатся в безумном танце...!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 191
+ },
+ {
+  "id": "script_027:0192",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Wait. No. They weren’t just in the air anymore.{{TAG_01}}",
+  "jp": "いや、それだけじゃない。\\p;",
+  "ru": "Нет, погоди. Дело не только в воздухе.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 192
+ },
+ {
+  "id": "script_027:0193",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The walls.{{TAG_01}}",
+  "jp": "壁を。\\p;",
+  "ru": "Стены.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 193
+ },
+ {
+  "id": "script_027:0194",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The ceiling.{{TAG_01}}",
+  "jp": "天井を。\\p;",
+  "ru": "Потолок.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 194
+ },
+ {
+  "id": "script_027:0195",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Everything. Everything was covered in violet.{{TAG_01}}",
+  "jp": "紫色に塗り潰してしまっているそれは。\\p;",
+  "ru": "Всё было залито фиолетовым.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 195
+ },
+ {
+  "id": "script_027:0196",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Butterflies as far as the eye could see; butterflies were <i_block>all</i_block> the eye could see.{{TAG_01}}",
+  "jp": "すべてが蝶だ――\\p;",
+  "ru": "Куда ни глянь — всюду бабочки, <i_block>только</i_block> бабочки.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 196
+ },
+ {
+  "id": "script_027:0197",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Innumerable scales fluttered about, enveloping the platform in a mystical, yet venomous hue.{{TAG_01}}",
+  "jp": "鱗粉が舞い、このホームが神秘的な――けれど毒々しい色で包まれる。\\p;",
+  "ru": "Кружилась бесчисленная пыльца, окутывая платформу таинственным, но ядовитым цветом.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 197
+ },
+ {
+  "id": "script_027:0198",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was this a delusional attack?!{{TAG_01}}",
+  "jp": "妄想攻撃か！？\\pnc;",
+  "ru": "Это атака заблуждением?!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\pnc;"
+  },
+  "line": 198
+ },
+ {
+  "id": "script_027:0199",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}{{TAG_02}}This was a delusional attack.{{TAG_03}}",
+  "jp": "\\lf:190;\\sp:38;妄想攻撃だ。\\pnc;",
+  "ru": "{{TAG_01}}{{TAG_02}}Это атака заблуждением.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\lf:190;",
+   "{{TAG_02}}": "\\sp:38;",
+   "{{TAG_03}}": "\\pnc;"
+  },
+  "line": 199
+ },
+ {
+  "id": "script_027:0200",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I immediately looked over at Ayase.{{TAG_01}}",
+  "jp": "とっさに、あやせを見た。\\p;",
+  "ru": "Я тут же посмотрел на Аясэ.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 200
+ },
+ {
+  "id": "script_027:0201",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And in that ephemeral moment—in the blink of an eye...{{TAG_01}}",
+  "jp": "まさにその刹那。\\p;",
+  "ru": "И в тот самый миг — в мгновение ока…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 201
+ },
+ {
+  "id": "script_027:0202",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Ayase’s hand slowly rose up... and pointed toward Seira.{{TAG_01}}",
+  "jp": "あやせの手が、ゆっくりと星来を指し示す。\\p;",
+  "ru": "…Рука Аясэ медленно поднялась… и указала на Сэйру.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 202
+ },
+ {
+  "id": "script_027:0203",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Responding to the call of her fingertip, the butterflies moved accordingly.{{TAG_01}}",
+  "jp": "その指先に呼応するかのように、蝶の動きに変化が現れる。\\p;",
+  "ru": "Словно откликаясь на зов её пальца, бабочки изменили движение.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 203
+ },
+ {
+  "id": "script_027:0204",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "All at once, the horde simultaneously surged and swelled as it charged <i_block>directly</i_block> <i_block>toward</i_block> <i_block>Seira</i_block>...!{{TAG_01}}",
+  "jp": "うねるような動きで、一斉に星来へと群がっていく……！\\p;",
+  "ru": "Вся стая разом всколыхнулась и хлынула <i_block>прямо</i_block> <i_block>к</i_block> <i_block>Сэйре</i_block>…!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 204
+ },
+ {
+  "id": "script_027:0205",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“It’s pointless...”{{TAG_01}}",
+  "jp": "〔拓巳〕「無駄だ……」\\pnc;",
+  "ru": "〔Такуми〕«Бесполезно…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\pnc;"
+  },
+  "line": 205
+ },
+ {
+  "id": "script_027:0206",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I knew full well there was no point to what she was doing.{{TAG_01}}",
+  "jp": "無駄だと、僕は知っている。\\p;",
+  "ru": "Я прекрасно знал, что всё это бесполезно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 206
+ },
+ {
+  "id": "script_027:0207",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}Neither her delusional attack nor her physical one would do anything to Seira.{{TAG_02}}",
+  "jp": "\\lf:76;星来にはその妄想攻撃も、この後の\\c:$W(45);ディソード\\c:0;投擲も通用しない。\\p;",
+  "ru": "{{TAG_01}}Ни её атака воображением, ни последующий бросок ди-меча не подействуют на Сэйру.{{TAG_02}}",
+  "tags": {
+   "{{TAG_01}}": "\\lf:76;",
+   "{{TAG_02}}": "\\p;"
+  },
+  "line": 207
+ },
+ {
+  "id": "script_027:0208",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}Hell, there was no way to know whether or not her body even had substance to it at all.{{TAG_02}}",
+  "jp": "\\lf:76;あの星来は、実体があるのかないのか判然としないんだ。\\pnc;",
+  "ru": "{{TAG_01}}Да и вообще непонятно, есть ли у той Сэйры тело или нет.{{TAG_02}}",
+  "tags": {
+   "{{TAG_01}}": "\\lf:76;",
+   "{{TAG_02}}": "\\pnc;"
+  },
+  "line": 208
+ },
+ {
+  "id": "script_027:0209",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just like that, the swarm of innumerable butterflies had swallowed up Seira in her entirety.{{TAG_01}}",
+  "jp": "大量の蝶は、あっという間に星来の全身を覆ってしまった。\\p;",
+  "ru": "И вот огромная стая бабочек вмиг поглотила Сэйру целиком.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 209
+ },
+ {
+  "id": "script_027:0210",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She was gone. There wasn’t even a trace of her left.{{TAG_01}}",
+  "jp": "それはもはや星来ではなく。\\p;",
+  "ru": "Это была уже не Сэйра.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 210
+ },
+ {
+  "id": "script_027:0211",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "All that remained was a violet, humanoid mass.{{TAG_01}}",
+  "jp": "人の形をした、紫色の塊。\\p;",
+  "ru": "А нечто в форме человека, фиолетовая масса.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 211
+ },
+ {
+  "id": "script_027:0212",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just looking at how all the countless butterflies squirmed and wriggled their wings independently of one another made me want to puke.{{TAG_01}}",
+  "jp": "無数の蝶たちが、それぞれに一貫性なく羽を蠢かせる様は、吐き気すらもよおす醜怪さだった。\\p;",
+  "ru": "Бесчисленные бабочки, беспорядочно дёргающие крыльями, — на это было тошно смотреть.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 212
+ },
+ {
+  "id": "script_027:0213",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But...{{TAG_01}}",
+  "jp": "でも――\\p;",
+  "ru": "Но…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 213
+ },
+ {
+  "id": "script_027:0214",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "We had her. We’d finally caught hold of the untouchable Seira.{{TAG_01}}",
+  "jp": "これまで触れることすらできなかった星来を、捕らえた。\\pnc;",
+  "ru": "Мы схватили Сэйру, к которой до сих пор нельзя было даже прикоснуться.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\pnc;"
+  },
+  "line": 214
+ },
+ {
+  "id": "script_027:0215",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "No, we hadn’t. This was all pointless.{{TAG_01}}",
+  "jp": "捕らえていない。無駄なんだ。\\pnc;",
+  "ru": "Нет, не схватили. Всё это бесполезно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\pnc;"
+  },
+  "line": 215
+ },
+ {
+  "id": "script_027:0216",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She should’ve been completely immobilized now.{{TAG_01}}",
+  "jp": "あれじゃあ、身動きすら取れないはず。\\pnc;",
+  "ru": "Теперь она и пошевелиться-то не должна.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\pnc;"
+  },
+  "line": 216
+ },
+ {
+  "id": "script_027:0217",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase lowered herself further to the ground. Holding her {{TAG_01}}DI-sword{{TAG_02}} aloft...{{TAG_03}}",
+  "jp": "あやせが腰を低くして、\\c:$W(45);ディソード\\c:0;を水平に……。\\pnc;",
+  "ru": "Аясэ присела ещё ниже, держа {{TAG_01}}ди-меч{{TAG_02}} на весу…{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\pnc;"
+  },
+  "line": 217
+ },
+ {
+  "id": "script_027:0218",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...she pointed it directly at Seira, then took a single step toward her.{{TAG_01}}",
+  "jp": "あやせが\\c:$W(45);ディソード\\c:0;を持ったまま、星来の方へ向けて一歩、踏み出した。\\pnc;",
+  "ru": "…направила его прямо на Сэйру и сделала один шаг к ней.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\pnc;"
+  },
+  "line": 218
+ },
+ {
+  "id": "script_027:0219",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>My</i_block> <i_block>consciousness</i_block> <i_block>splits...</i_block>{{TAG_01}}",
+  "jp": "――意識が分離した――\\pnc;",
+  "ru": "<i_block>Моё</i_block> <i_block>сознание</i_block> <i_block>разделилось</i_block>…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\pnc;"
+  },
+  "line": 219
+ },
+ {
+  "id": "script_027:0220",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}{{TAG_02}}<i_block>My</i_block> <i_block>consciousness</i_block> <i_block>splits...</i_block>{{TAG_03}}",
+  "jp": "\\lf:190;\\sp:38;――意識が分離した――\\pnc;",
+  "ru": "{{TAG_01}}{{TAG_02}}<i_block>Моё</i_block> <i_block>сознание</i_block> <i_block>разделилось</i_block>…{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\lf:190;",
+   "{{TAG_02}}": "\\sp:38;",
+   "{{TAG_03}}": "\\pnc;"
+  },
+  "line": 220
+ },
+ {
+  "id": "script_027:0221",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Having no clue what was going on, my eyes absentmindedly traced Ayase’s movements.{{TAG_01}}",
+  "jp": "なにが起きているのか分からないまま、あやせを目で追う。\\p;",
+  "ru": "Ни черта не понимая, я рассеянно следил глазами за Аясэ.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 221
+ },
+ {
+  "id": "script_027:0222",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I had a feeling the future I’d just seen inside my head was no longer valid.{{TAG_01}}",
+  "jp": "自分の頭の中に浮かぶ未来予測が、無効になったと感じる。\\p;",
+  "ru": "Чувствовал, что будущее, только что всплывшее у меня в голове, уже недействительно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 222
+ },
+ {
+  "id": "script_027:0223",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Was this a time loop?{{TAG_01}}",
+  "jp": "……時間がループしている？\\p;",
+  "ru": "…Время зациклилось?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 223
+ },
+ {
+  "id": "script_027:0224",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Or had the future I’d just seen merely been Ayase’s delusion?{{TAG_01}}",
+  "jp": "それとも、さっき見た“未来”はあやせの妄想だった！？\\p;",
+  "ru": "Или то «будущее», что я только что видел, было бредом Аясэ?!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 224
+ },
+ {
+  "id": "script_027:0225",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Paying my obvious, immense confusion no mind, Ayase strode up to Seira.{{TAG_01}}",
+  "jp": "僕の戸惑いなど構わず、あやせは無言のまま、なおも星来に歩み寄っていく。\\p;",
+  "ru": "Не обращая внимания на моё явное замешательство, Аясэ молча шагала к Сэйре.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 225
+ },
+ {
+  "id": "script_027:0226",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The previously 2D girl was still covered from head to toe in countless butterflies, to the point where she almost looked like a bagworm.{{TAG_01}}",
+  "jp": "無数の蝶に覆われて、ミノムシのようになっている星来の前で。\\p;",
+  "ru": "Перед Сэйрой, облепленной бесчисленными бабочками, словно мешок из листьев.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 226
+ },
+ {
+  "id": "script_027:0227",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase then spread her arms out wide.{{TAG_01}}",
+  "jp": "あやせは両手を広げると。\\p;",
+  "ru": "Аясэ раскинула руки.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 227
+ },
+ {
+  "id": "script_027:0228",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Bite the sand.”{{TAG_01}}",
+  "jp": "〔あやせ〕「砂を\\rs;咬\\rt;か\\re;め」\\p;",
+  "ru": "〔Аясэ〕«Грызи песок»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 228
+ },
+ {
+  "id": "script_027:0229",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Don the blood.”{{TAG_01}}",
+  "jp": "〔あやせ〕「血を\\rs;纏\\rt;まと\\re;え」\\p;",
+  "ru": "〔Аясэ〕«Облачись в кровь»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 229
+ },
+ {
+  "id": "script_027:0230",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Then, as if to embrace the mass in its entirety, Ayase buried herself within the luminous sea of violet.{{TAG_01}}",
+  "jp": "そのまま抱きしめるように、発光する紫の中へ身を埋めた。\\p;",
+  "ru": "И, словно обнимая её всю, погрузилась в светящуюся фиолетовую массу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 230
+ },
+ {
+  "id": "script_027:0231",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The butterflies burst free from Seira’s body, surging outward in every which way...{{TAG_01}}",
+  "jp": "蝶が弾け飛ぶ――\\p;",
+  "ru": "Бабочки разлетелись в стороны —{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 231
+ },
+ {
+  "id": "script_027:0232",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...and coating Ayase’s body in sprays of misty violet.{{TAG_01}}",
+  "jp": "あやせが、紫の飛沫に包まれる。\\p;",
+  "ru": "…и Аясэ окутало фиолетовыми брызгами.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 232
+ },
+ {
+  "id": "script_027:0233",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Ayase!”{{TAG_01}}",
+  "jp": "〔拓巳〕「あやせ！」\\p;",
+  "ru": "〔Такуми〕«Аясэ!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 233
+ },
+ {
+  "id": "script_027:0234",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A powdery, purple snow overtook my surroundings—like a terrible, airborne, poisonous fungus.{{TAG_01}}",
+  "jp": "あまりにも毒々しい粉雪。\\p;",
+  "ru": "Отвратительно ядовитый порошковый снег.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 234
+ },
+ {
+  "id": "script_027:0235",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I couldn’t see. I was completely blind.{{TAG_01}}",
+  "jp": "なにも見えない。\\p;",
+  "ru": "Ничего не видно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 235
+ },
+ {
+  "id": "script_027:0236",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was Ayase okay?{{TAG_01}}",
+  "jp": "あやせは無事なのか？\\p;",
+  "ru": "С Аясэ всё в порядке?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 236
+ },
+ {
+  "id": "script_027:0237",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What had happened to Seira?{{TAG_01}}",
+  "jp": "星来はどうなった？\\p;",
+  "ru": "А что со Сэйрой?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 237
+ },
+ {
+  "id": "script_027:0238",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I couldn’t see a goddamn thing, and it was <i_block>pissing</i_block> <i_block>me</i_block> <i_block>off!</i_block>{{TAG_01}}",
+  "jp": "なにも見えないことにもどかしさを覚える。\\p;",
+  "ru": "Ни хрена не видно, и это <i_block>бесит</i_block> <i_block>меня</i_block> <i_block>до жути!</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 238
+ },
+ {
+  "id": "script_027:0239",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That was when I felt a slight breeze pass by my cheek.{{TAG_01}}",
+  "jp": "そこでふと、頬にかすかな風の動きを感じた。\\p;",
+  "ru": "Тут я вдруг почувствовал лёгкое дуновение ветра на щеке.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 239
+ },
+ {
+  "id": "script_027:0240",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That was pretty normal for a subway—small gusts would blow through whenever a train arrived at the station.{{TAG_01}}",
+  "jp": "地下鉄のホームだから、電車が入ってきたときには突風が起きる。\\p;",
+  "ru": "Для метро это в порядке вещей — когда поезд подходит к станции, на платформе гуляет ветер.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 240
+ },
+ {
+  "id": "script_027:0241",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But I didn’t hear any trains.{{TAG_01}}",
+  "jp": "でも今、電車の音はしない。\\p;",
+  "ru": "Но поезда сейчас не слышно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 241
+ },
+ {
+  "id": "script_027:0242",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Which meant... that wind had to be...!{{TAG_01}}",
+  "jp": "じゃあ、この風は――\\p;",
+  "ru": "Значит, этот ветер — это...!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 242
+ },
+ {
+  "id": "script_027:0243",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“...?!”{{TAG_01}}",
+  "jp": "〔あやせ〕「っ！？」\\p;",
+  "ru": "〔Аясэ〕«...?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 243
+ },
+ {
+  "id": "script_027:0244",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The violet mist was blown away in an instant.{{TAG_01}}",
+  "jp": "紫の飛沫が一瞬にして消失した。\\p;",
+  "ru": "Фиолетовая пелена развеялась в одно мгновение.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 244
+ },
+ {
+  "id": "script_027:0245",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I could finally see. My eyes zeroed in on Ayase.{{TAG_01}}",
+  "jp": "それによって、あやせの姿が見えるようになった。\\p;",
+  "ru": "Наконец я смог видеть. Взгляд упёрся в Аясэ.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 245
+ },
+ {
+  "id": "script_027:0246",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She’d lost her footing and fallen on her rear.{{TAG_01}}",
+  "jp": "よろけるようにして、尻餅をつく。\\p;",
+  "ru": "Она потеряла опору и плюхнулась на задницу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 246
+ },
+ {
+  "id": "script_027:0247",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The clothes she’d been wearing had been torn to pieces.{{TAG_01}}",
+  "jp": "着ている服が、ビリビリに引き裂かれていた。\\p;",
+  "ru": "Одежда на ней была разорвана в клочья.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 247
+ },
+ {
+  "id": "script_027:0248",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The invisible attack again...!{{TAG_01}}",
+  "jp": "“見えない攻撃”だ！\\p;",
+  "ru": "Снова эта “невидимая атака”!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 248
+ },
+ {
+  "id": "script_027:0249",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And of course, there she was...{{TAG_01}}",
+  "jp": "星来は――\\p;",
+  "ru": "А Сэйра...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 249
+ },
+ {
+  "id": "script_027:0250",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Seira, without a single scratch on her.{{TAG_01}}",
+  "jp": "変わらず、そこにいた。\\p;",
+  "ru": "...стояла там же, как ни в чём не бывало, без единой царапины.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 250
+ },
+ {
+  "id": "script_027:0251",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She looked at us with that same anguished expression on her face, like nothing had even happened.{{TAG_01}}",
+  "jp": "まるで何事もなかったように、憂いのある表情で僕らを見つめている。\\p;",
+  "ru": "Она смотрела на нас всё с тем же скорбным выражением, словно ничего и не произошло.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 251
+ },
+ {
+  "id": "script_027:0252",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Not even a ridiculously elaborate attack like that had worked...?{{TAG_01}}",
+  "jp": "あやせの妄想攻撃でも、捕らえることすらできなかった？\\p;",
+  "ru": "Даже такая навороченная атака-заблуждение не сработала...?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 252
+ },
+ {
+  "id": "script_027:0253",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Very well.”{{TAG_01}}",
+  "jp": "〔あやせ〕「そうなのね――」\\p;",
+  "ru": "〔Аясэ〕«Вот оно что...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 253
+ },
+ {
+  "id": "script_027:0254",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“—?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「――！？」\\p;",
+  "ru": "〔Такуми〕«—?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 254
+ },
+ {
+  "id": "script_027:0255",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Not again!{{TAG_01}}",
+  "jp": "まただ！\\p;",
+  "ru": "Опять!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 255
+ },
+ {
+  "id": "script_027:0256",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "We’d looped again!{{TAG_01}}",
+  "jp": "また、ループした。\\p;",
+  "ru": "Всё снова зациклилось.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 256
+ },
+ {
+  "id": "script_027:0257",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "This time, the difference was immediately obvious.{{TAG_01}}",
+  "jp": "今度ははっきり違いが分かる。\\p;",
+  "ru": "На этот раз разница была видна сразу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 257
+ },
+ {
+  "id": "script_027:0258",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase stood with her legs firmly rooted to the ground and with all her clothes on.{{TAG_01}}",
+  "jp": "あやせは尻餅をついていないし、服も破けていない。\\p;",
+  "ru": "Аясэ не сидела на земле, и одежда на ней была цела.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 258
+ },
+ {
+  "id": "script_027:0259",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She stared down Seira in silence.{{TAG_01}}",
+  "jp": "星来と、黙って対峙している。\\p;",
+  "ru": "Она молча стояла напротив Сэйры.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 259
+ },
+ {
+  "id": "script_027:0260",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Would she say “farfalla” again?{{TAG_01}}",
+  "jp": "また“ファルファッラ”とつぶやくのか？\\p;",
+  "ru": "Опять скажет “фарфалла”?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 260
+ },
+ {
+  "id": "script_027:0261",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Or would she switch up her tactics and launch a different kind of delusional attack?{{TAG_01}}",
+  "jp": "今度はどんな妄想攻撃を仕掛けるつもり？\\p;",
+  "ru": "Или сменит тактику и запустит другую атаку-заблуждение?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 261
+ },
+ {
+  "id": "script_027:0262",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...It didn’t seem like it. In fact, she wasn’t even trying anything at all.{{TAG_01}}",
+  "jp": "けれど、今度はあやせはなにもしようとしなかった。\\p;",
+  "ru": "...Похоже, нет. Больше того — она вообще ничего не предпринимала.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 262
+ },
+ {
+  "id": "script_027:0263",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "No, she did the literal exact opposite—she withdrew her {{TAG_01}}DI-sword{{TAG_02}}.{{TAG_03}}",
+  "jp": "それどころか、\\c:$W(45);ディソード\\c:0;を消してしまった。\\p;",
+  "ru": "Нет, она сделала буквально противоположное — убрала свой {{TAG_01}}Ди-меч{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 263
+ },
+ {
+  "id": "script_027:0264",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What was she planning?{{TAG_01}}",
+  "jp": "どういうつもりだ？\\p;",
+  "ru": "Что она задумала?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 264
+ },
+ {
+  "id": "script_027:0265",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Had she given up on killing her?{{TAG_01}}",
+  "jp": "殺すのを諦めたのか？\\p;",
+  "ru": "Она отказалась от мысли её убить?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 265
+ },
+ {
+  "id": "script_027:0266",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I then watched in immense confusion as Ayase said something to her.{{TAG_01}}",
+  "jp": "僕が戸惑っていると、あやせは星来に語りかけた。\\p;",
+  "ru": "Пока я стоял в полном недоумении, Аясэ заговорила с ней.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 266
+ },
+ {
+  "id": "script_027:0267",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“It would appear... you too are but a wandering butterfly... one who has lost its reason to be.”{{TAG_01}}",
+  "jp": "〔あやせ〕「キミも、意味を消失している、\\rs;彷徨\\rt;さまよ\\re;える蝶なのね」\\p;",
+  "ru": "〔Аясэ〕«Похоже... ты тоже блуждающая бабочка... та, что утратила смысл своего существования».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 267
+ },
+ {
+  "id": "script_027:0268",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}Epic{{TAG_02}} sauce poetry.{{TAG_03}}",
+  "jp": "ポエム\\c:$W(45);乙\\c:0;。\\p;",
+  "ru": "Поэзия {{TAG_01}}— зачёт{{TAG_02}}, эпично.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 268
+ },
+ {
+  "id": "script_027:0269",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Seira",
+  "speaker_jp": "星来",
+  "en": "〔Seira〕“...”{{TAG_01}}",
+  "jp": "〔星来〕「…………」\\p;",
+  "ru": "〔Сэйра〕«…………»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 269
+ },
+ {
+  "id": "script_027:0270",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Turning away from Ayase, Seira gently rose above the ground and began to float.{{TAG_01}}",
+  "jp": "星来はふと顔をそむけると、その場でふわりと浮き上がった。\\p;",
+  "ru": "Отведя взгляд от Аясэ, Сэйра плавно оторвалась от земли и начала парить.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 270
+ },
+ {
+  "id": "script_027:0271",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Shit, she was getting away...!{{TAG_01}}",
+  "jp": "まずい、逃げられる！\\p;",
+  "ru": "Чёрт, она уходит...!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 271
+ },
+ {
+  "id": "script_027:0272",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Seira, wait!”{{TAG_01}}",
+  "jp": "〔拓巳〕「星来、待って……！」\\p;",
+  "ru": "〔Такуми〕«Сэйра, постой...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 272
+ },
+ {
+  "id": "script_027:0273",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I made a mad dash toward her.{{TAG_01}}",
+  "jp": "慌てて駆け寄ろうとした。\\p;",
+  "ru": "Я рванул к ней что было сил.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 273
+ },
+ {
+  "id": "script_027:0274",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But by the time I’d made it over to her, she had already dissipated, disappearing into thin air.{{TAG_01}}",
+  "jp": "でもそのときには、すでに星来の身体は空気に溶け込むようにして、消失してしまった。\\p;",
+  "ru": "Но когда я подбежал, Сэйра уже растворилась в воздухе и исчезла.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 274
+ },
+ {
+  "id": "script_027:0275",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...”{{TAG_01}}",
+  "jp": "〔拓巳〕「…………」\\p;",
+  "ru": "〔Такуми〕«…………»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 275
+ },
+ {
+  "id": "script_027:0276",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Ayase... Why...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「あやせ、どうして……？」\\p;",
+  "ru": "〔Такуми〕«Аясэ... Почему...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 276
+ },
+ {
+  "id": "script_027:0277",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase gave a slight shrug of her shoulders.{{TAG_01}}",
+  "jp": "僕の問いに、あやせはわずかに肩をすくめ、こう言った。\\p;",
+  "ru": "В ответ на мой вопрос Аясэ лишь слегка пожала плечами.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 277
+ },
+ {
+  "id": "script_027:0278",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“This wicked heart of mine... It would leave not a single blemish upon her.”{{TAG_01}}",
+  "jp": "〔あやせ〕「通用しなかったわ。私の邪心は」\\p;",
+  "ru": "〔Аясэ〕«Моя нечестивая воля... не возымела на неё силы».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 278
+ },
+ {
+  "id": "script_027:0279",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“She was a hollow being.”{{TAG_01}}",
+  "jp": "〔あやせ〕「彼女は、からっぽだった」\\p;",
+  "ru": "〔Аясэ〕«Она была пуста».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 279
+ },
+ {
+  "id": "script_027:0280",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“What...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「からっぽ……？」\\p;",
+  "ru": "〔Такуми〕«Пустой…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 280
+ },
+ {
+  "id": "script_027:0281",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Incidentally, ‘farfalla’ corresponds to ‘butterfly’ in Italian.”{{TAG_01}}",
+  "jp": "〔あやせ〕「ちなみに、ファルファッラは、イタリア語で蝶という意味よ」\\p;",
+  "ru": "〔Аясэ〕«К слову, “farfalla” по-итальянски — “бабочка”.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 281
+ },
+ {
+  "id": "script_027:0282",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“What does that have to do with anything?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「そんなこと聞いてないよぅ！」\\p;",
+  "ru": "〔Такуми〕«Я ж не про это спрашивал!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 282
+ },
+ {
+  "id": "script_027:0283",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Takumi. I am rather famished.”{{TAG_01}}",
+  "jp": "〔あやせ〕「拓巳……お腹がすいたわ」\\p;",
+  "ru": "〔Аясэ〕«Такуми… я проголодалась.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 283
+ },
+ {
+  "id": "script_027:0284",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase patted her stomach.{{TAG_01}}",
+  "jp": "あやせは自らのお腹をさすった。\\p;",
+  "ru": "Аясэ потёрла себе живот.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 284
+ },
+ {
+  "id": "script_027:0285",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Let us go procure some Cocoa-Loco chocolate.”{{TAG_01}}",
+  "jp": "〔あやせ〕「“ちょこまかチョコ”を買いに行きましょう」\\p;",
+  "ru": "〔Аясэ〕«Пойдём же раздобудем шоколад “Тик-так Чоко”.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 285
+ },
+ {
+  "id": "script_027:0286",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Th-The hell is that?”{{TAG_01}}",
+  "jp": "〔拓巳〕「な、なんぞそれ……」\\p;",
+  "ru": "〔Такуми〕«Ч-что за хрень?..»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 286
+ },
+ {
+  "id": "script_027:0287",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“It is a new chocolate treat that was recently gifted unto our realm.”{{TAG_01}}",
+  "jp": "〔あやせ〕「最近発売された、チョコレートよ」\\p;",
+  "ru": "〔Аясэ〕«Сие — новое шоколадное лакомство, недавно дарованное нашему миру.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 287
+ },
+ {
+  "id": "script_027:0288",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“It is quite delectable.”{{TAG_01}}",
+  "jp": "〔あやせ〕「とても、おいしいの」\\p;",
+  "ru": "〔Аясэ〕«Оно весьма восхитительно.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 288
+ },
+ {
+  "id": "script_027:0289",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“It can be found at various convenience stores across the nation.”{{TAG_01}}",
+  "jp": "〔あやせ〕「全国のコンビニで取扱中よ」\\p;",
+  "ru": "〔Аясэ〕«Его продают в любом магазине по всей стране.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 289
+ },
+ {
+  "id": "script_027:0290",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I really could not give less of a shit...”{{TAG_01}}",
+  "jp": "〔拓巳〕「すごく、どうでもいいです……」\\p;",
+  "ru": "〔Такуми〕«Мне вот вообще плевать…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 290
+ },
+ {
+  "id": "script_027:0291",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“I would like you to try some as well.”{{TAG_01}}",
+  "jp": "〔あやせ〕「食べてほしいの。拓巳にも」\\p;",
+  "ru": "〔Аясэ〕«Я хочу, чтобы и ты попробовал.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 291
+ },
+ {
+  "id": "script_027:0292",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“I am quite certain you will be pleased with it.”{{TAG_01}}",
+  "jp": "〔あやせ〕「きっと気に入るわ」\\p;",
+  "ru": "〔Аясэ〕«Я уверена, тебе понравится.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 292
+ },
+ {
+  "id": "script_027:0293",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Why did she even care? She was acting like she’d made the damn chocolate herself...{{TAG_01}}",
+  "jp": "まるで自分がそのチョコを作ったような言い草だな。\\p;",
+  "ru": "А говорила так, будто сама этот шоколад сделала…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 293
+ },
+ {
+  "id": "script_027:0294",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Taking my hand in hers, she guided me up the stairs; it was like she’d completely lost all interest in capturing Seira.{{TAG_01}}",
+  "jp": "僕の手を引いて、階段を上っていくあやせは、もうすっかり星来への興味を無くしたようだった。\\p;",
+  "ru": "Аясэ взяла меня за руку и повела вверх по лестнице — такое чувство, будто она совсем потеряла интерес к охоте на Сэйру.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 294
+ },
+ {
+  "id": "script_027:0295",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sure, both the butterfly attack and her time loop thing—not that I knew whether it’d been an actual time loop or if she’d just replayed the same delusion multiple times—hadn’t affected her whatsoever.{{TAG_01}}",
+  "jp": "確かにあの妄想の蝶による攻撃や、同じ時間の繰り返し――時間をループしていたのか何度も同じ妄想を見せられていたのかは分からないけど――は、星来にまったく通用しなかった。\\p;",
+  "ru": "Да, атака бабочки-иллюзии и вся эта петля времени — впрочем, петля ли, или ей просто снова и снова показывали одну и ту же иллюзию, я не знал — на Сэйру вообще не подействовали.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 295
+ },
+ {
+  "id": "script_027:0296",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But was that really enough to give up entirely?{{TAG_01}}",
+  "jp": "そうだとしても、こんなにあっさり見逃すなんて。\\p;",
+  "ru": "Но разве этого достаточно, чтобы вот так всё бросить?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 296
+ },
+ {
+  "id": "script_027:0297",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If she was gonna give up so easily, why had she even bothered coming down here?{{TAG_01}}",
+  "jp": "あやせはなんのために、ここまで来たんだよ。\\p;",
+  "ru": "Если она сдаётся так легко, то на хрена она вообще сюда пришла?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 297
+ },
+ {
+  "id": "script_027:0298",
+  "file": "CHLCC_AY03.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I didn’t have a goddamn clue what she was thinking.{{TAG_01}}",
+  "jp": "あやせの考えてることが、僕にはホントに分からない……。\\p;",
+  "ru": "Я понятия не имел, о чём она думает.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 298
+ }
+]

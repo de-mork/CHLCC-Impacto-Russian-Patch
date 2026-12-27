@@ -1,0 +1,602 @@
+[
+ {
+  "id": "script_051:0000",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>I</i_block> <i_block>can</i_block> <i_block>hardly</i_block> <i_block>breathe...</i_block>{{TAG_01}}",
+  "jp": "――少し、息苦しかった。\\p;",
+  "ru": "<i_block>Я</i_block> <i_block>едва</i_block> <i_block>могу</i_block> <i_block>дышать...</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 0
+ },
+ {
+  "id": "script_051:0001",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I slowly open my eyes.{{TAG_01}}",
+  "jp": "ゆっくりと、目を開いた。\\p;",
+  "ru": "Я медленно открываю глаза.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 1
+ },
+ {
+  "id": "script_051:0002",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’s terribly cold.{{TAG_01}}",
+  "jp": "ひどく寒い。\\p;",
+  "ru": "Ужасно холодно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 2
+ },
+ {
+  "id": "script_051:0003",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Heavy breaths burst forth from my mouth, their clouds quickly dyed white.{{TAG_01}}",
+  "jp": "吐き出した息が白く曇る。\\p;",
+  "ru": "Вырвавшееся изо рта дыхание быстро белеет.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 3
+ },
+ {
+  "id": "script_051:0004",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Off in the distance, I can hear what sounds like drilling from construction work.{{TAG_01}}",
+  "jp": "遠くからは、断続的に工事をしているような音が聞こえていた。\\p;",
+  "ru": "Издалека доносится звук, будто там то и дело что-то строят.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 4
+ },
+ {
+  "id": "script_051:0005",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The only thing I can see is the entire sky above filled with stars.{{TAG_01}}",
+  "jp": "視界には、満天の星空。\\p;",
+  "ru": "В поле зрения — всё небо, усыпанное звёздами.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 5
+ },
+ {
+  "id": "script_051:0006",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’ve never seen such a clear starry sky before.{{TAG_01}}",
+  "jp": "こんなにくっきりとした星空は、今まで見たことがない。\\p;",
+  "ru": "Такого чёткого звёздного неба я ещё никогда не видел.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 6
+ },
+ {
+  "id": "script_051:0007",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The crescent moon is floating high above; overwhelmed with the countless stars, however, its glow is far more meek and reserved than one might expect.{{TAG_01}}",
+  "jp": "三日月も、星々に圧倒されたかのように、申し訳無さそうな細さで浮かぶばかりだ。\\p;",
+  "ru": "Высоко плывёт полумесяц; словно подавленный бесчисленными звёздами, он робко светит своей тонкой долькой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 7
+ },
+ {
+  "id": "script_051:0008",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Big Bro...? Are you awake?”{{TAG_01}}",
+  "jp": "〔七海〕「おにぃ……目が覚めた？」\\p;",
+  "ru": "〔Нанами〕«Братец...? Ты очнулся?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 8
+ },
+ {
+  "id": "script_051:0009",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Nanami’s looking down at me from above.{{TAG_01}}",
+  "jp": "七海が、僕を見下ろしていた。\\p;",
+  "ru": "Нанами смотрит на меня сверху.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 9
+ },
+ {
+  "id": "script_051:0010",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She looks fairly tired—a fact that’s written all over her face.{{TAG_01}}",
+  "jp": "その顔は、少し疲れているように見える。\\p;",
+  "ru": "Её лицо кажется немного усталым.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 10
+ },
+ {
+  "id": "script_051:0011",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Both she and the clothes she’s wearing are covered in dust.{{TAG_01}}",
+  "jp": "髪や、着ている服は、埃で汚れてしまっている。\\p;",
+  "ru": "Волосы и одежда испачканы пылью.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 11
+ },
+ {
+  "id": "script_051:0012",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A single teardrop falls from her face and wets my cheek.{{TAG_01}}",
+  "jp": "そんな七海の目からこぼれ落ちた一滴の涙が、僕の頬を濡らした。\\p;",
+  "ru": "Одна слезинка, скатившаяся с её глаз, намочила мою щёку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 12
+ },
+ {
+  "id": "script_051:0013",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Oh, thank goodness...”{{TAG_01}}",
+  "jp": "〔七海〕「よかった……」\\p;",
+  "ru": "〔Нанами〕«Слава богу...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 13
+ },
+ {
+  "id": "script_051:0014",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I appear to be lying in Nanami’s lap.{{TAG_01}}",
+  "jp": "どうやら僕は、七海に膝枕をしてもらっていたようだ。\\p;",
+  "ru": "Кажется, я лежу у Нанами на коленях.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 14
+ },
+ {
+  "id": "script_051:0015",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Am I... back?”{{TAG_01}}",
+  "jp": "〔拓巳〕「……僕は、帰ってきたの？」\\p;",
+  "ru": "〔Такуми〕«...Я вернулся?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 15
+ },
+ {
+  "id": "script_051:0016",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "To answer my murmured question, Nanami gives me a soft nod, then an even softer smile that shines through her tears.{{TAG_01}}",
+  "jp": "確認するようにつぶやくと、七海は泣き笑いの表情で、小さくうなずいた。\\p;",
+  "ru": "В ответ на мой пробормотанный вопрос Нанами сквозь слёзы мягко улыбнулась и едва заметно кивнула.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 16
+ },
+ {
+  "id": "script_051:0017",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Once again, I take a look around.{{TAG_01}}",
+  "jp": "改めて、周囲を見回す。\\p;",
+  "ru": "Я снова оглядываюсь по сторонам.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 17
+ },
+ {
+  "id": "script_051:0018",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’m lying in a pile of debris.{{TAG_01}}",
+  "jp": "僕が横たわっていたのは、瓦礫の山の中。\\p;",
+  "ru": "Я лежу среди груды обломков.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 18
+ },
+ {
+  "id": "script_051:0019",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There should be many, many collapsed buildings out in the distance, but due to the darkness of the night, I can’t see them very well.{{TAG_01}}",
+  "jp": "遠くには、崩壊したビル群があるはずだけど、今は夜の闇のせいでよく見えない。\\p;",
+  "ru": "Вдалеке должны быть разрушенные здания, но из-за ночной темноты их почти не видно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 19
+ },
+ {
+  "id": "script_051:0020",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Maybe the reason I’m able to see the stars so clearly is because the lights are out around town.{{TAG_01}}",
+  "jp": "街から明かりが消えたせいで、あんなにもはっきりと星が見えたのかもしれない。\\p;",
+  "ru": "Может, звёзды так хорошо видны потому, что в городе погас свет.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 20
+ },
+ {
+  "id": "script_051:0021",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just a short distance from myself, I notice a container leaning at an angle—only to realize it’s actually my {{TAG_01}}base{{TAG_02}} I’m looking at.{{TAG_03}}",
+  "jp": "少し離れたところで斜めに傾いているコンテナが、僕が住んでいた\\c:$W(45);ベース\\c:0;だと気付いた。\\p;",
+  "ru": "Чуть поодаль я замечаю накренившийся контейнер — и понимаю, что это мой {{TAG_01}}бейс{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 21
+ },
+ {
+  "id": "script_051:0022",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Oh... This must be the KURENAI building’s rooftop.{{TAG_01}}",
+  "jp": "そうか、ここは、ＫＵＲＥＮＡＩビルの屋上なんだ。\\p;",
+  "ru": "А, так это же крыша здания KURENAI.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 22
+ },
+ {
+  "id": "script_051:0023",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Why are Nanami and I here?{{TAG_01}}",
+  "jp": "なぜ僕と七海はここにいるのか。\\p;",
+  "ru": "Почему мы с Нанами здесь?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 23
+ },
+ {
+  "id": "script_051:0024",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Where are Rimi and the others?{{TAG_01}}",
+  "jp": "梨深たちはどこにいるのか。\\p;",
+  "ru": "Где Рими и остальные?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 24
+ },
+ {
+  "id": "script_051:0025",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Questions of that nature rise up in my mind, but I quickly deem them unimportant.{{TAG_01}}",
+  "jp": "そんな疑問も浮かんだけど、すぐにどうでもよくなった。\\p;",
+  "ru": "Такие вопросы мелькают в голове, но быстро становятся неважными.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 25
+ },
+ {
+  "id": "script_051:0026",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Nanami’s by my side, after all.{{TAG_01}}",
+  "jp": "七海がそばにいてくれた。\\p;",
+  "ru": "Ведь Нанами рядом.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 26
+ },
+ {
+  "id": "script_051:0027",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I was able to safely reunite with her, in the real Shibuya.{{TAG_01}}",
+  "jp": "こうして現実の渋谷で、また七海と無事に再会できた。\\p;",
+  "ru": "Вот так, в настоящей Сибуе, я снова смог встретиться с Нанами.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 27
+ },
+ {
+  "id": "script_051:0028",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Nothing could make me happier.{{TAG_01}}",
+  "jp": "それが、嬉しい。\\p;",
+  "ru": "И это радует.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 28
+ },
+ {
+  "id": "script_051:0029",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Do you... remember what happened? All the, um... stuff that happened in that summer version of Shibuya...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「覚え……てるか？　あの、夏の、渋谷のこと」\\p;",
+  "ru": "〔Такуми〕«Ты... помнишь? Ну, то, что было в той летней Сибуе...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 29
+ },
+ {
+  "id": "script_051:0030",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Yeah. I do.”{{TAG_01}}",
+  "jp": "〔七海〕「うん……」\\p;",
+  "ru": "〔Нанами〕«Ага...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 30
+ },
+ {
+  "id": "script_051:0031",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“I remember us falling in love.”{{TAG_01}}",
+  "jp": "〔七海〕「おにぃと、ラブラブになれたよね」\\p;",
+  "ru": "〔Нанами〕«Помню, как мы влюбились друг в друга.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 31
+ },
+ {
+  "id": "script_051:0032",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“I could never forget...”{{TAG_01}}",
+  "jp": "〔七海〕「忘れるわけ、ないよ」\\p;",
+  "ru": "〔Нанами〕«Я такое ни за что не забуду...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 32
+ },
+ {
+  "id": "script_051:0033",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“I don’t wanna forget how happy we were...”{{TAG_01}}",
+  "jp": "〔七海〕「あんなに幸せだった時間を、忘れたくなんてない……」\\p;",
+  "ru": "〔Нанами〕«Не хочу забывать, как нам было хорошо...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 33
+ },
+ {
+  "id": "script_051:0034",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Nanami’s hand caresses my cheek.{{TAG_01}}",
+  "jp": "七海の手が、僕の頬を撫でる。\\p;",
+  "ru": "Рука Нанами гладит мою щёку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 34
+ },
+ {
+  "id": "script_051:0035",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her hand—her right hand—is ice-cold from the winter air.{{TAG_01}}",
+  "jp": "その“右手”は、冬の寒さのせいでとても冷たくて。\\p;",
+  "ru": "Эта её «правая рука» — ледяная от зимнего холода.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 35
+ },
+ {
+  "id": "script_051:0036",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I place my hand over hers.{{TAG_01}}",
+  "jp": "僕は自分の手を、七海の手に重ねた。\\p;",
+  "ru": "Я накрываю её руку своей.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 36
+ },
+ {
+  "id": "script_051:0037",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“We can keep being happy from here on out, too...”{{TAG_01}}",
+  "jp": "〔拓巳〕「これからだって、幸せでいられるよ……」\\p;",
+  "ru": "〔Такуми〕«Мы и дальше можем быть счастливыми...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 37
+ },
+ {
+  "id": "script_051:0038",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Just having you and Seira by my side... that’s enough to make me happy.”{{TAG_01}}",
+  "jp": "〔拓巳〕「僕は、七海と星来がそばにいてくれたら、それだけで、幸せなんだ……」\\p;",
+  "ru": "〔Такуми〕«Мне достаточно, чтобы ты и Сэйра были рядом... этого уже хватает для счастья.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 38
+ },
+ {
+  "id": "script_051:0039",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“Just as much as you wanna be with me, I wanna be with you. I wanna be with you forever.”{{TAG_01}}",
+  "jp": "〔七海〕「ナナも……おにぃとずっと一緒にいたい」\\p;",
+  "ru": "〔Нанами〕«Нана... хочет всегда быть с тобой, братец.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 39
+ },
+ {
+  "id": "script_051:0040",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“So don’t you ever leave my side again, got it?”{{TAG_01}}",
+  "jp": "〔七海〕「もう、置いていかないでね？」\\p;",
+  "ru": "〔Нанами〕«Так что больше никогда меня не бросай, ладно?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 40
+ },
+ {
+  "id": "script_051:0041",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Of course, Nanami... I’ll never, ever leave you.”{{TAG_01}}",
+  "jp": "〔拓巳〕「うん……。絶対に、離さない……」\\p;",
+  "ru": "〔Такуми〕«Угу… Я никогда-никогда тебя не отпущу.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 41
+ },
+ {
+  "id": "script_051:0042",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“It’s a promise.”{{TAG_01}}",
+  "jp": "〔七海〕「約束だよ」\\p;",
+  "ru": "〔Нанами〕«Это обещание.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 42
+ },
+ {
+  "id": "script_051:0043",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With a faint, fleeting smile...{{TAG_01}}",
+  "jp": "儚げな笑みを浮かべて。\\p;",
+  "ru": "С хрупкой, мимолётной улыбкой…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 43
+ },
+ {
+  "id": "script_051:0044",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Nanami leans over and kisses me.{{TAG_01}}",
+  "jp": "七海が、僕に覆い被さるようにして、キスをしてくれた。\\p;",
+  "ru": "…Нанами наклоняется и целует меня.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 44
+ },
+ {
+  "id": "script_051:0045",
+  "file": "CHLCC_NA08.scx",
+  "speaker_en": "Nanami",
+  "speaker_jp": "七海",
+  "en": "〔Nanami〕“You big jerk... I love you!”{{TAG_01}}",
+  "jp": "〔七海〕「バカおにぃ……大好き」\\p;",
+  "ru": "〔Нанами〕«Братец-дурак… я тебя люблю!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 45
+ }
+]

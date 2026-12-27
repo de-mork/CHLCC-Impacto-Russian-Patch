@@ -1,0 +1,2783 @@
+[
+ {
+  "id": "script_028:0000",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Shortly after that, Rimi and the others had met up and started searching again, but none of them ended up finding Seira.{{TAG_01}}",
+  "jp": "あの後、合流した梨深たちが付近を捜してみたけど、星来は見つからなかった。\\p;",
+  "ru": "Вскоре после этого Рими и остальные собрались вместе и снова начали поиски, но никому так и не удалось найти Сэйру.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 0
+ },
+ {
+  "id": "script_028:0001",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Refusing to give up, Sena and Yua said they would stake the place out until nightfall, and that they’d contact us if Seira showed up again.{{TAG_01}}",
+  "jp": "セナと優愛が夜までホームに張り込むと言っていたから、もし再びあそこに現れたら、連絡が来るだろう。\\p;",
+  "ru": "Сэна и Юа, не желая сдаваться, сказали, что будут караулить там до самой ночи, и свяжутся с нами, если Сэйра снова объявится.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 1
+ },
+ {
+  "id": "script_028:0002",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Right now, though, Ayase was casually reading a book as she leaned against the wire fence.{{TAG_01}}",
+  "jp": "あやせは今、金網にもたれかかって呑気に文庫本を読んでいる。\\p;",
+  "ru": "Вот только прямо сейчас Аясэ стояла, прислонившись к сетчатому забору, и безмятежно читала книжку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 2
+ },
+ {
+  "id": "script_028:0003",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was probably just another book from that {{TAG_01}}Gladioul{{TAG_02}} Saga she loved so much.{{TAG_03}}",
+  "jp": "どうせまた、愛読書である\\c:$W(45);グラジオール\\c:0;・サーガだろう。\\p;",
+  "ru": "Наверняка очередной том той самой {{TAG_01}}«Гладиолы»{{TAG_02}}, по которой она так тащится.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 3
+ },
+ {
+  "id": "script_028:0004",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She had followed me all the way back to my {{TAG_01}}base{{TAG_02}} while saying nothing in particular.{{TAG_03}}",
+  "jp": "あやせは特になにも語らず、\\c:$W(45);ベース\\c:0;に帰ろうとする僕に付いてきた。\\p;",
+  "ru": "Она увязалась за мной всё до самой {{TAG_01}}базы{{TAG_02}}, при этом ничего толком не сказав.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 4
+ },
+ {
+  "id": "script_028:0005",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ever since then, she’d just been standing there with her nose stuck in her book.{{TAG_01}}",
+  "jp": "それからずっと、こうして読書にいそしんでいる。\\p;",
+  "ru": "И с тех самых пор она просто стоит здесь, уткнувшись носом в книгу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 5
+ },
+ {
+  "id": "script_028:0006",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...The hell are you even doing?”{{TAG_01}}",
+  "jp": "〔拓巳〕「……いったい、どういうことなんだ？」\\p;",
+  "ru": "〔Такуми〕«…Какого чёрта ты вообще делаешь?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 6
+ },
+ {
+  "id": "script_028:0007",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Do I upset you?”{{TAG_01}}",
+  "jp": "〔あやせ〕「怒っているの？」\\p;",
+  "ru": "〔Аясэ〕«Я тебя злю?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 7
+ },
+ {
+  "id": "script_028:0008",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "While she <i_block>did</i_block> reply to me, she kept her eyes fixed on her book the whole time.{{TAG_01}}",
+  "jp": "あやせは本へと目を落としたまま、逆にそう聞いてくる。\\p;",
+  "ru": "Она <i_block>всё-таки</i_block> ответила мне, но глаз от книги так и не оторвала.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 8
+ },
+ {
+  "id": "script_028:0009",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Well, no, not really...”{{TAG_01}}",
+  "jp": "〔拓巳〕「そういうわけじゃないけど……」\\p;",
+  "ru": "〔Такуми〕«Ну, нет, не то чтобы…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 9
+ },
+ {
+  "id": "script_028:0010",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I just felt like the least she could’ve done was keep us in the loop.{{TAG_01}}",
+  "jp": "せめて他のみんなと情報共有はすべきだと思うわけで。\\p;",
+  "ru": "Просто, как мне казалось, она хотя бы могла держать нас в курсе.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 10
+ },
+ {
+  "id": "script_028:0011",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Why’d you... let Seira get away back there?”{{TAG_01}}",
+  "jp": "〔拓巳〕「どうしてあのとき、星来を見逃したの？」\\p;",
+  "ru": "〔Такуми〕«Почему ты… отпустила Сэйру тогда?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 11
+ },
+ {
+  "id": "script_028:0012",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "To her credit, even if Ayase hadn’t given up the fight, it was pretty unclear whether it would’ve killed Seira or not.{{TAG_01}}",
+  "jp": "もちろんあのまま戦ってみたところで、星来を殺すことができたかどうかは、微妙なところだ。\\p;",
+  "ru": "Надо отдать Аясэ должное: даже если бы она и не бросила бой, смогла бы она убить Сэйру или нет — ещё большой вопрос.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 12
+ },
+ {
+  "id": "script_028:0013",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But I had bigger things on my mind than that.{{TAG_01}}",
+  "jp": "ただ、僕が気にしているのはそこじゃなかった。\\p;",
+  "ru": "Но меня гораздо больше волновало другое.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 13
+ },
+ {
+  "id": "script_028:0014",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“What did you mean by Seira being hollow?”{{TAG_01}}",
+  "jp": "〔拓巳〕「星来がからっぽって、どういう意味？」\\p;",
+  "ru": "〔Такуми〕«Что ты имела в виду, когда сказала, что Сэйра пустая?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 14
+ },
+ {
+  "id": "script_028:0015",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Finally, Ayase took her nose out of her book and looked at me.{{TAG_01}}",
+  "jp": "そこでようやく、あやせは顔を上げた。\\p;",
+  "ru": "Наконец Аясэ оторвалась от книги и подняла на меня глаза.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 15
+ },
+ {
+  "id": "script_028:0016",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“...There is no meaning.”{{TAG_01}}",
+  "jp": "〔あやせ〕「……なんの意味もないのよ」\\p;",
+  "ru": "〔Аясэ〕«…Никакого смысла»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 16
+ },
+ {
+  "id": "script_028:0017",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“C-Can you please stop being all abstract for once?”{{TAG_01}}",
+  "jp": "〔拓巳〕「そ、そういう、抽象的なことを言われても、困る」\\p;",
+  "ru": "〔Такуми〕«П-пожалуйста, ты хоть раз можешь не изъясняться загадками?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 17
+ },
+ {
+  "id": "script_028:0018",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Just put it in layman’s terms, for god’s sake...”{{TAG_01}}",
+  "jp": "〔拓巳〕「もっと、分かりやすく言ってくれよ」\\p;",
+  "ru": "〔Такуми〕«Скажи просто, по-человечески…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 18
+ },
+ {
+  "id": "script_028:0019",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“I speak of Seira Orgel. In my very marrow, I felt as if she had been deprived of her meaning.”{{TAG_01}}",
+  "jp": "〔あやせ〕「意味が失われていると感じたのよ。星来オルジェルからは」\\p;",
+  "ru": "〔Аясэ〕«Я его почувствовала — будто из неё вырвали весь смысл. Из самой Сэйры Орджел»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 19
+ },
+ {
+  "id": "script_028:0020",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Kindred spirits, we. That is what I sensed.”{{TAG_01}}",
+  "jp": "〔あやせ〕「私と、同じ。そんな気がした」\\p;",
+  "ru": "〔Аясэ〕«Родственные души, мы. Вот что я ощутила»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 20
+ },
+ {
+  "id": "script_028:0021",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "This goddamn schizo...!{{TAG_01}}",
+  "jp": "このデンパ女めー！\\p;",
+  "ru": "Шизофреничка хренова…!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 21
+ },
+ {
+  "id": "script_028:0022",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was it really so hard to use basic fucking Japanese?!{{TAG_01}}",
+  "jp": "説明する気がないだろ！\\p;",
+  "ru": "Неужели так трудно говорить нормальным, блядь, японским?!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 22
+ },
+ {
+  "id": "script_028:0023",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Is it because Seira is my delusion?”{{TAG_01}}",
+  "jp": "〔拓巳〕「星来が僕の妄想だから？」\\p;",
+  "ru": "〔Такуми〕«Это потому что Сэйра — моя галлюцинация?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 23
+ },
+ {
+  "id": "script_028:0024",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Because yeah, a delusion doesn’t have any meaning, and it doesn’t have a soul, either.”{{TAG_01}}",
+  "jp": "〔拓巳〕「妄想なら、確かに意味なんて無いし、魂も存在してない」\\p;",
+  "ru": "〔Такуми〕«Ну да, у галлюцинации нет ни смысла, ни души»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 24
+ },
+ {
+  "id": "script_028:0025",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“But if that’s true, how the fuck has she taken on a life of her own? How did she develop personhood?”{{TAG_01}}",
+  "jp": "〔拓巳〕「だけどそれなら、どうして人格が独立して動いてるんだ？」\\p;",
+  "ru": "〔Такуми〕«Но тогда какого хрена она живёт своей жизнью? Как у неё появилась личность?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 25
+ },
+ {
+  "id": "script_028:0026",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Why was I getting so worked up here?{{TAG_01}}",
+  "jp": "僕は、なんでこんなにムキになっているんだろう。\\p;",
+  "ru": "Чего это я так завёлся-то?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 26
+ },
+ {
+  "id": "script_028:0027",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Did you notice anything during the fight before?”{{TAG_01}}",
+  "jp": "〔拓巳〕「さっき戦って、なにか気付いたの？」\\p;",
+  "ru": "〔Такуми〕«Ты заметила что-нибудь во время того боя?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 27
+ },
+ {
+  "id": "script_028:0028",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Because if you did, you really need to tell me! She has to want <i_block>something</i_block>, right?! Why do all this unless she wishes for something?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「だったら教えてくれ。星来はなにを望んでるんだ」\\p;",
+  "ru": "〔Такуми〕«Если заметила — расскажи. Она же хочет <i_block>чего-то</i_block>, так ведь?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 28
+ },
+ {
+  "id": "script_028:0029",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“I cannot say.”{{TAG_01}}",
+  "jp": "〔あやせ〕「分からないわ……」\\p;",
+  "ru": "〔Аясэ〕«Не могу сказать»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 29
+ },
+ {
+  "id": "script_028:0030",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Takumi. What is it that you anticipate of me?”{{TAG_01}}",
+  "jp": "〔あやせ〕「拓巳。私に、なにを期待しているの？」\\p;",
+  "ru": "〔Аясэ〕«Такуми. Чего ты от меня ждёшь?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 30
+ },
+ {
+  "id": "script_028:0031",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A gust of wind blew past us.{{TAG_01}}",
+  "jp": "一陣の風が吹いた。\\p;",
+  "ru": "Нас обдало порывом ветра.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 31
+ },
+ {
+  "id": "script_028:0032",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The pages of the book she’d been reading whipped and flapped furiously, causing her to lose her place.{{TAG_01}}",
+  "jp": "あやせが読んでいた本のページが、風にあおられてパラパラとめくられていく。\\p;",
+  "ru": "Страницы книги, которую она читала, бешено затрепетали и захлопали, и она потеряла место.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 32
+ },
+ {
+  "id": "script_028:0033",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Weirdly enough, though, it didn’t seem like she cared all that much.{{TAG_01}}",
+  "jp": "けれどあやせは、それを気にする素振りを見せない。\\p;",
+  "ru": "Но как ни странно, её это, похоже, не слишком обеспокоило.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 33
+ },
+ {
+  "id": "script_028:0034",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“As I stand now, I am no more than an ordinary girl who has fallen for you.”{{TAG_01}}",
+  "jp": "〔あやせ〕「今の私は、拓巳のことが好きなだけの、ただの女の子よ」\\p;",
+  "ru": "〔Аясэ〕«Сейчас я лишь обычная девчонка, которая по уши влюблена в тебя»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 34
+ },
+ {
+  "id": "script_028:0035",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Seira and I are as this book is.”{{TAG_01}}",
+  "jp": "〔あやせ〕「私も、星来も、この本と同じ」\\p;",
+  "ru": "〔Аясэ〕«И я, и Сэйра — то же, что эта книга»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 35
+ },
+ {
+  "id": "script_028:0036",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase pointed toward her book, its pages in full view thanks to the wind.{{TAG_01}}",
+  "jp": "風のいたずらでたまたま開かれたページを、あやせは僕の方へと向けた。\\p;",
+  "ru": "Аясэ повернула ко мне книгу — её страницы как раз раскрылись настежь от порыва ветра.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 36
+ },
+ {
+  "id": "script_028:0037",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“I could once see.”{{TAG_01}}",
+  "jp": "〔あやせ〕「以前の私には、見えていたわ」\\p;",
+  "ru": "〔Аясэ〕«Когда-то я могла видеть»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 37
+ },
+ {
+  "id": "script_028:0038",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Yet now, all is but a blinding white.”{{TAG_01}}",
+  "jp": "〔あやせ〕「でも、今は真っ白」\\p;",
+  "ru": "〔Аясэ〕«Теперь же всё — ослепительно бело»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 38
+ },
+ {
+  "id": "script_028:0039",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The inside of the book was completely blank.{{TAG_01}}",
+  "jp": "本の中身は、白紙だった。\\p;",
+  "ru": "Внутри книги было пусто — сплошные чистейшие белые листы.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 39
+ },
+ {
+  "id": "script_028:0040",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Not even a single letter could be found in its pages.{{TAG_01}}",
+  "jp": "文字なんて、ひとつとして書かれていない。\\p;",
+  "ru": "На её страницах не было ни единой буквы.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 40
+ },
+ {
+  "id": "script_028:0041",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Just as my role came to an end, the role of this book has come to its end in turn.”{{TAG_01}}",
+  "jp": "〔あやせ〕「私の役割の終わりとともに、この本の役割も、終わったの」\\p;",
+  "ru": "〔Аясэ〕«Как подошла к концу моя роль, так и роль этой книги окончена в свой черёд».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 41
+ },
+ {
+  "id": "script_028:0042",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I don’t have a damn clue what that means...”{{TAG_01}}",
+  "jp": "〔拓巳〕「全然、分からないよ」\\p;",
+  "ru": "〔Такуми〕«Да я ни хрена не понимаю, о чём это...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 42
+ },
+ {
+  "id": "script_028:0043",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I was starting to drown in all her denpa insanity.{{TAG_01}}",
+  "jp": "デンパに、ついていけない。\\p;",
+  "ru": "Я уже не поспевал за её дэнпа.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 43
+ },
+ {
+  "id": "script_028:0044",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And I’d thought <i_block>I</i_block> was bad... Ayase made me look like a normal, upstanding citizen by comparison.{{TAG_01}}",
+  "jp": "僕なんかより、あやせはよっぽどぶっ飛んでいる。\\p;",
+  "ru": "А ведь я-то думал, что <i_block>я</i_block> конченый... Аясэ на моём фоне выглядела образцовым гражданином.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 44
+ },
+ {
+  "id": "script_028:0045",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She had always been super detached from everything, and now, she more than likely interpreted the world in a way that nobody else could’ve ever conceived of.{{TAG_01}}",
+  "jp": "もともと、浮世離れしていた。あやせは、他の人間には理解できないような、独自の世界のとらえ方をしているんだろう。\\p;",
+  "ru": "Она всегда была оторвана от мира, а теперь, скорее всего, воспринимала реальность так, как никому другому и не снилось.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 45
+ },
+ {
+  "id": "script_028:0046",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It made it practically impossible to talk to her.{{TAG_01}}",
+  "jp": "だから会話なんて、成立するわけがない。\\p;",
+  "ru": "Так что разговаривать с ней было практически невозможно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 46
+ },
+ {
+  "id": "script_028:0047",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The thing was, though, every single time without fail, her words always had <i_block>some</i_block> kind of hint hidden in them.{{TAG_01}}",
+  "jp": "それでも、あやせの言葉にはいつも、ヒントがあった。\\p;",
+  "ru": "Но штука в том, что каждый раз без исключения в её словах пряталась <i_block>какая-то</i_block> подсказка.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 47
+ },
+ {
+  "id": "script_028:0048",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It had always been that way, so I figured that was gonna be the case here.{{TAG_01}}",
+  "jp": "これまでがそうだったから。今回もきっと、そうに違いない。\\p;",
+  "ru": "Так было всегда, так что я решил — и сейчас так же.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 48
+ },
+ {
+  "id": "script_028:0049",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Or at least, I sure as hell hoped so.{{TAG_01}}",
+  "jp": "そうであってほしい。\\p;",
+  "ru": "Или, по крайней мере, я на это очень надеялся.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 49
+ },
+ {
+  "id": "script_028:0050",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You know... I keep thinking about what you said the other day.”{{TAG_01}}",
+  "jp": "〔拓巳〕「この前、あやせはこう言ったよね」\\p;",
+  "ru": "〔Такуми〕«Знаешь... Я всё думаю о том, что ты говорила на днях».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 50
+ },
+ {
+  "id": "script_028:0051",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“How your songs don’t have any meaning anymore.”{{TAG_01}}",
+  "jp": "〔拓巳〕「歌う意味は、なくなったって」\\p;",
+  "ru": "〔Такуми〕«Что петь больше нет смысла».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 51
+ },
+ {
+  "id": "script_028:0052",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“What was that about?”{{TAG_01}}",
+  "jp": "〔拓巳〕「どういうこと？」\\p;",
+  "ru": "〔Такуми〕«Что ты имела в виду?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 52
+ },
+ {
+  "id": "script_028:0053",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“The Black Knights descended upon this earth, felling {{TAG_01}}Gladioul{{TAG_02}} with their many blades.”{{TAG_03}}",
+  "jp": "〔あやせ〕「舞い降りた黒騎士たちは、\\c:$W(45);グラジオール\\c:0;を打ち倒したわ」\\p;",
+  "ru": "〔Аясэ〕«Чёрные рыцари спустились на эту землю и сразили {{TAG_01}}Гладиол{{TAG_02}} множеством клинков».{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 53
+ },
+ {
+  "id": "script_028:0054",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Through the prayers of seven, their duty has concluded.”{{TAG_01}}",
+  "jp": "〔あやせ〕「使命は果たされたのよ。７人の祈りとともに」\\p;",
+  "ru": "〔Аясэ〕«Молитвами семерых их миссия свершена».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 54
+ },
+ {
+  "id": "script_028:0055",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“During this time, I chanced upon you, Takumi.”{{TAG_01}}",
+  "jp": "〔あやせ〕「そして、拓巳に出会えた」\\p;",
+  "ru": "〔Аясэ〕«И в ту пору я повстречала тебя, Такуми».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 55
+ },
+ {
+  "id": "script_028:0056",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“By your hand, my soul has been sated.”{{TAG_01}}",
+  "jp": "〔あやせ〕「私の魂は、拓巳のおかげで、満たされている」\\p;",
+  "ru": "〔Аясэ〕«Твоей рукой душа моя насыщена».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 56
+ },
+ {
+  "id": "script_028:0057",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“It is for this reason that meaning has left my songs.”{{TAG_01}}",
+  "jp": "〔あやせ〕「だからもう、歌う意味はないの」\\p;",
+  "ru": "〔Аясэ〕«Потому и смысл покинул мои песни».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 57
+ },
+ {
+  "id": "script_028:0058",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“I have no need to sing.”{{TAG_01}}",
+  "jp": "〔あやせ〕「歌う必要もない」\\p;",
+  "ru": "〔Аясэ〕«Мне не нужно петь».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 58
+ },
+ {
+  "id": "script_028:0059",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“I have no duty to sing.”{{TAG_01}}",
+  "jp": "〔あやせ〕「歌う使命もない」\\p;",
+  "ru": "〔Аясэ〕«Нет у меня долга петь».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 59
+ },
+ {
+  "id": "script_028:0060",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“The ways to describe it are many.”{{TAG_01}}",
+  "jp": "〔あやせ〕「言い方はそれぞれ」\\p;",
+  "ru": "〔Аясэ〕«Назвать это можно по-разному».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 60
+ },
+ {
+  "id": "script_028:0061",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“But that’s the thing—that ‘sated’ feeling...”{{TAG_01}}",
+  "jp": "〔拓巳〕「でも、その“満たされている”っていう気持ちは――」\\p;",
+  "ru": "〔Такуми〕«Но вот в чём дело — это чувство “насыщенности”...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 61
+ },
+ {
+  "id": "script_028:0062",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Before I could finish that sentence, I hesitated.{{TAG_01}}",
+  "jp": "その後を続けることを、躊躇した。\\p;",
+  "ru": "Не договорив, я осёкся.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 62
+ },
+ {
+  "id": "script_028:0063",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What would happen to our relationship if I told her?{{TAG_01}}",
+  "jp": "これを言ったら、僕とあやせの関係はどうなるんだろう。\\p;",
+  "ru": "Что станет с нашими отношениями, если я скажу?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 63
+ },
+ {
+  "id": "script_028:0064",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What would happen to her entire identity?{{TAG_01}}",
+  "jp": "あやせのアイデンティティは、どうなるんだろう。\\p;",
+  "ru": "Что станет со всей её сущностью?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 64
+ },
+ {
+  "id": "script_028:0065",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Okay,</i_block> <i_block>stop.</i_block> <i_block>Thinking</i_block> <i_block>of</i_block> <i_block>it</i_block> <i_block>like</i_block> <i_block>that</i_block> <i_block>is</i_block> <i_block>just</i_block> <i_block>pure</i_block> <i_block>ego</i_block> <i_block>talking.</i_block>{{TAG_01}}",
+  "jp": "いや、そんな風に考えることこそ、エゴだ。\\p;",
+  "ru": "<i_block>Не,</i_block> <i_block>стоп.</i_block> <i_block>Думать</i_block> <i_block>так</i_block> <i_block>—</i_block> <i_block>это</i_block> <i_block>просто</i_block> <i_block>чистое</i_block> <i_block>эго</i_block> <i_block>во</i_block> <i_block>мне</i_block> <i_block>говорит.</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 65
+ },
+ {
+  "id": "script_028:0066",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Everything I was thinking was presumptuous beyond belief.{{TAG_01}}",
+  "jp": "思い上がりもはなはだしい。\\p;",
+  "ru": "Всё, о чём я думал, было самонадеянно до крайности.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 66
+ },
+ {
+  "id": "script_028:0067",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I couldn’t just assume—I had to tell her what was on my mind, clearly and concisely.{{TAG_01}}",
+  "jp": "だから結局は、あやせにきちんと伝えることにした。\\p;",
+  "ru": "Нельзя было просто предполагать — надо было сказать ей всё, что на уме, ясно и коротко.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 67
+ },
+ {
+  "id": "script_028:0068",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...It might just be make-believe.”{{TAG_01}}",
+  "jp": "〔拓巳〕「――まやかしかもしれないんだ」\\p;",
+  "ru": "〔Такуми〕«...Это может оказаться обманом».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 68
+ },
+ {
+  "id": "script_028:0069",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Make-believe?”{{TAG_01}}",
+  "jp": "〔あやせ〕「まやかし？」\\p;",
+  "ru": "〔Аясэ〕«Обманом?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 69
+ },
+ {
+  "id": "script_028:0070",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Whatever do you mean to imply?”{{TAG_01}}",
+  "jp": "〔あやせ〕「なにを言っているの？」\\p;",
+  "ru": "〔Аясэ〕«Что ты хочешь этим сказать?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 70
+ },
+ {
+  "id": "script_028:0071",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“It’s... possible I’m manipulating your emotions with my delusions.”{{TAG_01}}",
+  "jp": "〔拓巳〕「僕の妄想で、あやせの感情が操作されている可能性がある」\\p;",
+  "ru": "〔Такуми〕«Возможно... мои иллюзии управляют твоими чувствами».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 71
+ },
+ {
+  "id": "script_028:0072",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Hell, it’s even possible that your entire <i_block>existence</i_block> here is just a delusion...”{{TAG_01}}",
+  "jp": "〔拓巳〕「そもそも、ここにいるあやせの存在そのものが、妄想だっていう可能性だってある」\\p;",
+  "ru": "〔Такуми〕«Чёрт, да даже твоё <i_block>существование</i_block> здесь может быть всего лишь иллюзией...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 72
+ },
+ {
+  "id": "script_028:0073",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Now that I’d laid out my confession, I couldn’t keep my teeth from sinking into my lip.{{TAG_01}}",
+  "jp": "告白してから、僕はたまらず唇を噛んだ。\\p;",
+  "ru": "Выпалив это признание, я не выдержал и закусил губу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 73
+ },
+ {
+  "id": "script_028:0074",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“I acknowledge that, just as song has lost its meaning, I too have lost my own meaning.”{{TAG_01}}",
+  "jp": "〔あやせ〕「歌うことに意味がなくなったように、私自身にも意味がなくなったことは、自覚しているわ」\\p;",
+  "ru": "〔Аясэ〕«Я осознаю: подобно тому как песнь утратила смысл, я сама утратила свой».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 74
+ },
+ {
+  "id": "script_028:0075",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Howbeit...”{{TAG_01}}",
+  "jp": "〔あやせ〕「でも――」\\p;",
+  "ru": "〔Аясэ〕«И всё же...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 75
+ },
+ {
+  "id": "script_028:0076",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“My love for you is true, Takumi. As true as the morning sun.”{{TAG_01}}",
+  "jp": "〔あやせ〕「キミのことを愛しているのは、本当よ」\\p;",
+  "ru": "〔Аясэ〕«Любовь моя к тебе истинна, Такуми. Истинна, как утреннее солнце».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 76
+ },
+ {
+  "id": "script_028:0077",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“I am right here.”{{TAG_01}}",
+  "jp": "〔あやせ〕「私は、ここにいるわ」\\p;",
+  "ru": "〔Аясэ〕«Я здесь».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 77
+ },
+ {
+  "id": "script_028:0078",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“These feelings within my breast are no delusion.”{{TAG_01}}",
+  "jp": "〔あやせ〕「この気持ちは、妄想じゃないの」\\p;",
+  "ru": "〔Аясэ〕«Это чувство в моей груди — не иллюзия».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 78
+ },
+ {
+  "id": "script_028:0079",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“That’s just it—you don’t have any actual evidence...”{{TAG_01}}",
+  "jp": "〔拓巳〕「それこそ、根拠がない……」\\p;",
+  "ru": "〔Такуми〕«То-то и оно — доказательств-то у тебя нет...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 79
+ },
+ {
+  "id": "script_028:0080",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“If you cannot trust in me, Takumi...”{{TAG_01}}",
+  "jp": "〔あやせ〕「拓巳が信じてくれないなら、私は」\\p;",
+  "ru": "〔Аясэ〕«Если Такуми не верит мне, то я...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 80
+ },
+ {
+  "id": "script_028:0081",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Not only would I lose all meaning, but all form of remembrance as well.”{{TAG_01}}",
+  "jp": "〔あやせ〕「意味だけでなく、想い出さえも無くなってしまうわね」\\p;",
+  "ru": "〔Аясэ〕«Я утрачу не только смысл, но и всякую память о себе.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 81
+ },
+ {
+  "id": "script_028:0082",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Such would rack me with true, unending...”{{TAG_01}}",
+  "jp": "〔あやせ〕「それは、とても――」\\p;",
+  "ru": "〔Аясэ〕«Сие причинит мне истинную, бесконечную...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 82
+ },
+ {
+  "id": "script_028:0083",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“...unrelenting sorrow.”{{TAG_01}}",
+  "jp": "〔あやせ〕「とても、悲しい」\\p;",
+  "ru": "〔Аясэ〕«...неизбывную скорбь.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 83
+ },
+ {
+  "id": "script_028:0084",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A sharp pain assaulted my chest. It was as if I’d been stabbed.{{TAG_01}}",
+  "jp": "ズキリと、胸の奥底を刺されたかのような痛みが走る。\\p;",
+  "ru": "Острая боль пронзила грудь. Словно ножом ударили.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 84
+ },
+ {
+  "id": "script_028:0085",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Remembrance...{{TAG_01}}",
+  "jp": "想い出……。\\p;",
+  "ru": "Воспоминания...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 85
+ },
+ {
+  "id": "script_028:0086",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Even if something lost the meaning behind why it existed, it would still be remembered for what it had been.{{TAG_01}}",
+  "jp": "意味の失われたものにも、想い出は残る。\\p;",
+  "ru": "Даже если смысл утрачен, воспоминания всё равно остаются.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 86
+ },
+ {
+  "id": "script_028:0087",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Suddenly, memories of the times I’d talked to my Seira figure resurfaced in my mind.{{TAG_01}}",
+  "jp": "ふと頭の中に、星来のフィギュアに話しかけていた頃の記憶が蘇る。\\p;",
+  "ru": "Внезапно в памяти всплыли времена, когда я разговаривал с фигуркой Сэйры.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 87
+ },
+ {
+  "id": "script_028:0088",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I had used to live in such miserable solitude...{{TAG_01}}",
+  "jp": "以前の僕は孤独だった。\\p;",
+  "ru": "Раньше я жил в таком жалком одиночестве...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 88
+ },
+ {
+  "id": "script_028:0089",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Trusting anyone had felt borderline impossible.{{TAG_01}}",
+  "jp": "誰も信じられなかった。\\p;",
+  "ru": "Доверять кому-либо казалось почти невозможным.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 89
+ },
+ {
+  "id": "script_028:0090",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So I’d simply created someone I could trust through the medium of my delusions.{{TAG_01}}",
+  "jp": "だから、星来を妄想した。\\p;",
+  "ru": "И я просто создал того, кому мог доверять, — через свои фантазии.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 90
+ },
+ {
+  "id": "script_028:0091",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And now, as I worked to become a {{TAG_01}}normie{{TAG_02}}, I was trying to sever my memories of Seira. My shackle.{{TAG_03}}",
+  "jp": "けど今、\\c:$W(45);リア充\\c:0;を目指してる僕は、“枷”である星来の想い出を、切り捨てようとしている。\\p;",
+  "ru": "А теперь, стремясь стать {{TAG_01}}нормальным{{TAG_02}}, я пытаюсь отрезать воспоминания о Сэйре. Свои оковы.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 91
+ },
+ {
+  "id": "script_028:0092",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I was trying to pretend that all my memories of 2D had never happened—that they were meaningless, devoid of all value—all in the aim of attaining a {{TAG_01}}normie{{TAG_02}} lifestyle.{{TAG_03}}",
+  "jp": "二次元の想い出をすべて“意味がない”と無かったことにして、三次元での\\c:$W(45);リア充\\c:0;ライフを手に入れようとしている。\\p;",
+  "ru": "Я пытался стереть все воспоминания о 2D — будто их не было, будто они бессмысленны и ничего не стоят — чтобы получить {{TAG_01}}нормальную{{TAG_02}} жизнь.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 92
+ },
+ {
+  "id": "script_028:0093",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d kill Seira, having declared her to be a meaningless 2D memory, then I’d leave my image world for the 3D world—for reality.{{TAG_01}}",
+  "jp": "二次元の想い出であるところの星来を“もう意味はない”と殺して、この心象世界から、三次元世界――現実へ戻ろうとしている。\\p;",
+  "ru": "Я убью Сэйру, объявив её бессмысленным воспоминанием из 2D, и покину мир образов ради мира 3D — реальности.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 93
+ },
+ {
+  "id": "script_028:0094",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But... could I really abandon it all like that?{{TAG_01}}",
+  "jp": "そんな風に、切り捨てていくべきものなのか？\\p;",
+  "ru": "Но... неужели я правда могу всё это вот так бросить?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 94
+ },
+ {
+  "id": "script_028:0095",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Had any meaning it’d once had truly been lost?{{TAG_01}}",
+  "jp": "“意味”は、ホントに失われたのか？\\p;",
+  "ru": "Неужели «смысл» действительно утрачен?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 95
+ },
+ {
+  "id": "script_028:0096",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Huh?{{TAG_01}}",
+  "jp": "……あれ？\\p;",
+  "ru": "...А?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 96
+ },
+ {
+  "id": "script_028:0097",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I was getting worked up again...{{TAG_01}}",
+  "jp": "また僕は、ムキになっている。\\p;",
+  "ru": "Я опять завёлся...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 97
+ },
+ {
+  "id": "script_028:0098",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Smirking like a dumbass all alone in my room, just delusionally chatting away with Seira...{{TAG_01}}",
+  "jp": "ひとり、部屋でニヤニヤしながら交わしていた、星来との妄想での会話。\\p;",
+  "ru": "Ухмыляясь как дебил в одиночестве в своей комнате, болтая с Сэйрой в своих фантазиях...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 98
+ },
+ {
+  "id": "script_028:0099",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Acting so crazy obsessed with {{TAG_01}}Blood Tune{{TAG_02}} that I’d watch it every week... though in all fairness, it hadn’t finished airing yet.{{TAG_03}}",
+  "jp": "夢中になって毎週、見ていた\\c:$W(45);ブラチュー\\c:0;。というかまだ最終回まで放映されていないし。\\p;",
+  "ru": "Так помешался на {{TAG_01}}Блад Тюне{{TAG_02}}, что смотрел каждую неделю... хотя он ещё даже не закончился.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 99
+ },
+ {
+  "id": "script_028:0100",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’d be easy to just go right ahead and dismiss my Dark Past altogether—to pretend it had never happened.{{TAG_01}}",
+  "jp": "そういう想い出を、黒歴史だとして無かったことにするのは簡単だ。\\p;",
+  "ru": "Легко просто взять и списать всё своё тёмное прошлое — притвориться, что этого не было.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 100
+ },
+ {
+  "id": "script_028:0101",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But as Ayase had said before... the idea of doing that only brought me sorrow.{{TAG_01}}",
+  "jp": "だけど僕は、あやせが“悲しい”と言ったように。\\p;",
+  "ru": "Но я, как и Аясэ, считаю это печальным.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 101
+ },
+ {
+  "id": "script_028:0102",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If I threw away my Dark Past, I couldn’t see myself feeling anything but sad and sorry.{{TAG_01}}",
+  "jp": "そうした黒歴史を切り捨てることを、悲しいと感じている。\\p;",
+  "ru": "Если я выброшу своё тёмное прошлое, то почувствую лишь грусть и сожаление.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 102
+ },
+ {
+  "id": "script_028:0103",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Did I... not want to reject Seira?{{TAG_01}}",
+  "jp": "僕は……星来を否定したくないのか。\\p;",
+  "ru": "Неужели я... не хочу отрицать Сэйру?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 103
+ },
+ {
+  "id": "script_028:0104",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was that the thing that kept getting me all worked up?{{TAG_01}}",
+  "jp": "だから、こんなにもムキになっていたのか。\\p;",
+  "ru": "Вот почему я так упёрся?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 104
+ },
+ {
+  "id": "script_028:0105",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase and I were birds of a feather.{{TAG_01}}",
+  "jp": "僕とあやせは、似た者同士だったんだ。\\p;",
+  "ru": "Мы с Аясэ были одного поля ягоды.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 105
+ },
+ {
+  "id": "script_028:0106",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Rejecting those memories... won’t do any good.”{{TAG_01}}",
+  "jp": "〔拓巳〕「想い出は、否定したって、どうにもならないよ」\\p;",
+  "ru": "〔Такуми〕«Отрицать воспоминания... всё равно бесполезно.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 106
+ },
+ {
+  "id": "script_028:0107",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was the Ayase standing right here truly real? Or just my delusion?{{TAG_01}}",
+  "jp": "ここにいるあやせが、“本物”なのか、僕の妄想なのか。\\p;",
+  "ru": "Аясэ, стоящая здесь, — настоящая? Или плод моего воображения?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 107
+ },
+ {
+  "id": "script_028:0108",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was the affection she had for me truly real? Or just my delusion?{{TAG_01}}",
+  "jp": "あやせが僕に向けてくれる好意が、“本物”なのか、僕の妄想なのか。\\p;",
+  "ru": "Её привязанность ко мне — настоящая? Или моя фантазия?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 108
+ },
+ {
+  "id": "script_028:0109",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I didn’t give a shit about those questions anymore.{{TAG_01}}",
+  "jp": "そんなことは、もうどうでもよかった。\\p;",
+  "ru": "Мне было плевать на все эти вопросы.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 109
+ },
+ {
+  "id": "script_028:0110",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I... I can’t reject my memories...”{{TAG_01}}",
+  "jp": "〔拓巳〕「僕は、想い出を否定できない」\\p;",
+  "ru": "〔Такуми〕«Я... не могу отрицать свои воспоминания...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 110
+ },
+ {
+  "id": "script_028:0111",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I refuse to reject my genuine feelings, and I refuse to let anyone else reject them for me.”{{TAG_01}}",
+  "jp": "〔拓巳〕「そのときの自分の純粋な気持ちを、否定したくないし、されたくない」\\p;",
+  "ru": "〔Такуми〕«Я не хочу отрицать свои искренние чувства и не позволю никому другому их отрицать.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 111
+ },
+ {
+  "id": "script_028:0112",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I don’t want to kill Seira... Even if it means I won’t ever break out of here... I don’t want to kill her...”{{TAG_01}}",
+  "jp": "〔拓巳〕「この世界から脱出するためだとしても、星来を、殺したくない……」\\p;",
+  "ru": "〔Такуми〕«Даже если из-за этого я никогда не выберусь отсюда... я не хочу убивать Сэйру...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 112
+ },
+ {
+  "id": "script_028:0113",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“So please... would you think about... starting to sing again, Ayase?”{{TAG_01}}",
+  "jp": "〔拓巳〕「だから、あやせも、また、歌ってほしい……」\\p;",
+  "ru": "〔Такуми〕«Так что... Аясэ, я хочу, чтобы ты снова пела...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 113
+ },
+ {
+  "id": "script_028:0114",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase had rejected singing, labeling it as meaningless—but if she was to start singing again, it would’ve taken a great deal of weight off my mind.{{TAG_01}}",
+  "jp": "歌を“意味がない”として否定しようとしていたあやせが、もう一度歌い出すなら、それは僕にとっても、救いになる。\\p;",
+  "ru": "Аясэ отрицала пение, называя его бессмысленным, — но если бы она снова запела, у меня бы камень с души свалился.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 114
+ },
+ {
+  "id": "script_028:0115",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just like I believed she shouldn’t throw away what mattered so much to her, I believed from the bottom of my heart that <i_block>I</i_block> shouldn’t reject what mattered so much to <i_block>me</i_block>: Seira.{{TAG_01}}",
+  "jp": "僕も、星来を否定しなくていいと、心から思える。\\p;",
+  "ru": "Как я верил, что она не должна выбрасывать то, что ей так дорого, так и всем сердцем верил, что <i_block>я</i_block> не должен отрицать то, что дорого <i_block>мне</i_block>: Сэйру.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 115
+ },
+ {
+  "id": "script_028:0116",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There had to be another way to break out of this place.{{TAG_01}}",
+  "jp": "この世界から脱出する方法は、きっと他にあるはずだ。\\p;",
+  "ru": "Должен быть другой способ выбраться отсюда.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 116
+ },
+ {
+  "id": "script_028:0117",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You can’t reject all the times you sang.”{{TAG_01}}",
+  "jp": "〔拓巳〕「歌ってたことを、否定しちゃダメだ」\\p;",
+  "ru": "〔Такуми〕«Нельзя отрицать то, что ты пела.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 117
+ },
+ {
+  "id": "script_028:0118",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You can’t... kill FES.”{{TAG_01}}",
+  "jp": "〔拓巳〕「ＦＥＳを……殺しちゃダメだ」\\p;",
+  "ru": "〔Такуми〕«Нельзя... убивать FES.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 118
+ },
+ {
+  "id": "script_028:0119",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“I...”{{TAG_01}}",
+  "jp": "〔あやせ〕「私は――」\\p;",
+  "ru": "〔Аясэ〕«Я...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 119
+ },
+ {
+  "id": "script_028:0120",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Suddenly, a certain song began to play.{{TAG_01}}",
+  "jp": "不意に、旋律が流れ出した。\\p;",
+  "ru": "Внезапно зазвучала какая-то мелодия.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 120
+ },
+ {
+  "id": "script_028:0121",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d... I’d heard this melody before...!{{TAG_01}}",
+  "jp": "この曲……聞いたことがあるぞ。\\p;",
+  "ru": "Я… я уже слышал эту мелодию…!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 121
+ },
+ {
+  "id": "script_028:0122",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase knitted her brow in bewilderment.{{TAG_01}}",
+  "jp": "あやせも眉根をひそめ、困惑している。\\p;",
+  "ru": "Аясэ недоумённо нахмурилась.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 122
+ },
+ {
+  "id": "script_028:0123",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was a Phantasm song.{{TAG_01}}",
+  "jp": "『ファンタズム』の曲だ。\\p;",
+  "ru": "Это была песня «Фантазм».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 123
+ },
+ {
+  "id": "script_028:0124",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But where was it coming from?{{TAG_01}}",
+  "jp": "この音……どこから？\\p;",
+  "ru": "Откуда же этот звук…?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 124
+ },
+ {
+  "id": "script_028:0125",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I then noticed that the door to my container house was wide open.{{TAG_01}}",
+  "jp": "扉を開け放してあるコンテナハウス。\\p;",
+  "ru": "Тут я заметил, что дверь моего контейнерного домика настежь распахнута.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 125
+ },
+ {
+  "id": "script_028:0126",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It seemed to be coming from in there.{{TAG_01}}",
+  "jp": "その中から、音は響いていた。\\p;",
+  "ru": "Похоже, звук доносился оттуда.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 126
+ },
+ {
+  "id": "script_028:0127",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Taking a peek inside, I realized my PC had somehow turned itself on and started playing music through the speakers.{{TAG_01}}",
+  "jp": "のぞき込んでみると、ＰＣが勝手に起動していて、そのスピーカーから聞こえてきているようだった。\\p;",
+  "ru": "Заглянув внутрь, я понял, что мой ПК каким-то образом сам включился и заиграл музыку через колонки.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 127
+ },
+ {
+  "id": "script_028:0128",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Had Erin done that?{{TAG_01}}",
+  "jp": "エリンの仕業か？\\p;",
+  "ru": "Это Эрин постаралась?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 128
+ },
+ {
+  "id": "script_028:0129",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Or had a delusion of mine influenced the world into playing it?{{TAG_01}}",
+  "jp": "それとも、僕の妄想が世界に影響を与えた？\\p;",
+  "ru": "Или мои грёзы повлияли на мир и заставили его играть это?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 129
+ },
+ {
+  "id": "script_028:0130",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But even though I was curious as to what had caused it, there was something else that occupied my mind:{{TAG_01}}",
+  "jp": "そんな疑問はあったけど、それ以上に、僕の脳裏に浮かんだのは――\\p;",
+  "ru": "Но хоть мне и было любопытно, что это вызвало, в голове вертелось другое:{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 130
+ },
+ {
+  "id": "script_028:0131",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The first time I’d ever seen Phantasm live.{{TAG_01}}",
+  "jp": "初めて見たファンタズムのライブ。\\p;",
+  "ru": "Первый концерт «Фантазм», который я увидел в жизни.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 131
+ },
+ {
+  "id": "script_028:0132",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I remembered the feeling of being crammed into that tiny little venue, the very air itself boiling over with fanaticism and ecstasy.{{TAG_01}}",
+  "jp": "あの密閉された狭い空間が、熱狂のるつぼと化していた。\\p;",
+  "ru": "Я помнил то тесное, замкнутое пространство, ставшее котлом фанатизма и экстаза.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 132
+ },
+ {
+  "id": "script_028:0133",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The combined body heat of all the people around me made the air so thick, I’d nearly choked on it.{{TAG_01}}",
+  "jp": "人いきれで窒息しそうで。\\p;",
+  "ru": "От людского жара было так душно, что я чуть не задохнулся.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 133
+ },
+ {
+  "id": "script_028:0134",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The whole place reeked of degeneracy and decay.{{TAG_01}}",
+  "jp": "空気は\\rs;爛\\rt;ただ\\re;れ、\\rs;荒\\rt;すさ\\re;み。\\p;",
+  "ru": "Воздух прогнил, одичал.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 134
+ },
+ {
+  "id": "script_028:0135",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And yet, singing from her home atop the stage was an agent of pure solemnity—even divinity: FES, or rather, Ayase.{{TAG_01}}",
+  "jp": "けれどステージ上で、荘厳に、神々しささえ漂わせながら歌っていた、ＦＥＳ――あやせの姿。\\p;",
+  "ru": "И всё же на сцене величественно, с самой божественностью, пела FES — Аясэ.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 135
+ },
+ {
+  "id": "script_028:0136",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You remember what this song represents, don’t you?”{{TAG_01}}",
+  "jp": "〔拓巳〕「あの歌にも、想い出は、あるでしょ？」\\p;",
+  "ru": "〔Такуми〕«Ты ведь помнишь, что значит эта песня?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 136
+ },
+ {
+  "id": "script_028:0137",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Do I remember...?”{{TAG_01}}",
+  "jp": "〔あやせ〕「想い出――」\\p;",
+  "ru": "〔Аясэ〕«Воспоминания…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 137
+ },
+ {
+  "id": "script_028:0138",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase closed her eyes.{{TAG_01}}",
+  "jp": "あやせは目を閉じる。\\p;",
+  "ru": "Аясэ закрыла глаза.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 138
+ },
+ {
+  "id": "script_028:0139",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She stumbled through her memories, searching their contents.{{TAG_01}}",
+  "jp": "記憶を、噛みしめるように。\\p;",
+  "ru": "Она перебирала воспоминания, будто смакуя их.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 139
+ },
+ {
+  "id": "script_028:0140",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Would the concert that night come to mind for her in the same way it had for me?{{TAG_01}}",
+  "jp": "僕と同じように、あのライブの光景を思い浮かべているんだろうか。\\p;",
+  "ru": "Интересно, всплывёт ли у неё перед глазами тот концерт так же, как у меня?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 140
+ },
+ {
+  "id": "script_028:0141",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“I do...”{{TAG_01}}",
+  "jp": "〔あやせ〕「あるわ……」\\p;",
+  "ru": "〔Аясэ〕«Есть…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 141
+ },
+ {
+  "id": "script_028:0142",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“I do remember...”{{TAG_01}}",
+  "jp": "〔あやせ〕「想い出は、ある……」\\p;",
+  "ru": "〔Аясэ〕«Воспоминания… есть…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 142
+ },
+ {
+  "id": "script_028:0143",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her eyes opened back up.{{TAG_01}}",
+  "jp": "目を開き。\\p;",
+  "ru": "Она снова открыла глаза.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 143
+ },
+ {
+  "id": "script_028:0144",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A transient smile rose to her face just as quickly as it then left.{{TAG_01}}",
+  "jp": "儚げな微笑みを浮かべる。\\p;",
+  "ru": "На лице мелькнула хрупкая, мимолётная улыбка.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 144
+ },
+ {
+  "id": "script_028:0145",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“It was no mere duty.”{{TAG_01}}",
+  "jp": "〔あやせ〕「使命だけじゃなかった」\\p;",
+  "ru": "〔Аясэ〕«Это была не просто миссия».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 145
+ },
+ {
+  "id": "script_028:0146",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“It was no mere call to rouse all to action.”{{TAG_01}}",
+  "jp": "〔あやせ〕「警鐘だけじゃなかった」\\p;",
+  "ru": "〔Аясэ〕«И не просто набат тревоги».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 146
+ },
+ {
+  "id": "script_028:0147",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“It was what allowed you to find me.”{{TAG_01}}",
+  "jp": "〔あやせ〕「拓巳が、私を見つけてくれた」\\p;",
+  "ru": "〔Аясэ〕«Это благодаря ей ты нашёл меня».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 147
+ },
+ {
+  "id": "script_028:0148",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“It was what allowed you to find my songs.”{{TAG_01}}",
+  "jp": "〔あやせ〕「私の歌を、見つけてくれた」\\p;",
+  "ru": "〔Аясэ〕«Это благодаря ей ты нашёл мои песни».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 148
+ },
+ {
+  "id": "script_028:0149",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“My songs are what led to our very meeting.”{{TAG_01}}",
+  "jp": "〔あやせ〕「歌があったから、拓巳と出会えた」\\p;",
+  "ru": "〔Аясэ〕«Песни привели к нашей встрече».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 149
+ },
+ {
+  "id": "script_028:0150",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "When she said that, I couldn’t help but look down at the floor.{{TAG_01}}",
+  "jp": "僕はたまらず目を伏せた。\\p;",
+  "ru": "Услышав это, я невольно опустил взгляд.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 150
+ },
+ {
+  "id": "script_028:0151",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Having someone look me in the eye and say all that... I could feel the blood rushing to my cheeks.{{TAG_01}}",
+  "jp": "まっすぐ見つめられながらそんなこと言われたら、照れちゃうだろ……。\\p;",
+  "ru": "Когда такое говорят, глядя прямо в глаза… кровь приливает к щекам.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 151
+ },
+ {
+  "id": "script_028:0152",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“A-Are you gonna... reject those memories too?”{{TAG_01}}",
+  "jp": "〔拓巳〕「そ、そういう想い出も、否定するのか？」\\p;",
+  "ru": "〔Такуми〕«Т-ты что, и эти воспоминания собираешься отрицать?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 152
+ },
+ {
+  "id": "script_028:0153",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“...”{{TAG_01}}",
+  "jp": "〔あやせ〕「…………」\\p;",
+  "ru": "〔Аясэ〕«…………»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 153
+ },
+ {
+  "id": "script_028:0154",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Here, let me put it another way.”{{TAG_01}}",
+  "jp": "〔拓巳〕「もう一度、聞くけど」\\p;",
+  "ru": "〔Такуми〕«Ладно, спрошу иначе».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 154
+ },
+ {
+  "id": "script_028:0155",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Ayase, how do you <i_block>truly</i_block> feel about singing?”{{TAG_01}}",
+  "jp": "〔拓巳〕「歌について、あやせはどういう感情を持ってるの？」\\p;",
+  "ru": "〔Такуми〕«Аясэ, что ты <i_block>на самом деле</i_block> чувствуешь к пению?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 155
+ },
+ {
+  "id": "script_028:0156",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase had told me that, even though she wasn’t singing, it didn’t make her feel lonely.{{TAG_01}}",
+  "jp": "寂しくはないと、以前言っていたけど。\\p;",
+  "ru": "Раньше она говорила, что не тоскует.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 156
+ },
+ {
+  "id": "script_028:0157",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "We had been talking about how exactly she felt about her songs.{{TAG_01}}",
+  "jp": "歌うことに関して。\\p;",
+  "ru": "О том, что она чувствует к своим песням.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 157
+ },
+ {
+  "id": "script_028:0158",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "About how she had used to sing, but she didn’t any longer.{{TAG_01}}",
+  "jp": "歌っていたことに関して。\\p;",
+  "ru": "О том, что она пела.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 158
+ },
+ {
+  "id": "script_028:0159",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "About how she had used to sing, but she’d abandoned it, feeling it had lost its purpose.{{TAG_01}}",
+  "jp": "歌わなくなったことに関して。\\p;",
+  "ru": "О том, что она перестала петь — бросила, сочтя, что это потеряло смысл.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 159
+ },
+ {
+  "id": "script_028:0160",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I wanted to know if she truly felt that way.{{TAG_01}}",
+  "jp": "あやせは、どう感じているのか。\\p;",
+  "ru": "Я хотел знать, правда ли она так чувствует.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 160
+ },
+ {
+  "id": "script_028:0161",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "By hearing how she truly felt, I...{{TAG_01}}",
+  "jp": "その本音を聞くことで、僕は――\\p;",
+  "ru": "Услышав её истинные чувства, я…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 161
+ },
+ {
+  "id": "script_028:0162",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“...Sorrowful.”{{TAG_01}}",
+  "jp": "〔あやせ〕「……悲しい」\\p;",
+  "ru": "〔Аясэ〕«…Грустно.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 162
+ },
+ {
+  "id": "script_028:0163",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A stream of tears trickled down her cheeks.{{TAG_01}}",
+  "jp": "あやせの頬を、涙が伝い落ちる。\\p;",
+  "ru": "Слёзы текли по щекам Аясэ.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 163
+ },
+ {
+  "id": "script_028:0164",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Without shifting her voice from its normal, low murmur, Ayase began to cry.{{TAG_01}}",
+  "jp": "声を上げることなく、あやせは泣いていた。\\p;",
+  "ru": "Не повышая голоса, Аясэ тихо плакала.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 164
+ },
+ {
+  "id": "script_028:0165",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“To no longer sing... To reject those memories...”{{TAG_01}}",
+  "jp": "〔あやせ〕「歌わなくなって、その想い出を否定することは」\\p;",
+  "ru": "〔Аясэ〕«Больше не петь… отвергнуть те воспоминания…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 165
+ },
+ {
+  "id": "script_028:0166",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“...is terribly, terribly sorrowful...”{{TAG_01}}",
+  "jp": "〔あやせ〕「悲しいわ」\\p;",
+  "ru": "〔Аясэ〕«…это ужасно, ужасно грустно…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 166
+ },
+ {
+  "id": "script_028:0167",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "When I heard that answer... the honest truth was that I breathed a sigh of relief.{{TAG_01}}",
+  "jp": "その答えを聞けて、僕は不思議と、ホッとしていた。\\p;",
+  "ru": "Услышав этот ответ… я, как ни странно, с облегчением выдохнул.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 167
+ },
+ {
+  "id": "script_028:0168",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That was exactly what I had wanted her to say.{{TAG_01}}",
+  "jp": "そう言ってほしかったから。\\p;",
+  "ru": "Именно это я и хотел от неё услышать.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 168
+ },
+ {
+  "id": "script_028:0169",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Then sing, Ayase.”{{TAG_01}}",
+  "jp": "〔拓巳〕「歌ってくれ。あやせ」\\p;",
+  "ru": "〔Такуми〕«Тогда пой, Аясэ.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 169
+ },
+ {
+  "id": "script_028:0170",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Sing one more time. As FES.”{{TAG_01}}",
+  "jp": "〔拓巳〕「もう一度、ＦＥＳとして」\\p;",
+  "ru": "〔Такуми〕«Спой ещё раз. Как FES.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 170
+ },
+ {
+  "id": "script_028:0171",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Would you grant me meaning by which to do so?”{{TAG_01}}",
+  "jp": "〔あやせ〕「意味を、与えてくれるの？」\\p;",
+  "ru": "〔Аясэ〕«Ты даруешь мне смысл, чтобы я могла?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 171
+ },
+ {
+  "id": "script_028:0172",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I’m not the one giving the act meaning.”{{TAG_01}}",
+  "jp": "〔拓巳〕「僕が与えるんじゃないよ」\\p;",
+  "ru": "〔Такуми〕«Не я его тебе даю.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 172
+ },
+ {
+  "id": "script_028:0173",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You’re the one talking about how sorrowful you are.”{{TAG_01}}",
+  "jp": "〔拓巳〕「あやせは今、悲しいって言ったじゃないか」\\p;",
+  "ru": "〔Такуми〕«Ты же сама сейчас сказала, что тебе грустно.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 173
+ },
+ {
+  "id": "script_028:0174",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You have to think about what that implies.”{{TAG_01}}",
+  "jp": "〔拓巳〕「逆に考えるんだ」\\p;",
+  "ru": "〔Такуми〕«Подумай наоборот.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 174
+ },
+ {
+  "id": "script_028:0175",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“If not singing brings you sorrow...”{{TAG_01}}",
+  "jp": "〔拓巳〕「歌えなくて悲しいなら――」\\p;",
+  "ru": "〔Такуми〕«Если не петь тебе грустно…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 175
+ },
+ {
+  "id": "script_028:0176",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...then Ayase, that’s because you love to sing.”{{TAG_01}}",
+  "jp": "〔拓巳〕「あやせは、歌うことが好きだったんだよ」\\p;",
+  "ru": "〔Такуми〕«…то, Аясэ, ты любила петь.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 176
+ },
+ {
+  "id": "script_028:0177",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“The meaning behind your singing was never taken from you. It was always there.”{{TAG_01}}",
+  "jp": "〔拓巳〕「意味は、なくなってないんだ」\\p;",
+  "ru": "〔Такуми〕«Смысл никуда не исчез.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 177
+ },
+ {
+  "id": "script_028:0178",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "My words were meant just as much for me as they were for her.{{TAG_01}}",
+  "jp": "それは半ば、自分に言い聞かせるような言葉。\\p;",
+  "ru": "Половина этих слов была сказана мне самому.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 178
+ },
+ {
+  "id": "script_028:0179",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“The act of loving something is what gives it meaning.”{{TAG_01}}",
+  "jp": "〔拓巳〕「好きだっていうことは、意味に、なるんだよ」\\p;",
+  "ru": "〔Такуми〕«То, что ты что-то любишь, — это и есть смысл.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 179
+ },
+ {
+  "id": "script_028:0180",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just look at how I loved Seira.{{TAG_01}}",
+  "jp": "僕が星来を好きなように。\\p;",
+  "ru": "Как я люблю Сэйру.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 180
+ },
+ {
+  "id": "script_028:0181",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just look at how Ayase loved me.{{TAG_01}}",
+  "jp": "あやせが、僕を好きになってくれたように。\\p;",
+  "ru": "Как Аясэ полюбила меня.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 181
+ },
+ {
+  "id": "script_028:0182",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Even now, it all brimmed with meaning.{{TAG_01}}",
+  "jp": "意味は、今も、ある。\\p;",
+  "ru": "Смысл есть и сейчас.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 182
+ },
+ {
+  "id": "script_028:0183",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I shouldn’t sever that meaning from myself, nor my memories, nor my emotions.{{TAG_01}}",
+  "jp": "切り捨てたりしちゃダメだし、僕はその想い出や自分の感情を、切り捨てたくはない。\\p;",
+  "ru": "Нельзя это отбрасывать. И я не хочу отбрасывать ни воспоминания, ни собственные чувства.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 183
+ },
+ {
+  "id": "script_028:0184",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "For all I knew, I had been manipulating Ayase’s emotions all along.{{TAG_01}}",
+  "jp": "あやせの感情が、僕に操作されたものかもしれないとか。\\p;",
+  "ru": "Может, чувства Аясэ были мне навязаны.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 184
+ },
+ {
+  "id": "script_028:0185",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The girl before me could’ve just been my delusion.{{TAG_01}}",
+  "jp": "ここにいるあやせが、妄想なのかもしれないとか。\\p;",
+  "ru": "Может, стоящая передо мной Аясэ — всего лишь моя галлюцинация.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 185
+ },
+ {
+  "id": "script_028:0186",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But I couldn’t care less about any of that.{{TAG_01}}",
+  "jp": "そんなことはどうでもいい。\\p;",
+  "ru": "Да плевать мне на это.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 186
+ },
+ {
+  "id": "script_028:0187",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "My head was filled with all the memories I’d made with her.{{TAG_01}}",
+  "jp": "僕の中にも、あやせについての想い出はある。\\p;",
+  "ru": "Внутри меня тоже есть воспоминания об Аясэ.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 187
+ },
+ {
+  "id": "script_028:0188",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Those memories of her were truly real. For that reason, the girl right here before me held just as much meaning as anyone else.{{TAG_01}}",
+  "jp": "その想い出は本物だ。だからここにいるあやせにも、意味はある。\\p;",
+  "ru": "Эти воспоминания настоящие. Значит, и у Аясэ, что здесь, есть смысл.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 188
+ },
+ {
+  "id": "script_028:0189",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was I in love with her?{{TAG_01}}",
+  "jp": "僕はあやせのことが好きなんだろうか。\\p;",
+  "ru": "Люблю ли я её?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 189
+ },
+ {
+  "id": "script_028:0190",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I had no idea.{{TAG_01}}",
+  "jp": "それは分からない。\\p;",
+  "ru": "Не знаю.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 190
+ },
+ {
+  "id": "script_028:0191",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I didn’t dislike her, obviously—far from it.{{TAG_01}}",
+  "jp": "嫌いじゃないのは確かだ。\\p;",
+  "ru": "Что не ненавижу — это точно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 191
+ },
+ {
+  "id": "script_028:0192",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But I really wasn’t sure whether or not I had feelings for her.{{TAG_01}}",
+  "jp": "だけど、好きかどうかっていう感情は、はっきり自覚できない。\\p;",
+  "ru": "Но любовь ли это — сам себе честно сказать не могу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 192
+ },
+ {
+  "id": "script_028:0193",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "At the very least, I knew it wasn’t the same kind of feelings where all I wanted to do was drop everything and fap to her like with Seira.{{TAG_01}}",
+  "jp": "少なくとも、星来にハァハァしたような感情はない。\\p;",
+  "ru": "По крайней мере, того, что я испытывал к Сэйре, пуская слюни, тут нет.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 193
+ },
+ {
+  "id": "script_028:0194",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“I know not when these feelings were etched into me—only the sting of the pick as it molded my very soul.”{{TAG_01}}",
+  "jp": "〔あやせ〕「いつの間にか、刻まれていたのね。私の魂に」\\p;",
+  "ru": "〔Аясэ〕«Не ведаю, когда эти чувства были высечены во мне. В самую душу.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 194
+ },
+ {
+  "id": "script_028:0195",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“These feelings I had yet to comprehend...”{{TAG_01}}",
+  "jp": "〔あやせ〕「こんな感情があったなんて」\\p;",
+  "ru": "〔Аясэ〕«Не ведала, что во мне есть такие чувства…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 195
+ },
+ {
+  "id": "script_028:0196",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Sure as the sun rising in the morn, I know now that, try as I might, there will be no erasing them.”{{TAG_01}}",
+  "jp": "〔あやせ〕「きっと、もう、どれだけあがいても消すことはできないわ」\\p;",
+  "ru": "〔Аясэ〕«Знаю: сколь ни бейся, их уже не стереть.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 196
+ },
+ {
+  "id": "script_028:0197",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Is singing... truly allowed to me?”{{TAG_01}}",
+  "jp": "〔あやせ〕「私は、歌っていいの？」\\p;",
+  "ru": "〔Аясэ〕«Мне… дозволено ли петь?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 197
+ },
+ {
+  "id": "script_028:0198",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Of course...”{{TAG_01}}",
+  "jp": "〔拓巳〕「うん……」\\p;",
+  "ru": "〔Такуми〕«Конечно…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 198
+ },
+ {
+  "id": "script_028:0199",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She didn’t need my approval.{{TAG_01}}",
+  "jp": "僕に許可を求めることじゃない。\\p;",
+  "ru": "Разрешения у меня просить было не нужно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 199
+ },
+ {
+  "id": "script_028:0200",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "All she needed to do was pursue the impulse welling up from deep within herself.{{TAG_01}}",
+  "jp": "あやせ自身の内からわき出す衝動に従えばいい。\\p;",
+  "ru": "Ей достаточно было следовать порыву, что поднимался из глубины её собственной души.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 200
+ },
+ {
+  "id": "script_028:0201",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So when I affirmed her, those words hadn’t just existed for her sake—it had been my answer to the impulse welling up from deep within <i_block>myself</i_block>.{{TAG_01}}",
+  "jp": "だから僕がうなずいたのは、僕自身の内から出る衝動への答え。\\p;",
+  "ru": "И когда я кивнул, те слова были не только ради неё — это был мой ответ на порыв, что шёл из глубины <i_block>меня самого</i_block>.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 201
+ },
+ {
+  "id": "script_028:0202",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>There’s</i_block> <i_block>no</i_block> <i_block>reason</i_block> <i_block>to</i_block> <i_block>kill</i_block> <i_block>Seira</i_block> <i_block>anymore,</i_block> <i_block>is</i_block> <i_block>there?</i_block>{{TAG_01}}",
+  "jp": "――星来を、殺さなくてもいいんだな？\\p;",
+  "ru": "<i_block>Значит,</i_block> <i_block>мне</i_block> <i_block>Сэйру</i_block> <i_block>больше</i_block> <i_block>не</i_block> <i_block>нужно</i_block> <i_block>убивать,</i_block> <i_block>так</i_block> <i_block>ведь?</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 202
+ },
+ {
+  "id": "script_028:0203",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Of course...”{{TAG_01}}",
+  "jp": "〔拓巳〕「うん……」\\p;",
+  "ru": "〔Такуми〕«Конечно…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 203
+ },
+ {
+  "id": "script_028:0204",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Then I shall take to song.”{{TAG_01}}",
+  "jp": "〔あやせ〕「だったら、歌うわ」\\p;",
+  "ru": "〔Аясэ〕«Тогда я стану петь».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 204
+ },
+ {
+  "id": "script_028:0205",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“The song shall be that which I love most...”{{TAG_01}}",
+  "jp": "〔あやせ〕「私の好きな歌を、歌う」\\p;",
+  "ru": "〔Аясэ〕«Спою ту песню, что люблю больше всего…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 205
+ },
+ {
+  "id": "script_028:0206",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“...sung for he whom I love most: my inamorato, Takumi.”{{TAG_01}}",
+  "jp": "〔あやせ〕「私の好きな拓巳に聴いてもらうために、歌う」\\p;",
+  "ru": "〔Аясэ〕«…ту, что спою для того, кого люблю превыше всех — для моего Такуми».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 206
+ },
+ {
+  "id": "script_028:0207",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Suddenly, Ayase began to rip out each and every page of the book she’d been holding.{{TAG_01}}",
+  "jp": "あやせは持っていた文庫本のページを、突然ビリビリと破り始めた。\\p;",
+  "ru": "Внезапно Аясэ принялась с треском вырывать страницы из книжки, что держала в руках.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 207
+ },
+ {
+  "id": "script_028:0208",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Strips and shreds took to the sky as confetti in the wind.{{TAG_01}}",
+  "jp": "紙片は、風に乗って紙吹雪のように空へと舞い上がっていく。\\p;",
+  "ru": "Клочки бумаги взмыли в небо, словно конфетти на ветру.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 208
+ },
+ {
+  "id": "script_028:0209",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And as we looked upon this sight spreading out above us...{{TAG_01}}",
+  "jp": "それを見上げながら――\\p;",
+  "ru": "И, глядя на это зрелище, кружащее над нами…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 209
+ },
+ {
+  "id": "script_028:0210",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“It would seem Phantasm shall come together once more...”{{TAG_01}}",
+  "jp": "〔あやせ〕「ファンタズム再結成ね」\\p;",
+  "ru": "〔Аясэ〕«Значит, Phantasm вновь воссоединяется…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 210
+ },
+ {
+  "id": "script_028:0211",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“For I have a new song to indite.”{{TAG_01}}",
+  "jp": "〔あやせ〕「新曲を、作らないと」\\p;",
+  "ru": "〔Аясэ〕«Ибо мне предстоит сложить новую песнь».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 211
+ },
+ {
+  "id": "script_028:0212",
+  "file": "CHLCC_AY04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...with one final murmur, I could see the faint hint of a joyful smile rising to her lips.{{TAG_01}}",
+  "jp": "そうつぶやいたあやせの顔は、心なしか嬉しそうに見えた。\\p;",
+  "ru": "…после этих слов на её губах, кажется, мелькнула радостная улыбка.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 212
+ }
+]

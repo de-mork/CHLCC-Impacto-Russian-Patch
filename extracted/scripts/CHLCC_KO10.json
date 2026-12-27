@@ -1,0 +1,1409 @@
+[
+ {
+  "id": "script_043:0000",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The new year has dawned.{{TAG_01}}",
+  "jp": "年が明けた。\\p;",
+  "ru": "Новый год наступил.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 0
+ },
+ {
+  "id": "script_043:0001",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’s been around a month since the Shibuya Collapse, and classes have opened back up at {{TAG_01}}Suimei Academy{{TAG_02}}.{{TAG_03}}",
+  "jp": "渋谷崩壊からおよそ１ヶ月が過ぎて、僕らの通う\\c:$W(45);翠明学園\\c:0;は、授業を再開することになった。\\p;",
+  "ru": "С Коллапса Сибуи прошло около месяца, и в {{TAG_01}}Академии Суймэй{{TAG_02}}, где мы учимся, снова начались занятия.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 1
+ },
+ {
+  "id": "script_043:0002",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The whole place is still being renovated thanks to all the damage from the {{TAG_01}}Third Melt{{TAG_02}}.{{TAG_03}}",
+  "jp": "校舎はまだ\\c:$W(45);サードメルト\\c:0;の爪痕のせいで、改修工事が続けられている。\\p;",
+  "ru": "Школу всё ещё ремонтируют — таковы последствия {{TAG_01}}Третьего Мелта{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 2
+ },
+ {
+  "id": "script_043:0003",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Because of that, in place of the actual schoolhouse, a prefab’s been set up in the corner of the schoolyard for the time being.{{TAG_01}}",
+  "jp": "その代わりに、校庭の隅にプレハブの校舎が建てられ、しばらくはそこで授業を行うということだった。\\p;",
+  "ru": "Вместо этого в углу школьного двора поставили сборное здание, и пока занятия идут там.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 3
+ },
+ {
+  "id": "script_043:0004",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With how horrible things’ve been in Shibuya for a while now, classes resuming in this way is pretty universally seen as a singular ray of hope in the darkness.{{TAG_01}}",
+  "jp": "その授業再開は、悲惨な状況にある渋谷に久々に射した希望と、世間からは見なされているらしい。\\p;",
+  "ru": "По общему мнению, возобновление занятий — первый за долгое время луч надежды в этой кошмарной ситуации в Сибуе.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 4
+ },
+ {
+  "id": "script_043:0005",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "People are calling it the first step in reviving the city.{{TAG_01}}",
+  "jp": "曰く、復興の第一歩なんだとか。\\p;",
+  "ru": "Говорят, это первый шаг к возрождению города.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 5
+ },
+ {
+  "id": "script_043:0006",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Apparently even the media was here earlier to celebrate the third semester’s opening ceremony.{{TAG_01}}",
+  "jp": "どうやら今日の３学期始業式には、マスコミも取材に来ているらしかった。\\p;",
+  "ru": "Сегодня на церемонии открытия третьего семестра, похоже, даже пресса присутствовала.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 6
+ },
+ {
+  "id": "script_043:0007",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“*sigh*... This sucks ass...”{{TAG_01}}",
+  "jp": "〔拓巳〕「はぁ、まんどくせ……」\\p;",
+  "ru": "〔Такуми〕«Ха-а... как же всё заебало...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 7
+ },
+ {
+  "id": "script_043:0008",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I had no intention of being late—I’m back living with my parents again, after all—so I left a bit early and made my way to Shoto Park.{{TAG_01}}",
+  "jp": "遅刻しないように家――今は実家から通っている――を出て、松濤公園まで来たけど。\\p;",
+  "ru": "Чтобы не опоздать, я вышел из дому — теперь я живу с родителями — и дошёл до парка Сёто.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 8
+ },
+ {
+  "id": "script_043:0009",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Still, though, it’s hard not to feel at least a <i_block>little</i_block> depressed over all this.{{TAG_01}}",
+  "jp": "一気に憂鬱な気分になってしまった。\\p;",
+  "ru": "И всё же от всего этого становится <i_block>немножко</i_block> тоскливо.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 9
+ },
+ {
+  "id": "script_043:0010",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Had I known this was gonna happen, I would’ve brought my Seira Post-Awakening Version figure...{{TAG_01}}",
+  "jp": "こんなことなら、家から星来覚醒後バージョンのフィギュアを持ってくるべきだったよ。\\p;",
+  "ru": "Знал бы заранее — взял бы из дому фигурку Сэйры в версии «после пробуждения»...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 10
+ },
+ {
+  "id": "script_043:0011",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Keeping Seira near to my heart gives me more courage than I can even put into words.{{TAG_01}}",
+  "jp": "星来を懐に忍ばせてるだけでも、かなり勇気が湧いてくるからなぁ。\\p;",
+  "ru": "Одна только Сэйра, припрятанная за пазухой, придаёт мне столько мужества, что словами не передать.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 11
+ },
+ {
+  "id": "script_043:0012",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "My phone then alerts me to another email.{{TAG_01}}",
+  "jp": "ケータイがメールを受信した。\\p;",
+  "ru": "Телефон пиликнул новым письмом.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 12
+ },
+ {
+  "id": "script_043:0013",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’ve gotten more than a handful of them by now.{{TAG_01}}",
+  "jp": "さっきから、何通か届いている。\\p;",
+  "ru": "С утра уже несколько штук пришло.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 13
+ },
+ {
+  "id": "script_043:0014",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’s probably Rimi or Nanami or Yua for the billionth time.{{TAG_01}}",
+  "jp": "どうせまた、梨深か七海か優愛あたりからだろう。\\p;",
+  "ru": "Наверняка опять Рими, Нанами или Юа — в миллиардный раз.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 14
+ },
+ {
+  "id": "script_043:0015",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "They’re all happy as can be about classes starting back up.{{TAG_01}}",
+  "jp": "どいつもこいつも、学校の授業再開に浮かれている。\\p;",
+  "ru": "Все они безумно рады, что снова начались занятия.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 15
+ },
+ {
+  "id": "script_043:0016",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Their emails always boil down to, “It’s a nice day out, let’s meet up at school today!” or some other bullshit that only really serves to pressure me.{{TAG_01}}",
+  "jp": "そしてわざわざメールで“今日、学校で会おうね”なんていうプレッシャーをかけてくるんだ。\\p;",
+  "ru": "В письмах они вечно пишут вроде «Сегодня на улице хорошо, давай встретимся в школе!» — и это просто давление.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 16
+ },
+ {
+  "id": "script_043:0017",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Getting loads of emails from loads of chicks is something I once thought would forever be unattainable—it’s practically the ultimate {{TAG_01}}normie{{TAG_02}} lifestyle, after all.{{TAG_03}}",
+  "jp": "複数の女子からメールが何通も届くなんて、以前は考えられなかったような事態。これぞ\\c:$W(45);リア充\\c:0;と言ってもいいかもしれない。\\p;",
+  "ru": "Куча писем от кучи девчонок — раньше такое казалось мне недостижимым. Это же, пожалуй, и есть {{TAG_01}}риа-дзю:{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 17
+ },
+ {
+  "id": "script_043:0018",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But now that I have it...{{TAG_01}}",
+  "jp": "でも――\\p;",
+  "ru": "Но вот теперь, когда это есть...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 18
+ },
+ {
+  "id": "script_043:0019",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "GOD, it sucks ass...{{TAG_01}}",
+  "jp": "やっぱ、まんどくせ……。\\p;",
+  "ru": "Господи, как же всё заебало...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 19
+ },
+ {
+  "id": "script_043:0020",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It hasn’t even been a month since I came back from my image world.{{TAG_01}}",
+  "jp": "心象世界から戻ってきてから、この授業再開までの１ヶ月弱。\\p;",
+  "ru": "Не прошло и месяца с тех пор, как я вернулся из своего мира образов.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 20
+ },
+ {
+  "id": "script_043:0021",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’ve spent the vast majority of my time since holed up at home like a proper shut-in should.{{TAG_01}}",
+  "jp": "僕は、実家で延々と引きこもり生活を続けていた。\\p;",
+  "ru": "Почти всё это время я просидел дома, как положено настоящему хики.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 21
+ },
+ {
+  "id": "script_043:0022",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’s been so long since I could just chill out and grind out some {{TAG_01}}ESO{{TAG_02}}, so it’s been so awesome getting the chance to.{{TAG_03}}",
+  "jp": "久々に体験したその生活は、すごく楽で、\\c:$W(45);エンスー\\c:0;にログインして遊びまくっていた。\\p;",
+  "ru": "Как же давно я не мог просто расслабиться и погонять в {{TAG_01}}ЭСО{{TAG_02}} — кайф.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 22
+ },
+ {
+  "id": "script_043:0023",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Makes it so much worse that I’ve gotta go back to school and take life seriously again...{{TAG_01}}",
+  "jp": "だから、突然授業が再開するという現実を突き付けられて、少し気分が萎えているんだ。\\p;",
+  "ru": "Тем хуже, что придётся снова идти в школу и принимать жизнь всерьёз...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 23
+ },
+ {
+  "id": "script_043:0024",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "This place isn’t anything like my image world.{{TAG_01}}",
+  "jp": "ここは僕の心象世界じゃない。\\p;",
+  "ru": "Это место совсем не похоже на мой мир образов.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 24
+ },
+ {
+  "id": "script_043:0025",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I can pretty much guarantee there are still a few {{TAG_01}}DQN{{TAG_02}}s in my class who are alive and well and <i_block>really</i_block> hate my ass.{{TAG_03}}",
+  "jp": "クラスメイトたちの中には、僕を快く思ってない\\c:$W(45);ＤＱＮ\\c:0;どもも健在のはず。\\p;",
+  "ru": "В моём классе наверняка всё ещё есть {{TAG_01}}DQN{{TAG_02}}, которые живы-здоровы и <i_block>реально</i_block> ненавидят меня.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 25
+ },
+ {
+  "id": "script_043:0026",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Back during {{TAG_01}}New Gen{{TAG_02}}, there was an enemy conspiracy designed to paint me as some sort of esper or psychic or whatever, and I know for a fact a whole lot of assholes are gonna hold that against me.{{TAG_03}}",
+  "jp": "\\c:$W(45);ニュージェネ事件\\c:0;の最中、僕は敵の陰謀で“エスパー”に仕立て上げられたけど、そのことを覚えてるヤツらだって多々いるはずだ。\\p;",
+  "ru": "Во время {{TAG_01}}дела «Нью-Ген»{{TAG_02}} враги подстроили так, что меня выставили эспером, и я точно знаю — многие козлы мне этого не забудут.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 26
+ },
+ {
+  "id": "script_043:0027",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Or maybe I’m just letting my anxiety get the best of me.{{TAG_01}}",
+  "jp": "不安、なのかもしれない。\\p;",
+  "ru": "...А может, я просто даю тревоге взять верх.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 27
+ },
+ {
+  "id": "script_043:0028",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "This is the first time I’ll be going to school as the new and improved me.{{TAG_01}}",
+  "jp": "普通に学校に行くのは、“今の僕”にとっては、初めてだから。\\p;",
+  "ru": "Я впервые иду в школу как «новый я».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 28
+ },
+ {
+  "id": "script_043:0029",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But really, I just wanna go back home and shut myself inside for as long as I’m able.{{TAG_01}}",
+  "jp": "引きこもりに戻りたくなっちゃうんだ。\\p;",
+  "ru": "Но честно — мне просто хочется вернуться домой и снова запереться.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 29
+ },
+ {
+  "id": "script_043:0030",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Really</i_block> <i_block>wish</i_block> <i_block>the</i_block> <i_block>school</i_block> <i_block>would</i_block> <i_block>just</i_block> <i_block>collapse</i_block> <i_block>right</i_block> <i_block>now...</i_block>{{TAG_01}}",
+  "jp": "いっそのこと、学校が崩壊してくれたらいいのに。\\p;",
+  "ru": "<i_block>Как</i_block> <i_block>же</i_block> <i_block>я</i_block> <i_block>хочу,</i_block> <i_block>чтобы</i_block> <i_block>школа</i_block> <i_block>прямо</i_block> <i_block>сейчас</i_block> <i_block>рухнула</i_block> <i_block>нафиг...</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 30
+ },
+ {
+  "id": "script_043:0031",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Huh, that’s kind of a dark thing to think, all things considered.{{TAG_01}}",
+  "jp": "そんな不謹慎なことまで考えてしまって。\\p;",
+  "ru": "...Хм, учитывая всё, это довольно мрачная мысль.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 31
+ },
+ {
+  "id": "script_043:0032",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "God, I’m hopeless, aren’t I?{{TAG_01}}",
+  "jp": "まったく、どうしようもないよな、僕は。\\p;",
+  "ru": "Господи, я безнадёжен, да?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 32
+ },
+ {
+  "id": "script_043:0033",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The new and improved me? What a load of shit...{{TAG_01}}",
+  "jp": "まるで成長してない……。\\p;",
+  "ru": "«Новый я»? Да какая чушь...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 33
+ },
+ {
+  "id": "script_043:0034",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Okay,</i_block> <i_block>shut</i_block> <i_block>up.</i_block> <i_block>Stop</i_block> <i_block>spiraling.</i_block>{{TAG_01}}",
+  "jp": "ダメだダメだ。\\p;",
+  "ru": "<i_block>Так,</i_block> <i_block>стоп.</i_block> <i_block>Хватит</i_block> <i_block>накручивать</i_block> <i_block>себя.</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 34
+ },
+ {
+  "id": "script_043:0035",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>You</i_block> <i_block>can’t</i_block> <i_block>run</i_block> <i_block>away</i_block> <i_block>again.</i_block> <i_block>You</i_block> <i_block>mustn’t.</i_block>{{TAG_01}}",
+  "jp": "逃げてたらダメなんだ。\\p;",
+  "ru": "<i_block>Ты</i_block> <i_block>не</i_block> <i_block>можешь</i_block> <i_block>снова</i_block> <i_block>убегать.</i_block> <i_block>Нельзя.</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 35
+ },
+ {
+  "id": "script_043:0036",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I lightly slap myself in an attempt to psych myself up.{{TAG_01}}",
+  "jp": "自らの頬を叩き、気合いを入れた。\\p;",
+  "ru": "Я легонько шлёпаю себя по щеке, чтобы взбодриться.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 36
+ },
+ {
+  "id": "script_043:0037",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Go.</i_block> <i_block>Move</i_block> <i_block>your</i_block> <i_block>ass.</i_block>{{TAG_01}}",
+  "jp": "行こう。行くしかない。\\p;",
+  "ru": "<i_block>Давай.</i_block> <i_block>Шевели</i_block> <i_block>своей</i_block> <i_block>задницей.</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 37
+ },
+ {
+  "id": "script_043:0038",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>It’s</i_block> <i_block>not</i_block> <i_block>like</i_block> <i_block>all</i_block> <i_block>that’s</i_block> <i_block>waiting</i_block> <i_block>for</i_block> <i_block>you</i_block> <i_block>there</i_block> <i_block>is</i_block> <i_block>stuff</i_block> <i_block>you</i_block> <i_block>have</i_block> <i_block>to</i_block> <i_block>be</i_block> <i_block>worried</i_block> <i_block>about.</i_block>{{TAG_01}}",
+  "jp": "それに、不安ばかりじゃない。\\p;",
+  "ru": "<i_block>И</i_block> <i_block>к</i_block> <i_block>тому</i_block> <i_block>же,</i_block> <i_block>там</i_block> <i_block>ждёт</i_block> <i_block>тебя</i_block> <i_block>не</i_block> <i_block>только</i_block> <i_block>плохое,</i_block> <i_block>но</i_block> <i_block>и</i_block> <i_block>кое-что</i_block> <i_block>хорошее,</i_block> <i_block>ради</i_block> <i_block>чего</i_block> <i_block>стоит постараться.</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 38
+ },
+ {
+  "id": "script_043:0039",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Remember</i_block> <i_block>Kozupii?</i_block> <i_block>She’ll</i_block> <i_block>be</i_block> <i_block>there.</i_block>{{TAG_01}}",
+  "jp": "学校では、こずぴぃにも会える。\\p;",
+  "ru": "<i_block>Помнишь</i_block> <i_block>Кодзупи?</i_block> <i_block>Она</i_block> там будет.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 39
+ },
+ {
+  "id": "script_043:0040",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The two of us have thankfully managed to keep in contact, and we even hang out from time to time.{{TAG_01}}",
+  "jp": "連絡は取り合っているし、たまに会ったりしていたけど。\\p;",
+  "ru": "К счастью, мы с ней до сих пор на связи и иногда даже видимся.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 40
+ },
+ {
+  "id": "script_043:0041",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Hanging out with a 3D gf is as kick-ass as you’d expect. Fuhihi.{{TAG_01}}",
+  "jp": "やっぱり、三次元の恋人と会えるのは、ワクワクするよね。ふひひ。\\p;",
+  "ru": "Тусоваться с трёхмерной девушкой — это так же круто, как я и думал. Фухихи.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 41
+ },
+ {
+  "id": "script_043:0042",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I gently stroke the Clickity-Clackity ring on my right pinky.{{TAG_01}}",
+  "jp": "右手の小指にはめている、ぶちゅぶちゅさんリングにそっと触れてみる。\\p;",
+  "ru": "Я осторожно трогаю колечко «Бучу-бучу-сан» на правом мизинце.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 42
+ },
+ {
+  "id": "script_043:0043",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Thoughts of Kozupii’s bright, sunny smile come to mind, making me smile quite a bit myself.{{TAG_01}}",
+  "jp": "そうするだけで、こずぴぃの朗らかな笑顔を思い出し、ニヤけてしまった。\\p;",
+  "ru": "Одной мысли о светлой, сияющей улыбке Кодзупи хватает, чтобы я расплылся в ухмылке.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 43
+ },
+ {
+  "id": "script_043:0044",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Once I see her at school, I’m gonna hold her hand for everyone to see as we walk those halls.{{TAG_01}}",
+  "jp": "僕、学校でこずぴぃと会ったら、手を繋いで廊下を歩いてやるんだ。\\p;",
+  "ru": "Вот встречу её в школе — возьму за руку и поведу по коридорам на виду у всех.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 44
+ },
+ {
+  "id": "script_043:0045",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As I get closer to the school gate, though, I begin to notice something strange.{{TAG_01}}",
+  "jp": "校門の近くまで来たところで、異変に気付いた。\\p;",
+  "ru": "Но когда я подхожу ближе к школьным воротам, замечаю что-то странное.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 45
+ },
+ {
+  "id": "script_043:0046",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The students are all going crazy.{{TAG_01}}",
+  "jp": "周囲の生徒たちが、慌てている。\\p;",
+  "ru": "Ученики вокруг все как один в панике.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 46
+ },
+ {
+  "id": "script_043:0047",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A number of girls are even running for their lives as they scream their lungs out.{{TAG_01}}",
+  "jp": "中には悲鳴を上げて、逃げていく女子までいる。\\p;",
+  "ru": "Несколько девчонок с визгом убегают куда глаза глядят.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 47
+ },
+ {
+  "id": "script_043:0048",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What the hell?{{TAG_01}}",
+  "jp": "いったいなにが？\\p;",
+  "ru": "Какого чёрта?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 48
+ },
+ {
+  "id": "script_043:0049",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And in the midst of all that mayhem...{{TAG_01}}",
+  "jp": "騒ぎの中心――\\p;",
+  "ru": "И в центре всей этой суматохи…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 49
+ },
+ {
+  "id": "script_043:0050",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...what I see at the school gate almost makes my eyes leap right out of my head.{{TAG_01}}",
+  "jp": "まさに校門の真ん前を見て、僕は目ん玉が飛び出るかと思った。\\p;",
+  "ru": "…то, что я вижу у самых школьных ворот, чуть не заставило мои глаза вылезти из орбит.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 50
+ },
+ {
+  "id": "script_043:0051",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Kozupii’s gonna bing-bang-craaaash it all right up-siiiiiiies!”{{TAG_01}}",
+  "jp": "〔梢〕「ドカバキグシャーのどっかーーーんってしてやるのらー！」\\p;",
+  "ru": "〔Кодзуэ〕«Кодзупи сейчас кааак бабахнет — трах-тарарааах, всё в щепки-и-и!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 51
+ },
+ {
+  "id": "script_043:0052",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“What the fuck are you doing?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「なにしてんだー！？」\\p;",
+  "ru": "〔Такуми〕«Какого хрена ты делаешь?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 52
+ },
+ {
+  "id": "script_043:0053",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Kozupii is holding her realbooted {{TAG_01}}DI-sword{{TAG_02}} in her hand and is acting as spastic as ever.{{TAG_03}}",
+  "jp": "\\c:$W(45);ディソード\\c:0;をリアルブートしたこずぴぃが、気勢を上げていた。\\p;",
+  "ru": "Кодзупи держит в руке реалбутнутый {{TAG_01}}ди-сворд{{TAG_02}} и буйствует, как всегда.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 53
+ },
+ {
+  "id": "script_043:0054",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“What’re— Stop! STOOOOP!”{{TAG_01}}",
+  "jp": "〔拓巳〕「ちょっ、待て！　待てーい！」\\p;",
+  "ru": "〔Такуми〕«Погоди— Стой! СТО-О-ОЙ!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 54
+ },
+ {
+  "id": "script_043:0055",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I sprint for all I’m worth right up behind Kozupii and shoot my arms under hers, restraining her.{{TAG_01}}",
+  "jp": "必死でこずぴぃに駆け寄り、背後から羽交い締めにする。\\p;",
+  "ru": "Я несусь к Кодзупи со всех ног, подскакиваю сзади и хватаю её за руки, обездвиживая.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 55
+ },
+ {
+  "id": "script_043:0056",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Upi?”{{TAG_01}}",
+  "jp": "〔梢〕「うぴ？」\\p;",
+  "ru": "〔Кодзуэ〕«Упи?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 56
+ },
+ {
+  "id": "script_043:0057",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Our eyes meet.{{TAG_01}}",
+  "jp": "目が合う。\\p;",
+  "ru": "Наши взгляды встречаются.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 57
+ },
+ {
+  "id": "script_043:0058",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A smile instantly spreads across her face, like a flower blooming in the sunlight.{{TAG_01}}",
+  "jp": "途端に、こずぴぃの顔に、花が咲くように笑みが広がっていく。\\p;",
+  "ru": "И тут же её лицо озаряется улыбкой, словно цветок расцветает под солнцем.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 58
+ },
+ {
+  "id": "script_043:0059",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Takumi-shaaan♪ Good mornies!”{{TAG_01}}",
+  "jp": "〔梢〕「拓巳しゃ〜ん♪　おっはよ〜なの」\\p;",
+  "ru": "〔Кодзуэ〕«Такуми-шааан♪ Утречко-о!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 59
+ },
+ {
+  "id": "script_043:0060",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Don’t you ‘good mornies’ me! Wh-Wh-What the hell are you doing?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「なの、じゃなくて！　な、な、なにしてんだよ！」\\p;",
+  "ru": "〔Такуми〕«Какое ещё утречко! Ч-Ч-Чего ты творишь?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 60
+ },
+ {
+  "id": "script_043:0061",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Weeeeell, Kozupii hearded Takumi-shan’s voice and how much he really didn’t wanna come to school-sies, sooo...”{{TAG_01}}",
+  "jp": "〔梢〕「んっとね〜、拓巳しゃんが学校来るのヤダ〜って声が聞こえたのら」\\p;",
+  "ru": "〔Кодзуэ〕«Ну-у-у, Кодзупи услышала голосок Такуми-шяна, как он не хочет идти в школу-у-у, вот и-и...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 61
+ },
+ {
+  "id": "script_043:0062",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Kozupii’s is gonna break it all to piecey-pieces so he doesn’t have to go-sies!”{{TAG_01}}",
+  "jp": "〔梢〕「だからね、壊しちゃおうと思ったのれす」\\p;",
+  "ru": "〔Кодзуэ〕«Кодзупи решила всё разломать на кусочки-и, чтобы Такуми-шян не ходил-и!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 62
+ },
+ {
+  "id": "script_043:0063",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Oh... so she overheard me thinking that...{{TAG_01}}",
+  "jp": "聞かれてたのか……。\\p;",
+  "ru": "А… так она подслушала мои мысли…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 63
+ },
+ {
+  "id": "script_043:0064",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The range of her Inner Voice Radar (name just now decided) must be pretty huge...{{TAG_01}}",
+  "jp": "心の声レーダー（今、命名）の捕捉範囲広すぎワロタ。\\p;",
+  "ru": "Радар Мыслей (название придумано только что) охватывает слишком уж огромную площадь — ржу…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 64
+ },
+ {
+  "id": "script_043:0065",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Y-You still can’t just go around destroying shit!”{{TAG_01}}",
+  "jp": "〔拓巳〕「ダ、ダメだって、そんなことしちゃ！」\\p;",
+  "ru": "〔Такуми〕«Д-Да нельзя же так всё разрушать!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 65
+ },
+ {
+  "id": "script_043:0066",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>In</i_block> <i_block>fact,</i_block> <i_block>I’d</i_block> <i_block>say</i_block> <i_block>blowing</i_block> <i_block>up</i_block> <i_block>the</i_block> <i_block>school</i_block> <i_block>on</i_block> <i_block>the</i_block> <i_block>day</i_block> <i_block>that</i_block> <i_block>classes</i_block> <i_block>start</i_block> <i_block>back</i_block> <i_block>up,</i_block> <i_block>i.e.,</i_block> <i_block>what</i_block> <i_block>everyone’s</i_block> <i_block>treating</i_block> <i_block>as</i_block> <i_block>the</i_block> <i_block>first</i_block> <i_block>step</i_block> <i_block>in</i_block> <i_block>Shibuya’s</i_block> <i_block>reconstruction,</i_block> <i_block>is</i_block> <i_block>the</i_block> worst <i_block>possible</i_block> <i_block>thing</i_block> <i_block>you</i_block> <i_block>can</i_block> <i_block>do!</i_block> <i_block>Chill</i_block> <i_block>the</i_block> <i_block>hell</i_block> <i_block>out!</i_block>{{TAG_01}}",
+  "jp": "というか、渋谷復興の第一歩である授業再開日に、学校をぶっ壊したらシャレにならないだろ！　自重しろ！\\p;",
+  "ru": "<i_block>Ведь</i_block> <i_block>если</i_block> <i_block>мы</i_block> <i_block>взорвём</i_block> <i_block>школу</i_block> <i_block>в</i_block> <i_block>день</i_block> <i_block>возобновления</i_block> <i_block>занятий,</i_block> <i_block>то</i_block> <i_block>есть</i_block> <i_block>в</i_block> <i_block>самый</i_block> <i_block>первый</i_block> <i_block>шаг</i_block> <i_block>к</i_block> <i_block>восстановлению</i_block> <i_block>Сибуи,</i_block> <i_block>это</i_block> <i_block>будет</i_block> <i_block>уже</i_block> <i_block>просто</i_block> <i_block>худшее,</i_block> <i_block>что</i_block> <i_block>только</i_block> <i_block>вообще</i_block> <i_block>можно</i_block> <i_block>придумать!</i_block> <i_block>Так</i_block> <i_block>что</i_block> <i_block>возьми</i_block> <i_block>себя</i_block> <i_block>в</i_block> <i_block>руки</i_block> <i_block>и</i_block> <i_block>остынь,</i_block> <i_block>чёрт</i_block> <i_block>тебя</i_block> <i_block>побери!</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 66
+ },
+ {
+  "id": "script_043:0067",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Just start by putting that stupid thing away! I mean it! Put your {{TAG_01}}DI-sword{{TAG_02}} away right now!”{{TAG_03}}",
+  "jp": "〔拓巳〕「まずはしまって！　\\c:$W(45);ディソード\\c:0;しまってー！」\\p;",
+  "ru": "〔Такуми〕«Для начала убери эту дурацкую штуку! Серьёзно! Убери свой {{TAG_01}}ди-сворд{{TAG_02}} немедленно!»{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 67
+ },
+ {
+  "id": "script_043:0068",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Is Takumi-shan sures? Kozupii really shouldn’t break it all? Really-really-silly-billy?”{{TAG_01}}",
+  "jp": "〔梢〕「壊さなくていいのら？　いいのら？」\\p;",
+  "ru": "〔Кодзуэ〕«Такуми-шян уверен? Кодзупи правда не надо ломать? Правда-правда-преправда?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 68
+ },
+ {
+  "id": "script_043:0069",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Yes! Just hurry up and put it away already!”{{TAG_01}}",
+  "jp": "〔拓巳〕「いいから！　早くー！」\\p;",
+  "ru": "〔Такуми〕«Да говорю же! Быстрее!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 69
+ },
+ {
+  "id": "script_043:0070",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Guh...{{TAG_01}}",
+  "jp": "ふう……。\\p;",
+  "ru": "Фу-ух…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 70
+ },
+ {
+  "id": "script_043:0071",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’s already painful enough that all these bystanders are just staring at us...{{TAG_01}}",
+  "jp": "周囲の視線が痛い。\\p;",
+  "ru": "Взгляды со всех сторон так и сверлят…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 71
+ },
+ {
+  "id": "script_043:0072",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Guess the cat’s out of the bag—now everyone knows Kozupii has paranormal powers...{{TAG_01}}",
+  "jp": "こずぴぃが超常的な能力の持ち主だって、みんなにバレバレじゃないか。\\p;",
+  "ru": "Похоже, тайна раскрыта — теперь все знают, что у Кодзупи есть сверхъестественные силы…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 72
+ },
+ {
+  "id": "script_043:0073",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’ll have to ask Rimi later on if she can use mutual recognition to overwrite all this, effectively brainwashing them.{{TAG_01}}",
+  "jp": "後で梨深に、周囲共通認識を書き換えてもらおう。\\p;",
+  "ru": "Надо будет попросить Рими потом переписать общее восприятие окружающих.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 73
+ },
+ {
+  "id": "script_043:0074",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She seemed to be the best at that kinda thing out of all of us.{{TAG_01}}",
+  "jp": "いわゆる洗脳。梨深はそういうの得意そうだし。\\p;",
+  "ru": "Так сказать, промыть им мозги. Рими такое вроде лучше всех умеет.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 74
+ },
+ {
+  "id": "script_043:0075",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Could it be that Kozupii was going too fars trying to help?”{{TAG_01}}",
+  "jp": "〔梢〕「もしかして〜、こずぴぃ頑張りすぎちゃったか〜な？」\\p;",
+  "ru": "〔Кодзуэ〕«Может, Кодзупи слишком старалась помочь?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 75
+ },
+ {
+  "id": "script_043:0076",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Yeah... though even that’s an understatement...”{{TAG_01}}",
+  "jp": "〔拓巳〕「うん、すごく……」\\p;",
+  "ru": "〔Такуми〕«Ага… и это ещё мягко сказано…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 76
+ },
+ {
+  "id": "script_043:0077",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Well, not to say I’m not also to blame—my extreme negativity is what set her off.{{TAG_01}}",
+  "jp": "まあ、ネガティブ思考全開だった僕も悪いんだけど。\\p;",
+  "ru": "Ну, я и сам виноват — мой негатив её и подтолкнул.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 77
+ },
+ {
+  "id": "script_043:0078",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I should really watch the delusions I have around her from now on...{{TAG_01}}",
+  "jp": "今後、こずぴぃの近くで迂闊な妄想はできないな……。\\p;",
+  "ru": "Теперь надо следить за своими мыслями рядом с ней…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 78
+ },
+ {
+  "id": "script_043:0079",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“And besides... it’s not like I really mind school <i_block>that</i_block> much...”{{TAG_01}}",
+  "jp": "〔拓巳〕「それに、僕は、学校に行くことはイヤじゃないよ」\\p;",
+  "ru": "〔Такуми〕«И вообще… я не <i_block>так</i_block> уж и против школы…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 79
+ },
+ {
+  "id": "script_043:0080",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’s true that I very much indulged in the shut-in lifestyle the first chance I got.{{TAG_01}}",
+  "jp": "確かに久々の引きこもり生活を満喫したけど。\\p;",
+  "ru": "Правда, я вдоволь насладился давно забытой жизнью затворника.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 80
+ },
+ {
+  "id": "script_043:0081",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But even then...{{TAG_01}}",
+  "jp": "でも――\\p;",
+  "ru": "Но даже так…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 81
+ },
+ {
+  "id": "script_043:0082",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I still look back on those school days I spent in that illusionary Shibuya fondly.{{TAG_01}}",
+  "jp": "あの幻の渋谷で体験した、何日かの学校生活は。\\p;",
+  "ru": "Я до сих пор с теплом вспоминаю те школьные дни, что провёл в иллюзорной Сибуе.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 82
+ },
+ {
+  "id": "script_043:0083",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Things were actually pretty nice there... Fun, too. I just got to take it easy.{{TAG_01}}",
+  "jp": "とても穏やかで、楽しくて。\\p;",
+  "ru": "Там было очень спокойно и весело.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 83
+ },
+ {
+  "id": "script_043:0084",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d like to think all of that was because I was with Kozupii.{{TAG_01}}",
+  "jp": "なにより、こずぴぃと一緒だったから。\\p;",
+  "ru": "Хочется верить, что всё это — потому что рядом была Кодзупи.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 84
+ },
+ {
+  "id": "script_043:0085",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And now, I want that everyday life with her here in reality.{{TAG_01}}",
+  "jp": "あんな日々を、この現実でも、送っていきたいんだ。\\p;",
+  "ru": "И теперь я хочу проживать такие дни с ней и в этой реальности.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 85
+ },
+ {
+  "id": "script_043:0086",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Kozupii seeses!”{{TAG_01}}",
+  "jp": "〔梢〕「そっかー」\\p;",
+  "ru": "〔Кодзуэ〕«Кодзупи понель-с!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 86
+ },
+ {
+  "id": "script_043:0087",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Kozupii also really-feely in her heart of hearties didn’t wanna break the school apart...”{{TAG_01}}",
+  "jp": "〔梢〕「こずぴぃもね、学校壊すの、ホントのホントはイヤだったのれす」\\p;",
+  "ru": "〔Кодзуэ〕«Кодзупи тоже, если по-настоящему-настоящему, не хотела школу ломать-с…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 87
+ },
+ {
+  "id": "script_043:0088",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“’Cause if there’s no school, where would Kozupii see Takumi-shan, Sena-shan, and Rimi-shan?”{{TAG_01}}",
+  "jp": "〔梢〕「拓巳しゃんとか、セナしゃんとか、梨深しゃんとかと、学校で会えなくなっちゃうから」\\p;",
+  "ru": "〔Кодзуэ〕«А то если школы не будет, где Кодзупи будет видеть Такуми-шаана, Сэна-шаана и Рими-шаана?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 88
+ },
+ {
+  "id": "script_043:0089",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Thanks sooo much for stopping Kozupii from doing a bad, Takumi-shan!”{{TAG_01}}",
+  "jp": "〔梢〕「止めてくれて、ありがと〜ね、拓巳しゃん」\\p;",
+  "ru": "〔Кодзуэ〕«Спасибочки тебе большое, Такуми-шаан, что остановил Кодзупи от плохого!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 89
+ },
+ {
+  "id": "script_043:0090",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Haha... ha...”{{TAG_01}}",
+  "jp": "〔拓巳〕「はは……は……」\\p;",
+  "ru": "〔Такуми〕«Ха-ха… ха…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 90
+ },
+ {
+  "id": "script_043:0091",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "This girl is my partner for life.{{TAG_01}}",
+  "jp": "こんな、僕の恋人。\\p;",
+  "ru": "Эта девочка — моя спутница жизни.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 91
+ },
+ {
+  "id": "script_043:0092",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "This girl is the one that I love.{{TAG_01}}",
+  "jp": "こんな、僕の大好きな女の子。\\p;",
+  "ru": "Эта девочка — та, которую я люблю.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 92
+ },
+ {
+  "id": "script_043:0093",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And sure, the days ahead might not all be smooth sailing.{{TAG_01}}",
+  "jp": "これから、すごく大変な日々が始まりそうな――\\p;",
+  "ru": "Кажется, впереди нас ждут очень тяжёлые деньки —{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 93
+ },
+ {
+  "id": "script_043:0094",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But I bet there’s gonna be plenty of fun, exciting days thrown in there all the same.{{TAG_01}}",
+  "jp": "だけど、すごく刺激的で、楽しい日々が始まりそうな――\\p;",
+  "ru": "но и очень захватывающие, весёлые тоже —{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 94
+ },
+ {
+  "id": "script_043:0095",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That’s the feeling I get.{{TAG_01}}",
+  "jp": "そんな予感がする。\\p;",
+  "ru": "Такое у меня предчувствие.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 95
+ },
+ {
+  "id": "script_043:0096",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Takumi-shan! Takumi-shan!”{{TAG_01}}",
+  "jp": "〔梢〕「拓巳しゃん拓巳しゃん」\\p;",
+  "ru": "〔Кодзуэ〕«Такуми-шаан, Такуми-шаан!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 96
+ },
+ {
+  "id": "script_043:0097",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With one quick motion, Kozupii lowers her head toward the ground.{{TAG_01}}",
+  "jp": "こずぴぃはぺこりと頭を下げた。\\p;",
+  "ru": "Кодзупи коротко кланяется.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 97
+ },
+ {
+  "id": "script_043:0098",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Good mornies♪”{{TAG_01}}",
+  "jp": "〔梢〕「おはよ♪」\\p;",
+  "ru": "〔Кодзуэ〕«С добрым утречком♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 98
+ },
+ {
+  "id": "script_043:0099",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "We go through another round of greetings—properly this time.{{TAG_01}}",
+  "jp": "改めて、挨拶される。\\p;",
+  "ru": "Она здоровается со мной ещё раз — как положено.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 99
+ },
+ {
+  "id": "script_043:0100",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...Yeah. Good morning.”{{TAG_01}}",
+  "jp": "〔拓巳〕「うん、おはよう」\\p;",
+  "ru": "〔Такуми〕«…Ага. Доброе утро.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 100
+ },
+ {
+  "id": "script_043:0101",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“All righty-tighty, it’s class time♪”{{TAG_01}}",
+  "jp": "〔梢〕「ほいじゃー、教室に行きましょー♪」\\p;",
+  "ru": "〔Кодзуэ〕«Тогда-с, пойдёмте в класс♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 101
+ },
+ {
+  "id": "script_043:0102",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She really does live in her own little world...{{TAG_01}}",
+  "jp": "ホント、マイペースだなあ、こずぴぃは。\\p;",
+  "ru": "И правда, Кодзупи всегда в своём темпе…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 102
+ },
+ {
+  "id": "script_043:0103",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A wry smile rises to my lips.{{TAG_01}}",
+  "jp": "苦笑してしまう。\\p;",
+  "ru": "Я невольно усмехаюсь.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 103
+ },
+ {
+  "id": "script_043:0104",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And with that, standing shoulder-to-shoulder...{{TAG_01}}",
+  "jp": "そして僕らは。\\p;",
+  "ru": "И вот мы.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 104
+ },
+ {
+  "id": "script_043:0105",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...as naturally as can be, the two of us take each other’s hands...{{TAG_01}}",
+  "jp": "ごく自然に手を繋いで。\\p;",
+  "ru": "Совершенно естественно взявшись за руки,{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 105
+ },
+ {
+  "id": "script_043:0106",
+  "file": "CHLCC_KO10.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...and make our way through the school gate.{{TAG_01}}",
+  "jp": "２人、肩を並べて、校門をくぐった――\\p;",
+  "ru": "вдвоём, плечом к плечу, прошли через школьные ворота —{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 106
+ }
+]

@@ -1,0 +1,1867 @@
+[
+ {
+  "id": "script_040:0000",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Following everything that had happened, Kozupii and I had gone to the station and wandered around the general vicinity until it got dark.{{TAG_01}}",
+  "jp": "昨日はあの後、駅周辺をこずぴぃと一緒に夜まで歩き回っていた。\\p;",
+  "ru": "После всего случившегося мы с Кодзупи пошли к станции и шатались по округе, пока не стемнело.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 0
+ },
+ {
+  "id": "script_040:0001",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There’d still been a massive crowd of onlookers and people from the media freaking out over her demolition derby.{{TAG_01}}",
+  "jp": "駅はこずぴぃによるどっかーん攻撃で大騒ぎになってて、マスコミやら野次馬やらが集まり、すごい人だかりだった。\\p;",
+  "ru": "Вокруг всё ещё толпилась прорва зевак и журналистов, офигевших от её разгромного нашествия.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 1
+ },
+ {
+  "id": "script_040:0002",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It reminded me so much of {{TAG_01}}New Gen{{TAG_02}}, it made me shudder.{{TAG_03}}",
+  "jp": "\\c:$W(45);ニュージェネ事件\\c:0;のときのことを思い出して、身震いしちゃったぐらいだよ。\\p;",
+  "ru": "Я вспомнил {{TAG_01}}Нью-Ген{{TAG_02}} и аж передёрнулся.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 2
+ },
+ {
+  "id": "script_040:0003",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But in the end, we didn’t find Seira.{{TAG_01}}",
+  "jp": "しかも結局、星来は見つからず。\\p;",
+  "ru": "Но в итоге Сэйру мы так и не нашли.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 3
+ },
+ {
+  "id": "script_040:0004",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The area most likely for her to appear—the one that Yua had gone out of her way to narrow down for us—had been rendered off-limits due to Kozupii’s <i_block>insane</i_block> error in judgment. So we were just shit outta luck.{{TAG_01}}",
+  "jp": "せっかく優愛が突き止めてくれた“星来高確率出現ポイント”も、こずぴぃがやらかしたおかげで立ち入り禁止となってしまい、打つ手なしという状態だ。\\p;",
+  "ru": "Место, где она скорее всего объявится — которое Юа специально для нас вычислила — стало запретной зоной из-за <i_block>идиотской</i_block> выходки Кодзупи. Так что нам просто не повезло.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 4
+ },
+ {
+  "id": "script_040:0005",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Try as we might to keep looking for Seira, though... I could only wonder if it would even matter if we found her. After all, if Kozupii’s onslaught had been anything to go off of, she was pretty much unkillable.{{TAG_01}}",
+  "jp": "そもそも、もし運良く星来と遭遇できたとしても、こずぴぃのあれだけの攻撃にもかかわらず無傷だった星来を殺すことなんて、できるんだろうかっていう疑問がある。\\p;",
+  "ru": "Как бы мы ни старались её искать... я всё думал: а поможет ли, если вообще найдём? Судя по тому, что устроила Кодзупи, её почти не убить.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 5
+ },
+ {
+  "id": "script_040:0006",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’d been the same when Rimi and Yua had gone up against her—she had been practically invincible.{{TAG_01}}",
+  "jp": "以前、梨深と優愛が遭遇したときもそうだったけど、星来は無敵すぎて勝てる気がしない。\\p;",
+  "ru": "То же было, когда с ней столкнулись Рими и Юа — она практически неуязвима.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 6
+ },
+ {
+  "id": "script_040:0007",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "At a loss for how to proceed, I decided to ask Rimi and Ayase at school about what they thought.{{TAG_01}}",
+  "jp": "だとしたらいったいどうするのか、学校で梨深とあやせに聞いてみた。\\p;",
+  "ru": "Не зная, что делать дальше, я решил спросить совета у Рими и Аясэ в школе.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 7
+ },
+ {
+  "id": "script_040:0008",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Truthfully, I’m at a bit of a loss myself...”{{TAG_01}}",
+  "jp": "〔梨深〕「あたしも、実は手詰まりなんだ……」\\p;",
+  "ru": "〔Рими〕«Вообще-то, я и сама в тупике...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 8
+ },
+ {
+  "id": "script_040:0009",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Oh, but that’s not to say we haven’t been trying—Aoi-san, Kusunoki-san, and I are doing everything we can to try and come up with a plan.”{{TAG_01}}",
+  "jp": "〔梨深〕「あ、でもね、蒼井さんや楠さんと話し合って、なんとか攻略法を考えてるところだからっ」\\p;",
+  "ru": "〔Рими〕«Но, между прочим, мы не сидим сложа руки — я, Аои-сан и Кусуноки-сан делаем всё, чтобы придумать план.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 9
+ },
+ {
+  "id": "script_040:0010",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“You’ve just gotta hold out a little bit longer, Taku. Can you do that for me?”{{TAG_01}}",
+  "jp": "〔梨深〕「タク、もうちょっとだけ、我慢してほしいな」\\p;",
+  "ru": "〔Рими〕«Так что потерпи ещё чуть-чуть, Таку. Сможешь ради меня?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 10
+ },
+ {
+  "id": "script_040:0011",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...”{{TAG_01}}",
+  "jp": "〔拓巳〕「…………」\\p;",
+  "ru": "〔Такуми〕«...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 11
+ },
+ {
+  "id": "script_040:0012",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi was acting awfully considerate...{{TAG_01}}",
+  "jp": "梨深のヤツ、僕に気を遣ってるみたいだ。\\p;",
+  "ru": "Рими, кажется, меня жалеет...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 12
+ },
+ {
+  "id": "script_040:0013",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Seira’s wicked heart... it defies any attempt at reading it.”{{TAG_01}}",
+  "jp": "〔あやせ〕「読み取れないのよ、星来の邪心を」\\p;",
+  "ru": "〔Аясэ〕«Не дано прочесть мне злую суть Сэйры...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 13
+ },
+ {
+  "id": "script_040:0014",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase then quietly murmured something.{{TAG_01}}",
+  "jp": "そこであやせが静かにつぶやいた。\\p;",
+  "ru": "Тут Аясэ тихо пробормотала.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 14
+ },
+ {
+  "id": "script_040:0015",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Oh boy. Time for Ms. Ayase’s Schizo Storytime.{{TAG_01}}",
+  "jp": "あやせちゃんのデンパ話、はっじまっるよー。\\p;",
+  "ru": "Ну вот. Начинается сказочка Аясэ-тян про дурдом.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 15
+ },
+ {
+  "id": "script_040:0016",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Her wicked heart?”{{TAG_01}}",
+  "jp": "〔拓巳〕「邪心？」\\p;",
+  "ru": "〔Такуми〕«Злую суть?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 16
+ },
+ {
+  "id": "script_040:0017",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Normally, were I to pour into it my own blackened, wicked heart, it would melt together and enact resonance.”{{TAG_01}}",
+  "jp": "〔あやせ〕「私の黒い邪心を注ぎ込めば、普通なら邪心同士が共鳴し、溶け合う」\\p;",
+  "ru": "〔Аясэ〕«Обычно, влей я в неё свою чернеющую злую суть, они бы слились и зазвучали в резонанс.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 17
+ },
+ {
+  "id": "script_040:0018",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“I would send forth the vision of my wicked heart and allow materialization to commence.”{{TAG_01}}",
+  "jp": "〔あやせ〕「それによって、具現化するはずなの。私の邪心のビジョンが」\\p;",
+  "ru": "〔Аясэ〕«И тогда свершилось бы воплощение видения моей злой сути.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 18
+ },
+ {
+  "id": "script_040:0019",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“However, such does not come to pass with Seira.”{{TAG_01}}",
+  "jp": "〔あやせ〕「けれど、星来には通用しなかった」\\p;",
+  "ru": "〔Аясэ〕«Однако с Сэйрой такого не происходит.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 19
+ },
+ {
+  "id": "script_040:0020",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Uhh... Could you please explain it so that even a dummy like me would get it? Tahaha...”{{TAG_01}}",
+  "jp": "〔梨深〕「あの〜、おバカなあたしにも分かるように話してほしいなぁ、なんて……。たはは」\\p;",
+  "ru": "〔Рими〕«Э-э... А можно для таких дурочек, как я, объяснить попроще? Та-ха-ха...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 20
+ },
+ {
+  "id": "script_040:0021",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You’re saying delusional attacks using mutual recognition don’t work against her?”{{TAG_01}}",
+  "jp": "〔拓巳〕「周囲共通認識を使った妄想攻撃が通用しないってことでしょ？」\\p;",
+  "ru": "〔Такуми〕«То есть бредовые атаки через общее восприятие на неё не действуют?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 21
+ },
+ {
+  "id": "script_040:0022",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“The ways to describe it are many.”{{TAG_01}}",
+  "jp": "〔あやせ〕「言い方はいろいろ」\\p;",
+  "ru": "〔Аясэ〕«Сказать можно по-разному.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 22
+ },
+ {
+  "id": "script_040:0023",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Whoa, what?! You can actually understand her?! That’s so impressive, Taku!”{{TAG_01}}",
+  "jp": "〔梨深〕「タク、すごい！　岸本さんの言葉が分かるなんて！」\\p;",
+  "ru": "〔Рими〕«Ого, что?! Ты правда её понимаешь?! Круто, Таку!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 23
+ },
+ {
+  "id": "script_040:0024",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I’ve just been hit by so many Ayase-isms and Kozupii-isms that I’m practically fluent.”{{TAG_01}}",
+  "jp": "〔拓巳〕「これまで散々、あやせ語やこずぴぃ語を聞いてきた僕に隙はなかった」\\p;",
+  "ru": "〔Такуми〕«Меня столько раз долбали аясэ-речью и кодзупи-речью, что я почти свободно на них говорю.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 24
+ },
+ {
+  "id": "script_040:0025",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Well, if that’s what she meant by that, then I’d say she’s got the right idea.”{{TAG_01}}",
+  "jp": "〔梨深〕「そういうことなら、岸本さんの言うことは正しいよ」\\p;",
+  "ru": "〔Рими〕«Ну, если она это имела в виду, то Кисимото-сан права.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 25
+ },
+ {
+  "id": "script_040:0026",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Seira-chan doesn’t get hit by delusional attacks <i_block>or</i_block> physical ones. It’s like our {{TAG_01}}DI-sword{{TAG_02}}s do nothing to her.”{{TAG_03}}",
+  "jp": "〔梨深〕「星来ちゃんには、妄想攻撃も、\\c:$W(45);ディソード\\c:0;の物理攻撃も通じないの」\\p;",
+  "ru": "〔Рими〕«На Сэйру-тян не действуют ни бредовые атаки, ни физические атаки <i_block>Ди-мечей</i_block>. Как будто на неё вообще ничего не влияет.»{{TAG_01}}{{TAG_02}}{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 26
+ },
+ {
+  "id": "script_040:0027",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“And if you make even a single wrong move, she hits you with the most humiliating counterattack ever!”{{TAG_01}}",
+  "jp": "〔梨深〕「しかも下手に攻撃を仕掛けようとすれば、反撃を受けて恥ずかしい目に遭わされるし」\\p;",
+  "ru": "〔Рими〕«А если хоть раз ошибёшься, она так унизительно контратакует, что врагу не пожелаешь!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 27
+ },
+ {
+  "id": "script_040:0028",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“*shudder*...”{{TAG_01}}",
+  "jp": "〔梨深〕「うう〜〜」\\p;",
+  "ru": "〔Рими〕«У-у-у...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 28
+ },
+ {
+  "id": "script_040:0029",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi’s face turned red as she shivered.{{TAG_01}}",
+  "jp": "梨深は顔を赤くさせて身悶えた。\\p;",
+  "ru": "Рими покраснела и поёжилась.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 29
+ },
+ {
+  "id": "script_040:0030",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Things <i_block>had</i_block> gotten pretty dire for her.{{TAG_01}}",
+  "jp": "確かに昨日、梨深はひどいことになってたな。\\p;",
+  "ru": "Ей <i_block>здорово</i_block> досталось.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 30
+ },
+ {
+  "id": "script_040:0031",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Considering how spicy it’d been, they had grounds to come and arrest her for indecent exhibition.{{TAG_01}}",
+  "jp": "わいせつ物陳列罪で捕まるレベル。\\p;",
+  "ru": "Судя по тому, как круто было, её могли бы забрать за непристойное поведение.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 31
+ },
+ {
+  "id": "script_040:0032",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“We have to hurry before things get way, way worse...”{{TAG_01}}",
+  "jp": "〔梨深〕「急がないと、まずいのに……」\\p;",
+  "ru": "〔Рими〕«Надо спешить, пока всё не стало гораздо, гораздо хуже...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 32
+ },
+ {
+  "id": "script_040:0033",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Rimi bit her lip, frustrated.{{TAG_01}}",
+  "jp": "梨深は悔しそうに唇を噛みしめた。\\p;",
+  "ru": "Рими досадливо закусила губу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 33
+ },
+ {
+  "id": "script_040:0034",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“How could things get worse?”{{TAG_01}}",
+  "jp": "〔拓巳〕「なにがまずいの？」\\p;",
+  "ru": "〔Такуми〕«А что именно плохо?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 34
+ },
+ {
+  "id": "script_040:0035",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Huh?! Oh, uh, what?! What’d I say? Forget I said anything! Hahaha!”{{TAG_01}}",
+  "jp": "〔梨深〕「えっ、あ、ううん、なんでもないよ、あはは……」\\p;",
+  "ru": "〔Рими〕«А?! Ой, э-э, что?! Что я сказала? Забудь, что я говорила! Ха-ха-ха!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 35
+ },
+ {
+  "id": "script_040:0036",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Why has the collapsed station not revised itself?”{{TAG_01}}",
+  "jp": "〔あやせ〕「崩落した駅が“修正”されないのは、なぜ？」\\p;",
+  "ru": "〔Аясэ〕«Почему разрушенная станция не подверглась «исправлению»?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 36
+ },
+ {
+  "id": "script_040:0037",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What the fuck? Had we just skipped multiple lines of dialog or something?{{TAG_01}}",
+  "jp": "いきなり話が飛んだぞ……。\\p;",
+  "ru": "Какого хрена? Мы что, несколько реплик пропустили?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 37
+ },
+ {
+  "id": "script_040:0038",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Revised itself? In what way?”{{TAG_01}}",
+  "jp": "〔拓巳〕「修正って？」\\p;",
+  "ru": "〔Такуми〕«Исправлению? В каком смысле?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 38
+ },
+ {
+  "id": "script_040:0039",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“We stand here within the mirage of your being.”{{TAG_01}}",
+  "jp": "〔あやせ〕「ここは拓巳の\\rs;夢幻\\rt;むげん\\re;の\\rs;内\\rt;うち\\re;」\\p;",
+  "ru": "〔Аясэ〕«Мы стоим внутри миражей твоего бытия.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 39
+ },
+ {
+  "id": "script_040:0040",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“The station’s collapse could surely be undone... were that your wish.”{{TAG_01}}",
+  "jp": "〔あやせ〕「駅が崩落したことも“なかったこと”にできるはずだわ。拓巳が望むなら」\\p;",
+  "ru": "〔Аясэ〕«Крах станции можно было бы отменить... коли на то была бы твоя воля.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 40
+ },
+ {
+  "id": "script_040:0041",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Yet despite an entire day’s passing, its revision has yet to occur.”{{TAG_01}}",
+  "jp": "〔あやせ〕「けれど、１日経っても修正されない」\\p;",
+  "ru": "〔Аясэ〕«Но минул целый день, а исправления так и не случилось.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 41
+ },
+ {
+  "id": "script_040:0042",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Why might this be?”{{TAG_01}}",
+  "jp": "〔あやせ〕「いったいなぜ？」\\p;",
+  "ru": "〔Аясэ〕«Отчего же?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 42
+ },
+ {
+  "id": "script_040:0043",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Because the idea never occurred to me?”{{TAG_01}}",
+  "jp": "〔拓巳〕「その発想はなかったからじゃね？」\\p;",
+  "ru": "〔Такуми〕«Потому что мне такое в голову не пришло?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 43
+ },
+ {
+  "id": "script_040:0044",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“Then I ask of you, Takumi: Do you now intend for it to? Shall you pray for it to be?”{{TAG_01}}",
+  "jp": "〔あやせ〕「それなら拓巳、今からでも祈ってみるつもりはあるの？」\\p;",
+  "ru": "〔Аясэ〕«Тогда, Такуми... не пожелаешь ли и ныне вознести об этом молитву?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 44
+ },
+ {
+  "id": "script_040:0045",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“If thoughts and prayers ever fixed things, I’d be down on my knees all the time...”{{TAG_01}}",
+  "jp": "〔拓巳〕「祈って直るなら、祈るけど……」\\p;",
+  "ru": "〔Такуми〕«Если бы молитвы что-то чинили, я бы только и делал, что на коленях стоял...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 45
+ },
+ {
+  "id": "script_040:0046",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Erin <i_block>had</i_block> said that I was the creator of this world—a being akin to God.{{TAG_01}}",
+  "jp": "エリン曰く、僕はこの世界の創造主、つまり神に近しい存在ということらしい。\\p;",
+  "ru": "Эрин <i_block>ведь</i_block> говорила, что я — создатель этого мира, существо, близкое к богу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 46
+ },
+ {
+  "id": "script_040:0047",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But even then, I didn’t have a clue as to how to go about actually changing anything in it.{{TAG_01}}",
+  "jp": "だけど、そもそもこの世界の“改変”って、どうすればできるのか、僕はその方法を知らない。\\p;",
+  "ru": "Но даже так я понятия не имел, как вообще что-то в нём менять.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 47
+ },
+ {
+  "id": "script_040:0048",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Having lost my powers, it wasn’t like I could just form a delusion and fix everything.{{TAG_01}}",
+  "jp": "\\c:$W(45);ギガロマニアックス\\c:0;としての力は失っちゃったから、妄想すればいいってものでもなさそうだし。\\p;",
+  "ru": "Силы гигаломаньяка я лишился, так что “просто вообрази” тут не прокатит.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 48
+ },
+ {
+  "id": "script_040:0049",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...On a semi-related note, Kozupii, i.e., the entire reason why Shibuya Station needed to be fixed to begin with, was currently sitting at a desk several seats away from us. She was silently working on something.{{TAG_01}}",
+  "jp": "ちなみに渋谷駅をぶっ壊したこずぴぃはと言うと、さっきから僕らの会話には加わらず、自分の席でなにかをやっていた。\\p;",
+  "ru": "Кстати, Кодзупии — та самая, из-за которой и пришлось чинить станцию Сибуя, — всё это время не вступала в наш разговор и что-то мастерила за своей партой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 49
+ },
+ {
+  "id": "script_040:0050",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Several colorful beads were scattered atop the desk.{{TAG_01}}",
+  "jp": "机の上には、色とりどりのビーズ。\\p;",
+  "ru": "На парте — разноцветные бусины.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 50
+ },
+ {
+  "id": "script_040:0051",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She must’ve been making accessories with them.{{TAG_01}}",
+  "jp": "どうやらあれを使ったアクセサリーを、自分で作っているらしい。\\p;",
+  "ru": "Похоже, она сама делала из них украшения.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 51
+ },
+ {
+  "id": "script_040:0052",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>And</i_block> <i_block>I</i_block> <i_block>thought</i_block> I <i_block>was</i_block> <i_block>living</i_block> <i_block>in</i_block> <i_block>my</i_block> <i_block>own</i_block> <i_block>little</i_block> <i_block>world...</i_block>{{TAG_01}}",
+  "jp": "マイペースだな……。\\p;",
+  "ru": "<i_block>А</i_block> <i_block>я</i_block> <i_block>ведь</i_block> <i_block>думал,</i_block> <i_block>что</i_block> <i_block>живу</i_block> <i_block>в</i_block> <i_block>своём</i_block> <i_block>маленьком</i_block> <i_block>мирке</i_block>…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 52
+ },
+ {
+  "id": "script_040:0053",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>I</i_block> <i_block>don’t</i_block> <i_block>know</i_block> <i_block>what</i_block> <i_block>I</i_block> <i_block>expected.</i_block> <i_block>It’s</i_block> <i_block>fucking</i_block> <i_block>Kozupii.</i_block>{{TAG_01}}",
+  "jp": "さすがこずぴぃ。\\p;",
+  "ru": "<i_block>Ну</i_block> <i_block>а</i_block> <i_block>чего</i_block> <i_block>я,</i_block> <i_block>собственно,</i_block> <i_block>ждал?</i_block> <i_block>Это</i_block> <i_block>же</i_block> <i_block>ёбаная</i_block> <i_block>Кодзупии.</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 53
+ },
+ {
+  "id": "script_040:0054",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Well, she was cute, so all was forgiven, fuhihi {{TAG_01}}lol{{TAG_02}}.{{TAG_03}}",
+  "jp": "まあかわいいから許すけどね、ふひひ\\c:$W(45);ｗ\\c:0;\\p;",
+  "ru": "Ну, она милая, так что прощаю, фухихи {{TAG_01}}лол{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 54
+ },
+ {
+  "id": "script_040:0055",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Hey, Taku...?”{{TAG_01}}",
+  "jp": "〔梨深〕「ねえ、タク」\\p;",
+  "ru": "〔Рими〕«Слушай, Таку...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 55
+ },
+ {
+  "id": "script_040:0056",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Hearing Rimi call my name, I turned to face her—only to see just how serious her expression had become. It was like every trace of her nonchalance from before had completely disappeared.{{TAG_01}}",
+  "jp": "呼ばれて向き直ると、さっきまで明るく振る舞っていたのが嘘のように、梨深はシリアスな表情をしていた。\\p;",
+  "ru": "Я обернулся на зов Рими — и увидел, что лицо у неё стало серьёзным, словно её прежняя беспечность и не существовала.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 56
+ },
+ {
+  "id": "script_040:0057",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Image worlds are a mirror image of one’s own heart.”{{TAG_01}}",
+  "jp": "〔梨深〕「心象世界は、その人の心を映した鏡なの」\\p;",
+  "ru": "〔Рими〕«Миры образов — это зеркало, отражающее сердце человека.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 57
+ },
+ {
+  "id": "script_040:0058",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Depending on the heart of its creator, the world can be changed at will.”{{TAG_01}}",
+  "jp": "〔梨深〕「世界を創造した人の心の持ちようで、いくらでも変化するんだ」\\p;",
+  "ru": "〔Рими〕«Смотря по тому, что у создателя на сердце, мир может меняться как угодно.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 58
+ },
+ {
+  "id": "script_040:0059",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“The same thing’s true for my image world...”{{TAG_01}}",
+  "jp": "〔梨深〕「あたしも、そうだった」\\p;",
+  "ru": "〔Рими〕«Мой мир... тоже так менялся.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 59
+ },
+ {
+  "id": "script_040:0060",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Does being unable to kill Seira mean there’s something wrong with my head? Or heart, or whatever?”{{TAG_01}}",
+  "jp": "〔拓巳〕「星来を殺せないのは、僕の心に問題があるってこと？」\\p;",
+  "ru": "〔Такуми〕«То, что не могу убить Сэйру, — значит, у меня в голове проблема? Или в сердце, или где там?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 60
+ },
+ {
+  "id": "script_040:0061",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“I can’t say for sure... but something inside you is definitely holding you back, Taku.”{{TAG_01}}",
+  "jp": "〔梨深〕「少なくとも、タクの中でなにかが引っかかってるのは、間違いないと思う」\\p;",
+  "ru": "〔Рими〕«Не скажу наверняка... но что-то внутри тебя точно тебя держит, Таку.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 61
+ },
+ {
+  "id": "script_040:0062",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just because she’d gone through something like this herself didn’t mean my problems were the same.{{TAG_01}}",
+  "jp": "梨深がそうだったからと言って、僕も同じだとは限らない。\\p;",
+  "ru": "То, что Рими через это прошла, ещё не значит, что у меня та же проблема.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 62
+ },
+ {
+  "id": "script_040:0063",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "For all I knew, the image world she’d created and the one I’d created were fundamentally different. {{TAG_01}}",
+  "jp": "梨深の創った心象世界と僕の創った心象世界は、別物なのかもしれないじゃないか。\\p;",
+  "ru": "Может статься, её мир образов и мой — совсем разные вещи. {{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 63
+ },
+ {
+  "id": "script_040:0064",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Listen, Taku. Look inside yourself. Search deep within your heart.”{{TAG_01}}",
+  "jp": "〔梨深〕「お願い。自分の心を、探ってみて」\\p;",
+  "ru": "〔Рими〕«Прошу тебя. Загляни в своё сердце, поищи там поглубже.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 64
+ },
+ {
+  "id": "script_040:0065",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What, was she saying <i_block>I</i_block> was at fault?{{TAG_01}}",
+  "jp": "僕のせい、なんだろうか。\\p;",
+  "ru": "То есть это <i_block>я</i_block> виноват?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 65
+ },
+ {
+  "id": "script_040:0066",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Yeah, well, she could say that all she wanted, but I knew for an absolute fact that Kozupii had put all those worries to rest yesterday.{{TAG_01}}",
+  "jp": "そう言われても、昨日、こずぴぃのおかげで迷いは吹っ切れたはずなんだよなあ。\\p;",
+  "ru": "Да, легко сказать... но ведь вчера Кодзупии развеяла все мои сомнения.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 66
+ },
+ {
+  "id": "script_040:0067",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Wait. That wasn’t quite right.{{TAG_01}}",
+  "jp": "いや、待て。そうじゃない。\\p;",
+  "ru": "...Стоп. Не так.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 67
+ },
+ {
+  "id": "script_040:0068",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d mainly gotten over my worries in regard to <i_block>Erin’s</i_block> bullshit... and it wasn’t like that had been bothering me from the moment I’d gotten here. There had been something else bothering me.{{TAG_01}}",
+  "jp": "昨日、吹っ切れた迷いは、エリンのせいで揺らいでしまったことについてであって、この世界に来たときから感じてたことじゃない。\\p;",
+  "ru": "Вчера я развеял сомнения насчёт того, что из-за <i_block>Эрин</i_block> всё пошатнулось, — а не того, что чувствовал с самого прихода сюда.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 68
+ },
+ {
+  "id": "script_040:0069",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So Rimi was saying... some kind of mental block had been holding me back this entire time without me even knowing?{{TAG_01}}",
+  "jp": "じゃあ、僕は無自覚のまま、他にも“心の中での引っかかり”を覚えてるのか？\\p;",
+  "ru": "Значит, Рими хочет сказать... что-то ещё в глубине души всё это время меня сдерживало, а я и не замечал?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 69
+ },
+ {
+  "id": "script_040:0070",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What the hell could’ve been holding me back...?{{TAG_01}}",
+  "jp": "それはいったい……？\\p;",
+  "ru": "Что же это могло быть...?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 70
+ },
+ {
+  "id": "script_040:0071",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“All done-done-doooone♪”{{TAG_01}}",
+  "jp": "〔梢〕「でっきた〜♪」\\p;",
+  "ru": "〔Кодзуэ〕«Готооово~♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 71
+ },
+ {
+  "id": "script_040:0072",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“—?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「！？」\\p;",
+  "ru": "〔Такуми〕«—?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 72
+ },
+ {
+  "id": "script_040:0073",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Suddenly, Kozupii tore through the silence with her normal, carefree cheer, derailing my train of thought entirely.{{TAG_01}}",
+  "jp": "いきなりこずぴぃが、脳天気な声を上げた。\\p;",
+  "ru": "Кодзупии внезапно подала голос — беспечно, как всегда, и все мои мысли разом полетели к чёрту.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 73
+ },
+ {
+  "id": "script_040:0074",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The whole class—myself included—then sat in awe as Kozupii leapt out of her seat and ran up to mine with a huge toothy grin on her face.{{TAG_01}}",
+  "jp": "僕も含めたクラスメイト全員が何事かと驚いていると、立ち上がったこずぴぃが満面の笑みで駆け寄ってきた。\\p;",
+  "ru": "Весь класс, включая меня, замер от неожиданности, а Кодзупии вскочила с места и с широченной улыбкой подбежала ко мне.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 74
+ },
+ {
+  "id": "script_040:0075",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Kozupii all done’d her Clickity-Clackities!”{{TAG_01}}",
+  "jp": "〔梢〕「“ぶちゅぶちゅさん”できたの〜」\\p;",
+  "ru": "〔Кодзуэ〕«Кодзупии сделала свою “бу-чу-бу-чу”!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 75
+ },
+ {
+  "id": "script_040:0076",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That was the first thing she said.{{TAG_01}}",
+  "jp": "僕にそう訴えかけてくる。\\p;",
+  "ru": "Она выпалила это, обращаясь ко мне.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 76
+ },
+ {
+  "id": "script_040:0077",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“C-Clickity-Clackities?”{{TAG_01}}",
+  "jp": "〔拓巳〕「ぶ、ぶちゅぶちゅさん？」\\p;",
+  "ru": "〔Такуми〕«Бу... бу-чу-бу-чу?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 77
+ },
+ {
+  "id": "script_040:0078",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>The</i_block> <i_block>hell</i_block> <i_block>is</i_block> <i_block>a</i_block> <i_block>Clickity-Clackity?</i_block>{{TAG_01}}",
+  "jp": "なんぞそれ。\\p;",
+  "ru": "<i_block>Какого</i_block> <i_block>хрена</i_block> <i_block>это</i_block> <i_block>за</i_block> <i_block>“бу-чу-бу-чу”?</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 78
+ },
+ {
+  "id": "script_040:0079",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Silly Takumi-shan! Clickity-Clackities are Clickity-Clackities!”{{TAG_01}}",
+  "jp": "〔梢〕「ぶちゅぶちゅさんはね、ぶちゅぶちゅさんだよ」\\p;",
+  "ru": "〔Кодзуэ〕«Такуми-шааан, глупый! Бу-чу-бу-чу — это бу-чу-бу-чу!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 79
+ },
+ {
+  "id": "script_040:0080",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Here♪”{{TAG_01}}",
+  "jp": "〔梢〕「これ♪」\\p;",
+  "ru": "〔Кодзуэ〕«Вот♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 80
+ },
+ {
+  "id": "script_040:0081",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Kozupii opened her hand, revealing what she was holding.{{TAG_01}}",
+  "jp": "こずぴぃが開いた掌の上。\\p;",
+  "ru": "Кодзупи раскрыла ладошку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 81
+ },
+ {
+  "id": "script_040:0082",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Resting in her palm were what looked like a couple of really small bead rings.{{TAG_01}}",
+  "jp": "そこには、とても小さなビーズのリングが２個。\\p;",
+  "ru": "На ладони лежали два совсем крошечных колечка из бисера.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 82
+ },
+ {
+  "id": "script_040:0083",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Those must’ve been what she’d been working on.{{TAG_01}}",
+  "jp": "さっき作ってたのは、これか。\\p;",
+  "ru": "Значит, вот что она мастерила.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 83
+ },
+ {
+  "id": "script_040:0084",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "They had identical shapes and colors, so they were more than likely a pair.{{TAG_01}}",
+  "jp": "２個とも同じ色と形をしていて、どうやらお揃いみたいだ。\\p;",
+  "ru": "Оба одинакового цвета и формы — похоже, парные.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 84
+ },
+ {
+  "id": "script_040:0085",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Okay... they were rings.{{TAG_01}}",
+  "jp": "これ、指輪？\\p;",
+  "ru": "Так… это кольца?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 85
+ },
+ {
+  "id": "script_040:0086",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So why on earth did she call them Clickity-Clackities?{{TAG_01}}",
+  "jp": "でも、なんでぶちゅぶちゅさんっていう呼び方なんだ？\\p;",
+  "ru": "Но с чего она зовёт их «бучибучи-сан»?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 86
+ },
+ {
+  "id": "script_040:0087",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Mommy used to make all these stuffs for Kozupii a lot when she was little.”{{TAG_01}}",
+  "jp": "〔梢〕「ちっちゃいときからね、ママによく作ってもらってたのら〜」\\p;",
+  "ru": "〔Кодзуэ〕«Мама часто делала Кодзупи всякие штучки, когда она была маленькая».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 87
+ },
+ {
+  "id": "script_040:0088",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“She’d do bracelets, phone straps, hairpins, charms, and tons and tons of more♪”{{TAG_01}}",
+  "jp": "〔梢〕「ブレスとかぁ、ケータイのストラップとかぁ、ヘアピンとかぁ、チャームとかぁ♪」\\p;",
+  "ru": "〔Кодзуэ〕«Браслетики, ремешки для телефона, заколочки, брелоки и ещё кучу-кучу всего♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 88
+ },
+ {
+  "id": "script_040:0089",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Kozupii super-duper-wooooper loves beads, so she loves to make a whole bunch of stuffs with them whenever she can!”{{TAG_01}}",
+  "jp": "〔梢〕「こずぴぃはビーズが大大だ〜い好きだから、よく作ってもらってたの」\\p;",
+  "ru": "〔Кодзуэ〕«Кодзупи о-о-очень любит бусинки, поэтому всегда делает из них кучу всего, когда может!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 89
+ },
+ {
+  "id": "script_040:0090",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Aw, really? Well, you’re doing great—they’re so cute♪”{{TAG_01}}",
+  "jp": "〔梨深〕「へえ。かわいいねー♪」\\p;",
+  "ru": "〔Рими〕«Ого, правда? Ну ты молодец — такие милые♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 90
+ },
+ {
+  "id": "script_040:0091",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Even Rimi came over to peer at the rings, her face glowing with intrigue.{{TAG_01}}",
+  "jp": "梨深も横からのぞき込んできて、顔を輝かせている。\\p;",
+  "ru": "Рими тоже подошла и заглянула на кольца, лицо так и засияло от любопытства.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 91
+ },
+ {
+  "id": "script_040:0092",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Did you make them yourself?”{{TAG_01}}",
+  "jp": "〔梨深〕「折原さんの手作り？」\\p;",
+  "ru": "〔Рими〕«Ты сама сделала?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 92
+ },
+ {
+  "id": "script_040:0093",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Mhm, sure didded!”{{TAG_01}}",
+  "jp": "〔梢〕「うん、そうだよ〜」\\p;",
+  "ru": "〔Кодзуэ〕«Ага, сама-сама!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 93
+ },
+ {
+  "id": "script_040:0094",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Kozupii always tries to make them herself, but when she does, they break a lot and get even more eggstra clickity...”{{TAG_01}}",
+  "jp": "〔梢〕「こずぴぃはいつも、手芸をやるとぐちゃぐちゃどっかーんってなっちゃうんだけど〜」\\p;",
+  "ru": "〔Кодзуэ〕«Кодзупи всегда сама старается, но у неё всё ломается и превращается в такую бучибучи-кашу…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 94
+ },
+ {
+  "id": "script_040:0095",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“So Kozupii’s been prack-tuh-sing real, real hard so that’ll stops happen-ding one daisies!”{{TAG_01}}",
+  "jp": "〔梢〕「いっしょーけんめい、れんれんしゅーしたのれす」\\p;",
+  "ru": "〔Кодзуэ〕«Поэтому Кодзупи о-очень-очень усердно тлен-тлен-тленировалась, чтобы больше не ломалось!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 95
+ },
+ {
+  "id": "script_040:0096",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“They’re supposed to be rings, right? They seem kinda small...”{{TAG_01}}",
+  "jp": "〔梨深〕「これ、指輪だよね？　ちょっと小さい気もするけど」\\p;",
+  "ru": "〔Рими〕«Это ведь кольца, да? Только они вроде мелковаты…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 96
+ },
+ {
+  "id": "script_040:0097",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Umm-sies... That’s ’cause they’re weared on the pinky!”{{TAG_01}}",
+  "jp": "〔梢〕「ん〜とね、小指に着けるの」\\p;",
+  "ru": "〔Кодзуэ〕«Ммм… Потому что их на мизинчик надевают!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 97
+ },
+ {
+  "id": "script_040:0098",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“It is a pinky ring.”{{TAG_01}}",
+  "jp": "〔あやせ〕「ピンキーリングね」\\p;",
+  "ru": "〔Аясэ〕«Кольцо на мизинец».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 98
+ },
+ {
+  "id": "script_040:0099",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase knew her way around accessories? That was kind of surprising...{{TAG_01}}",
+  "jp": "あやせがアクセの名称を知っているとは、驚きだ。\\p;",
+  "ru": "Аясэ разбирается в украшениях? Неожиданно…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 99
+ },
+ {
+  "id": "script_040:0100",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Wait, what was I talking about? She was like a walking jewelry store every time she performed as FES. Of course she knew what she was talking about.{{TAG_01}}",
+  "jp": "あ、そっか。ＦＥＳのときにはシルバーアクセをたくさん着けてるから、詳しいのかも。\\p;",
+  "ru": "А, точно. Когда она выступает как FES, на ней куча серебряных цацек — наверное, поэтому и разбирается.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 100
+ },
+ {
+  "id": "script_040:0101",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Ooh, it’s a ring for your pinky? That’s adorable♪”{{TAG_01}}",
+  "jp": "〔梨深〕「小指に着ける指輪かぁ。素敵だね♪」\\p;",
+  "ru": "〔Рими〕«Ого, колечко на мизинчик? Как мило♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 101
+ },
+ {
+  "id": "script_040:0102",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Thanky-panky arti-chanky♪”{{TAG_01}}",
+  "jp": "〔梢〕「ありがとれす♪」\\p;",
+  "ru": "〔Кодзуэ〕«Спасибки-спасибушки♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 102
+ },
+ {
+  "id": "script_040:0103",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Okay-sies! Gimme hand, Takumi-shan!”{{TAG_01}}",
+  "jp": "〔梢〕「ほいじゃ〜拓巳しゃん、手、出して〜」\\p;",
+  "ru": "〔Кодзуэ〕«Ну-с! Давай ручку, Такуми-схан!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 103
+ },
+ {
+  "id": "script_040:0104",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Huh?”{{TAG_01}}",
+  "jp": "〔拓巳〕「へ？」\\p;",
+  "ru": "〔Такуми〕«А?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 104
+ },
+ {
+  "id": "script_040:0105",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She wanted my hand? Why?{{TAG_01}}",
+  "jp": "手？　僕が？\\p;",
+  "ru": "Руку? Мою?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 105
+ },
+ {
+  "id": "script_040:0106",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I did as I’d been told and held out my right hand.{{TAG_01}}",
+  "jp": "言われるままに右手を差し出す。\\p;",
+  "ru": "Я послушно протянул правую руку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 106
+ },
+ {
+  "id": "script_040:0107",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She then slid one of the rings onto my pinky.{{TAG_01}}",
+  "jp": "するとこずぴぃが、指輪の１個を僕の指にするりとはめてしまった。\\p;",
+  "ru": "И Кодзупи ловко надела одно колечко мне на мизинец.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 107
+ },
+ {
+  "id": "script_040:0108",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Piier-fect-o♪”{{TAG_01}}",
+  "jp": "〔梢〕「ぴったり♪」\\p;",
+  "ru": "〔Кодзуэ〕«В самый раз-раз♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 108
+ },
+ {
+  "id": "script_040:0109",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Wha...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「おおっ……？」\\p;",
+  "ru": "〔Такуми〕«О-о…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 109
+ },
+ {
+  "id": "script_040:0110",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I-Is this... for me...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「も、もしかして、僕に、プレゼント？」\\p;",
+  "ru": "〔Такуми〕«Э-это… мне?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 110
+ },
+ {
+  "id": "script_040:0111",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Ab-so-fruitly!”{{TAG_01}}",
+  "jp": "〔梢〕「もちろんなのら」\\p;",
+  "ru": "〔Кодзуэ〕«Конéшно-конешно!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 111
+ },
+ {
+  "id": "script_040:0112",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Aww! It looks so cute on you, Taku♪”{{TAG_01}}",
+  "jp": "〔梨深〕「あは。タク、かわいい〜♪」\\p;",
+  "ru": "〔Рими〕«Аха. Таку, как мило♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 112
+ },
+ {
+  "id": "script_040:0113",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“A... wondrous choice...”{{TAG_01}}",
+  "jp": "〔あやせ〕「やるわね……」\\p;",
+  "ru": "〔Аясэ〕«…Дивный выбор».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 113
+ },
+ {
+  "id": "script_040:0114",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "For some reason, Ayase seemed... bitter.{{TAG_01}}",
+  "jp": "なぜかあやせが悔しそうにしている。\\p;",
+  "ru": "Чего-то Аясэ выглядела… завистливо.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 114
+ },
+ {
+  "id": "script_040:0115",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Kozupii only give-sies Clickity-Clackities to peoples she loves-es!”{{TAG_01}}",
+  "jp": "〔梢〕「ぶちゅぶちゅさんはね、こずぴぃの大好きな人にだけ、あげてるのら〜」\\p;",
+  "ru": "〔Кодзуэ〕«Бучибучи-сан Кодзупи дарит только тем, кого о-очень любит!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 115
+ },
+ {
+  "id": "script_040:0116",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“W-Wait, people you love?!”{{TAG_01}}",
+  "jp": "〔梨深〕「だ、大好きな……？」\\p;",
+  "ru": "〔Рими〕«К-кого любит?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 116
+ },
+ {
+  "id": "script_040:0117",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Takumi-shan can keeped it♪”{{TAG_01}}",
+  "jp": "〔梢〕「拓巳しゃん、もらってね〜♪」\\p;",
+  "ru": "〔Кодзуэ〕«Такуми-схан, держи, не теряй♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 117
+ },
+ {
+  "id": "script_040:0118",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Th-Thank you...!”{{TAG_01}}",
+  "jp": "〔拓巳〕「あ、ありがとう……」\\p;",
+  "ru": "〔Такуми〕«А, спасибо…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 118
+ },
+ {
+  "id": "script_040:0119",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I didn’t exactly get presents all that often—especially from a girl—so this was actually pretty nice. It also definitely helped that it was Kozupii giving it to me, <i_block>and</i_block> that she’d made it herself.{{TAG_01}}",
+  "jp": "女子からプレゼントなんて、滅多にされたことないから、けっこう嬉しい。しかも相手がこずぴぃで、手作りとなれば、なおさらだ。\\p;",
+  "ru": "Подарки от девушки — такое со мной редко случается, так что я честно обрадовался. А уж раз это Кодзупи и вещь ручной работы, то <i_block>и</i_block> подавно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 119
+ },
+ {
+  "id": "script_040:0120",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "At the same time, though, there was that thing she’d said... She only gave these to people she loved... Did that make it some sort of engagement ring or something?{{TAG_01}}",
+  "jp": "しかも“大好きな人にだけあげてる”だなんて、それなんて婚約指輪？\\p;",
+  "ru": "Но при этом она ведь сказала... что дарит такое только тем, кого любит... Это что вообще, кольцо для помолвки, что ли?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 120
+ },
+ {
+  "id": "script_040:0121",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Truly were these the trappings of youth! Fuhihi.{{TAG_01}}",
+  "jp": "これこそ青春ってヤツだろマジで！　ふひひ。\\p;",
+  "ru": "Вот она, молодость, мать её так! Фухихи.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 121
+ },
+ {
+  "id": "script_040:0122",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Kozupii can’t help but wander... does Takumi-shan like it? Like, <i_block>like</i_block> <i_block>it</i_block> like it?”{{TAG_01}}",
+  "jp": "〔梢〕「気に入ってくれた〜かな？　かな？」\\p;",
+  "ru": "〔Кодзуэ〕«Кодзупии прямо невтерпёж... Такуми-шаану нравится-ся? <i_block>Нра</i_block>-<i_block>авится</i_block>?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 122
+ },
+ {
+  "id": "script_040:0123",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Oh, uh... yeah. Of course I do.”{{TAG_01}}",
+  "jp": "〔拓巳〕「あ、うん。もちろん」\\p;",
+  "ru": "〔Такуми〕«А, ну... да. Конечно».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 123
+ },
+ {
+  "id": "script_040:0124",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Though admittedly, it was a bit embarrassing to be wearing bead accessories as a guy...{{TAG_01}}",
+  "jp": "男としては、こういうビーズのアクセを身に着けるのはちょっと恥ずかしいけど……。\\p;",
+  "ru": "Правда, мужику носить бисерные цацки всё-таки немного стыдно...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 124
+ },
+ {
+  "id": "script_040:0125",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Yaaay♪”{{TAG_01}}",
+  "jp": "〔梢〕「よかった♪」\\p;",
+  "ru": "〔Кодзуэ〕«Я так ра-ада♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 125
+ },
+ {
+  "id": "script_040:0126",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Okay, can Takumi-shan put one on Kozupii too-sies then?”{{TAG_01}}",
+  "jp": "〔梢〕「じゃあ、こずぴぃにも、つ〜けて」\\p;",
+  "ru": "〔Кодзуэ〕«А теперь пусть Такуми-шаан и на Кодзупии-и наденет-ка~?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 126
+ },
+ {
+  "id": "script_040:0127",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Upon saying that, she presented the other ring to me.{{TAG_01}}",
+  "jp": "そう言って、僕にもう１個の指輪を持たせてくる。\\p;",
+  "ru": "С этими словами она протянула мне второе колечко.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 127
+ },
+ {
+  "id": "script_040:0128",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It seemed that she wanted me to put it on her.{{TAG_01}}",
+  "jp": "こずぴぃの小指に着けろ、ということらしい。\\p;",
+  "ru": "Похоже, она хотела, чтобы я надел его ей.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 128
+ },
+ {
+  "id": "script_040:0129",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Tahaha. This almost feels kinda like a wedding or something.”{{TAG_01}}",
+  "jp": "〔梨深〕「たはは。なんだか、結婚式みたい……」\\p;",
+  "ru": "〔Рими〕«Тахаха. Прям как на свадьбе, да?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 129
+ },
+ {
+  "id": "script_040:0130",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>D-Don’t</i_block> <i_block>say</i_block> <i_block>it</i_block> <i_block>like</i_block> <i_block>that...</i_block> <i_block>This</i_block> <i_block>is</i_block> <i_block>embarrassing</i_block> <i_block>enough</i_block> <i_block>as</i_block> <i_block>it</i_block> <i_block>is...</i_block>{{TAG_01}}",
+  "jp": "そ、そういうこと言うなよ、恥ずかしくなるから……。\\p;",
+  "ru": "<i_block>Н-не</i_block> <i_block>говори</i_block> <i_block>так...</i_block> <i_block>и</i_block> <i_block>так</i_block> <i_block>ведь</i_block> <i_block>стыдно...</i_block> <i_block>Я</i_block> <i_block>уже</i_block> <i_block>весь</i_block> <i_block>красный,</i_block> <i_block>хватит...</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 130
+ },
+ {
+  "id": "script_040:0131",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But in the end, I went along with Kozupii’s request anyway.{{TAG_01}}",
+  "jp": "それでも僕は、素直にこずぴぃのお願いを聞いてあげることにした。\\p;",
+  "ru": "Но всё же я послушно решил выполнить просьбу Кодзупии.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 131
+ },
+ {
+  "id": "script_040:0132",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I slid it onto her perfect, slender finger.{{TAG_01}}",
+  "jp": "指輪を、こずぴぃの白くて細い小指に、はめてあげる。\\p;",
+  "ru": "Я надел колечко на её белый тоненький мизинчик.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 132
+ },
+ {
+  "id": "script_040:0133",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Hehe♪”{{TAG_01}}",
+  "jp": "〔梢〕「えっへへ〜」\\p;",
+  "ru": "〔Кодзуэ〕«Э-хе-хе~»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 133
+ },
+ {
+  "id": "script_040:0134",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Okay-sies, here comes the Clickity-Clackity spell♪”{{TAG_01}}",
+  "jp": "〔梢〕「ほいじゃあ、ぶちゅぶちゅさんのお〜まじない♪」\\p;",
+  "ru": "〔Кодзуэ〕«Ну-у-усё, теперь заклинание от бути-бути-тян♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 134
+ },
+ {
+  "id": "script_040:0135",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And then, with a truly happy smile, Kozupii lightly kissed the ring on my pinky.{{TAG_01}}",
+  "jp": "ニコッと微笑むと、こずぴぃは指輪をはめた僕の小指に、軽くキスをしてくれた。\\p;",
+  "ru": "И тут Кодзупия с по-настоящему счастливой улыбкой легонько поцеловала колечко на моём мизинце.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 135
+ },
+ {
+  "id": "script_040:0136",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Wha—?!”{{TAG_01}}",
+  "jp": "〔梨深〕「こっ……！？」\\p;",
+  "ru": "〔Рими〕«Ко-о...!?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 136
+ },
+ {
+  "id": "script_040:0137",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“—?!”{{TAG_01}}",
+  "jp": "〔あやせ〕「……！？」\\p;",
+  "ru": "〔Аясэ〕«...!?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 137
+ },
+ {
+  "id": "script_040:0138",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Both Rimi and Ayase were left flabbergasted.{{TAG_01}}",
+  "jp": "梨深とあやせが息を呑んでいる。\\p;",
+  "ru": "Рими и Аясэ аж дух перехватили.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 138
+ },
+ {
+  "id": "script_040:0139",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Like, their eyes had nearly popped out of their heads.{{TAG_01}}",
+  "jp": "というか、目ん玉ひん剥いている。\\p;",
+  "ru": "Точнее, глаза у них чуть из орбит не вылезли.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 139
+ },
+ {
+  "id": "script_040:0140",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Ayase",
+  "speaker_jp": "あやせ",
+  "en": "〔Ayase〕“The blackened, wicked heart within me whirls and surges in its want to replicate such an act...”{{TAG_01}}",
+  "jp": "〔あやせ〕「私の中に、マネをしたいという黒き邪心が渦巻き始めているわ……」\\p;",
+  "ru": "〔Аясэ〕«Во мне закручивается чёрный грешный помысел — повторить сие деяние...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 140
+ },
+ {
+  "id": "script_040:0141",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "Rimi",
+  "speaker_jp": "梨深",
+  "en": "〔Rimi〕“Okay, I’m officially jealous...”{{TAG_01}}",
+  "jp": "〔梨深〕「羨ましい……」\\p;",
+  "ru": "〔Рими〕«Всё, я официально завидую...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 141
+ },
+ {
+  "id": "script_040:0142",
+  "file": "CHLCC_KO07.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>All</i_block> <i_block>right,</i_block> <i_block>I</i_block> <i_block>think</i_block> <i_block>my</i_block> <i_block>cheeks</i_block> <i_block>are</i_block> <i_block>gonna</i_block> <i_block>burn</i_block> <i_block>off,</i_block> <i_block>guys...</i_block> <i_block>Please</i_block> <i_block>stop</i_block> <i_block>looking</i_block> <i_block>at</i_block> <i_block>me...</i_block> <i_block>Don’t</i_block> <i_block>look...</i_block>{{TAG_01}}",
+  "jp": "なんだかくすぐったくなるから、あんまりこっち見んな。\\p;",
+  "ru": "<i_block>Ладно,</i_block> <i_block>кажется,</i_block> <i_block>щёки</i_block> <i_block>у</i_block> <i_block>меня</i_block> <i_block>сейчас</i_block> <i_block>сгорят,</i_block> <i_block>народ...</i_block> <i_block>Хватит</i_block> <i_block>на</i_block> <i_block>меня</i_block> <i_block>смотреть...</i_block> <i_block>Не</i_block> <i_block>смотрите...</i_block> <i_block>правда,</i_block> <i_block>не</i_block> <i_block>надо</i_block> <i_block>смотреть...</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 142
+ }
+]

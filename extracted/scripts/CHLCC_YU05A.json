@@ -1,0 +1,2327 @@
+[
+ {
+  "id": "script_076:0000",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Later that day, after the final bell had rung, I’d gone and met up with Yua.{{TAG_01}}",
+  "jp": "授業後。\\p;",
+  "ru": "Позже в тот день, после последнего звонка, я встретился с Юа.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 0
+ },
+ {
+  "id": "script_076:0001",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "However, right after we’d left for the evening to search for Seira, we’d gotten hit by a sudden downpour out of nowhere.{{TAG_01}}",
+  "jp": "優愛と一緒に、星来捜索に向かおうとしたところで、夕立に見舞われた。\\p;",
+  "ru": "Но стоило нам вечером выйти на поиски Сэйры, как откуда ни возьмись хлынул ливень.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 1
+ },
+ {
+  "id": "script_076:0002",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And since neither one of us had thought to bring an umbrella, we’d been totally screwed. Cue us getting completely soaked.{{TAG_01}}",
+  "jp": "僕も優愛も傘を持っていなくて、突然の出来事に為す術もなく、びしょ濡れになった。\\p;",
+  "ru": "А зонт ни я, ни она не догадались взять — так что нам была полная крышка. В итоге промокли до нитки.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 2
+ },
+ {
+  "id": "script_076:0003",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Huh... Come to think of it, we’d both gotten soaked just a couple days ago too—back at the pool.{{TAG_01}}",
+  "jp": "なんか、前もプールで２人してびしょびしょになったよな。\\p;",
+  "ru": "Хм... Кстати, пару дней назад мы точно так же промокли — в бассейне.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 3
+ },
+ {
+  "id": "script_076:0004",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Maybe the two of us were just cursed when it came to water or some shit.{{TAG_01}}",
+  "jp": "水難の相でもあるのかもしれない……。\\p;",
+  "ru": "Может, нас с ней просто прокляли на воду, или типа того.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 4
+ },
+ {
+  "id": "script_076:0005",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Anyway, since the rain had ruined our plans, we decided to head back to my {{TAG_01}}base{{TAG_02}}.{{TAG_03}}",
+  "jp": "ひとまず\\c:$W(45);ベース\\c:0;に戻る。\\p;",
+  "ru": "Как бы то ни было, из-за дождя планы накрылись, и мы решили вернуться на {{TAG_01}}базу{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 5
+ },
+ {
+  "id": "script_076:0006",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It didn’t matter how hot it got—even if it was peak summertime, getting drenched like that still chilled you.{{TAG_01}}",
+  "jp": "いくら夏でも、全身ずぶ濡れになればさすがに冷える。\\p;",
+  "ru": "Как бы ни было жарко — даже в разгар лета — а промокнешь насквозь, и всё равно продрогнешь.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 6
+ },
+ {
+  "id": "script_076:0007",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I just wanted to hop in the shower ASAP.{{TAG_01}}",
+  "jp": "今すぐにでもシャワーを浴びたい気分だった。\\p;",
+  "ru": "Мне хотелось залезть в душ прямо сейчас.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 7
+ },
+ {
+  "id": "script_076:0008",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "First things first, though, I had to get Yua a towel.{{TAG_01}}",
+  "jp": "でもその前に、優愛にタオルを貸してあげないと。\\p;",
+  "ru": "Но сначала надо было дать Юа полотенце.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 8
+ },
+ {
+  "id": "script_076:0009",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Okay,</i_block> <i_block>uhh...</i_block> <i_block>Do</i_block> <i_block>I</i_block> <i_block>have</i_block> <i_block>a</i_block> <i_block>towel</i_block> <i_block>a</i_block> <i_block>girl</i_block> <i_block>could</i_block> <i_block>use</i_block> <i_block>around</i_block> <i_block>here</i_block> <i_block>somewhere...?</i_block>{{TAG_01}}",
+  "jp": "ええと、女の子が使っても大丈夫そうなタオルは、どこかにないかな？\\p;",
+  "ru": "<i_block>Так,</i_block> <i_block>э-э...</i_block> <i_block>Есть</i_block> <i_block>тут</i_block> <i_block>где-нибудь</i_block> <i_block>полотенце,</i_block> <i_block>которое</i_block> <i_block>не</i_block> <i_block>стыдно</i_block> <i_block>будет</i_block> <i_block>дать</i_block> <i_block>девушке...?</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 9
+ },
+ {
+  "id": "script_076:0010",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Erin",
+  "speaker_jp": "エリン",
+  "en": "〔Erin〕“Heh heh... Soaking wet, are we?”{{TAG_01}}",
+  "jp": "〔エリン〕「フッフ。ヌレヌレじゃのう」\\p;",
+  "ru": "〔Эрин〕«Хо-хо... Значит, промокли насквозь, а?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 10
+ },
+ {
+  "id": "script_076:0011",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "For some reason, my monitor was on.{{TAG_01}}",
+  "jp": "なぜかモニタが点けっぱなしになっていた。\\p;",
+  "ru": "Мой монитор почему-то был включён.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 11
+ },
+ {
+  "id": "script_076:0012",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And on said monitor was Erin, smirking at me.{{TAG_01}}",
+  "jp": "ニヤニヤ顔のエリンが表示されている。\\p;",
+  "ru": "И на нём красовалась Эрин, ехидно ухмыляясь.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 12
+ },
+ {
+  "id": "script_076:0013",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Erin",
+  "speaker_jp": "エリン",
+  "en": "〔Erin〕“May the two of you sodden souls catch a most grievous cold together.”{{TAG_01}}",
+  "jp": "〔エリン〕「そのままふたりで、仲良く風邪でも引いてしまうがよい」\\p;",
+  "ru": "〔Эрин〕«Так пусть же оба промокших дурня схватят одну на двоих простуду.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 13
+ },
+ {
+  "id": "script_076:0014",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Erin",
+  "speaker_jp": "エリン",
+  "en": "〔Erin〕“Then, while your febrile selves are rendered so weak that you can no longer even sup the most meagre of foodstuffs...”{{TAG_01}}",
+  "jp": "〔エリン〕「そして高熱に浮かされて、食事もできんほど衰弱してしまえ」\\p;",
+  "ru": "〔Эрин〕«А потом, когда жар свалит вас так, что вы и куска хлеба в рот не сможете взять...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 14
+ },
+ {
+  "id": "script_076:0015",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Erin",
+  "speaker_jp": "エリン",
+  "en": "〔Erin〕“...<i_block>I</i_block> shall partake in the most <i_block>ambrosian</i_block> of apples the land has to offer me...! That will show you!”{{TAG_01}}",
+  "jp": "〔エリン〕「さすれば妾が、おいしいおいしいリンゴのすり下ろしをここで食らってやろう。おぬしらに見せ付けるかのようになぁ……！」\\p;",
+  "ru": "〔Эрин〕«...<i_block>Я</i_block> же преспокойно слопаю самое <i_block>божественное</i_block> яблочко, какое только сыщется на этой земле...! Вот вам!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 15
+ },
+ {
+  "id": "script_076:0016",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Erin",
+  "speaker_jp": "エリン",
+  "en": "〔Erin〕“And of course, since I am bound to this monitor, I’m afraid I won’t be sharing any with you☆”{{TAG_01}}",
+  "jp": "〔エリン〕「もちろん妾は、モニタから出られんからのぅ。おぬしらに分けてやることは不可能じゃ☆」\\p;",
+  "ru": "〔Эрин〕«И конечно, раз уж я прикована к монитору, увы — делиться с вами я не стану☆»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 16
+ },
+ {
+  "id": "script_076:0017",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Annoyed, I switched off the monitor.{{TAG_01}}",
+  "jp": "鬱陶しいのでモニタの電源を切った。\\p;",
+  "ru": "Раздражённый, я выключил монитор.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 17
+ },
+ {
+  "id": "script_076:0018",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With that out of the way, it was time to find that towel.{{TAG_01}}",
+  "jp": "タオルを探す。\\p;",
+  "ru": "С этим покончено — пора было искать то самое полотенце.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 18
+ },
+ {
+  "id": "script_076:0019",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It had to be one I’d never used before.{{TAG_01}}",
+  "jp": "そもそも新品のタオルじゃないとまずい。\\p;",
+  "ru": "Нужно было новое, которым я ещё ни разу не пользовался.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 19
+ },
+ {
+  "id": "script_076:0020",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Come to think of it, I remembered ordering a Seira bath towel online at some point...{{TAG_01}}",
+  "jp": "そう言えば、以前にネット通販で買った、星来バスタオルがあったはず。\\p;",
+  "ru": "Кстати, припоминаю, я как-то заказывал в интернет-магазине банное полотенце с Сэйрой...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 20
+ },
+ {
+  "id": "script_076:0021",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Though I had no idea if it’d carried over to my image world.{{TAG_01}}",
+  "jp": "この心象世界にもちゃんとあるのかどうかは、分からないけど。\\p;",
+  "ru": "Правда, перенеслось ли оно в мой мир образов, я без понятия.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 21
+ },
+ {
+  "id": "script_076:0022",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I figured there was no real reason not to try looking for it anyway, and once I started, it was easy enough to find.{{TAG_01}}",
+  "jp": "ダメもとで探してみたら、あっさり見つかった。\\p;",
+  "ru": "На удачу всё же решил поискать — и нашлось на удивление быстро.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 22
+ },
+ {
+  "id": "script_076:0023",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I handed it to Yua.{{TAG_01}}",
+  "jp": "優愛に差し出す。\\p;",
+  "ru": "Я протянул его Юа.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 23
+ },
+ {
+  "id": "script_076:0024",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Thank you very much.”{{TAG_01}}",
+  "jp": "〔優愛〕「ありがとうございます」\\p;",
+  "ru": "〔Юа〕«Спасибо большое.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 24
+ },
+ {
+  "id": "script_076:0025",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“My word, we sure are drenched, aren’t we?”{{TAG_01}}",
+  "jp": "〔優愛〕「すっかり、濡れちゃいましたね」\\p;",
+  "ru": "〔Юа〕«Ну и промокли же мы, да?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 25
+ },
+ {
+  "id": "script_076:0026",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“We’ve gotta be careful not to catch a cold...”{{TAG_01}}",
+  "jp": "〔拓巳〕「風邪引かないようにしないと……」\\p;",
+  "ru": "〔Такуми〕«Надо бы не простудиться...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 26
+ },
+ {
+  "id": "script_076:0027",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "We were soaked to the bone, which meant our clothes were too; it’d probably take at least half a day for them to dry.{{TAG_01}}",
+  "jp": "僕も優愛も、服がびしょ濡れだ。これを乾かすには半日はかかるだろう。\\p;",
+  "ru": "Промокли мы оба насквозь, одежда тоже — сушить её придётся не меньше полдня.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 27
+ },
+ {
+  "id": "script_076:0028",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I, uh... I know we need to change, but...”{{TAG_01}}",
+  "jp": "〔拓巳〕「ええと、着替えは……」\\p;",
+  "ru": "〔Такуми〕«Э-э... переодеться-то надо, но...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 28
+ },
+ {
+  "id": "script_076:0029",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I don’t exactly have any girl clothes...”{{TAG_01}}",
+  "jp": "〔拓巳〕「女子用の服なんて、持ってないんだけど……」\\p;",
+  "ru": "〔Такуми〕«Женской одежды у меня как-то нет...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 29
+ },
+ {
+  "id": "script_076:0030",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“I would be surprised if you did.”{{TAG_01}}",
+  "jp": "〔優愛〕「持ってたら、わたしが驚きですよ」\\p;",
+  "ru": "〔Юа〕«Было бы странно, если бы была.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 30
+ },
+ {
+  "id": "script_076:0031",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Well, I mean, I <i_block>do</i_block> have a full-size Seira costume, but that’s not exactly...”{{TAG_01}}",
+  "jp": "〔拓巳〕「いや、まあ、星来コスとかは、持ってるわけだが……」\\p;",
+  "ru": "〔Такуми〕«Ну, вообще-то у меня <i_block>есть</i_block> костюм Сэйры в натуральную величину, но это не совсем...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 31
+ },
+ {
+  "id": "script_076:0032",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What would she think of me if I presented that to her as an option?{{TAG_01}}",
+  "jp": "それを着てくれ、って言ったらどう思われるだろう？\\p;",
+  "ru": "Что бы она обо мне подумала, предложи я ей такое?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 32
+ },
+ {
+  "id": "script_076:0033",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She was a fellow {{TAG_01}}Blood Tune{{TAG_02}} fan, so... maybe she’d actually be happy?{{TAG_03}}",
+  "jp": "優愛も\\c:$W(45);ブラチュー\\c:0;好きなんだから、案外、喜んで着てくれるかもしれないぞ。\\p;",
+  "ru": "Она ведь тоже фанатка {{TAG_01}}Blood Tune{{TAG_02}}, так что... может, даже обрадуется?{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 33
+ },
+ {
+  "id": "script_076:0034",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Plus, her tits were practically a one-to-one match for Seira’s incredible rack.{{TAG_01}}",
+  "jp": "それに、星来の爆乳っぷりを再現するには、優愛はもってこいだ。\\p;",
+  "ru": "К тому же её сиськи практически один в один повторяли выдающийся бюст Сэйры.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 34
+ },
+ {
+  "id": "script_076:0035",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Oh god...{{TAG_01}}",
+  "jp": "ゴクリ……。\\p;",
+  "ru": "О боже...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 35
+ },
+ {
+  "id": "script_076:0036",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Nishijou-kun?”{{TAG_01}}",
+  "jp": "〔優愛〕「西條くん？」\\p;",
+  "ru": "〔Юа〕«Нисидзё-кун?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 36
+ },
+ {
+  "id": "script_076:0037",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“O-Oh, uh, i-it’s nothing!”{{TAG_01}}",
+  "jp": "〔拓巳〕「あ、なんでもないっ！」\\p;",
+  "ru": "〔Такуми〕«А, э, н-ничего!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 37
+ },
+ {
+  "id": "script_076:0038",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I-I-I-I was just gonna say I have a, uh... {{TAG_01}}Blood Tune{{TAG_02}} sweatshirt that could work, if you want...”{{TAG_03}}",
+  "jp": "〔拓巳〕「え、ええと、使えそうなのは……\\c:$W(45);ブラチュー\\c:0;トレーナー、ぐらいかな……」\\p;",
+  "ru": "〔Такуми〕«Я-я-я-я просто хотел сказать, что у меня есть... э-э... толстовка {{TAG_01}}Blood Tune{{TAG_02}}, если хочешь...»{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 38
+ },
+ {
+  "id": "script_076:0039",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Huh?! You have a {{TAG_01}}Blood Tune{{TAG_02}} sweatshirt?!”{{TAG_03}}",
+  "jp": "〔優愛〕「え？　\\c:$W(45);ブラチュー\\c:0;のトレーナーなんてあるんですか？」\\p;",
+  "ru": "〔Юа〕«Э?! У вас есть толстовка {{TAG_01}}Blood Tune{{TAG_02}}?!»{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 39
+ },
+ {
+  "id": "script_076:0040",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Y-Yeah.”{{TAG_01}}",
+  "jp": "〔拓巳〕「う、うん……」\\p;",
+  "ru": "〔Такуми〕«У-угу…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 40
+ },
+ {
+  "id": "script_076:0041",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Oh, you <i_block>have</i_block> to show me!”{{TAG_01}}",
+  "jp": "〔優愛〕「見てみたいですっ」\\p;",
+  "ru": "〔Юа〕«Ой, я <i_block>обязательно</i_block> хочу это увидеть!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 41
+ },
+ {
+  "id": "script_076:0042",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As she continued working on drying her hair, Yua’s eyes sparkled.{{TAG_01}}",
+  "jp": "髪を拭きながらも、優愛は目を輝かせている。\\p;",
+  "ru": "Продолжая вытирать волосы, Юа так и сияла глазами.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 42
+ },
+ {
+  "id": "script_076:0043",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d thought for sure she’d be really grossed out, but no—I was more taken aback than she was. Talk about a plot twist.{{TAG_01}}",
+  "jp": "ドン引きされると思っただけに、予想外の反応だった。むしろ僕の方が驚いてしまう。\\p;",
+  "ru": "Я-то думал, её стошнит, а вышло наоборот — я сам офигел больше неё. Вот так поворот.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 43
+ },
+ {
+  "id": "script_076:0044",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Well, I supposed when it came to otaku goods, sweatshirts were definitely on the tamer side of things—and since Yua was already into high-level stuff like figures, her reaction made sense.{{TAG_01}}",
+  "jp": "ま、トレーナーなんてオタグッズとしての難易度は低い方だよね。より高難度の美少女フィギュアを攻略済みの優愛なら、この反応はむしろ当然の結果か。\\p;",
+  "ru": "Ну, если разобраться, среди отаку-шмоток толстовка — не самый жёсткий уровень. Раз уж Юа уже освоила фигурки красоток, её реакция — вполне закономерный итог.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 44
+ },
+ {
+  "id": "script_076:0045",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I ended up showing her one of the ones with a Seira illustration on it.{{TAG_01}}",
+  "jp": "というわけで、星来のイラストが描かれたトレーナーを見せてあげた。\\p;",
+  "ru": "В итоге я показал ей одну — с иллюстрацией Сэйры.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 45
+ },
+ {
+  "id": "script_076:0046",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Oh my gosh! How did you find something so cute?!”{{TAG_01}}",
+  "jp": "〔優愛〕「わあ、かわいいですね！」\\p;",
+  "ru": "〔Юа〕«Ой, какая прелесть!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 46
+ },
+ {
+  "id": "script_076:0047",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“I don’t think I’d even be especially embarrassed wearing this outside!”{{TAG_01}}",
+  "jp": "〔優愛〕「これなら、外を歩いても、あまり恥ずかしくないと思います」\\p;",
+  "ru": "〔Юа〕«Думаю, в такой мне даже на улицу выйти будет не особенно стыдно».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 47
+ },
+ {
+  "id": "script_076:0048",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“H-Hell yeah! I knew you’d understand, Yua!”{{TAG_01}}",
+  "jp": "〔拓巳〕「さ、さすが、優愛は分かってらっしゃいますなぁ」\\p;",
+  "ru": "〔Такуми〕«Е-естественно! Я знал, что ты поймёшь, Юа!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 48
+ },
+ {
+  "id": "script_076:0049",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“This is an ultra-rare piece of merch that was exclusively sold at the {{TAG_01}}Blood Tune{{TAG_02}} concert.”{{TAG_03}}",
+  "jp": "〔拓巳〕「これ、\\c:$W(45);ブラチュー\\c:0;ライブってイベント限定で発売された、超レアなグッズなんだよね」\\p;",
+  "ru": "〔Такуми〕«Это ультра-редкий мерч, продавался только на концерте {{TAG_01}}Blood Tune{{TAG_02}}».{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 49
+ },
+ {
+  "id": "script_076:0050",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“The {{TAG_01}}Blood Tune{{TAG_02}} concert was a top-secret event held before the anime even started airing, and only a hundred people were lucky enough to get in by lottery. It’s legendary among the community.”{{TAG_03}}",
+  "jp": "〔拓巳〕「\\c:$W(45);ブラチュー\\c:0;ライブは、アニメ開始前にあったシークレットライブで、抽選で１００人しか行けなかったっていう、伝説のイベントね」\\p;",
+  "ru": "〔Такуми〕«Концерт {{TAG_01}}Blood Tune{{TAG_02}} — засекреченное событие ещё до начала показа аниме. Туда по лотерее попали всего сто человек. Легенда в сообществе».{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 50
+ },
+ {
+  "id": "script_076:0051",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“This sweatshirt was only sold at the actual venue. The place was so crowded that I didn’t even bother trying to watch the actual concert itself, but I still made sure to snag some of ’em.”{{TAG_01}}",
+  "jp": "〔拓巳〕「そのライブ会場でしか売ってなくて、僕はライブは人いっぱいだったから聞かずに帰ったんだけど、グッズだけはばっちり買っておいたんだよ」\\p;",
+  "ru": "〔Такуми〕«Толстовку продавали только там, на площадке. Народу было столько, что я даже не стал пытаться слушать сам концерт, но мерч ухватил — будь здоров».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 51
+ },
+ {
+  "id": "script_076:0052",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Some to display, some to keep in storage, and some to actually wear.”{{TAG_01}}",
+  "jp": "〔拓巳〕「しかも鑑賞用と保存用と着る用でね」\\p;",
+  "ru": "〔Такуми〕«Одну на любование, одну на хранение и одну на носку».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 52
+ },
+ {
+  "id": "script_076:0053",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“They go for as high as 30k yen on {{TAG_01}}TabAuc{{TAG_02}} nowadays, so I can’t help but feel pretty smug that I can lord them over everyone else.”{{TAG_03}}",
+  "jp": "〔拓巳〕「今\\c:$W(45);タブオク\\c:0;で３万とかプレミア付いてて、ざまぁ、って思ったり」\\p;",
+  "ru": "〔Такуми〕«Сейчас на {{TAG_01}}TabAuc{{TAG_02}} за него тридцать тысяч дают — так что чувствую себя вполне себе победителем».{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 53
+ },
+ {
+  "id": "script_076:0054",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“It’s crazy how they use such an in-your-face shade of pink, yet it still manages to pull off this chic, mature vibe, you know?”{{TAG_01}}",
+  "jp": "〔拓巳〕「ピンクっていう強烈な個性の色を使ってるのに、シックでアダルトな雰囲気をうまく出してるのが、すごくね？」\\p;",
+  "ru": "〔Такуми〕«И ведь надо так: такой наглый розовый цвет, а всё равно ухитряется выглядеть стильно и по-взрослому, а?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 54
+ },
+ {
+  "id": "script_076:0055",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“The guy who designed it has insanely good taste.”{{TAG_01}}",
+  "jp": "〔拓巳〕「これデザインしたヤツのセンスの良さはガチ」\\p;",
+  "ru": "〔Такуми〕«У того, кто это нарисовал, точно нехилый вкус».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 55
+ },
+ {
+  "id": "script_076:0056",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Not that it matters to the fucking {{TAG_01}}DQNs{{TAG_02}} out there—they’ll probably laugh at it and call it shitty otaku or moe merch or whatever, but it’s way more than that!”{{TAG_03}}",
+  "jp": "〔拓巳〕「\\c:$W(45);ＤＱＮ\\c:0;どもはどうせこれを見て、オタグッズだ萌えグッズだって笑うんだろうけど、これそういうんじゃないから！」\\p;",
+  "ru": "〔Такуми〕«Не то чтобы это волновало {{TAG_01}}DQN{{TAG_02}}-ублюдков — они, поди, поржут, обзовут отаку-шмотками и моэ-мерчем, но это совсем не то!»{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 56
+ },
+ {
+  "id": "script_076:0057",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I swear to god, if it was sold at {{TAG_01}}Umiqlo{{TAG_02}}, {{TAG_03}}mainstream women{{TAG_04}} would flock to it and squee over how cute it is in no time flat, because the quality is fucking {{TAG_05}}awesome sauce{{TAG_06}}!”{{TAG_07}}",
+  "jp": "〔拓巳〕「\\c:$W(45);ユミクロ\\c:0;で売ってたら、\\c:$W(46);スイーツ（笑）\\c:0;どもが“これかわいー”とか騒ぎながら買っちゃうレベル。クオリティ\\c:$W(47);高杉\\c:0;」\\p;",
+  "ru": "〔Такуми〕«Клянусь, если бы это продавали в {{TAG_01}}Umiqlo{{TAG_02}}, {{TAG_03}}мейнстримные тёлки{{TAG_04}} тут же сбежались бы визжать “какая милота!” — качество {{TAG_05}}просто охуенное{{TAG_06}}!»{{TAG_07}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\c:$W(46);",
+   "{{TAG_04}}": "\\c:0;",
+   "{{TAG_05}}": "\\c:$W(47);",
+   "{{TAG_06}}": "\\c:0;",
+   "{{TAG_07}}": "\\p;"
+  },
+  "line": 57
+ },
+ {
+  "id": "script_076:0058",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Also, when I take a big whiff of it, it feels like I’m sniffing Seira-tan’s juicy scent—though if it’s just me that feels that way, I’m perfectly fine with that.”{{TAG_01}}",
+  "jp": "〔拓巳〕「あと、この服をクンカクンカすると、星来たんの匂いを嗅いでる気分になるのは僕だけでいい」\\p;",
+  "ru": "〔Такуми〕«А ещё понюхаешь эту одёжку — и будто сокровенный запах Сэйры-тян вдыхаешь... и пусть так чувствую только я».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 58
+ },
+ {
+  "id": "script_076:0059",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“...!”{{TAG_01}}",
+  "jp": "〔優愛〕「……っ」\\p;",
+  "ru": "〔Юа〕«…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 59
+ },
+ {
+  "id": "script_076:0060",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Huh?”{{TAG_01}}",
+  "jp": "〔拓巳〕「……え？」\\p;",
+  "ru": "〔Такуми〕«…Э?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 60
+ },
+ {
+  "id": "script_076:0061",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“I-I’m sorry...!”{{TAG_01}}",
+  "jp": "〔優愛〕「す、すみません……」\\p;",
+  "ru": "〔Юа〕«П-простите…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 61
+ },
+ {
+  "id": "script_076:0062",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“*sob*...!”{{TAG_01}}",
+  "jp": "〔優愛〕「ぐすっ」\\p;",
+  "ru": "〔Юа〕«*шмыг*…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 62
+ },
+ {
+  "id": "script_076:0063",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Yua frantically turned away from me.{{TAG_01}}",
+  "jp": "優愛は慌てた様子で、僕に背中を向けた。\\p;",
+  "ru": "Юа в панике отвернулась от меня.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 63
+ },
+ {
+  "id": "script_076:0064",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Huh? What the...?{{TAG_01}}",
+  "jp": "え？　えええ？\\p;",
+  "ru": "Э? Что за…?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 64
+ },
+ {
+  "id": "script_076:0065",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was she... crying?{{TAG_01}}",
+  "jp": "今、泣いてたように見えたけど……。\\p;",
+  "ru": "Она что, плакала?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 65
+ },
+ {
+  "id": "script_076:0066",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Where had that come from?{{TAG_01}}",
+  "jp": "なんで、いきなり？\\p;",
+  "ru": "С чего вдруг?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 66
+ },
+ {
+  "id": "script_076:0067",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I sure as hell hadn’t seen any signs of her being about to break down before.{{TAG_01}}",
+  "jp": "直前まで、そんな兆候はまったくなかったぞ。\\p;",
+  "ru": "Только что никаких предпосылок к срыву не было.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 67
+ },
+ {
+  "id": "script_076:0068",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Had I said something that’d made her cry without meaning to?{{TAG_01}}",
+  "jp": "泣くような話、してたっけ？\\p;",
+  "ru": "Я что-то ляпнул, от чего она заплакала?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 68
+ },
+ {
+  "id": "script_076:0069",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "No, there was no way.{{TAG_01}}",
+  "jp": "いや、してない。\\p;",
+  "ru": "Нет, быть того не может.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 69
+ },
+ {
+  "id": "script_076:0070",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Nothing about me sperging over a Seira sweatshirt should’ve made her cry... right?{{TAG_01}}",
+  "jp": "星来トレーナーの話のどこに、泣く要素があるって言うんだ？\\p;",
+  "ru": "От моих излияний про толстовку Сэйры плакать... да с чего?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 70
+ },
+ {
+  "id": "script_076:0071",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Wait, I knew what it was!{{TAG_01}}",
+  "jp": "……あっ、そうか！\\p;",
+  "ru": "…А, вот оно что!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 71
+ },
+ {
+  "id": "script_076:0072",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was because she was only just now realizing just how much of an {{TAG_01}}otaku freak{{TAG_02}} I really was, wasn’t it?!{{TAG_03}}",
+  "jp": "僕の\\c:$W(45);キモオタ\\c:0;ぶりに絶望したんだ！\\p;",
+  "ru": "До неё только сейчас дошло, какой я {{TAG_01}}конченый отаку{{TAG_02}}!{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 72
+ },
+ {
+  "id": "script_076:0073",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She’d only said we were boyfriend and girlfriend a few hours ago, and now, she was already regretting it!{{TAG_01}}",
+  "jp": "ついさっき、恋人だなんだって言ったのを早くも後悔しちゃったんだ！\\p;",
+  "ru": "Всего пару часов назад она сказала, что мы пара, а теперь уже жалеет об этом!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 73
+ },
+ {
+  "id": "script_076:0074",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d let myself get carried away... It was over... Only despair remained for both Yua... and myself. BAD END ＼(^o^)／{{TAG_01}}",
+  "jp": "ついつい本気出しすぎた……ｵﾜﾀ＼(^o^)／\\p;",
+  "ru": "Перебрал я... Всё кончено... Юа и мне осталось только отчаяние. BAD END ＼(^o^)／{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 74
+ },
+ {
+  "id": "script_076:0075",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“I’m sorry...”{{TAG_01}}",
+  "jp": "〔優愛〕「すみません」\\p;",
+  "ru": "〔Юа〕«Простите…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 75
+ },
+ {
+  "id": "script_076:0076",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Huh?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「えっ？」\\p;",
+  "ru": "〔Такуми〕«Э?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 76
+ },
+ {
+  "id": "script_076:0077",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Why</i_block> <i_block>are</i_block> <i_block>you</i_block> <i_block>apologizing?</i_block> <i_block>I’m</i_block> <i_block>the</i_block> <i_block>one</i_block> <i_block>who</i_block> <i_block>should</i_block> <i_block>be</i_block> <i_block>apologizing!</i_block>{{TAG_01}}",
+  "jp": "なんで謝るんだ！？　むしろ謝るのは僕の方じゃないのか！？\\p;",
+  "ru": "<i_block>Зачем</i_block> <i_block>ты</i_block> <i_block>извиняешься?</i_block> <i_block>Я</i_block> <i_block>ведь</i_block> <i_block>сам</i_block> <i_block>должен</i_block> <i_block>просить</i_block> <i_block>прощения,</i_block> <i_block>разве</i_block> <i_block>нет!</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 77
+ },
+ {
+  "id": "script_076:0078",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Back in the subway... I was... I was completely useless against Seira...”{{TAG_01}}",
+  "jp": "〔優愛〕「さっきの、星来ちゃんとの戦いでは、まったく役に立てなくて……」\\p;",
+  "ru": "〔Юа〕«Там, в метро... я... я совсем бесполезна была против Сэйры...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 78
+ },
+ {
+  "id": "script_076:0079",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Oh, y-you’re just worried about that?”{{TAG_01}}",
+  "jp": "〔拓巳〕「あ、そ、その話……」\\p;",
+  "ru": "〔Такуми〕«А, т-ты об этом?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 79
+ },
+ {
+  "id": "script_076:0080",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d pretty much already forgiven her.{{TAG_01}}",
+  "jp": "それについては、もう許した。\\p;",
+  "ru": "Я её уже, считай, простил.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 80
+ },
+ {
+  "id": "script_076:0081",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "After everything, I’d sworn to myself I’d never forgive her... but in the end, I had anyway.{{TAG_01}}",
+  "jp": "絶対に許さないつもりだったけど、許した。\\p;",
+  "ru": "Я ведь поклялся себе, что ни за что её не прощу… а в итоге всё равно простил.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 81
+ },
+ {
+  "id": "script_076:0082",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And yet, even though I had, it still seemed to be tearing her up inside.{{TAG_01}}",
+  "jp": "だけど、優愛の中ではすごく深刻なことだったのかな……。\\p;",
+  "ru": "И всё же, похоже, для неё это было куда серьёзнее, чем для меня…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 82
+ },
+ {
+  "id": "script_076:0083",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“...Nishijou-kun.”{{TAG_01}}",
+  "jp": "〔優愛〕「……西條くん」\\p;",
+  "ru": "〔Юа〕«…Нисидзё-кун».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 83
+ },
+ {
+  "id": "script_076:0084",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Yua’s expression hardened.{{TAG_01}}",
+  "jp": "そこで、優愛が表情を引き締めた。\\p;",
+  "ru": "Тут лицо Юа сделалось серьёзным.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 84
+ },
+ {
+  "id": "script_076:0085",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“You found the courage to confess something to me...”{{TAG_01}}",
+  "jp": "〔優愛〕「西條くんが勇気を出して告白してくれたから――」\\p;",
+  "ru": "〔Юа〕«Ты набрался храбрости и признался мне…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 85
+ },
+ {
+  "id": "script_076:0086",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“...so, I, too, must do the same... I have something I need to tell you.”{{TAG_01}}",
+  "jp": "〔優愛〕「わたしもあなたに、言わなくちゃいけないことがあります」\\p;",
+  "ru": "〔Юа〕«…значит, и я должна… Мне нужно кое-что тебе сказать».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 86
+ },
+ {
+  "id": "script_076:0087",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“What... What is it...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「なん……だと？」\\p;",
+  "ru": "〔Такуми〕«Что… что такое?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 87
+ },
+ {
+  "id": "script_076:0088",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“If it’s about Mia, you already told me—”{{TAG_01}}",
+  "jp": "〔拓巳〕「美愛の話なら、この前、聞いたけど――」\\p;",
+  "ru": "〔Такуми〕«Если про Мию, так ты мне уже говорила…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 88
+ },
+ {
+  "id": "script_076:0089",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But before I could finish, Yua gently shook her head.{{TAG_01}}",
+  "jp": "僕の言葉に、優愛はかすかにかぶりを振った。\\p;",
+  "ru": "Но не успел я договорить, как Юа едва заметно покачала головой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 89
+ },
+ {
+  "id": "script_076:0090",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So it was something else.{{TAG_01}}",
+  "jp": "つまり、それとは違う話っていうことか。\\p;",
+  "ru": "Значит, речь о чём-то другом.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 90
+ },
+ {
+  "id": "script_076:0091",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I had a really bad feeling about this.{{TAG_01}}",
+  "jp": "すごく、イヤな予感がします。\\p;",
+  "ru": "У меня было охренительно дурное предчувствие.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 91
+ },
+ {
+  "id": "script_076:0092",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“As I tell you this, I need you to remain calm.”{{TAG_01}}",
+  "jp": "〔優愛〕「落ち着いて、聞いてください」\\p;",
+  "ru": "〔Юа〕«Выслушай меня спокойно».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 92
+ },
+ {
+  "id": "script_076:0093",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“The truth is... if you continue to stay in this world...”{{TAG_01}}",
+  "jp": "〔優愛〕「あなたは、このままこの世界にとどまり続けると――」\\p;",
+  "ru": "〔Юа〕«Если ты и дальше останешься в этом мире…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 93
+ },
+ {
+  "id": "script_076:0094",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“...you will no longer be able to return to reality.”{{TAG_01}}",
+  "jp": "〔優愛〕「現実に、戻れなくなってしまうんです」\\p;",
+  "ru": "〔Юа〕«…то уже не сможешь вернуться в реальность».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 94
+ },
+ {
+  "id": "script_076:0095",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...!”{{TAG_01}}",
+  "jp": "〔拓巳〕「……！」\\p;",
+  "ru": "〔Такуми〕«…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 95
+ },
+ {
+  "id": "script_076:0096",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“There is no specific time limit for this—at least, not that I know of.”{{TAG_01}}",
+  "jp": "〔優愛〕「具体的なタイムリミットは、分からないんですが」\\p;",
+  "ru": "〔Юа〕«Конкретного срока я не знаю…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 96
+ },
+ {
+  "id": "script_076:0097",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“However, what I do know is, if this continues unabated... it is entirely possible that your mind will dissolve into this world, and you will disappear along with it.”{{TAG_01}}",
+  "jp": "〔優愛〕「このままだと、西條くんの精神が、世界に溶け出して、消滅してしまうかも」\\p;",
+  "ru": "〔Юа〕«Но если так пойдёт и дальше, твоя душа может раствориться в этом мире — и ты исчезнешь вместе с ним».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 97
+ },
+ {
+  "id": "script_076:0098",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“For this reason... it is imperative that we kill Seira-chan as soon as possible.”{{TAG_01}}",
+  "jp": "〔優愛〕「だから、一刻も早く、星来ちゃんを殺さなくちゃいけません」\\p;",
+  "ru": "〔Юа〕«Поэтому… нужно убить Сэйру-тян как можно скорее».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 98
+ },
+ {
+  "id": "script_076:0099",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I’ll be... erased...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「僕が……消滅する……」\\p;",
+  "ru": "〔Такуми〕«Я… исчезну…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 99
+ },
+ {
+  "id": "script_076:0100",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“By my own image world? I created this place from my memories, and it’s going to erase me?”{{TAG_01}}",
+  "jp": "〔拓巳〕「僕の記憶で作られた、心象世界なのに？」\\p;",
+  "ru": "〔Такуми〕«Но ведь это мир, созданный из моих воспоминаний?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 100
+ },
+ {
+  "id": "script_076:0101",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Yes.”{{TAG_01}}",
+  "jp": "〔優愛〕「はい」\\p;",
+  "ru": "〔Юа〕«Да».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 101
+ },
+ {
+  "id": "script_076:0102",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What the fuck... It felt like I’d just been struck by lightning.{{TAG_01}}",
+  "jp": "そんなの、寝耳に水だよ……。\\p;",
+  "ru": "Какого хрена… Для меня это было как гром среди ясного неба…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 102
+ },
+ {
+  "id": "script_076:0103",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“I’m sorry for keeping this from you...”{{TAG_01}}",
+  "jp": "〔優愛〕「ごめんなさい、黙っていて」\\p;",
+  "ru": "〔Юа〕«Прости, что молчала».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 103
+ },
+ {
+  "id": "script_076:0104",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“The only reason I did is because I didn’t want to worry you.”{{TAG_01}}",
+  "jp": "〔優愛〕「西條くんを、不安にさせたくなかったんです」\\p;",
+  "ru": "〔Юа〕«Я не хотела тебя пугать».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 104
+ },
+ {
+  "id": "script_076:0105",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...”{{TAG_01}}",
+  "jp": "〔拓巳〕「…………」\\p;",
+  "ru": "〔Такуми〕«…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 105
+ },
+ {
+  "id": "script_076:0106",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“But now, I have no choice... If we don’t do something... there’ll be no way... to save you...!”{{TAG_01}}",
+  "jp": "〔優愛〕「でも、このままじゃ、西條くんを、助けられない」\\p;",
+  "ru": "〔Юа〕«Но так больше нельзя… Иначе тебя… не спасти!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 106
+ },
+ {
+  "id": "script_076:0107",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“The thought of you disappearing, Nishijou-kun... is one... I just can’t bear...!”{{TAG_01}}",
+  "jp": "〔優愛〕「西條くんが消えるのなんて、わたし、耐えられません……」\\p;",
+  "ru": "〔Юа〕«Я не вынесу… если ты исчезнешь, Нисидзё-кун…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 107
+ },
+ {
+  "id": "script_076:0108",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“That’s why... we have to do something...!”{{TAG_01}}",
+  "jp": "〔優愛〕「だから、なんとかしなくちゃいけないのに……！」\\p;",
+  "ru": "〔Юа〕«Поэтому… надо что-то делать…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 108
+ },
+ {
+  "id": "script_076:0109",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“But all I’ve been doing... is holding you back...! *sob*...”{{TAG_01}}",
+  "jp": "〔優愛〕「わたし、足を引っ張ってばかりで……！」\\p;",
+  "ru": "〔Юа〕«А я только мешаю тебе… всё время…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 109
+ },
+ {
+  "id": "script_076:0110",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“It’s not your fault, Yua.”{{TAG_01}}",
+  "jp": "〔拓巳〕「優愛が、悪いわけじゃないよ」\\p;",
+  "ru": "〔Такуми〕«Ты ни в чём не виновата, Юа».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 110
+ },
+ {
+  "id": "script_076:0111",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It didn’t matter what the situation was—as long as Yua started crying first, I wouldn’t have been able to cry myself even if I wanted to.{{TAG_01}}",
+  "jp": "優愛に先に泣かれてしまったら、僕は、泣きたいのに泣けないじゃないか。\\p;",
+  "ru": "Неважно, какая ситуация — если Юа начинала плакать первой, я уже не мог заплакать, даже если бы захотел.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 111
+ },
+ {
+  "id": "script_076:0112",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Besides, I’d only just found out—I hadn’t really had the chance to grapple with just how bad it would’ve been to be stuck in this world.{{TAG_01}}",
+  "jp": "と言うか、この世界に取り残されることがどれだけまずい状況なのか、今教えられたばかりの僕には、よく分からない。\\p;",
+  "ru": "Впрочем, мне только что сказали, чем грозит остаться в этом мире, — и я пока не особо понимал, насколько это хреново.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 112
+ },
+ {
+  "id": "script_076:0113",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But in that moment, as I watched her hide her face behind her hands, all that mattered to me was how much I didn’t want to see her like that.{{TAG_01}}",
+  "jp": "ただ、優愛に悲しい顔をしてほしくなかった。\\p;",
+  "ru": "Просто я не хотел видеть Юа такой печальной.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 113
+ },
+ {
+  "id": "script_076:0114",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And so, with that at the forefront of my mind, I gently took her in my arms.{{TAG_01}}",
+  "jp": "だから、手で顔を覆ってしまった優愛を、僕はそっと抱き寄せる。\\p;",
+  "ru": "И потому я осторожно прижал её к себе — ту, что закрыла лицо руками.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 114
+ },
+ {
+  "id": "script_076:0115",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was the first time I had ever done such a thing with a 3D girl.{{TAG_01}}",
+  "jp": "三次元女子相手に自分からそんなことをするのは、初めてだった。\\p;",
+  "ru": "Впервые в жизни я сам обнял трёхмерную девушку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 115
+ },
+ {
+  "id": "script_076:0116",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But I’d known it was what I’d had to do.{{TAG_01}}",
+  "jp": "だけど、そうしなくちゃいけないって思ったんだ。\\p;",
+  "ru": "Но я чувствовал, что должен так сделать.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 116
+ },
+ {
+  "id": "script_076:0117",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I could feel her trembling.{{TAG_01}}",
+  "jp": "優愛の身体の震えが、伝わってきた。\\p;",
+  "ru": "Я ощущал, как дрожит её тело.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 117
+ },
+ {
+  "id": "script_076:0118",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was it because she was crying?{{TAG_01}}",
+  "jp": "それは泣いているからなのか。\\p;",
+  "ru": "Оттого ли, что она плачет?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 118
+ },
+ {
+  "id": "script_076:0119",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Or was it because she’d grown cold and wet from the rain?{{TAG_01}}",
+  "jp": "雨に濡れて冷えているからなのか。\\p;",
+  "ru": "Или оттого, что промокла под дождём и замёрзла?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 119
+ },
+ {
+  "id": "script_076:0120",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You should... go take a shower, I think.”{{TAG_01}}",
+  "jp": "〔拓巳〕「シャワー、浴びた方が……いいと思う……」\\p;",
+  "ru": "〔Такуми〕«Тебе бы... в душ сходить, я думаю.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 120
+ },
+ {
+  "id": "script_076:0121",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Y-You’ll catch a cold if you don’t.”{{TAG_01}}",
+  "jp": "〔拓巳〕「か、風邪、引いちゃうから」\\p;",
+  "ru": "〔Такуми〕«А-а то простудишься.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 121
+ },
+ {
+  "id": "script_076:0122",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“...You’re right.”{{TAG_01}}",
+  "jp": "〔優愛〕「……はい」\\p;",
+  "ru": "〔Юа〕«...Да.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 122
+ },
+ {
+  "id": "script_076:0123",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With a meek nod, Yua took my hands and squeezed them.{{TAG_01}}",
+  "jp": "優愛は素直にうなずきつつ、僕の手を握りしめてくる。\\p;",
+  "ru": "Юа покорно кивнула и сжала мои руки.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 123
+ },
+ {
+  "id": "script_076:0124",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her hands were cold.{{TAG_01}}",
+  "jp": "冷たい手。\\p;",
+  "ru": "Холодные руки.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 124
+ },
+ {
+  "id": "script_076:0125",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I squeezed them back. Tightly.{{TAG_01}}",
+  "jp": "僕はきつく握り返す。\\p;",
+  "ru": "Я сжал их в ответ. Крепко.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 125
+ },
+ {
+  "id": "script_076:0126",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“...Let’s do it.”{{TAG_01}}",
+  "jp": "〔優愛〕「……一緒に」\\p;",
+  "ru": "〔Юа〕«...Вместе.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 126
+ },
+ {
+  "id": "script_076:0127",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...Huh?”{{TAG_01}}",
+  "jp": "〔拓巳〕「……え？」\\p;",
+  "ru": "〔Такуми〕«...А?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 127
+ },
+ {
+  "id": "script_076:0128",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Let’s... shower together. I’m... not the only one who’s soaking wet, after all...”{{TAG_01}}",
+  "jp": "〔優愛〕「一緒に、浴びましょう。西條くんも、びしょ濡れだから……」\\p;",
+  "ru": "〔Юа〕«Давайте... примем душ вместе. Ты ведь тоже промок насквозь, Нисидзё-кун...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 128
+ },
+ {
+  "id": "script_076:0129",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“T-<i_block>Together</i_block>?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「い、一緒！？」\\p;",
+  "ru": "〔Такуми〕«В-<i_block>вместе</i_block>?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 129
+ },
+ {
+  "id": "script_076:0130",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A crazed, high-pitched yelp flew out of me.{{TAG_01}}",
+  "jp": "素っ頓狂な声を上げてしまった。\\p;",
+  "ru": "Из меня вырвался дикий, визгливый вопль.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 130
+ },
+ {
+  "id": "script_076:0131",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Showering...</i_block> <i_block>together...</i_block> <i_block>Like,</i_block> <i_block>the</i_block> <i_block>two</i_block> <i_block>of</i_block> <i_block>us...</i_block> <i_block>in</i_block> <i_block>one</i_block> <i_block>shower...</i_block> <i_block>Wouldn’t</i_block> <i_block>that</i_block> <i_block>mean...?</i_block>{{TAG_01}}",
+  "jp": "だって、一緒に入るってつまり、それは。\\p;",
+  "ru": "<i_block>Вместе</i_block> <i_block>в</i_block> <i_block>душ...</i_block> <i_block>То</i_block> <i_block>есть</i_block> <i_block>мы</i_block> <i_block>вдвоём</i_block> <i_block>в</i_block> <i_block>одной</i_block> <i_block>кабинке...</i_block> <i_block>Разве</i_block> <i_block>это</i_block> <i_block>не...</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 131
+ },
+ {
+  "id": "script_076:0132",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>No</i_block> <i_block>fucking</i_block> <i_block>way</i_block> <i_block>holy</i_block> <i_block>shit</i_block> <i_block>there’s</i_block> <i_block>no</i_block> <i_block>fucking</i_block> <i_block>way</i_block> <i_block>oh</i_block> <i_block>my</i_block> <i_block>god</i_block> <i_block>I’m</i_block> <i_block>not</i_block> <i_block>mentally</i_block> <i_block>prepared</i_block> <i_block>for</i_block> <i_block>this</i_block> <i_block>holy—</i_block>{{TAG_01}}",
+  "jp": "ダメだそれはダメだやばすぎるまだ心の準備が――\\p;",
+  "ru": "<i_block>Нет</i_block> <i_block>ни</i_block> <i_block>хуя</i_block> <i_block>ёб</i_block> <i_block>твою</i_block> <i_block>мать</i_block> <i_block>нет</i_block> <i_block>ни</i_block> <i_block>хуя</i_block> <i_block>о</i_block> <i_block>боже</i_block> <i_block>мой</i_block> <i_block>я</i_block> <i_block>не</i_block> <i_block>морально</i_block> <i_block>готов</i_block> <i_block>к</i_block> <i_block>этому</i_block> <i_block>святые—</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 132
+ },
+ {
+  "id": "script_076:0133",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“I happen... to have a swimsuit that’ll work perfectly for this occasion...”{{TAG_01}}",
+  "jp": "〔優愛〕「わたし、ちょうど水着を持ってますから」\\p;",
+  "ru": "〔Юа〕«У меня... как раз есть купальник, который идеально подойдёт для такого случая...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 133
+ },
+ {
+  "id": "script_076:0134",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Oh—! O-Of course, a swimsuit...”{{TAG_01}}",
+  "jp": "〔拓巳〕「あ、そ、そう……」\\p;",
+  "ru": "〔Такуми〕«А—! Т-точно, купальник...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 134
+ },
+ {
+  "id": "script_076:0135",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Oh...</i_block> <i_block>So</i_block> <i_block>that</i_block> <i_block>was</i_block> <i_block>the</i_block> <i_block>catch...</i_block> <i_block>Don’t</i_block> <i_block>scare</i_block> <i_block>me</i_block> <i_block>like</i_block> <i_block>that...</i_block>{{TAG_01}}",
+  "jp": "なんだ、そういうオチか。あんまり驚かさないでよ……。\\p;",
+  "ru": "<i_block>А...</i_block> <i_block>Вот</i_block> <i_block>оно</i_block> <i_block>что...</i_block> <i_block>Так</i_block> <i_block>это</i_block> <i_block>была</i_block> <i_block>подлянка...</i_block> <i_block>Не</i_block> <i_block>пугай</i_block> <i_block>так...</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 135
+ },
+ {
+  "id": "script_076:0136",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Apparently, Yua had her swimsuit with her because she’d had more swimming lessons today.{{TAG_01}}",
+  "jp": "優愛が水着を持っていたのは、今日も水泳の授業があったかららしい。\\p;",
+  "ru": "Судя по всему, купальник у Юа был с собой, потому что сегодня у неё снова было плавание.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 136
+ },
+ {
+  "id": "script_076:0137",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I pretty much always skipped those, so there was no real reason for me to have a swimsuit myself.{{TAG_01}}",
+  "jp": "僕はこれまで、水泳の授業はサボリ確定だったから、海パンなんて持ってないはずだった。\\p;",
+  "ru": "Я почти всегда прогуливал эти уроки, так что своих плавок у меня быть не должно было.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 137
+ },
+ {
+  "id": "script_076:0138",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "However, when I checked just to make sure I didn’t have one, I happened to find a pair of swim trunks mixed in with the laundry that I didn’t recognize.{{TAG_01}}",
+  "jp": "だけど、探してみたらなぜか洗濯物の中に、見覚えのない海パンが紛れ込んでいた。\\p;",
+  "ru": "Однако, когда я на всякий случай проверил, среди белья отыскались незнакомые мне плавки.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 138
+ },
+ {
+  "id": "script_076:0139",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Maybe Yua had realbooted them...{{TAG_01}}",
+  "jp": "もしかしたら、優愛がリアルブートしたのかもしれない。\\p;",
+  "ru": "Может, это Юа их зареалбутила...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 139
+ },
+ {
+  "id": "script_076:0140",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Still, though...{{TAG_01}}",
+  "jp": "それにしても……。\\p;",
+  "ru": "И всё же...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 140
+ },
+ {
+  "id": "script_076:0141",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "E-Even with the swimsuits on, was this really a good idea...?{{TAG_01}}",
+  "jp": "こ、これは、いいのか？\\p;",
+  "ru": "Э-это что, так можно?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 141
+ },
+ {
+  "id": "script_076:0142",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The bathroom was only around one square meter large.{{TAG_01}}",
+  "jp": "半畳分ぐらいしかない、狭いシャワールーム。\\p;",
+  "ru": "Широкая кабинка душа — всего-то с полтатами.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 142
+ },
+ {
+  "id": "script_076:0143",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It wasn’t meant for two people to fit inside.{{TAG_01}}",
+  "jp": "ふたり一緒に入ることなんて想定されていない。\\p;",
+  "ru": "На то, чтобы туда влезли двое, она не рассчитана.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 143
+ },
+ {
+  "id": "script_076:0144",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That meant that the two of us were practically forced to be right up against each other.{{TAG_01}}",
+  "jp": "だから、必然的に僕と優愛は肩が触れそうな距離。\\p;",
+  "ru": "Значит, мы с Юа неизбежно окажемся так близко, что плечи соприкоснутся.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 144
+ },
+ {
+  "id": "script_076:0145",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The moment I stepped in, my body automatically did everything it could to contort itself in an attempt to avoid that.{{TAG_01}}",
+  "jp": "僕はついつい、身体を縮こまらせてしまった。\\p;",
+  "ru": "Стоило мне войти, как тело само собой съёжилось.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 145
+ },
+ {
+  "id": "script_076:0146",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "After all, I knew intuitively that if any skin contact happened, my trouser monkey would explode in five minutes! And that was generous!{{TAG_01}}",
+  "jp": "ここで、肌と肌とが直接触れ合ったりしてみろ。どうなっても知らんぞー！\\p;",
+  "ru": "Попробуй тут соприкоснись кожей с кожей. Я за себя не отвечаю!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 146
+ },
+ {
+  "id": "script_076:0147",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Also,</i_block> <i_block>wet</i_block> <i_block>hair</i_block> <i_block>is</i_block> <i_block>hot.</i_block> <i_block>Really,</i_block> <i_block>really</i_block> <i_block>hot.</i_block> <i_block>IMHO,</i_block> <i_block>of</i_block> <i_block>course.</i_block>{{TAG_01}}",
+  "jp": "あと濡れた髪はとてもエロい。異論は認める。\\p;",
+  "ru": "<i_block>И</i_block> <i_block>вообще</i_block> <i_block>мокрые</i_block> <i_block>волосы</i_block> <i_block>это</i_block> <i_block>сексуально.</i_block> <i_block>Очень</i_block> <i_block>даже</i_block> <i_block>ИМХО,</i_block> <i_block>конечно</i_block> <i_block>же.</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 147
+ },
+ {
+  "id": "script_076:0148",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Nishijou-kun... I...”{{TAG_01}}",
+  "jp": "〔優愛〕「西條くん。わたしは……」\\p;",
+  "ru": "〔Юа〕«Нисидзё-кун. Я...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 148
+ },
+ {
+  "id": "script_076:0149",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Will I... really be able to kill Seira-chan?”{{TAG_01}}",
+  "jp": "〔優愛〕「星来ちゃんを殺せるんでしょうか」\\p;",
+  "ru": "〔Юа〕«Смогу ли я... убить Сэйру-тян?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 149
+ },
+ {
+  "id": "script_076:0150",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Before we’d gotten in the shower, Yua had been completely pale, but now that we’d spent a while in there, her cheeks had regained some color.{{TAG_01}}",
+  "jp": "シャワーを浴びる前は少し青ざめていた優愛の顔色も、今はだいぶ血色が良くなってきている。\\p;",
+  "ru": "До душа лицо Юа было бледным, но после того, как мы провели там немного времени, к её щекам вернулся румянец.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 150
+ },
+ {
+  "id": "script_076:0151",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "However, ever since she’d stepped foot in it, she’d kept her head pointed squarely at the floor, her expression heavy and troubled.{{TAG_01}}",
+  "jp": "ただ、シャワールームに入ってからもずっとうなだれていて、浮かない表情だ。\\p;",
+  "ru": "Однако с тех пор, как она вошла, она всё время смотрела в пол, и выражение лица у неё было тяжёлым и подавленным.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 151
+ },
+ {
+  "id": "script_076:0152",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“What do you mean?”{{TAG_01}}",
+  "jp": "〔拓巳〕「……どういうこと？」\\p;",
+  "ru": "〔Такуми〕«...Что ты имеешь в виду?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 152
+ },
+ {
+  "id": "script_076:0153",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Both earlier... and even the day before... I couldn’t even so much as lay a finger on her.”{{TAG_01}}",
+  "jp": "〔優愛〕「さっきだって、この前だって、手も足も出なかったんですよ？」\\p;",
+  "ru": "〔Юа〕«И сейчас... и в прошлый раз... я и шагу ступить не смогла.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 153
+ },
+ {
+  "id": "script_076:0154",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“And even if there was a concrete method to end her... I...”{{TAG_01}}",
+  "jp": "〔優愛〕「それに、もし殺す方法を見つけたとしても、わたしは」\\p;",
+  "ru": "〔Юа〕«И даже если я найду способ её убить... я...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 154
+ },
+ {
+  "id": "script_076:0155",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“...”{{TAG_01}}",
+  "jp": "〔優愛〕「…………」\\p;",
+  "ru": "〔Юа〕«…………»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 155
+ },
+ {
+  "id": "script_076:0156",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "For the first time since stepping in the shower, Yua brought her head up to look at me, her eyes swimming.{{TAG_01}}",
+  "jp": "すると優愛はようやく顔を上げ、僕にすがるような視線を向けてきた。\\p;",
+  "ru": "Впервые с тех пор, как она вошла в душ, Юа подняла голову и посмотрела на меня — взгляд её был полон смятения.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 156
+ },
+ {
+  "id": "script_076:0157",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“The last time... I fought against Seira-chan...”{{TAG_01}}",
+  "jp": "〔優愛〕「さっき、星来ちゃんと戦おうとしたとき――」\\p;",
+  "ru": "〔Юа〕«Когда я только что пыталась сражаться с Сэйрой-тян...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 157
+ },
+ {
+  "id": "script_076:0158",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“A thought came to me that I just couldn’t shake...”{{TAG_01}}",
+  "jp": "〔優愛〕「わたし、思っちゃったんです……」\\p;",
+  "ru": "〔Юа〕«Я подумала... и не могу перестать об этом думать...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 158
+ },
+ {
+  "id": "script_076:0159",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“I’ve always been such a huge fan of Seira-chan, and when I stood against her...”{{TAG_01}}",
+  "jp": "〔優愛〕「星来ちゃんの大ファンであるわたしは……」\\p;",
+  "ru": "〔Юа〕«Я ведь всегда была такой фанаткой Сэйры-тян, и когда я встала против неё...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 159
+ },
+ {
+  "id": "script_076:0160",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“For a brief moment... I found myself... not wanting to kill her...”{{TAG_01}}",
+  "jp": "〔優愛〕「あの子を、殺したくない、って。一瞬でも、思っちゃったんです……」\\p;",
+  "ru": "〔Юа〕«На миг... мне даже подумалось... что я не хочу её убивать...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 160
+ },
+ {
+  "id": "script_076:0161",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I felt a sudden pang in my heart at her words.{{TAG_01}}",
+  "jp": "その言葉に、僕はなぜかギクリとしていた。\\p;",
+  "ru": "От её слов у меня внезапно кольнуло в сердце.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 161
+ },
+ {
+  "id": "script_076:0162",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It felt much like guilt often did.{{TAG_01}}",
+  "jp": "罪悪感のようなもの。\\p;",
+  "ru": "Это было похоже на чувство вины.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 162
+ },
+ {
+  "id": "script_076:0163",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A sense of discomfort bubbled and billowed as it rose up in my chest, forming a large lump in my throat.{{TAG_01}}",
+  "jp": "胸の奥で、居心地の悪い感覚がくすぶり出す。\\p;",
+  "ru": "В глубине груди заворочалось неприятное, муторное ощущение.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 163
+ },
+ {
+  "id": "script_076:0164",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And the moment I realized it was there, I couldn’t ignore it.{{TAG_01}}",
+  "jp": "一度意識してしまったら、もう無視することはできなかった。\\p;",
+  "ru": "И стоило мне его осознать, как игнорировать его стало невозможно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 164
+ },
+ {
+  "id": "script_076:0165",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Unsure what exactly this feeling was, I was racked with confusion.{{TAG_01}}",
+  "jp": "この感情の正体がなんなのか分からず、僕は戸惑う。\\p;",
+  "ru": "Не понимая, что это за чувство, я растерялся.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 165
+ },
+ {
+  "id": "script_076:0166",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“I can’t believe myself... Your life is at stake, and I...”{{TAG_01}}",
+  "jp": "〔優愛〕「ひどいですよね。西條くんの命がかかってるのに……」\\p;",
+  "ru": "〔Юа〕«Как же это ужасно с моей стороны... Ведь на кону твоя жизнь, а я...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 166
+ },
+ {
+  "id": "script_076:0167",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“How could I... think something like that...? <i_block>Why</i_block> did I...?”{{TAG_01}}",
+  "jp": "〔優愛〕「わたしは、どうしてあんなこと、思っちゃったんでしょう……」\\p;",
+  "ru": "〔Юа〕«Как я могла... подумать такое...? <i_block>Почему</i_block> я...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 167
+ },
+ {
+  "id": "script_076:0168",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...”{{TAG_01}}",
+  "jp": "〔拓巳〕「…………」\\p;",
+  "ru": "〔Такуми〕«...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 168
+ },
+ {
+  "id": "script_076:0169",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "After those words left her lips, I decided it was my turn this time.{{TAG_01}}",
+  "jp": "もう一度、今度は僕の方から。\\p;",
+  "ru": "После её слов я решил, что теперь очередь моя.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 169
+ },
+ {
+  "id": "script_076:0170",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Following her example from before, I took Yua’s hands in mine.{{TAG_01}}",
+  "jp": "優愛の手を、握ってあげた。\\p;",
+  "ru": "Как и она до этого, я взял Юа за руки.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 170
+ },
+ {
+  "id": "script_076:0171",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was an act not only designed to help her calm down, but to keep me from losing my own composure.{{TAG_01}}",
+  "jp": "その行為は、優愛を落ち着かせるためであると同時に、僕自身が平静を保つためでもあった。\\p;",
+  "ru": "Это успокаивало её — и одновременно помогало мне самому сохранить самообладание.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 171
+ },
+ {
+  "id": "script_076:0172",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her hands were much warmer than they had been before.{{TAG_01}}",
+  "jp": "優愛の手は、さっきと比べれば、じゅうぶん温かくなっていて。\\p;",
+  "ru": "Её руки были куда теплее, чем прежде.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 172
+ },
+ {
+  "id": "script_076:0173",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "Yua",
+  "speaker_jp": "優愛",
+  "en": "〔Yua〕“Nishijou-kun...”{{TAG_01}}",
+  "jp": "〔優愛〕「西條くん……」\\p;",
+  "ru": "〔Юа〕«Нисидзё-кун...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 173
+ },
+ {
+  "id": "script_076:0174",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Our eyes met.{{TAG_01}}",
+  "jp": "僕らは見つめ合い。\\p;",
+  "ru": "Наши взгляды встретились.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 174
+ },
+ {
+  "id": "script_076:0175",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And then, without either of us making the first move, the two of us kissed.{{TAG_01}}",
+  "jp": "どちらからともなく、キスを交わした。\\p;",
+  "ru": "И тогда, без того чтобы кто-то начал первым, мы поцеловались.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 175
+ },
+ {
+  "id": "script_076:0176",
+  "file": "CHLCC_YU05A.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Reminded of the park, I realized her lips felt even warmer than the first time I’d felt them.{{TAG_01}}",
+  "jp": "公園で交わしたときよりも、優愛の唇の温度は高かった。\\p;",
+  "ru": "Вспомнив парк, я понял: её губы теперь были теплее, чем в первый раз.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 176
+ }
+]

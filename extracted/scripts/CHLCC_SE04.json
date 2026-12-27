@@ -1,0 +1,4723 @@
+[
+ {
+  "id": "script_065:0000",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "By the time we’d dropped Kozupii and Ayase off at their respective houses, it was already late into the night.{{TAG_01}}",
+  "jp": "こずぴぃとあやせをそれぞれの家に送り届けたときには、すでに夜も深くなっていた。\\p;",
+  "ru": "Когда мы развезли Кодзупи и Аясэ по домам, ночь уже стояла глубокая.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 0
+ },
+ {
+  "id": "script_065:0001",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ever since the fight, Sena hadn’t said a single word; even when Kozupii had tried to talk to her, she’d stayed a woman of few words.{{TAG_01}}",
+  "jp": "セナはさっきの戦い以来、すっかり寡黙になってしまって、こずぴぃが話しかけても返事を一言返すぐらいしかしなくなっていた。\\p;",
+  "ru": "Сэна с той самой драки совсем замолчала; даже когда Кодзупи пыталась с ней заговорить, отвечала одним словом.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 1
+ },
+ {
+  "id": "script_065:0002",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She must’ve still been pretty upset about not being able to kill Seira.{{TAG_01}}",
+  "jp": "きっと、星来を殺せなかったことがかなり悔しいんだろうな……。\\p;",
+  "ru": "Наверное, она всё ещё сильно злилась, что не смогла убить Сэйру.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 2
+ },
+ {
+  "id": "script_065:0003",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And it wasn’t like I could blame her—she’d finally gotten the chance to do it after searching for so long, only for it to have immediately fallen through.{{TAG_01}}",
+  "jp": "あれだけ探し回っても見つけられず、ようやく得たチャンスだっただけに、その悔しさはなおさらなんだろう。\\p;",
+  "ru": "И винить её было нельзя — она так долго искала, наконец получила шанс, и тот сразу сорвался.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 3
+ },
+ {
+  "id": "script_065:0004",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Honestly, it made me pretty happy she’d been willing to go so far just to help me—so much so that I genuinely wanted to burst into tears and thank her right then and there.{{TAG_01}}",
+  "jp": "正直、僕を助けるためにそこまで必死になってくれるのはありがたかったし、泣いて感謝したいぐらいだった。\\p;",
+  "ru": "Честно говоря, я был рад, что она готова была так далеко зайти ради меня — настолько, что хотелось разрыдаться и тут же её отблагодарить.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 4
+ },
+ {
+  "id": "script_065:0005",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So the fact that she was feeling so awful about it... It was pretty hard to watch.{{TAG_01}}",
+  "jp": "だからこそ、あまり気を揉んでほしくないというか……。\\p;",
+  "ru": "Так что смотреть на то, как она из-за этого себя терзает... было тяжело.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 5
+ },
+ {
+  "id": "script_065:0006",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“It’s not like it’s over. We’ll get another chance.”{{TAG_01}}",
+  "jp": "〔拓巳〕「次のチャンスが、きっとあるよ」\\p;",
+  "ru": "〔Такуми〕«Всё ещё не кончено. Шанс обязательно будет».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 6
+ },
+ {
+  "id": "script_065:0007",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“So let’s, uh... g-get our minds off of it.”{{TAG_01}}",
+  "jp": "〔拓巳〕「だからその、気持ちを、ええと、き、切り替えていこう」\\p;",
+  "ru": "〔Такуми〕«Так что давай, э-э... п-переключимся».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 7
+ },
+ {
+  "id": "script_065:0008",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "In the end, that was all I could say.{{TAG_01}}",
+  "jp": "結局、僕に言えるのはこの程度だった。\\p;",
+  "ru": "В итоге только это я и смог сказать.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 8
+ },
+ {
+  "id": "script_065:0009",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Having lost my powers, I was nothing but a liability. I couldn’t actually <i_block>do</i_block> anything.{{TAG_01}}",
+  "jp": "\\c:$W(45);ギガロマニアックス\\c:0;としての力を失った僕は、なにもできない足手まとい。\\p;",
+  "ru": "Потеряв силы, я был просто обузой. Я ничего не мог <i_block>сделать</i_block>.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 9
+ },
+ {
+  "id": "script_065:0010",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So no matter what I said, my words would end up being hollow.{{TAG_01}}",
+  "jp": "そんな僕がなにを言ったところで、その言葉は薄っぺらいものになってしまう。\\p;",
+  "ru": "Так что что бы я ни сказал, слова получались пустыми.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 10
+ },
+ {
+  "id": "script_065:0011",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And it wasn’t like I’d managed to actually excise the {{TAG_01}}otaku{{TAG_02}} side of myself either, so there really was nothing I could’ve said right then that would’ve resonated with Sena.{{TAG_03}}",
+  "jp": "そもそも、\\c:$W(45);脱オタ\\c:0;もできてない僕が、今のセナの心に響くようなセリフを吐けるわけがないんだ。\\p;",
+  "ru": "Да и {{TAG_01}}отаку{{TAG_02}} из себя я так и не вытравил — так что ничего, что отозвалось бы в сердце Сэны сейчас, я сказать не мог.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 11
+ },
+ {
+  "id": "script_065:0012",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...”{{TAG_01}}",
+  "jp": "〔セナ〕「…………」\\p;",
+  "ru": "〔Сэна〕«……»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 12
+ },
+ {
+  "id": "script_065:0013",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“O-Okay, I’m just... gonna head back home now...”{{TAG_01}}",
+  "jp": "〔拓巳〕「じゃ、じゃあ、僕も……家に、戻るよ」\\p;",
+  "ru": "〔Такуми〕«Л-ладно, я просто... пойду домой...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 13
+ },
+ {
+  "id": "script_065:0014",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Since Sena had refused to break the silence, I’d been forced to.{{TAG_01}}",
+  "jp": "セナが黙して語ろうとしないので、そう切り出すしかなかった。\\p;",
+  "ru": "Раз Сэна молчала и нарушать тишину не собиралась, пришлось мне.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 14
+ },
+ {
+  "id": "script_065:0015",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "After that, I went to start heading home...{{TAG_01}}",
+  "jp": "ひとりで歩き出そうとして――\\p;",
+  "ru": "После этого я собрался идти домой...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 15
+ },
+ {
+  "id": "script_065:0016",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Wait...”{{TAG_01}}",
+  "jp": "〔セナ〕「待ってくれ……」\\p;",
+  "ru": "〔Сэна〕«Подожди...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 16
+ },
+ {
+  "id": "script_065:0017",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...only for Sena to grab my hand.{{TAG_01}}",
+  "jp": "セナが、僕の手をつかんだ。\\p;",
+  "ru": "...но Сэна схватила меня за руку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 17
+ },
+ {
+  "id": "script_065:0018",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Could you... come by my place again?”{{TAG_01}}",
+  "jp": "〔セナ〕「……家に、寄っていかないか？」\\p;",
+  "ru": "〔Сэна〕«...Зайдёшь ко мне ещё раз?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 18
+ },
+ {
+  "id": "script_065:0019",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Wha...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「え……」\\p;",
+  "ru": "〔Такуми〕«А...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 19
+ },
+ {
+  "id": "script_065:0020",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "W-Was this a flag?{{TAG_01}}",
+  "jp": "な、なにそれフラグ？\\p;",
+  "ru": "Э-это что, флаг?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 20
+ },
+ {
+  "id": "script_065:0021",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There was no way.{{TAG_01}}",
+  "jp": "そんなわけないよな。\\p;",
+  "ru": "Да не может быть.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 21
+ },
+ {
+  "id": "script_065:0022",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With air this heavy, no one could’ve convinced me there was a potential kiss scene on the way here.{{TAG_01}}",
+  "jp": "こんな重苦しい状況で、チュッチュできるイベントが待っているとは思えない。\\p;",
+  "ru": "В такой тяжёлой атмосфере не верилось, что впереди ждёт событие с чмок-чмок.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 22
+ },
+ {
+  "id": "script_065:0023",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...”{{TAG_01}}",
+  "jp": "〔セナ〕「…………」\\p;",
+  "ru": "〔Сэна〕«……»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 23
+ },
+ {
+  "id": "script_065:0024",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But when I saw her face... I just couldn’t bring myself to say no.{{TAG_01}}",
+  "jp": "だけど、セナのこんな顔を見たら、イヤだとは言えなかった。\\p;",
+  "ru": "Но глядя на её лицо... я не смог сказать «нет».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 24
+ },
+ {
+  "id": "script_065:0025",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She looked so depressed...{{TAG_01}}",
+  "jp": "だって、まるで落ち込んでいるかのように見えたから。\\p;",
+  "ru": "Она выглядела такой подавленной...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 25
+ },
+ {
+  "id": "script_065:0026",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And even if that was just because I’d deluded that face into existence, that didn’t mean I was immune to it; I wasn’t jaded enough to ignore a 3D girl in pain like that.{{TAG_01}}",
+  "jp": "その感情が、僕の妄想により操作されたものだったとしても、放っておけるほど僕は三次元女子のそういう態度に免疫があるわけじゃなかった。\\p;",
+  "ru": "И даже если это лицо было плодом моих фантазий, это не значит, что я к такому невосприимчив; я не настолько циничен, чтобы игнорировать страдания трёхмерной девушки.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 26
+ },
+ {
+  "id": "script_065:0027",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I actually... cleaned my bedroom this time...”{{TAG_01}}",
+  "jp": "〔セナ〕「寝室は、ちゃんと、片付けたんだぞ」\\p;",
+  "ru": "〔Сэна〕«Я на этот раз... прибралась в спальне...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 27
+ },
+ {
+  "id": "script_065:0028",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Huh?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「へ……！？」\\p;",
+  "ru": "〔Такуми〕«А?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 28
+ },
+ {
+  "id": "script_065:0029",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her mumbling that as soon as we’d arrived at her apartment nearly made my eyes pop out of my head.{{TAG_01}}",
+  "jp": "家に上がるなりセナがそうつぶやいたので、目ん玉が飛び出そうになった。\\p;",
+  "ru": "Едва мы вошли, как Сэна это пробормотала, и у меня глаза на лоб полезли.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 29
+ },
+ {
+  "id": "script_065:0030",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Like, wasn’t that basically her saying I had an open invitation to go into her room? Or at the very least that she didn’t have a problem with it if I did?{{TAG_01}}",
+  "jp": "だって、それってつまり、“僕が寝室に入っても問題ない”というメッセージじゃないか？\\p;",
+  "ru": "То есть это же фактически приглашение зайти к ней в комнату? Или как минимум она не против?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 30
+ },
+ {
+  "id": "script_065:0031",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As for what we’d do once we got into the bedroom...{{TAG_01}}",
+  "jp": "寝室に入ってすることと言えば――\\p;",
+  "ru": "А что мы будем делать, когда зайдём в спальню...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 31
+ },
+ {
+  "id": "script_065:0032",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...*gulp*.{{TAG_01}}",
+  "jp": "……ゴクリ。\\p;",
+  "ru": "...*сглотнул*.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 32
+ },
+ {
+  "id": "script_065:0033",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I... don’t want you to think less of me anymore...”{{TAG_01}}",
+  "jp": "〔セナ〕「もう、軽蔑されたくなかったからな……」\\p;",
+  "ru": "〔Сэна〕«Я... больше не хочу, чтобы ты меня презирал...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 33
+ },
+ {
+  "id": "script_065:0034",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So she’d cleaned her messy-ass room on her own time without saying a word to me about it until now.{{TAG_01}}",
+  "jp": "それで、あの散らかっていた部屋をひとりで黙々と片付けたのか。\\p;",
+  "ru": "Значит, она сама, молча, прибралась в той захламлённой комнате.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 34
+ },
+ {
+  "id": "script_065:0035",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As I imagined her doing just that inside my head... a wave of inner peace drifted down upon me. All was right with the world.{{TAG_01}}",
+  "jp": "その姿を想像して、和やかな気持ちになった。\\p;",
+  "ru": "Представив себе это, я проникся умиротворением. Всё в мире было хорошо.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 35
+ },
+ {
+  "id": "script_065:0036",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "At the same time, though, the fact that my head had immediately gone in a vulgar direction like that made me feel incredibly depressed.{{TAG_01}}",
+  "jp": "一方で、すぐにエロに直結させる自分の思考回路に、鬱になった。\\p;",
+  "ru": "В то же время то, что мои мысли сразу свернули в пошлое русло, ввергло меня в уныние.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 36
+ },
+ {
+  "id": "script_065:0037",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I-I don’t think less of you...”{{TAG_01}}",
+  "jp": "〔拓巳〕「べ、別に、軽蔑なんて、してないよ」\\p;",
+  "ru": "〔Такуми〕«Я-я вовсе не презираю тебя...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 37
+ },
+ {
+  "id": "script_065:0038",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I told you that before, didn’t I?”{{TAG_01}}",
+  "jp": "〔拓巳〕「前も、そう言っただろ」\\p;",
+  "ru": "〔Такуми〕«Я же говорил раньше, да?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 38
+ },
+ {
+  "id": "script_065:0039",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Hell, if anything, I wanted to thank her. If she wasn’t such a slob, I would’ve never had the opportunity to see the mythical drop that was her used underwear... I could’ve thanked her for hours and hours for presenting me with such a gift.{{TAG_01}}",
+  "jp": "むしろ、脱ぎ捨てた下着という、貴重なドロップアイテムをこの目で拝めたんだから、セナには感謝したい。小一時間、感謝したい。\\p;",
+  "ru": "Да я, скорее, хотел её поблагодарить. Не будь она такой неряхой, я бы никогда не увидел легендарный дроп — её сброшенное бельё... Я мог бы благодарить её часами за такой подарок.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 39
+ },
+ {
+  "id": "script_065:0040",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Really?”{{TAG_01}}",
+  "jp": "〔セナ〕「本当か？」\\p;",
+  "ru": "〔Сэна〕«Правда?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 40
+ },
+ {
+  "id": "script_065:0041",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I nodded. Sena breathed a small sigh of relief.{{TAG_01}}",
+  "jp": "うなずくと、セナは少しホッとしたように息をついた。\\p;",
+  "ru": "Я кивнул. Сэна с облегчением тихонько выдохнула.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 41
+ },
+ {
+  "id": "script_065:0042",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Well, then let’s just pretend I did it because I wanted to.”{{TAG_01}}",
+  "jp": "〔セナ〕「だったら、自己満足で片付けたことにしておく」\\p;",
+  "ru": "〔Сэна〕«Ладно, тогда будем считать, что я сделала это ради своего удовольствия».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 42
+ },
+ {
+  "id": "script_065:0043",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Guiding me into the living room, Sena then walked into the kitchen.{{TAG_01}}",
+  "jp": "僕を居間に通したセナは、キッチンに入っていった。\\p;",
+  "ru": "Пропустив меня в гостиную, Сэна ушла на кухню.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 43
+ },
+ {
+  "id": "script_065:0044",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“You want a {{TAG_01}}Crunchy-kun{{TAG_02}}?”{{TAG_03}}",
+  "jp": "〔セナ〕「\\c:$W(45);ガルガリ君\\c:0;、食べるか？」\\p;",
+  "ru": "〔Сэна〕«Хочешь {{TAG_01}}Гаригари-куна{{TAG_02}}?»{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 44
+ },
+ {
+  "id": "script_065:0045",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She asked me that mid–opening her freezer.{{TAG_01}}",
+  "jp": "冷凍庫を開けながら、そう聞いてくる。\\p;",
+  "ru": "Спросила она, открывая морозилку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 45
+ },
+ {
+  "id": "script_065:0046",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Whoa... The whole thing was packed to the brim with {{TAG_01}}Crunchy-kuns{{TAG_02}}...{{TAG_03}}",
+  "jp": "というか、冷凍庫には\\c:$W(45);ガルガリ君\\c:0;がびっしりと詰められているわけだが。\\p;",
+  "ru": "Да там… вся морозилка была под завязку забита {{TAG_01}}Гаригари-кунами{{TAG_02}}…{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 46
+ },
+ {
+  "id": "script_065:0047",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "This girl was a full-on hoarder...{{TAG_01}}",
+  "jp": "買い溜めしすぎだろ……。\\p;",
+  "ru": "Эта девушка — настоящий хомяк…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 47
+ },
+ {
+  "id": "script_065:0048",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“If you have Cola flavor, then su—”{{TAG_01}}{{TAG_02}}{{TAG_03}}",
+  "jp": "〔拓巳〕「コーラ味があるなら、もら――」\\a:0;",
+  "ru": "〔Такуми〕«Если есть со вкусом колы, то я возьму…»{{TAG_01}}{{TAG_02}}{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\a:0;",
+   "{{TAG_02}}": "\\n;",
+   "{{TAG_03}}": "\\n;"
+  },
+  "line": 48
+ },
+ {
+  "id": "script_065:0049",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕<i_block>“No.”</i_block>{{TAG_01}}",
+  "jp": "〔セナ〕「ない」\\p;",
+  "ru": "〔Сэна〕<i_block>«Нет».</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 49
+ },
+ {
+  "id": "script_065:0050",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She’d just insta-ganked me!{{TAG_01}}",
+  "jp": "即答か！　というか全部ソーダ味ですかそうですか。\\p;",
+  "ru": "Мгновенный ответ! И вообще, тут что, всё со вкусом газировки?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 50
+ },
+ {
+  "id": "script_065:0051",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "How did she not get sick of it?{{TAG_01}}",
+  "jp": "よく飽きないな……。\\p;",
+  "ru": "Как ей это ещё не надоело…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 51
+ },
+ {
+  "id": "script_065:0052",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I’m good, then...”{{TAG_01}}",
+  "jp": "〔拓巳〕「じゃあ、いらない……」\\p;",
+  "ru": "〔Такуми〕«Тогда не надо…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 52
+ },
+ {
+  "id": "script_065:0053",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“All right.”{{TAG_01}}",
+  "jp": "〔セナ〕「そうか」\\p;",
+  "ru": "〔Сэна〕«Ясно».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 53
+ },
+ {
+  "id": "script_065:0054",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With that, Sena came out of the kitchen empty-handed; she hadn’t even grabbed a {{TAG_01}}Crunchy-kun{{TAG_02}} for herself.{{TAG_03}}",
+  "jp": "セナは自分の分の\\c:$W(45);ガルガリ君\\c:0;を持ってくることもなく、手ぶらでキッチンから出てきた。\\p;",
+  "ru": "С этими словами Сэна вышла из кухни с пустыми руками — даже {{TAG_01}}Гаригари-куна{{TAG_02}} себе не взяла.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 54
+ },
+ {
+  "id": "script_065:0055",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Why even bother, then?!{{TAG_01}}",
+  "jp": "食べないのかよ。\\p;",
+  "ru": "Так ты что, есть не будешь?!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 55
+ },
+ {
+  "id": "script_065:0056",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She then went over and opened the window, allowing the cool night breeze to blow into the room.{{TAG_01}}",
+  "jp": "セナが窓を開けると、涼やかな夜風が部屋に入り込んできた。\\p;",
+  "ru": "Затем она подошла и открыла окно, и в комнату ворвался прохладный ночной ветер.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 56
+ },
+ {
+  "id": "script_065:0057",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The curtains rustled in its wake.{{TAG_01}}",
+  "jp": "カーテンが揺れる。\\p;",
+  "ru": "Занавески колыхнулись.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 57
+ },
+ {
+  "id": "script_065:0058",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "After that, the two of us kind of just sat down on the floor without saying a word.{{TAG_01}}",
+  "jp": "なんとなく、ふたりとも無言で、床に腰を落ち着けた。\\p;",
+  "ru": "После этого мы оба молча опустились на пол.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 58
+ },
+ {
+  "id": "script_065:0059",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The sofa was made for two people, so if the both of us sat on it, we would’ve been way too close together; we must’ve both realized that and opted for the less awkward choice instead.{{TAG_01}}",
+  "jp": "ソファに座らなかったのは、それがふたりがけで、もし腰掛けたら並んで密着しそうになるからだ。\\p;",
+  "ru": "Диван был двухместный, так что сиди мы на нём — оказались бы слишком близко друг к другу; мы оба это поняли и выбрали вариант менее неловкий.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 59
+ },
+ {
+  "id": "script_065:0060",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Nishijou... I’m sorry.”{{TAG_01}}",
+  "jp": "〔セナ〕「済まなかった、西條……」\\p;",
+  "ru": "〔Сэна〕«Прости, Нисидзё…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 60
+ },
+ {
+  "id": "script_065:0061",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her sudden apology caught me off guard.{{TAG_01}}",
+  "jp": "いきなり謝られたので、困惑してしまった。\\p;",
+  "ru": "Её внезапные извинения застали меня врасплох.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 61
+ },
+ {
+  "id": "script_065:0062",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“F-For what?”{{TAG_01}}",
+  "jp": "〔拓巳〕「な、なにが？」\\p;",
+  "ru": "〔Такуми〕«З-за что?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 62
+ },
+ {
+  "id": "script_065:0063",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I let Seira get away.”{{TAG_01}}",
+  "jp": "〔セナ〕「星来を、逃がしてしまった」\\p;",
+  "ru": "〔Сэна〕«Я упустила Сэйру».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 63
+ },
+ {
+  "id": "script_065:0064",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You’re still upset about that?”{{TAG_01}}",
+  "jp": "〔拓巳〕「まだ、気にしてるの？」\\p;",
+  "ru": "〔Такуми〕«Ты всё ещё из-за этого переживаешь?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 64
+ },
+ {
+  "id": "script_065:0065",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Of course I am...”{{TAG_01}}",
+  "jp": "〔セナ〕「するさ」\\p;",
+  "ru": "〔Сэна〕«Конечно».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 65
+ },
+ {
+  "id": "script_065:0066",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Even now, I’m doing everything I can to resist the urge to tear my <i_block>fucking</i_block> <i_block>skin</i_block> off...”{{TAG_01}}",
+  "jp": "〔セナ〕「今も、悔しさで胸を掻きむしりたい衝動に、必死で耐えてるところだ……」\\p;",
+  "ru": "〔Сэна〕«Я и сейчас изо всех сил сдерживаю желание разодрать себе <i_block>к чёрту</i_block> <i_block>кожу</i_block>…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 66
+ },
+ {
+  "id": "script_065:0067",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena gritted her teeth in so, so much frustration.{{TAG_01}}",
+  "jp": "セナはギリリと歯噛みした。\\p;",
+  "ru": "Сэна стиснула зубы от досады.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 67
+ },
+ {
+  "id": "script_065:0068",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She clenched her fists tightly atop of her knees.{{TAG_01}}",
+  "jp": "膝の上に置いた拳を、きつく握りしめている。\\p;",
+  "ru": "Она крепко сжала кулаки, лежавшие на коленях.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 68
+ },
+ {
+  "id": "script_065:0069",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I couldn’t do anything...”{{TAG_01}}",
+  "jp": "〔セナ〕「なにもできなかった」\\p;",
+  "ru": "〔Сэна〕«Я ничего не смогла сделать…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 69
+ },
+ {
+  "id": "script_065:0070",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I talked all that big talk before... but...”{{TAG_01}}",
+  "jp": "〔セナ〕「さんざん、偉そうなことを言ったくせに」\\p;",
+  "ru": "〔Сэна〕«Я столько говорила, строя из себя важную… а…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 70
+ },
+ {
+  "id": "script_065:0071",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Whenever it actually matters... I can’t do anything...”{{TAG_01}}",
+  "jp": "〔セナ〕「なんで私は、いつもこうなんだろう」\\p;",
+  "ru": "〔Сэна〕«Когда доходит до дела… я опять ничего не могу…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 71
+ },
+ {
+  "id": "script_065:0072",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Why am I like this...? I’m supposed to be strong and capable, but... I’m useless...”{{TAG_01}}",
+  "jp": "〔セナ〕「肝心なときに、なにもできない」\\p;",
+  "ru": "〔Сэна〕«Почему я такая…? Я должна быть сильной, а на деле… бесполезна…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 72
+ },
+ {
+  "id": "script_065:0073",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Why am I so weak...?”{{TAG_01}}",
+  "jp": "〔セナ〕「こんなにも、弱い……」\\p;",
+  "ru": "〔Сэна〕«Почему я такая слабая…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 73
+ },
+ {
+  "id": "script_065:0074",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Weak? <i_block>You</i_block>?”{{TAG_01}}",
+  "jp": "〔拓巳〕「弱い？　セナが？」\\p;",
+  "ru": "〔Такуми〕«Слабая? <i_block>Ты</i_block>?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 74
+ },
+ {
+  "id": "script_065:0075",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Sena, you’re one of the strongest people I know.”{{TAG_01}}",
+  "jp": "〔拓巳〕「僕には、すごく強く見えるけど」\\p;",
+  "ru": "〔Такуми〕«Сэна, ты один из самых сильных людей, которых я знаю».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 75
+ },
+ {
+  "id": "script_065:0076",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“You have no idea what you’re talking about.”{{TAG_01}}",
+  "jp": "〔セナ〕「お前の目は、節穴だな……」\\p;",
+  "ru": "〔Сэна〕«Ты ни хрена не понимаешь».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 76
+ },
+ {
+  "id": "script_065:0077",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I’ve become so weak, and I hate myself for it.”{{TAG_01}}",
+  "jp": "〔セナ〕「自分で、イヤになるくらいだ」\\p;",
+  "ru": "〔Сэна〕«Я стала такой слабой, что сама себе противна».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 77
+ },
+ {
+  "id": "script_065:0078",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I wish I could just kill this weak version of myself and come back as someone stronger.”{{TAG_01}}",
+  "jp": "〔セナ〕「弱い自分を殺して、生まれ変わりたいよ」\\p;",
+  "ru": "〔Сэна〕«Хочу убить себя нынешнюю и переродиться сильной».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 78
+ },
+ {
+  "id": "script_065:0079",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“You saw the fight from earlier.”{{TAG_01}}",
+  "jp": "〔セナ〕「さっきの戦いを見て、分かっただろ……」\\p;",
+  "ru": "〔Сэна〕«Ты же видел тот бой, сам понимаешь…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 79
+ },
+ {
+  "id": "script_065:0080",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“The plan I carried out? Sakihata and I came up with it.”{{TAG_01}}",
+  "jp": "〔セナ〕「あの作戦は、咲畑と、事前に相談していたんだ」\\p;",
+  "ru": "〔Сэна〕«Тот план? Мы с Сакихатой обсудили его заранее.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 80
+ },
+ {
+  "id": "script_065:0081",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What, the thing where she’d tried to take over Seira?{{TAG_01}}",
+  "jp": "作戦……って言うと、星来の人格を乗っ取ろうとした、アレか。\\p;",
+  "ru": "План... то есть то, как она пыталась захватить личность Сэйры?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 81
+ },
+ {
+  "id": "script_065:0082",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“The goal was to start a delusion synchro with Seira...”{{TAG_01}}",
+  "jp": "〔セナ〕「星来と妄想シンクロをする」\\p;",
+  "ru": "〔Сэна〕«Целью было запустить синхронизацию иллюзий с Сэйрой...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 82
+ },
+ {
+  "id": "script_065:0083",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...and, using that, rewrite her personhood altogether.”{{TAG_01}}",
+  "jp": "〔セナ〕「それで、私が人格を上書きしてしまえば」\\p;",
+  "ru": "〔Сэна〕«...и, сделав это, переписать её личность целиком.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 83
+ },
+ {
+  "id": "script_065:0084",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“With that method, she would functionally be killed. That was the gist of it.”{{TAG_01}}",
+  "jp": "〔セナ〕「それは、星来を殺したことになる。そういう筋書きだった」\\p;",
+  "ru": "〔Сэна〕«По сути, это стало бы убийством Сэйры. Вот какой был сценарий.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 84
+ },
+ {
+  "id": "script_065:0085",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“We were using the way you fought at Shinsen Station after the {{TAG_01}}Third Melt{{TAG_02}} hit as reference.”{{TAG_03}}",
+  "jp": "〔セナ〕「お前が、\\c:$W(45);サードメルト\\c:0;の後、神泉駅で見せたあの戦い方を、参考にしたんだ」\\p;",
+  "ru": "〔Сэна〕«Мы взяли за основу то, как ты после {{TAG_01}}Третьего расплава{{TAG_02}} дрался на станции Синсэн.{{TAG_03}}»",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 85
+ },
+ {
+  "id": "script_065:0086",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d had a hunch.{{TAG_01}}",
+  "jp": "やっぱり、そうだったんだ。\\p;",
+  "ru": "Так я и думал.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 86
+ },
+ {
+  "id": "script_065:0087",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Then again, I couldn’t really remember how exactly I’d done that. I’d been in this daze, and I’d been desperate... and when I came back to myself, it was just like that.{{TAG_01}}",
+  "jp": "まあ、あれも実際どうやったか、今となってはよく覚えてないんだけど。とにかく夢中だったし、必死だった。気が付いたら、ああなってた。\\p;",
+  "ru": "Впрочем, как именно я это тогда сделал, уже толком не помню. Просто был как в угаре, отчаянно... а когда очнулся — уже так вышло.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 87
+ },
+ {
+  "id": "script_065:0088",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If someone asked me to do it again, I probably wouldn’t have been able to.{{TAG_01}}",
+  "jp": "もう一度やれと言われても、たぶんできないだろう。\\p;",
+  "ru": "Если бы мне велели повторить, я бы, наверное, не смог.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 88
+ },
+ {
+  "id": "script_065:0089",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“But... I couldn’t do it.”{{TAG_01}}",
+  "jp": "〔セナ〕「だが、私じゃ、無理だった」\\p;",
+  "ru": "〔Сэна〕«Но... у меня не вышло.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 89
+ },
+ {
+  "id": "script_065:0090",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Maybe... my delusions just aren’t strong enough...”{{TAG_01}}",
+  "jp": "〔セナ〕「私には、妄想力が足りないのかもしれない……」\\p;",
+  "ru": "〔Сэна〕«Может... мне просто не хватает силы иллюзий...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 90
+ },
+ {
+  "id": "script_065:0091",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I... I don’t think that’s something to be ashamed of.”{{TAG_01}}",
+  "jp": "〔拓巳〕「それは、別に、恥じることじゃないと思われ」\\p;",
+  "ru": "〔Такуми〕«Я... не думаю, что тут есть чего стыдиться.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 91
+ },
+ {
+  "id": "script_065:0092",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If your delusions were too strong, that just meant you were broken beyond repair, right?{{TAG_01}}",
+  "jp": "妄想力が強いっていうことは、それだけ心が壊れてるってことだし。\\p;",
+  "ru": "Сильные иллюзии — это ведь значит, что душа настолько сломана, да?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 92
+ },
+ {
+  "id": "script_065:0093",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ayase and Kozupii, for instance, had some <i_block>particularly</i_block> intense delusions, and their personalities were just shit-tier. Fuhihi.{{TAG_01}}",
+  "jp": "あやせとか、こずぴぃなんかは、妄想力が強そうだけど、明らかに人格破綻者だよね、ふひひ。\\p;",
+  "ru": "У Аясэ и Кодзупии, например, иллюзии <i_block>особенно</i_block> мощные, но личности у них — просто отстой. Фухихи.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 93
+ },
+ {
+  "id": "script_065:0094",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Hey!</i_block> <i_block>Which</i_block> <i_block>asshole</i_block> <i_block>out</i_block> <i_block>there</i_block> <i_block>just</i_block> <i_block>said,</i_block> <i_block>“Is</i_block> <i_block>this</i_block> <i_block>‘Pots</i_block> <i_block>Calling</i_block> <i_block>Kettles</i_block> <i_block>Black</i_block> <i_block>Anonymous’”?!</i_block> {{TAG_01}}<i_block>KYS</i_block>{{TAG_02}}<i_block>!</i_block> <i_block>Fuck</i_block> <i_block>off</i_block> <i_block>and</i_block> <i_block>die!</i_block>{{TAG_03}}",
+  "jp": "おい！　誰だよ今、“今日のお前が言うなスレはここですか”とか言ったヤツは！　\\c:$W(45);氏ね\\c:0;！\\p;",
+  "ru": "<i_block>Эй!</i_block> <i_block>Кто</i_block> <i_block>это</i_block> <i_block>сейчас</i_block> <i_block>ляпнул,</i_block> <i_block>«Тема</i_block> <i_block>про</i_block> <i_block>то,</i_block> <i_block>что</i_block> <i_block>сам</i_block> <i_block>сегодня</i_block> <i_block>не</i_block> <i_block>виноват,</i_block> <i_block>здесь</i_block> <i_block>лежит?»</i_block>{{TAG_01}}<i_block>Сдохни</i_block>{{TAG_02}}<i_block>!</i_block> <i_block>Да</i_block> <i_block>пошёл</i_block> <i_block>ты</i_block> <i_block>нахуй!</i_block>{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 94
+ },
+ {
+  "id": "script_065:0095",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Why am I... so weak...?”{{TAG_01}}",
+  "jp": "〔セナ〕「なんで、私は、こんなに弱いんだろう……」\\p;",
+  "ru": "〔Сэна〕«Почему... я такая слабая...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 95
+ },
+ {
+  "id": "script_065:0096",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Sena...”{{TAG_01}}",
+  "jp": "〔拓巳〕「セナ……」\\p;",
+  "ru": "〔Такуми〕«Сэна...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 96
+ },
+ {
+  "id": "script_065:0097",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "When I looked back over at her, I saw that she was hanging her head.{{TAG_01}}",
+  "jp": "気が付けば、セナはうなだれ、悔しそうに唇を噛みしめていた。\\p;",
+  "ru": "Я снова глянул на неё — она стояла, опустив голову.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 97
+ },
+ {
+  "id": "script_065:0098",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Tears were streaming down her face as she bit her lip in frustration.{{TAG_01}}",
+  "jp": "しかも、その目から、ポロポロと涙がこぼれ落ちている。\\p;",
+  "ru": "Из глаз её катились слёзы, а губы она закусила с досады.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 98
+ },
+ {
+  "id": "script_065:0099",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...It was the same as back then.{{TAG_01}}",
+  "jp": "……あのときと同じだ。\\p;",
+  "ru": "...Всё как тогда.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 99
+ },
+ {
+  "id": "script_065:0100",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Back in the collapsed Shinsen Station...{{TAG_01}}",
+  "jp": "崩壊した神泉駅。\\p;",
+  "ru": "Разрушенная станция Синсэн...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 100
+ },
+ {
+  "id": "script_065:0101",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...when she’d been sobbing over her father’s corpse.{{TAG_01}}",
+  "jp": "父親の亡骸を前にして、セナは泣きじゃくっていた。\\p;",
+  "ru": "...она рыдала над телом отца.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 101
+ },
+ {
+  "id": "script_065:0102",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Maybe...{{TAG_01}}",
+  "jp": "もしかしたら――\\p;",
+  "ru": "Может быть...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 102
+ },
+ {
+  "id": "script_065:0103",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Maybe this was the <i_block>real</i_block> Sena.{{TAG_01}}",
+  "jp": "これが、ホントのセナなのかもしれない。\\p;",
+  "ru": "Может, это и есть <i_block>настоящая</i_block> Сэна.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 103
+ },
+ {
+  "id": "script_065:0104",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I can’t even protect... the things I want more than anything to protect...”{{TAG_01}}",
+  "jp": "〔セナ〕「守りたいものも、ろくに、守れない……」\\p;",
+  "ru": "〔Сэна〕«Я даже защитить не могу... то, что больше всего хочу защитить...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 104
+ },
+ {
+  "id": "script_065:0105",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I can’t do anything... I fail at everything I do...”{{TAG_01}}",
+  "jp": "〔セナ〕「中途半端な力しか、ない……」\\p;",
+  "ru": "〔Сэна〕«У меня только жалкое подобие силы...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 105
+ },
+ {
+  "id": "script_065:0106",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I called you a liability...? Well, look at me...!”{{TAG_01}}",
+  "jp": "〔セナ〕「お前を足手まといだなんて言う資格は、私にはないんだ……」\\p;",
+  "ru": "〔Сэна〕«Я назвала тебя обузой...? Да посмотри на меня...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 106
+ },
+ {
+  "id": "script_065:0107",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“It was the same... when Dad died...”{{TAG_01}}",
+  "jp": "〔セナ〕「父さんが……死んだときも、そうだった……」\\p;",
+  "ru": "〔Сэна〕«Всё было так же... когда папа умер...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 107
+ },
+ {
+  "id": "script_065:0108",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I was just pretending to be strong...”{{TAG_01}}",
+  "jp": "〔セナ〕「私が強がったせいで――」\\p;",
+  "ru": "〔Сэна〕«Я просто храбрилась...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 108
+ },
+ {
+  "id": "script_065:0109",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“And because of that—because of how weak I was...”{{TAG_01}}",
+  "jp": "〔セナ〕「私が、弱かったせいで――」\\p;",
+  "ru": "〔Сэна〕«И из-за этого — из-за того, что я была слабой...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 109
+ },
+ {
+  "id": "script_065:0110",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“My dad died... protecting me...!”{{TAG_01}}",
+  "jp": "〔セナ〕「そんな私をかばって、父さんは、死んだ……」\\p;",
+  "ru": "〔Сэна〕«Папа умер... защищая меня...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 110
+ },
+ {
+  "id": "script_065:0111",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“In the end... I didn’t protect anyone...! Someone else just protected me...!”{{TAG_01}}",
+  "jp": "〔セナ〕「結局、私は、誰かに守られていただけなんだ……」\\p;",
+  "ru": "〔Сэна〕«В итоге... я никого не защитила...! Меня просто защищали другие...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 111
+ },
+ {
+  "id": "script_065:0112",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“And now all I can do is just sit here and cry about it...”{{TAG_01}}",
+  "jp": "〔セナ〕「こうして、泣き言を言ってるのも……」\\p;",
+  "ru": "〔Сэна〕«А теперь я только сижу и плачусь...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 112
+ },
+ {
+  "id": "script_065:0113",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“The only reason I’m even talking to you right now... is just because I want someone to comfort me...”{{TAG_01}}",
+  "jp": "〔セナ〕「お前に話すことで、慰めてほしいって、思ってるからで……」\\p;",
+  "ru": "〔Сэна〕«Я говорю с тобой сейчас... только потому, что хочу, чтобы меня пожалели...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 113
+ },
+ {
+  "id": "script_065:0114",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“This is who I am...! I’m useless... I’ve always <i_block>been</i_block> useless...!”{{TAG_01}}",
+  "jp": "〔セナ〕「本当に、私は、どうしようもない……」\\p;",
+  "ru": "〔Сэна〕«Вот такая я...! Никчёмная... Я всегда была <i_block>никчёмной</i_block>...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 114
+ },
+ {
+  "id": "script_065:0115",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“That’s enough, Sena.”{{TAG_01}}",
+  "jp": "〔拓巳〕「セナ、もういいよ」\\p;",
+  "ru": "〔Такуми〕«Хватит, Сэна.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 115
+ },
+ {
+  "id": "script_065:0116",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I couldn’t listen to this any longer.{{TAG_01}}",
+  "jp": "これ以上、聞いていられなかった。\\p;",
+  "ru": "Я больше не мог это слушать.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 116
+ },
+ {
+  "id": "script_065:0117",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Before I even realized what I was doing, I had wrapped my arms around her.{{TAG_01}}",
+  "jp": "だから、とっさに、セナを抱きしめていた。\\p;",
+  "ru": "Не успев сообразить, я уже обнимал её.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 117
+ },
+ {
+  "id": "script_065:0118",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The fact that I’d been able to do such a {{TAG_01}}normie{{TAG_02}} thing surprised even me.{{TAG_03}}",
+  "jp": "こんな\\c:$W(45);リア充\\c:0;的な行動を取れるなんて、自分でもびっくりだった。\\p;",
+  "ru": "То, что я способен на такой {{TAG_01}}нормисский{{TAG_02}} поступок, удивило даже меня.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 118
+ },
+ {
+  "id": "script_065:0119",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But I hadn’t been able to help myself. I hadn’t been able to keep sitting there listening to that.{{TAG_01}}",
+  "jp": "だけど、いてもたってもいられなかったんだ。\\p;",
+  "ru": "Но я ничего не мог с собой поделать. Не мог больше сидеть и слушать это.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 119
+ },
+ {
+  "id": "script_065:0120",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Wha— N-Nishijou, what’re you—?!”{{TAG_01}}",
+  "jp": "〔セナ〕「なっ……お、おい、西條……っ」\\p;",
+  "ru": "〔Сэна〕«Что— Н-Нисидзё, ты чего—?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 120
+ },
+ {
+  "id": "script_065:0121",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Just, here... I’ll... comfort you.”{{TAG_01}}",
+  "jp": "〔拓巳〕「だったら、僕は、君を、慰めるよ」\\p;",
+  "ru": "〔Такуми〕«Просто, вот... я... утешу тебя.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 121
+ },
+ {
+  "id": "script_065:0122",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...”{{TAG_01}}",
+  "jp": "〔セナ〕「…………」\\p;",
+  "ru": "〔Сэна〕«…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 122
+ },
+ {
+  "id": "script_065:0123",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I’ll do the best I can. I’ll do everything I can to comfort you. And for the record, I’m doing it because I want to.”{{TAG_01}}",
+  "jp": "〔拓巳〕「全力だ……。僕は、セナを慰めるのに、本気出す。そうしたいから」\\p;",
+  "ru": "〔Такуми〕«По полной... Я утешу тебя, Сэна, по-настоящему. Потому что сам этого хочу.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 123
+ },
+ {
+  "id": "script_065:0124",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I had no idea if what I was saying would actually comfort her.{{TAG_01}}",
+  "jp": "適切な慰めの言葉をかけられるかどうかは、分からないけど。\\p;",
+  "ru": "Хоть я и не знал, подходящие ли слова говорю.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 124
+ },
+ {
+  "id": "script_065:0125",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I had no idea if anything I was doing would actually help her heal.{{TAG_01}}",
+  "jp": "僕の慰めが、セナを癒せるのかどうか分からないけど。\\p;",
+  "ru": "Хоть я и не знал, исцелят ли мои утешения Сэну.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 125
+ },
+ {
+  "id": "script_065:0126",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Everything you’re doing now? As long as it’s what you wish for, I don’t think there’s anything wrong with it.”{{TAG_01}}",
+  "jp": "〔拓巳〕「セナは、それを望んだって、いいと思うし――」\\p;",
+  "ru": "〔Такуми〕«Сэна, я думаю, ты имеешь право желать этого, и—»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 126
+ },
+ {
+  "id": "script_065:0127",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You crying, admitting you’re weak... I think that’s... really endearing.”{{TAG_01}}",
+  "jp": "〔拓巳〕「自分を弱いと認めて泣くセナを、愛おしいって思う」\\p;",
+  "ru": "〔Такуми〕«Признав себя слабой и заплакав... ты мне от этого ещё дороже.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 127
+ },
+ {
+  "id": "script_065:0128",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena had been working so hard to achieve her goals that, now that she’d failed, she’d been doing nothing but crying tears of regret... and it had all been for my sake.{{TAG_01}}",
+  "jp": "僕のために、セナは、悔し涙を流すくらい頑張ってくれていたから。\\p;",
+  "ru": "Ведь Сэна так старалась ради меня, что теперь плакала слезами досады.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 128
+ },
+ {
+  "id": "script_065:0129",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“But... even though I might think that now...”{{TAG_01}}",
+  "jp": "〔拓巳〕「なのに、僕は――」\\p;",
+  "ru": "〔Такуми〕«И всё же, я—»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 129
+ },
+ {
+  "id": "script_065:0130",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d let a single idea from Erin lead me astray.{{TAG_01}}",
+  "jp": "エリンの言葉ひとつで、簡単に動揺して。\\p;",
+  "ru": "От одного слова Эрин я так легко заколебался.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 130
+ },
+ {
+  "id": "script_065:0131",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I just couldn’t bring myself to trust you before, Sena...”{{TAG_01}}",
+  "jp": "〔拓巳〕「セナを信じられなくなっちゃってたんだ……」\\p;",
+  "ru": "〔Такуми〕«Я просто перестал верить тебе, Сэна...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 131
+ },
+ {
+  "id": "script_065:0132",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I was led astray...”{{TAG_01}}",
+  "jp": "〔拓巳〕「揺らいじゃったんだ……」\\p;",
+  "ru": "〔Такуми〕«Я заколебался...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 132
+ },
+ {
+  "id": "script_065:0133",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I thought that you—the girl right here in front of me—were just a delusion I created.”{{TAG_01}}",
+  "jp": "〔拓巳〕「ここにいるセナが、僕の生んだ妄想なんじゃないかって」\\p;",
+  "ru": "〔Такуми〕«Мне казалось, что Сэна, стоящая здесь, — не просто моя выдумка.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 133
+ },
+ {
+  "id": "script_065:0134",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...”{{TAG_01}}",
+  "jp": "〔セナ〕「…………」\\p;",
+  "ru": "〔Сэна〕«…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 134
+ },
+ {
+  "id": "script_065:0135",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“But... whether you’re a delusion or not... doesn’t matter to me anymore.”{{TAG_01}}",
+  "jp": "〔拓巳〕「でも、セナが妄想だろうとなんだろうと、もう、関係ない」\\p;",
+  "ru": "〔Такуми〕«Но... выдумка ты или нет — мне уже всё равно.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 135
+ },
+ {
+  "id": "script_065:0136",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Nishijou...”{{TAG_01}}",
+  "jp": "〔セナ〕「西條……」\\p;",
+  "ru": "〔Сэна〕«Нисидзё...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 136
+ },
+ {
+  "id": "script_065:0137",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I had essentially been relying on Sena for so many things...{{TAG_01}}",
+  "jp": "僕はなんだかんだで、セナのことを頼りにしていた。\\p;",
+  "ru": "Я ведь так или иначе во многом полагался на Сэну.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 137
+ },
+ {
+  "id": "script_065:0138",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I had believed that, as long as I’d left it all to her, she would’ve taken care of everything. I’d believed that more than anything.{{TAG_01}}",
+  "jp": "セナならなんとかしてくれる。そんな確信があった。\\p;",
+  "ru": "Сэна уж как-нибудь справится. Такая была во мне уверенность.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 138
+ },
+ {
+  "id": "script_065:0139",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "At one point in my life, she had almost killed me... and yet, all I remembered was being captivated by the sight of her fighting, her hair fluttering in the wind.{{TAG_01}}",
+  "jp": "セナに殺されかけたこともあったけど、黒髪を翻して戦うセナの姿に、僕は魅せられていたんだと思う。\\p;",
+  "ru": "Сэна однажды чуть меня не убила, но я помню лишь, как был очарован её боем, развевающимися чёрными волосами.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 139
+ },
+ {
+  "id": "script_065:0140",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And that frail side of her she had just shown me... I couldn’t ignore that, either.{{TAG_01}}",
+  "jp": "そんなセナが見せた弱い姿を、放っておけなかった。\\p;",
+  "ru": "И ту слабость, которую она мне только что показала, я не мог оставить без внимания.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 140
+ },
+ {
+  "id": "script_065:0141",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She had been so ashamed of it... and yet, all it had done was increase my admiration for her.{{TAG_01}}",
+  "jp": "むしろ、愛おしさは増していた。\\p;",
+  "ru": "Наоборот, моя нежность к ней только росла.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 141
+ },
+ {
+  "id": "script_065:0142",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I released Sena from my embrace and looked her in the eyes. They were still wet with tears.{{TAG_01}}",
+  "jp": "抱きしめていたセナから身を離して、まだ涙で濡れているその顔をのぞき込む。\\p;",
+  "ru": "Я выпустил Сэну из объятий и заглянул в её всё ещё мокрое от слёз лицо.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 142
+ },
+ {
+  "id": "script_065:0143",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I... I love you, Sena.”{{TAG_01}}",
+  "jp": "〔拓巳〕「僕は、セナが、好きなんだ」\\p;",
+  "ru": "〔Такуми〕«Я... люблю тебя, Сэна.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 143
+ },
+ {
+  "id": "script_065:0144",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...!”{{TAG_01}}",
+  "jp": "〔セナ〕「……っ」\\p;",
+  "ru": "〔Сэна〕«…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 144
+ },
+ {
+  "id": "script_065:0145",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I can’t get over... how much I want to smooch you...”{{TAG_01}}",
+  "jp": "〔拓巳〕「セナと、チュッチュしたいって思うし」\\p;",
+  "ru": "〔Такуми〕«Не могу перестать... хотеть целоваться с тобой...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 145
+ },
+ {
+  "id": "script_065:0146",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Y-You want to <i_block>what</i_block>?!”{{TAG_01}}",
+  "jp": "〔セナ〕「ちゅ、ちゅっちゅ！？」\\p;",
+  "ru": "〔Сэна〕«Ч-чего ты хочешь <i_block>делать</i_block>?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 146
+ },
+ {
+  "id": "script_065:0147",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I want to be with you, Sena.”{{TAG_01}}",
+  "jp": "〔拓巳〕「セナと、一緒にいたいって思う」\\p;",
+  "ru": "〔Такуми〕«Я хочу быть с тобой, Сэна.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 147
+ },
+ {
+  "id": "script_065:0148",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I want to sit with you and talk for hours and hours.”{{TAG_01}}",
+  "jp": "〔拓巳〕「もっと、いろんなことを、話したいし」\\p;",
+  "ru": "〔Такуми〕«Хочу говорить с тобой о разном — часами напролёт.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 148
+ },
+ {
+  "id": "script_065:0149",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I want to eat {{TAG_01}}Crunchy-kun{{TAG_02}}s with you.”{{TAG_03}}",
+  "jp": "〔拓巳〕「\\c:$W(45);ガルガリ君\\c:0;を、ふたりで、食べたいって思う」\\p;",
+  "ru": "〔Такуми〕«Хочу есть {{TAG_01}}Хрусть-кун{{TAG_02}} вдвоём с тобой.»{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 149
+ },
+ {
+  "id": "script_065:0150",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I want to go on nice, long walks with you, wherever the world might take us.”{{TAG_01}}",
+  "jp": "〔拓巳〕「あちこち散歩もしたい」\\p;",
+  "ru": "〔Такуми〕«Хочу гулять с тобой где угодно.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 150
+ },
+ {
+  "id": "script_065:0151",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I want to walk to school with you.”{{TAG_01}}",
+  "jp": "〔拓巳〕「一緒に学校も行きたい」\\p;",
+  "ru": "〔Такуми〕«Хочу ходить с тобой в школу.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 151
+ },
+ {
+  "id": "script_065:0152",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I want to eat breakfast you made for me—though only three days a week, ’cause if I had it every day, I’d probably get sick of it. But still.”{{TAG_01}}",
+  "jp": "〔拓巳〕「セナの作ってくれた朝ごはんを、毎日だと、飽きそうだけど、週に３日は、食べたい」\\p;",
+  "ru": "〔Такуми〕«Хочу есть твой завтрак — хоть каждый день надоест, так что три раза в неделю.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 152
+ },
+ {
+  "id": "script_065:0153",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Only three days a week, huh...?”{{TAG_01}}",
+  "jp": "〔セナ〕「たったの３日か……」\\p;",
+  "ru": "〔Сэна〕«Всего три раза в неделю, значит...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 153
+ },
+ {
+  "id": "script_065:0154",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“But even more than all that, I want to stop being a liability in your eyes.”{{TAG_01}}",
+  "jp": "〔拓巳〕「なにより、セナの足手まといになりたくないって、思うんだ」\\p;",
+  "ru": "〔Такуми〕«Но больше всего я не хочу быть для тебя обузой.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 154
+ },
+ {
+  "id": "script_065:0155",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...”{{TAG_01}}",
+  "jp": "〔セナ〕「…………」\\p;",
+  "ru": "〔Сэна〕«…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 155
+ },
+ {
+  "id": "script_065:0156",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Sena?”{{TAG_01}}",
+  "jp": "〔拓巳〕「ねえ、セナ」\\p;",
+  "ru": "〔Такуми〕«Слушай, Сэна»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 156
+ },
+ {
+  "id": "script_065:0157",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I... I don’t think you need to fight anymore.”{{TAG_01}}",
+  "jp": "〔拓巳〕「セナは、もう戦わなくていいと思う」\\p;",
+  "ru": "〔Такуми〕«Я думаю, тебе больше не нужно сражаться.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 157
+ },
+ {
+  "id": "script_065:0158",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...!”{{TAG_01}}",
+  "jp": "〔セナ〕「……！」\\p;",
+  "ru": "〔Сэна〕«…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 158
+ },
+ {
+  "id": "script_065:0159",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Is it... because I’m weak?”{{TAG_01}}",
+  "jp": "〔セナ〕「私が、弱いからか……？」\\p;",
+  "ru": "〔Сэна〕«Потому что я слабая...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 159
+ },
+ {
+  "id": "script_065:0160",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Because I—!”{{TAG_01}}",
+  "jp": "〔セナ〕「でも、私は――」\\p;",
+  "ru": "〔Сэна〕«Но я—!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 160
+ },
+ {
+  "id": "script_065:0161",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“No, Sena. It’s because you can carry on {{TAG_01}}Hatano{{TAG_02}}-san’s legacy <i_block>without</i_block> fighting.”{{TAG_03}}",
+  "jp": "〔拓巳〕「戦わずに、\\c:$W(45);波多野\\c:0;さんの遺志を継いで、できることをやっていけばいい」\\p;",
+  "ru": "〔Такуми〕«Нет, Сэна. Это потому, что ты можешь продолжить дело {{TAG_01}}Хатано{{TAG_02}}-сан, <i_block>не сражаясь</i_block>».{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 161
+ },
+ {
+  "id": "script_065:0162",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I don’t want you to keep hurting yourself like this.”{{TAG_01}}",
+  "jp": "〔拓巳〕「あんまり、無理してほしくない」\\p;",
+  "ru": "〔Такуми〕«Я не хочу, чтобы ты так надрывалась».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 162
+ },
+ {
+  "id": "script_065:0163",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I don’t even think you’re built for fighting in the first place, Sena.”{{TAG_01}}",
+  "jp": "〔拓巳〕「そもそも、セナに、戦いは向いてないよ」\\p;",
+  "ru": "〔Такуми〕«Сэна, тебе вообще не идёт сражаться».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 163
+ },
+ {
+  "id": "script_065:0164",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“So you’re saying... no matter what I do... I’ll never be strong enough...?”{{TAG_01}}",
+  "jp": "〔セナ〕「私には、実力がないって言うんだな……」\\p;",
+  "ru": "〔Сэна〕«Так ты говоришь... что бы я ни делала... я никогда не стану достаточно сильной...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 164
+ },
+ {
+  "id": "script_065:0165",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“That’s not what I’m saying at all.”{{TAG_01}}",
+  "jp": "〔拓巳〕「そうじゃなくて……」\\p;",
+  "ru": "〔Такуми〕«Я не об этом...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 165
+ },
+ {
+  "id": "script_065:0166",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Every time you fight... Every time you throw yourself into danger... you always look like you’re <i_block>forcing</i_block> yourself to.”{{TAG_01}}",
+  "jp": "〔拓巳〕「セナは、無理矢理、危険に飛び込んでいってるように、見えるんだ」\\p;",
+  "ru": "〔Такуми〕«Каждый раз, когда ты сражаешься... когда бросаешься в опасность... ты выглядишь так, будто <i_block>заставляешь</i_block> себя».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 166
+ },
+ {
+  "id": "script_065:0167",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was like she didn’t care if she lived or died. Like she was gambling on her own life.{{TAG_01}}",
+  "jp": "生き急いでいるように見える、と言い換えてもいい。\\p;",
+  "ru": "Можно сказать и так: она словно торопилась жить. Словно ставила на кон собственную жизнь.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 167
+ },
+ {
+  "id": "script_065:0168",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Maybe it’s because... I feel like I have to.”{{TAG_01}}",
+  "jp": "〔セナ〕「負い目……かもな」\\p;",
+  "ru": "〔Сэна〕«Может, потому что... я чувствую за собой долг».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 168
+ },
+ {
+  "id": "script_065:0169",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I owe it to the people I couldn’t save... My family, the people I loved more than anything in the world, died right in front of me... and all I could do was watch...”{{TAG_01}}",
+  "jp": "〔セナ〕「誰も助けられなかった。大切な家族が死んでいくのを、見ていることしか、できなかったから」\\p;",
+  "ru": "〔Сэна〕«Я не смогла никого спасти... Моя семья, те, кого я любила больше всего, умирали прямо у меня на глазах... а я только смотрела...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 169
+ },
+ {
+  "id": "script_065:0170",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“That made me desperate, and...”{{TAG_01}}",
+  "jp": "〔セナ〕「それで、必死になって――」\\p;",
+  "ru": "〔Сэна〕«И тогда я бросилась изо всех сил, и...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 170
+ },
+ {
+  "id": "script_065:0171",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“But that sword isn’t meant for fighting, is it, Sena?”{{TAG_01}}",
+  "jp": "〔拓巳〕「でも、その剣は、戦うためにあるものじゃないよね？」\\p;",
+  "ru": "〔Такуми〕«Но этот меч ведь не для того, чтобы сражаться, правда, Сэна?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 171
+ },
+ {
+  "id": "script_065:0172",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I...”{{TAG_01}}",
+  "jp": "〔セナ〕「それは……」\\p;",
+  "ru": "〔Сэна〕«Это...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 172
+ },
+ {
+  "id": "script_065:0173",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Why don’t you use your powers in a way that doesn’t involve fighting?”{{TAG_01}}",
+  "jp": "〔拓巳〕「戦い以外の方法に、能力を使えばいいんじゃね？」\\p;",
+  "ru": "〔Такуми〕«Может, использовать твои способности как-то по-другому, не для боёв?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 173
+ },
+ {
+  "id": "script_065:0174",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...”{{TAG_01}}",
+  "jp": "〔セナ〕「…………」\\p;",
+  "ru": "〔Сэна〕«…………»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 174
+ },
+ {
+  "id": "script_065:0175",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I can’t, Nishijou... I just can’t...”{{TAG_01}}",
+  "jp": "〔セナ〕「ダメだ。それじゃ、ダメなんだ……」\\p;",
+  "ru": "〔Сэна〕«Я не могу, Нисидзё... просто не могу...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 175
+ },
+ {
+  "id": "script_065:0176",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Why not?”{{TAG_01}}",
+  "jp": "〔拓巳〕「どうして……」\\p;",
+  "ru": "〔Такуми〕«Почему...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 176
+ },
+ {
+  "id": "script_065:0177",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Because... if things go on like this, then...”{{TAG_01}}",
+  "jp": "〔セナ〕「だって、このままじゃ……」\\p;",
+  "ru": "〔Сэна〕«Потому что... если всё так и останется, то...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 177
+ },
+ {
+  "id": "script_065:0178",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Tears began to fall from her eyes once more.{{TAG_01}}",
+  "jp": "また、セナの目尻から涙がこぼれ落ちる。\\p;",
+  "ru": "С её глаз снова покатились слёзы.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 178
+ },
+ {
+  "id": "script_065:0179",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She then grabbed onto my shirt and clung to me.{{TAG_01}}",
+  "jp": "セナは僕にすがりついてきた。\\p;",
+  "ru": "А потом она вцепилась в мою рубашку и прижалась ко мне.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 179
+ },
+ {
+  "id": "script_065:0180",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“*sob*... You’re going to disappear, Nishijou...!”{{TAG_01}}",
+  "jp": "〔セナ〕「西條が、消えてしまう……！」\\p;",
+  "ru": "〔Сэна〕«*всхлип*... Ты же исчезнешь, Нисидзё...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 180
+ },
+ {
+  "id": "script_065:0181",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Huh?”{{TAG_01}}",
+  "jp": "〔拓巳〕「え？」\\p;",
+  "ru": "〔Такуми〕«А?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 181
+ },
+ {
+  "id": "script_065:0182",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“If we don’t figure something out, you’re going to dissolve into the image world itself...!”{{TAG_01}}",
+  "jp": "〔セナ〕「お前は、このままだと、この心象世界に、溶け出してしまうんだ……！」\\p;",
+  "ru": "〔Сэна〕«Если мы ничего не придумаем, ты растворишься в самом этом мире образов...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 182
+ },
+ {
+  "id": "script_065:0183",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What the hell was she talking about?{{TAG_01}}",
+  "jp": "なんだそれ……。\\p;",
+  "ru": "Что за чушь она несёт...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 183
+ },
+ {
+  "id": "script_065:0184",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Whatever it was, it was news to me!{{TAG_01}}",
+  "jp": "聞いてないぞ。\\p;",
+  "ru": "Я о таком вообще не слышал!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 184
+ },
+ {
+  "id": "script_065:0185",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She had just hit me over the head with something completely out of left field, and it had shaken me to my core.{{TAG_01}}",
+  "jp": "予想外の事実をいきなり突き付けられ、動揺してしまう。\\p;",
+  "ru": "Она ошарашила меня новостью с потолка, и я здорово растерялся.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 185
+ },
+ {
+  "id": "script_065:0186",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Your very existence itself is unstable...”{{TAG_01}}",
+  "jp": "〔セナ〕「お前は存在そのものが不安定なんだ」\\p;",
+  "ru": "〔Сэна〕«Твоё само существование нестабильно...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 186
+ },
+ {
+  "id": "script_065:0187",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“You’re only just now beginning to take shape as a person...”{{TAG_01}}",
+  "jp": "〔セナ〕「まだ、人としての形が固定されたばかりなんだから」\\p;",
+  "ru": "〔Сэна〕«Ты только-только начал оформляться как человек...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 187
+ },
+ {
+  "id": "script_065:0188",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“If you just stay here forever... if you don’t find a way to escape... you’ll never be able to break free...!”{{TAG_01}}",
+  "jp": "〔セナ〕「いつまでも、この心象世界に閉じ込められていたら、抜け出せなくなる」\\p;",
+  "ru": "〔Сэна〕«Если ты так и останешься здесь навсегда... если не найдёшь способ выбраться... то уже никогда не вырвешься...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 188
+ },
+ {
+  "id": "script_065:0189",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“And not only will you never break free—you’ll be absorbed by the world itself...!”{{TAG_01}}",
+  "jp": "〔セナ〕「それどころか、この世界そのものと同化してしまう」\\p;",
+  "ru": "〔Сэна〕«И мало того, что не вырвешься — ты сольёшься с самим этим миром...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 189
+ },
+ {
+  "id": "script_065:0190",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Your mind will meld with your memories, and... you’ll disappear forever...!”{{TAG_01}}",
+  "jp": "〔セナ〕「お前の精神が、記憶へ溶け出して、消えてしまうんだ」\\p;",
+  "ru": "〔Сэна〕«Твой разум сольётся с воспоминаниями, и... ты исчезнешь навсегда...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 190
+ },
+ {
+  "id": "script_065:0191",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was that... Was it the same as when I’d fought {{TAG_01}}Norose{{TAG_02}}?{{TAG_03}}",
+  "jp": "\\c:$W(45);野呂瀬\\c:0;と戦ったときと、同じような感じになるのかな……。\\p;",
+  "ru": "Это... Это как тогда, когда я сражался с {{TAG_01}}Норосэ{{TAG_02}}?{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 191
+ },
+ {
+  "id": "script_065:0192",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Oh... So that was why Sena had been so adamant about finding a solution as quick as possible...{{TAG_01}}",
+  "jp": "そうか。セナがやたらと焦っていたのも、そのせいだったわけか。\\p;",
+  "ru": "А... Так вот почему Сэна так отчаянно торопилась найти решение как можно скорее...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 192
+ },
+ {
+  "id": "script_065:0193",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I closed my eyes and took a deep breath.{{TAG_01}}",
+  "jp": "僕は一度、目を閉じ、大きく深呼吸した。\\p;",
+  "ru": "Я закрыл глаза и глубоко вздохнул.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 193
+ },
+ {
+  "id": "script_065:0194",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“We’re running out of time...”{{TAG_01}}",
+  "jp": "〔セナ〕「時間は、あまり残されていない……」\\p;",
+  "ru": "〔Сэна〕«Времени почти не осталось...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 194
+ },
+ {
+  "id": "script_065:0195",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“We have to kill Seira as soon as possible...!”{{TAG_01}}",
+  "jp": "〔セナ〕「一刻も早く、星来を殺さないと……」\\p;",
+  "ru": "〔Сэна〕«Надо убить Сэйру как можно скорее...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 195
+ },
+ {
+  "id": "script_065:0196",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I don’t want to lose you too...!”{{TAG_01}}",
+  "jp": "〔セナ〕「私は、お前まで、失いたくない……っ」\\p;",
+  "ru": "〔Сэна〕«Я не хочу потерять и тебя...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 196
+ },
+ {
+  "id": "script_065:0197",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I love you, Nishijou...”{{TAG_01}}",
+  "jp": "〔セナ〕「私も、好きなんだ……」\\p;",
+  "ru": "〔Сэна〕«Я ведь тоже... люблю тебя, Нисидзё...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 197
+ },
+ {
+  "id": "script_065:0198",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I want to be with you... just as much as you want to be with me...!”{{TAG_01}}",
+  "jp": "〔セナ〕「お前と、もっと、一緒にいたいんだ……っ」\\p;",
+  "ru": "〔Сэна〕«Я хочу быть с тобой... так же сильно, как ты со мной...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 198
+ },
+ {
+  "id": "script_065:0199",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕<i_block>“So</i_block> <i_block>I</i_block> <i_block>have</i_block> <i_block>to...!”</i_block>{{TAG_01}}",
+  "jp": "〔セナ〕「だから……！」\\p;",
+  "ru": "〔Сэна〕<i_block>«Значит,</i_block> <i_block>я</i_block> <i_block>должна</i_block> <i_block>это сделать...!»</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 199
+ },
+ {
+  "id": "script_065:0200",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Thank you, Sena... You really are... an amazing person...”{{TAG_01}}",
+  "jp": "〔拓巳〕「ありがとう……。セナって、いいヤツだね」\\p;",
+  "ru": "〔Такуми〕«Спасибо, Сэна… Ты и правда… хороший человек»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 200
+ },
+ {
+  "id": "script_065:0201",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Nishijou...”{{TAG_01}}",
+  "jp": "〔セナ〕「西條……」\\p;",
+  "ru": "〔Сэна〕«Нисидзё…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 201
+ },
+ {
+  "id": "script_065:0202",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I... really, really admire you...”{{TAG_01}}",
+  "jp": "〔拓巳〕「それに、すごく、健気だ」\\p;",
+  "ru": "〔Такуми〕«И вообще, ты очень… стойкая»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 202
+ },
+ {
+  "id": "script_065:0203",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“It makes me so happy to hear you feel the same way I do.”{{TAG_01}}",
+  "jp": "〔拓巳〕「そこまで、僕のことを想ってくれていて、嬉しい」\\p;",
+  "ru": "〔Такуми〕«Мне так радостно, что ты… так обо мне думаешь»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 203
+ },
+ {
+  "id": "script_065:0204",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“But that’s why... That’s exactly the reason why I don’t want you to talk down about yourself anymore.”{{TAG_01}}",
+  "jp": "〔拓巳〕「だけど、だからって、自分を責めないでほしい」\\p;",
+  "ru": "〔Такуми〕«Но поэтому… именно поэтому я не хочу, чтобы ты больше себя винила»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 204
+ },
+ {
+  "id": "script_065:0205",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“After all, as far as I’m concerned...”{{TAG_01}}",
+  "jp": "〔拓巳〕「やっぱり、僕としては――」\\p;",
+  "ru": "〔Такуми〕«Всё-таки, для меня… —»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 205
+ },
+ {
+  "id": "script_065:0206",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You’ll always be way hotter and more moe when you’re your normal, scary self than when you’re crying your eyes out.”{{TAG_01}}",
+  "jp": "〔拓巳〕「セナは、泣いてるより、ちょっと怖いぐらいの方が、萌えるし」\\p;",
+  "ru": "〔Такуми〕«Сэна, когда ты чуть страшная, как обычно, — куда сексуальнее и моэшнее, чем когда ревёшь»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 206
+ },
+ {
+  "id": "script_065:0207",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“So with that being said, feel free to berate me more.”{{TAG_01}}",
+  "jp": "〔拓巳〕「もっと、罵ってくれてもＯＫ」\\p;",
+  "ru": "〔Такуми〕«Так что давай, ругай меня побольше, я не против»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 207
+ },
+ {
+  "id": "script_065:0208",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Heh... You’re such a freak...”{{TAG_01}}",
+  "jp": "〔セナ〕「……。この、変態め……」\\p;",
+  "ru": "〔Сэна〕«…Вот же… извращенец…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 208
+ },
+ {
+  "id": "script_065:0209",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena wiped away her tears with her fingers, and then, she gave me a pained smile.{{TAG_01}}",
+  "jp": "セナは涙を指で拭うと、無理に微笑んでくれた。\\p;",
+  "ru": "Сэна вытерла слёзы пальцами, а потом через силу улыбнулась мне.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 209
+ },
+ {
+  "id": "script_065:0210",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That smile of hers was so adorable... so uncharacteristically girlish...{{TAG_01}}",
+  "jp": "その笑みは、とても愛らしくて、女の子らしくて。\\p;",
+  "ru": "Эта улыбка была такой милой… такой по-девчачьи нежной…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 210
+ },
+ {
+  "id": "script_065:0211",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The contrast between it and her usual coldness was so stark, it made my heart skip a beat.{{TAG_01}}",
+  "jp": "いつもの凛々しさとのギャップで、ドキッとしてしまう。\\p;",
+  "ru": "Контраст с её обычной холодностью был так разителен, что сердце пропустило удар.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 211
+ },
+ {
+  "id": "script_065:0212",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Aaah...! I never would’ve thought I’d come to love her so much...!{{TAG_01}}",
+  "jp": "ああ、僕ってこんなにも、セナが大好きだったんだ……。\\p;",
+  "ru": "Ах…! Никогда бы не подумал, что буду так сильно её любить…!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 212
+ },
+ {
+  "id": "script_065:0213",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Let’s find a way out of this place that doesn’t involve fighting. Together.”{{TAG_01}}",
+  "jp": "〔拓巳〕「戦い以外の方法で、ここから抜け出すことを、一緒に考えようよ」\\p;",
+  "ru": "〔Такуми〕«Давай найдём способ выбраться отсюда без боя. Вместе»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 213
+ },
+ {
+  "id": "script_065:0214",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“There has to be a way out of here without killing Seira.”{{TAG_01}}",
+  "jp": "〔拓巳〕「星来を殺さずに済む方法が、きっと、あるはず」\\p;",
+  "ru": "〔Такуми〕«Должен же быть способ выбраться, не убивая Сэйру»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 214
+ },
+ {
+  "id": "script_065:0215",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“And as long as I have you, Sena, I know we’ll find a way.”{{TAG_01}}",
+  "jp": "〔拓巳〕「セナなら、見つけられるよ」\\p;",
+  "ru": "〔Такуми〕«А с тобой, Сэна, мы точно его найдём»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 215
+ },
+ {
+  "id": "script_065:0216",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I believe in you... and I trust you.”{{TAG_01}}",
+  "jp": "〔拓巳〕「僕は、そう信じてる」\\p;",
+  "ru": "〔Такуми〕«Я в это верю… и тебе верю»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 216
+ },
+ {
+  "id": "script_065:0217",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...”{{TAG_01}}",
+  "jp": "〔セナ〕「…………」\\p;",
+  "ru": "〔Сэна〕«…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 217
+ },
+ {
+  "id": "script_065:0218",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Yeah. Let’s do it.”{{TAG_01}}",
+  "jp": "〔セナ〕「ああ、分かった」\\p;",
+  "ru": "〔Сэна〕«Хорошо. Договорились»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 218
+ },
+ {
+  "id": "script_065:0219",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Suddenly, Sena started to fidget for some reason.{{TAG_01}}",
+  "jp": "そこでセナは、なぜかモジモジし始めた。\\p;",
+  "ru": "Вдруг Сэна почему-то начала ёрзать.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 219
+ },
+ {
+  "id": "script_065:0220",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“H-Hey...”{{TAG_01}}",
+  "jp": "〔セナ〕「な、なあ……」\\p;",
+  "ru": "〔Сэна〕«Э-эй…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 220
+ },
+ {
+  "id": "script_065:0221",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Can I...”{{TAG_01}}",
+  "jp": "〔セナ〕「拓巳」\\p;",
+  "ru": "〔Сэна〕«Такуми…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 221
+ },
+ {
+  "id": "script_065:0222",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...call you Takumi...?”{{TAG_01}}",
+  "jp": "〔セナ〕「って、呼んで、いいか……？」\\p;",
+  "ru": "〔Сэна〕«…можно я буду звать тебя Такуми…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 222
+ },
+ {
+  "id": "script_065:0223",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>What</i_block> <i_block>kind</i_block> <i_block>of</i_block> <i_block>question</i_block> <i_block>is</i_block> <i_block>that,</i_block> <i_block>you</i_block> <i_block>spoony</i_block> <i_block>bard?!</i_block>{{TAG_01}}",
+  "jp": "いいですとも！\\p;",
+  "ru": "<i_block>Что</i_block> <i_block>за</i_block> <i_block>вопрос,</i_block> <i_block>ты</i_block> <i_block>же</i_block> <i_block>просто</i_block> <i_block>влюблённый</i_block> <i_block>бард</i_block> <i_block>?!</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 223
+ },
+ {
+  "id": "script_065:0224",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I immediately nodded.{{TAG_01}}",
+  "jp": "うなずきを返したら。\\p;",
+  "ru": "Я тут же кивнул.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 224
+ },
+ {
+  "id": "script_065:0225",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Mmm...”{{TAG_01}}",
+  "jp": "〔セナ〕「ん……」\\p;",
+  "ru": "〔Сэна〕«Мм…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 225
+ },
+ {
+  "id": "script_065:0226",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena then moved in close to me... and awkwardly laid her soft lips upon my own.{{TAG_01}}",
+  "jp": "セナの柔らかな唇が、僕の口に触れた。\\p;",
+  "ru": "Тогда Сэна придвинулась ко мне… и неловко прижалась мягкими губами к моим.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 226
+ },
+ {
+  "id": "script_065:0227",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...”{{TAG_01}}",
+  "jp": "〔セナ〕「…………」\\p;",
+  "ru": "〔Сэна〕«…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 227
+ },
+ {
+  "id": "script_065:0228",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I felt her hot breath on my face.{{TAG_01}}",
+  "jp": "熱い吐息を感じる。\\p;",
+  "ru": "Я чувствовал её горячее дыхание на лице.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 228
+ },
+ {
+  "id": "script_065:0229",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her surprise attack had caught me off guard.{{TAG_01}}",
+  "jp": "不意打ちに驚いて。\\p;",
+  "ru": "Её внезапная атака застала меня врасплох.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 229
+ },
+ {
+  "id": "script_065:0230",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "For a second there, I’d had no clue what she’d just done.{{TAG_01}}",
+  "jp": "なにをされたか、一瞬理解できなくて。\\p;",
+  "ru": "На миг я даже не понял, что она сделала.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 230
+ },
+ {
+  "id": "script_065:0231",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Wh... What... was that...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「い、今……なにを……？」\\p;",
+  "ru": "〔Такуми〕«Ч-что… это сейчас… было…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 231
+ },
+ {
+  "id": "script_065:0232",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...I... kissed you.”{{TAG_01}}",
+  "jp": "〔セナ〕「……キス、した」\\p;",
+  "ru": "〔Сэна〕«…Я… поцеловала тебя»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 232
+ },
+ {
+  "id": "script_065:0233",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The moment she said that, a bolt of electricity ran down my spine.{{TAG_01}}",
+  "jp": "そう言われて、頭の芯がジンと痺れてきた。\\p;",
+  "ru": "В ту же секунду, как она это сказала, по спине пробежал разряд тока.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 233
+ },
+ {
+  "id": "script_065:0234",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena... had kissed me...?{{TAG_01}}",
+  "jp": "セナと、キスを……。\\p;",
+  "ru": "Сэна… поцеловала меня…?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 234
+ },
+ {
+  "id": "script_065:0235",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Wh-Why?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「な、なんで？」\\p;",
+  "ru": "〔Такуми〕«П-почему?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 235
+ },
+ {
+  "id": "script_065:0236",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Why had things suddenly gone in this direction?!{{TAG_01}}",
+  "jp": "なぜいきなりそういう流れに！？\\p;",
+  "ru": "С чего вдруг всё пошло в эту сторону?!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 236
+ },
+ {
+  "id": "script_065:0237",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Wait, why was I even questioning it?!{{TAG_01}}",
+  "jp": "いや、嬉しいけども！\\p;",
+  "ru": "Стоп, я же рад, вообще-то!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 237
+ },
+ {
+  "id": "script_065:0238",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“When I said I wanted to, you got mad!”{{TAG_01}}",
+  "jp": "〔拓巳〕「この前は、怒ったのに……」\\p;",
+  "ru": "〔Такуми〕«Ты же разозлилась, когда я сам захотел!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 238
+ },
+ {
+  "id": "script_065:0239",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Yeah. I did get mad. I turned you down back then.”{{TAG_01}}",
+  "jp": "〔セナ〕「そうだ。怒った。お前の要求を拒否した」\\p;",
+  "ru": "〔Сэна〕«Да. Разозлилась. Тогда я тебе отказала»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 239
+ },
+ {
+  "id": "script_065:0240",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Even though I was the one who asked how I could make it up to you.”{{TAG_01}}",
+  "jp": "〔セナ〕「してほしいことを言えと、私の方から頼んだのにな」\\p;",
+  "ru": "〔Сэна〕«Хотя это я сама просила тебя сказать, чего ты хочешь».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 240
+ },
+ {
+  "id": "script_065:0241",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“But that’s just because you started snickering to yourself with this dumbass pervy look on your face, and it pissed me off.”{{TAG_01}}",
+  "jp": "〔セナ〕「それは、お前が鼻の下を伸ばして、ヘラヘラしていて、ムカついたからだ」\\p;",
+  "ru": "〔Сэна〕«А всё потому, что ты сидел, растянув губы до ушей, с этим пошлым лицом придурка — и меня это взбесило».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 241
+ },
+ {
+  "id": "script_065:0242",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“S-Sorry...”{{TAG_01}}",
+  "jp": "〔拓巳〕「ご、ごめん……」\\p;",
+  "ru": "〔Такуми〕«П-прости...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 242
+ },
+ {
+  "id": "script_065:0243",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But I mean, c’mon, if a beautiful woman like Sena gave you the opportunity to order her around, literally anyone in the world would’ve lost their shit over that! Hurr durr!{{TAG_01}}",
+  "jp": "だって、セナみたいな美人に、してほしいことを言えなんて言われたら、誰だってヘラヘラしちゃうだろ、常識的に考えて。\\p;",
+  "ru": "Но блин, если такая красотка, как Сэна, сама говорит «скажи, чего хочешь» — любой на свете расплывётся в улыбке! Это же здравый смысл! Хы-хы!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 243
+ },
+ {
+  "id": "script_065:0244",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Do you understand the significance of that? Of me turning you down?”{{TAG_01}}",
+  "jp": "〔セナ〕「その拒否したということが、なにを意味するか、分かるか？」\\p;",
+  "ru": "〔Сэна〕«Ты понимаешь, что это значит? То, что я тебе отказала?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 244
+ },
+ {
+  "id": "script_065:0245",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Huh?”{{TAG_01}}",
+  "jp": "〔拓巳〕「えっ？」\\p;",
+  "ru": "〔Такуми〕«Э?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 245
+ },
+ {
+  "id": "script_065:0246",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“You said earlier that you weren’t sure if I was real or just a delusion.”{{TAG_01}}",
+  "jp": "〔セナ〕「さっき、お前は、私が妄想かもしれないと言ったが」\\p;",
+  "ru": "〔Сэна〕«Ты давеча сказал, что я, может, всего лишь твоя фантазия».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 246
+ },
+ {
+  "id": "script_065:0247",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Well, if I was just a delusion of yours, I would’ve done as you asked.”{{TAG_01}}",
+  "jp": "〔セナ〕「もしそうなら、あのときお前の要求を聞いたはずだ」\\p;",
+  "ru": "〔Сэна〕«Так вот, будь я твоей фантазией, я бы сделала, как ты просил».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 247
+ },
+ {
+  "id": "script_065:0248",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“If I was a delusion of yours, I would’ve done exactly what you wished for.”{{TAG_01}}",
+  "jp": "〔セナ〕「お前の妄想なら、お前の望み通りに動くはずだからな」\\p;",
+  "ru": "〔Сэна〕«Если бы я была твоим бредом, я бы вела себя ровно так, как ты хочешь».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 248
+ },
+ {
+  "id": "script_065:0249",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“But I didn’t. I refused.”{{TAG_01}}",
+  "jp": "〔セナ〕「だが、私は拒んだ」\\p;",
+  "ru": "〔Сэна〕«Но я отказалась».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 249
+ },
+ {
+  "id": "script_065:0250",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Back when we were going to Shibuya Station, I told you not to follow me at first.”{{TAG_01}}",
+  "jp": "〔セナ〕「さっき、渋谷駅に行くときも、私は最初、お前に付いてくるなと言った」\\p;",
+  "ru": "〔Сэна〕«И когда мы шли к станции Сибуя, я ведь сначала сказала тебе не ходить за мной».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 250
+ },
+ {
+  "id": "script_065:0251",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She was right. She had said that.{{TAG_01}}",
+  "jp": "確かに、言った。\\p;",
+  "ru": "Она была права. Она действительно так сказала.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 251
+ },
+ {
+  "id": "script_065:0252",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She’d even gone as far as to call me a liability.{{TAG_01}}",
+  "jp": "足手まといだとまで言われた。\\p;",
+  "ru": "Меня даже обозвали обузой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 252
+ },
+ {
+  "id": "script_065:0253",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I’m not acting the way you want me to.”{{TAG_01}}",
+  "jp": "〔セナ〕「私は、お前の思い通りには、行動してないんだよ」\\p;",
+  "ru": "〔Сэна〕«Я не веду себя так, как тебе хочется».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 253
+ },
+ {
+  "id": "script_065:0254",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“In other words... that means...”{{TAG_01}}",
+  "jp": "〔拓巳〕「それって、つまり……」\\p;",
+  "ru": "〔Такуми〕«То есть... это значит...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 254
+ },
+ {
+  "id": "script_065:0255",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“While it might not be the most airtight evidence...”{{TAG_01}}",
+  "jp": "〔セナ〕「根拠としては、薄いかもしれないが」\\p;",
+  "ru": "〔Сэна〕«Доказательство, может, и хлипкое...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 255
+ },
+ {
+  "id": "script_065:0256",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I’m not a delusion.”{{TAG_01}}",
+  "jp": "〔セナ〕「私は、お前の妄想じゃない」\\p;",
+  "ru": "〔Сэна〕«Я не твоя фантазия».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 256
+ },
+ {
+  "id": "script_065:0257",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena draped her arms around my neck.{{TAG_01}}",
+  "jp": "セナが、僕の首に手を回してくる。\\p;",
+  "ru": "Сэна обвила руками мою шею.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 257
+ },
+ {
+  "id": "script_065:0258",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With a small thump, our foreheads collided.{{TAG_01}}",
+  "jp": "コツンと、僕とセナの額がぶつかる。\\p;",
+  "ru": "С тихим стуком наши лбы соприкоснулись.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 258
+ },
+ {
+  "id": "script_065:0259",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I stared into her eyes.{{TAG_01}}",
+  "jp": "セナの目を、見つめる。\\p;",
+  "ru": "Я заглянул ей в глаза.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 259
+ },
+ {
+  "id": "script_065:0260",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She stared back into mine.{{TAG_01}}",
+  "jp": "セナも、僕を見つめていた。\\p;",
+  "ru": "Она тоже смотрела на меня.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 260
+ },
+ {
+  "id": "script_065:0261",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I am me. I am Aoi Sena.”{{TAG_01}}",
+  "jp": "〔セナ〕「私は私。蒼井セナだ」\\p;",
+  "ru": "〔Сэна〕«Я — это я. Я — Аои Сэна».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 261
+ },
+ {
+  "id": "script_065:0262",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I came to this world through a delusion synchro.”{{TAG_01}}",
+  "jp": "〔セナ〕「妄想シンクロをして、この世界にきた」\\p;",
+  "ru": "〔Сэна〕«Я пришла в этот мир через синхронизацию бредней».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 262
+ },
+ {
+  "id": "script_065:0263",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“And I came... to save <i_block>you</i_block>.”{{TAG_01}}",
+  "jp": "〔セナ〕「お前を、助けたかったから」\\p;",
+  "ru": "〔Сэна〕«И пришла... чтобы спасти <i_block>тебя</i_block>».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 263
+ },
+ {
+  "id": "script_065:0264",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Do you... believe me?”{{TAG_01}}",
+  "jp": "〔セナ〕「……信じて、くれるか？」\\p;",
+  "ru": "〔Сэна〕«...Ты мне... веришь?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 264
+ },
+ {
+  "id": "script_065:0265",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...I do.”{{TAG_01}}",
+  "jp": "〔拓巳〕「……うん」\\p;",
+  "ru": "〔Такуми〕«...Верю».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 265
+ },
+ {
+  "id": "script_065:0266",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Oh...”{{TAG_01}}",
+  "jp": "〔セナ〕「そうか」\\p;",
+  "ru": "〔Сэна〕«Вот как...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 266
+ },
+ {
+  "id": "script_065:0267",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Thank you...”{{TAG_01}}",
+  "jp": "〔セナ〕「よかった……」\\p;",
+  "ru": "〔Сэна〕«Слава богу...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 267
+ },
+ {
+  "id": "script_065:0268",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The level of shyness she was displaying right now was so unbelievably cute, I couldn’t put it into words.{{TAG_01}}",
+  "jp": "はにかんだセナは、言葉じゃ表現できないくらい、かわいらしくて。\\p;",
+  "ru": "То, как она сейчас смущалась, было до того невероятно мило, что и словами не описать.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 268
+ },
+ {
+  "id": "script_065:0269",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just looking at her was making my heart throb uncontrollably. A heartrending sensation spread through my chest as my feelings for her billowed and overflowed without end.{{TAG_01}}",
+  "jp": "それを見ただけで僕の胸は高鳴り、どうしようもなく切なくなって、セナへの想いが止めどなく溢れ出してくる。\\p;",
+  "ru": "От одного взгляда на неё сердце колотилось без остановки. Грудь пронзило щемящее чувство, и любовь к Сэне хлынула через край.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 269
+ },
+ {
+  "id": "script_065:0270",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I trusted her.{{TAG_01}}",
+  "jp": "信じる。\\p;",
+  "ru": "Я верю ей.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 270
+ },
+ {
+  "id": "script_065:0271",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Even if she betrayed me and wasn’t real after all, that wouldn’t have changed how I felt.{{TAG_01}}",
+  "jp": "例え裏切られてもいい。\\p;",
+  "ru": "Даже если она меня предаст — пусть.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 271
+ },
+ {
+  "id": "script_065:0272",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If that happened, I would’ve just returned to reality and found the real Sena once more.{{TAG_01}}",
+  "jp": "そうしたら現実になんとしても戻って、本物のセナとまた向き合えばいい。\\p;",
+  "ru": "Тогда я во что бы то ни стало вернусь в реальность и снова встречусь с настоящей Сэной.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 272
+ },
+ {
+  "id": "script_065:0273",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Both the Sena right here...{{TAG_01}}",
+  "jp": "ここにいるセナも。\\p;",
+  "ru": "И Сэна, которая здесь...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 273
+ },
+ {
+  "id": "script_065:0274",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...and the Sena in reality...{{TAG_01}}",
+  "jp": "現実にいるセナも。\\p;",
+  "ru": "...и Сэна, которая в реальности...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 274
+ },
+ {
+  "id": "script_065:0275",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "They were both her. They were both Aoi Sena.{{TAG_01}}",
+  "jp": "どちらも、蒼井セナだ。\\p;",
+  "ru": "Обе они — Аои Сэна.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 275
+ },
+ {
+  "id": "script_065:0276",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "They were both the girl I loved—the girl I admired more than anyone.{{TAG_01}}",
+  "jp": "僕の好きな、僕の憧れる、蒼井セナだ。\\p;",
+  "ru": "Обе — девушка, которую я люблю, которой восхищаюсь больше всех.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 276
+ },
+ {
+  "id": "script_065:0277",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Whether she was real or a delusion didn’t matter right now.{{TAG_01}}",
+  "jp": "彼女が妄想か現実かは、今は、関係ない。\\p;",
+  "ru": "Фантазия она или реальность — сейчас это неважно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 277
+ },
+ {
+  "id": "script_065:0278",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The only thing that mattered was this feeling.{{TAG_01}}",
+  "jp": "大切なのは、僕のこの気持ちだ――\\p;",
+  "ru": "Важно только это моё чувство —{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 278
+ },
+ {
+  "id": "script_065:0279",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Now we’re even. Neither of us owe each other anything anymore.”{{TAG_01}}",
+  "jp": "〔セナ〕「これで、貸し借りなしだからな……」\\p;",
+  "ru": "〔Сэна〕«Теперь мы в расчёте. Никто никому больше ничего не должен».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 279
+ },
+ {
+  "id": "script_065:0280",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Sena...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「セナ……」\\p;",
+  "ru": "〔Такуми〕«Сэна...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 280
+ },
+ {
+  "id": "script_065:0281",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Yeah? What is it?”{{TAG_01}}",
+  "jp": "〔セナ〕「ん？　なんだ？」\\p;",
+  "ru": "〔Сэна〕«А? Чего тебе?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 281
+ },
+ {
+  "id": "script_065:0282",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I love you.”{{TAG_01}}",
+  "jp": "〔拓巳〕「好きです」\\p;",
+  "ru": "〔Такуми〕«Я люблю тебя.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 282
+ },
+ {
+  "id": "script_065:0283",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Yeah...”{{TAG_01}}",
+  "jp": "〔セナ〕「うん……」\\p;",
+  "ru": "〔Сэна〕«Ага...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 283
+ },
+ {
+  "id": "script_065:0284",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Don’t just say it to my face like that, though...”{{TAG_01}}",
+  "jp": "〔セナ〕「面と向かって言うな」\\p;",
+  "ru": "〔Сэна〕«Только не говори мне это вот так, в лицо...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 284
+ },
+ {
+  "id": "script_065:0285",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“It’s embarrassing...”{{TAG_01}}",
+  "jp": "〔セナ〕「照れる……」\\p;",
+  "ru": "〔Сэна〕«Мне же стыдно...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 285
+ },
+ {
+  "id": "script_065:0286",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Sena...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「セナ……」\\p;",
+  "ru": "〔Такуми〕«Сэна...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 286
+ },
+ {
+  "id": "script_065:0287",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Yeah? What is it?”{{TAG_01}}",
+  "jp": "〔セナ〕「ん？　なんだ？」\\p;",
+  "ru": "〔Сэна〕«А? Чего тебе?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 287
+ },
+ {
+  "id": "script_065:0288",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I wanna smooch your belly button.”{{TAG_01}}",
+  "jp": "〔拓巳〕「ヘソチュッチュしたいです」\\p;",
+  "ru": "〔Такуми〕«Я хочу... чмок-чмок тебя в пупок.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 288
+ },
+ {
+  "id": "script_065:0289",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...”{{TAG_01}}",
+  "jp": "〔セナ〕「…………」\\p;",
+  "ru": "〔Сэна〕«...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 289
+ },
+ {
+  "id": "script_065:0290",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "For a moment, Sena looked dumbfounded.{{TAG_01}}",
+  "jp": "セナは一瞬、呆けたような表情をした。\\p;",
+  "ru": "На миг у Сэны сделался ошарашенный вид.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 290
+ },
+ {
+  "id": "script_065:0291",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But the very next moment, she turned away with a stern look on her face.{{TAG_01}}",
+  "jp": "それから、険しい顔になってそっぽを向いてしまう。\\p;",
+  "ru": "Но уже в следующую секунду она отвернулась с суровым лицом.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 291
+ },
+ {
+  "id": "script_065:0292",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“No way in hell.”{{TAG_01}}",
+  "jp": "〔セナ〕「断るっ」\\p;",
+  "ru": "〔Сэна〕«Да ни за что.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 292
+ },
+ {
+  "id": "script_065:0293",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“F-Fair enough.”{{TAG_01}}",
+  "jp": "〔拓巳〕「だ、だよね」\\p;",
+  "ru": "〔Такуми〕«Н-ну да...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 293
+ },
+ {
+  "id": "script_065:0294",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Well, I’d known what to expect.{{TAG_01}}",
+  "jp": "まあ、予想はできていた。\\p;",
+  "ru": "Ну, я и так предвидел такой ответ.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 294
+ },
+ {
+  "id": "script_065:0295",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“But, uh... say I said yes... What exactly... does that entail?”{{TAG_01}}",
+  "jp": "〔セナ〕「だいたい、なんだその、ヘソチュッチュ、って……」\\p;",
+  "ru": "〔Сэна〕«Да и вообще... что это ещё за “чмок-чмок” такой...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 295
+ },
+ {
+  "id": "script_065:0296",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Me smooching your belly button. What else would it be?”{{TAG_01}}",
+  "jp": "〔拓巳〕「ヘソにチュッチュすることに、決まってるじゃないか」\\p;",
+  "ru": "〔Такуми〕«Чмокать тебя в пупок. А что ещё это может значить?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 296
+ },
+ {
+  "id": "script_065:0297",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“God, you’re an idiot...”{{TAG_01}}",
+  "jp": "〔セナ〕「この、バカが……」\\p;",
+  "ru": "〔Сэна〕«Господи, ну какой же ты идиот...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 297
+ },
+ {
+  "id": "script_065:0298",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“You want to... kiss my... belly button...?”{{TAG_01}}",
+  "jp": "〔セナ〕「私のヘソに、キス……したいのか？」\\p;",
+  "ru": "〔Сэна〕«Ты хочешь... поцеловать мой... пупок...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 298
+ },
+ {
+  "id": "script_065:0299",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Yes. With all my heart and soul.”{{TAG_01}}",
+  "jp": "〔拓巳〕「そりゃ、したい。全力で」\\p;",
+  "ru": "〔Такуми〕«Да. Всей душой и всем сердцем.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 299
+ },
+ {
+  "id": "script_065:0300",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d felt this way ever since I’d visited her house for the first time.{{TAG_01}}",
+  "jp": "この前、初めてこの家を訪ねたときから。\\p;",
+  "ru": "Я чувствовал это с тех пор, как впервые побывал у неё дома.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 300
+ },
+ {
+  "id": "script_065:0301",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Or to be more specific, when I’d first seen her belly button.{{TAG_01}}",
+  "jp": "と言うより、セナのヘソを見たときから。\\p;",
+  "ru": "А если точнее — с тех пор, как впервые увидел её пупок.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 301
+ },
+ {
+  "id": "script_065:0302",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The sight had left me absolutely mesmerized.{{TAG_01}}",
+  "jp": "すっかり魅了されてしまった。\\p;",
+  "ru": "Это зрелище меня совершенно околдовало.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 302
+ },
+ {
+  "id": "script_065:0303",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ever since then, laying mine lips upon it had been my heart’s one true desire.{{TAG_01}}",
+  "jp": "そして、僕の念願になったんだ。\\p;",
+  "ru": "И с тех пор приложить к нему губы стало моим заветным желанием.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 303
+ },
+ {
+  "id": "script_065:0304",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sure, I was a freak—there was no denying that. But if this was what it meant to be one, then fucking sue me.{{TAG_01}}",
+  "jp": "どう見ても変態です。本当にありがとうございました。\\p;",
+  "ru": "Конечно, я извращенец — тут не поспоришь. Но если быть извращенцем значит вот это, то подавайте на меня в суд.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 304
+ },
+ {
+  "id": "script_065:0305",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...Tell me why.”{{TAG_01}}",
+  "jp": "〔セナ〕「……したい理由を、教えろ」\\p;",
+  "ru": "〔Сэна〕«...Скажи мне, почему.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 305
+ },
+ {
+  "id": "script_065:0306",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Huh?”{{TAG_01}}",
+  "jp": "〔拓巳〕「理由……」\\p;",
+  "ru": "〔Такуми〕«П-почему?..»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 306
+ },
+ {
+  "id": "script_065:0307",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was just an instinctual desire—it didn’t go much further than that. I didn’t really have a particular reason for it.{{TAG_01}}",
+  "jp": "これは本能的な欲求で、特に深い理由なんてないんだけど。\\p;",
+  "ru": "Это было просто инстинктивное желание — не больше. Особой причины у меня не было.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 307
+ },
+ {
+  "id": "script_065:0308",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Because... your belly button is genuinely majestic.”{{TAG_01}}",
+  "jp": "〔拓巳〕「セナのヘソが、キレイだったから」\\p;",
+  "ru": "〔Такуми〕«Потому что... твой пупок такой красивый.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 308
+ },
+ {
+  "id": "script_065:0309",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...!”{{TAG_01}}",
+  "jp": "〔セナ〕「…………っ」\\p;",
+  "ru": "〔Сэна〕«...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 309
+ },
+ {
+  "id": "script_065:0310",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What is this I don’t even, {{TAG_01}}lmao{{TAG_02}}{{TAG_03}}",
+  "jp": "なんだこの会話\\c:$W(45);ｗ\\c:0;\\p;",
+  "ru": "Что вообще за разговор, {{TAG_01}}ржунимагу{{TAG_02}}{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 310
+ },
+ {
+  "id": "script_065:0311",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}Lolololol{{TAG_02}} talk about cringeworthy lol{{TAG_03}}",
+  "jp": "これはひどい\\c:$W(45);ｗ\\c:0;\\p;",
+  "ru": "{{TAG_01}}Ахахахаха{{TAG_02}} до чего же кринжово, бля{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 311
+ },
+ {
+  "id": "script_065:0312",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“A-And because... I l-love you...”{{TAG_01}}",
+  "jp": "〔拓巳〕「あ、あと、セナのことが……す、好きだから……」\\p;",
+  "ru": "〔Такуми〕«И-и ещё... я т-тебя люблю...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 312
+ },
+ {
+  "id": "script_065:0313",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Is this... something people normally do with the person they love?”{{TAG_01}}",
+  "jp": "〔セナ〕「好きなら、ヘソチュッチュを、するものなのか……？」\\p;",
+  "ru": "〔Сэна〕«Это... так обычно делают с теми, кого любят?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 313
+ },
+ {
+  "id": "script_065:0314",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“No. You’re special, Sena.”{{TAG_01}}",
+  "jp": "〔拓巳〕「セナだから、特別……」\\p;",
+  "ru": "〔Такуми〕«Нет. Ты особенная, Сэна.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 314
+ },
+ {
+  "id": "script_065:0315",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I’m... special...?”{{TAG_01}}",
+  "jp": "〔セナ〕「特別か……」\\p;",
+  "ru": "〔Сэна〕«Я... особенная...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 315
+ },
+ {
+  "id": "script_065:0316",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“But if the idea grosses you out... I-I won’t ask ever again.”{{TAG_01}}",
+  "jp": "〔拓巳〕「でも、セナがイヤなら、も、もう二度と、言わないよ……」\\p;",
+  "ru": "〔Такуми〕«Но если тебе противно... я б-больше никогда не попрошу.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 316
+ },
+ {
+  "id": "script_065:0317",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Nnnnn...”{{TAG_01}}",
+  "jp": "〔セナ〕「ぁぁ〜……」\\p;",
+  "ru": "〔Сэна〕«Ннннн...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 317
+ },
+ {
+  "id": "script_065:0318",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I wasn’t really sure why, but Sena started gripping her head in her hands. She was practically writhing around, moaning and groaning all the while.{{TAG_01}}",
+  "jp": "セナはなぜか、頭を抱えて身悶えた。\\p;",
+  "ru": "Я не очень понял почему, но Сэна схватилась за голову и начала извиваться, охая и стеная.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 318
+ },
+ {
+  "id": "script_065:0319",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But eventually, as if she’d finally made up her mind about something, she stood straight up.{{TAG_01}}",
+  "jp": "やがて、意を決したように、すっくと立ち上がった。\\p;",
+  "ru": "Но в конце концов, словно решившись на что-то, она выпрямилась.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 319
+ },
+ {
+  "id": "script_065:0320",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Since I was squatting down on the ground, her stomach was now right in front of me.{{TAG_01}}",
+  "jp": "しゃがんでいる僕の目の前に、セナのお腹がある。\\p;",
+  "ru": "Я всё ещё сидел на корточках, так что её живот оказался прямо передо мной.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 320
+ },
+ {
+  "id": "script_065:0321",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Just... make it quick.”{{TAG_01}}",
+  "jp": "〔セナ〕「ちょっとだけ……だぞ……」\\p;",
+  "ru": "〔Сэна〕«Только… чуть-чуть, понял…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 321
+ },
+ {
+  "id": "script_065:0322",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“O...rlynao...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「なん……だと……？」\\p;",
+  "ru": "〔Такуми〕«Что… ты… сказала…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 322
+ },
+ {
+  "id": "script_065:0323",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Biting her bottom lip to stifle her embarrassment, Sena slowly, ever-so-slowly, lifted the hem of her tank top.{{TAG_01}}",
+  "jp": "恥ずかしさをこらえるように下唇を噛んだセナが、シャツの裾を、わずかに持ち上げた。\\p;",
+  "ru": "Сэна, кусая нижнюю губу, чтобы сдержать смущение, медленно, о-очень медленно приподняла край майки.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 323
+ },
+ {
+  "id": "script_065:0324",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her stomach, which had already been partially exposed to begin with, was now completely out in the open.{{TAG_01}}",
+  "jp": "元々露わだったお腹の部分が、より大きく露出する。\\p;",
+  "ru": "Её живот, и без того частично открытый, теперь был выставлен напоказ целиком.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 324
+ },
+ {
+  "id": "script_065:0325",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And of course, in the center of that delicious section of bare skin... was her toned stomach... and her artfully crafted, majestic navel.{{TAG_01}}",
+  "jp": "もちろん中心には、引き締まったお腹と、キレイな形をしたヘソ。\\p;",
+  "ru": "И конечно, в центре этого лакомого кусочка обнажённой кожи… её подтянутый живот… и её изящный, величественный пупок.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 325
+ },
+ {
+  "id": "script_065:0326",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“C-Could you not stare so much?”{{TAG_01}}",
+  "jp": "〔セナ〕「あ、あんまり、見るな……」\\p;",
+  "ru": "〔Сэна〕«Н-не смотри так…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 326
+ },
+ {
+  "id": "script_065:0327",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I-I don’t know... The Sena I know would’ve turned me down in no time flat...”{{TAG_01}}",
+  "jp": "〔拓巳〕「い、いつものセナなら、拒否するところなのに……」\\p;",
+  "ru": "〔Такуми〕«Н-не знаю… Обычная Сэна отказала бы мне сразу же…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 327
+ },
+ {
+  "id": "script_065:0328",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I knew it—you really are my delusio—”{{TAG_01}}{{TAG_02}}{{TAG_03}}",
+  "jp": "〔拓巳〕「やっぱり、セナは、僕の妄想――」\\a:0;",
+  "ru": "〔Такуми〕«Так и знал — ты всё-таки моя галлюцина—»{{TAG_01}}{{TAG_02}}{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\a:0;",
+   "{{TAG_02}}": "\\n;",
+   "{{TAG_03}}": "\\n;"
+  },
+  "line": 328
+ },
+ {
+  "id": "script_065:0329",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“N-No. This is b-by my own will!”{{TAG_01}}",
+  "jp": "〔セナ〕「わ、私の、意志だ」\\p;",
+  "ru": "〔Сэна〕«Н-нет. Это… м-моя воля!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 329
+ },
+ {
+  "id": "script_065:0330",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I thought to myself... maybe it wouldn’t be so bad if you... smooched me down there...”{{TAG_01}}",
+  "jp": "〔セナ〕「私が、ヘソチュッチュされてもいいと思ったから……」\\p;",
+  "ru": "〔Сэна〕«Я подумала… может, не так уж и плохо, если ты… чмокнешь меня туда…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 330
+ },
+ {
+  "id": "script_065:0331",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“You... really don’t mind?”{{TAG_01}}",
+  "jp": "〔拓巳〕「されても、いいんですか」\\p;",
+  "ru": "〔Такуми〕«Ты… правда не против?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 331
+ },
+ {
+  "id": "script_065:0332",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“It’s you, so... I’ll let it slide...”{{TAG_01}}",
+  "jp": "〔セナ〕「お前だから、許すんだぞ……」\\p;",
+  "ru": "〔Сэна〕«Раз это ты… так уж и быть, позволю…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 332
+ },
+ {
+  "id": "script_065:0333",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Because... I love you too...”{{TAG_01}}",
+  "jp": "〔セナ〕「私も、お前のこと、好きだから……」\\p;",
+  "ru": "〔Сэна〕«Потому что… я тоже тебя люблю…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 333
+ },
+ {
+  "id": "script_065:0334",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“You’re... special...”{{TAG_01}}",
+  "jp": "〔セナ〕「特別、だ……」\\p;",
+  "ru": "〔Сэна〕«Ты… особенный…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 334
+ },
+ {
+  "id": "script_065:0335",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I-I couldn’t believe this was actually happening...{{TAG_01}}",
+  "jp": "む、無茶しやがって……。\\p;",
+  "ru": "Д-да что ж ты делаешь…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 335
+ },
+ {
+  "id": "script_065:0336",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But god... I couldn’t have been happier to hear Sena say that to me.{{TAG_01}}",
+  "jp": "でも、セナがそう言ってくれることが、すごく嬉しかった。\\p;",
+  "ru": "Но боже… как же я был счастлив услышать это от Сэны.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 336
+ },
+ {
+  "id": "script_065:0337",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She was doing her best to respond to my dumbass request in the same way she responded to everything—with grace and determination. God, I admired this girl so much...{{TAG_01}}",
+  "jp": "僕の無茶な頼みに、健気に応えようとしてくれているんだ。\\p;",
+  "ru": "Она изо всех сил старалась выполнить мою дурацкую просьбу — как и всё остальное, с достоинством и упорством. Боже, как я восхищался этой девчонкой…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 337
+ },
+ {
+  "id": "script_065:0338",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Are you... really sure...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「ホントに、いいの？」\\p;",
+  "ru": "〔Такуми〕«Ты… точно уверена…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 338
+ },
+ {
+  "id": "script_065:0339",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...”{{TAG_01}}",
+  "jp": "〔セナ〕「…………」\\p;",
+  "ru": "〔Сэна〕«…………»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 339
+ },
+ {
+  "id": "script_065:0340",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena nodded timidly.{{TAG_01}}",
+  "jp": "セナは、コクリと控えめにうなずいた。\\p;",
+  "ru": "Сэна робко кивнула.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 340
+ },
+ {
+  "id": "script_065:0341",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Then</i_block> <i_block>by</i_block> <i_block>all</i_block> <i_block>means,</i_block> <i_block>don’t</i_block> <i_block>mind</i_block> <i_block>if</i_block> <i_block>I</i_block> <i_block>do...</i_block>{{TAG_01}}",
+  "jp": "じゃあ、失礼して……。\\p;",
+  "ru": "<i_block>Тогда</i_block> <i_block>не</i_block> <i_block>обессудь,</i_block> <i_block>раз</i_block> <i_block>уж</i_block> <i_block>я</i_block> <i_block>это</i_block> <i_block>делаю</i_block>…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 341
+ },
+ {
+  "id": "script_065:0342",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I placed both my hands on her hips.{{TAG_01}}",
+  "jp": "セナの腰に、両手を添える。\\p;",
+  "ru": "Я положил обе руки ей на бёдра.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 342
+ },
+ {
+  "id": "script_065:0343",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That alone made her shudder.{{TAG_01}}",
+  "jp": "それだけで、セナは身を震わせた。\\p;",
+  "ru": "От одного этого она вздрогнула.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 343
+ },
+ {
+  "id": "script_065:0344",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Just for a second, okay?”{{TAG_01}}",
+  "jp": "〔セナ〕「一瞬だけ、だからな……？」\\p;",
+  "ru": "〔Сэна〕«Одно мгновение, понял…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 344
+ },
+ {
+  "id": "script_065:0345",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I-I mean it. You better not take too long.”{{TAG_01}}",
+  "jp": "〔セナ〕「そ、そんなに、長く、するなよ？」\\p;",
+  "ru": "〔Сэна〕«Я с-серьёзно. Не затягивай.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 345
+ },
+ {
+  "id": "script_065:0346",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Without replying to her, I gently kissed her belly button.{{TAG_01}}",
+  "jp": "それには答えず、ヘソに、そっとキスをした。\\p;",
+  "ru": "Не отвечая ей, я нежно поцеловал её пупок.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 346
+ },
+ {
+  "id": "script_065:0347",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“—! Ahn, nn...!”{{TAG_01}}",
+  "jp": "〔セナ〕「はっ……んっ……」\\p;",
+  "ru": "〔Сэна〕«—! Ах, нн…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 347
+ },
+ {
+  "id": "script_065:0348",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I could feel her stomach jump against my touch.{{TAG_01}}",
+  "jp": "セナのお腹が、ピクンと波打つ。\\p;",
+  "ru": "Я почувствовал, как её живот дёрнулся от прикосновения.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 348
+ },
+ {
+  "id": "script_065:0349",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But that only served to make me all the more aroused.{{TAG_01}}",
+  "jp": "その反応に、僕は興奮してしまう。\\p;",
+  "ru": "Но это лишь сильнее меня возбудило.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 349
+ },
+ {
+  "id": "script_065:0350",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With my lips still fixed on the area around her belly button, I inserted the tip of my tongue into the hole.{{TAG_01}}",
+  "jp": "ヘソに唇を付けたまま、くぼみに舌先を挿入させ――\\p;",
+  "ru": "Не отрывая губ от кожи вокруг пупка, я просунул кончик языка в ямку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 350
+ },
+ {
+  "id": "script_065:0351",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Wha—?! N-No...!”{{TAG_01}}",
+  "jp": "〔セナ〕「ひゃ……ぁっ、ダメ……っ」\\p;",
+  "ru": "〔Сэна〕«А-ах…?! Н-не надо…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 351
+ },
+ {
+  "id": "script_065:0352",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Y-You son of a...! You’ve gone too far this time, asshole!”{{TAG_01}}",
+  "jp": "〔セナ〕「バ、バカ！　調子に、乗るなぁっ！」\\p;",
+  "ru": "〔Сэна〕«Ах ты ж…! Совсем берега потерял, козёл!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 352
+ },
+ {
+  "id": "script_065:0353",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Ghk—?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「ごふっ！？」\\p;",
+  "ru": "〔Такуми〕«Гмх…?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 353
+ },
+ {
+  "id": "script_065:0354",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Stars exploded into view.{{TAG_01}}",
+  "jp": "視界に星が飛んだ。\\p;",
+  "ru": "В глазах вспыхнули звёзды.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 354
+ },
+ {
+  "id": "script_065:0355",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "My advances had been swiftly halted as Sena drove her closed fist straight into the top of my skull.{{TAG_01}}",
+  "jp": "頭頂部にゲンコツをたたき込まれ、僕は撃沈した。\\p;",
+  "ru": "Мои приставания резко прервались — Сэна со всей силы стукнула кулаком по моей макушке.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 355
+ },
+ {
+  "id": "script_065:0356",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "My consciousness began to slowly fade away.{{TAG_01}}",
+  "jp": "意識が、ゆっくりと遠くなっていく。\\p;",
+  "ru": "Сознание медленно уплывало.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 356
+ },
+ {
+  "id": "script_065:0357",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I had no regrets. I’d fulfilled my heart’s one true desire...{{TAG_01}}",
+  "jp": "後悔はない。僕は、念願を果たしたんだから……。\\p;",
+  "ru": "Я ни о чём не жалел. Я исполнил своё заветное желание…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 357
+ },
+ {
+  "id": "script_065:0358",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The belly button smooch truly was... the toppest tier smooch... of them... all... fuhihi...{{TAG_01}}",
+  "jp": "ヘソチュッチュは、至高だった……ぞ……ふひひ。\\p;",
+  "ru": "Поцелуй пупка — это и правда… высший сорт… из всех… поцелуев… фухихи…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 358
+ },
+ {
+  "id": "script_065:0359",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And upon swearing an oath to myself to never again do anything perverted to Sena for as long as I lived, my consciousness finally gave out.{{TAG_01}}",
+  "jp": "でも金輪際、セナ相手に変態行為はしないでおこうと心に誓ったところで、意識が途切れた。\\p;",
+  "ru": "И, поклявшись себе больше никогда в жизни не делать с Сэной ничего извращённого, я наконец отключился.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 359
+ },
+ {
+  "id": "script_065:0360",
+  "file": "CHLCC_SE04.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Did she really only have soda flavor? Holy shit, all she had was soda flavor, wtf?{{TAG_01}}",
+  "jp": "",
+  "ru": "У неё что, правда был только вкус газировки? Охуеть, у неё же только газировка и была, какого хуя?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 360
+ }
+]

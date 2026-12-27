@@ -1,0 +1,15 @@
+include(root.BasePaths.RootPatchesDir .. '/russian/profiles/chlcc/subtitle.lua');
+include(root.BasePaths.RootPatchesDir .. '/russian/profiles/chlcc/achievementsystem.lua');
+include(root.BasePaths.RootPatchesDir .. '/russian/profiles/chlcc/dialogue.lua');
+include(root.BasePaths.RootPatchesDir .. '/russian/profiles/chlcc/sprites.lua');
+include(root.BasePaths.RootPatchesDir .. '/russian/profiles/chlcc/tipssystem.lua');
+include(root.BasePaths.RootPatchesDir .. '/russian/profiles/chlcc/hud/delusiontrigger.lua');
+include(root.BasePaths.RootPatchesDir .. '/russian/profiles/chlcc/hud/helpmenu.lua');
+include(root.BasePaths.RootPatchesDir .. '/russian/profiles/chlcc/hud/extramenus.lua');
+include(root.BasePaths.RootPatchesDir .. '/russian/profiles/chlcc/hud/optionsmenu.lua');
+include(root.BasePaths.RootPatchesDir .. '/russian/profiles/chlcc/hud/titlemenu.lua');
+include(root.BasePaths.RootPatchesDir .. '/russian/profiles/chlcc/vfs.lua');
+include(root.BasePaths.RootPatchesDir .. '/russian/profiles/chlcc/charset.lua');
+include(root.BasePaths.RootPatchesDir .. '/russian/profiles/chlcc/font.lua');
+include(root.BasePaths.RootPatchesDir .. '/russian/profiles/chlcc/savedata.lua');
+include(root.BasePaths.RootPatchesDir .. '/russian/profiles/chlcc/buttonprompt.lua');

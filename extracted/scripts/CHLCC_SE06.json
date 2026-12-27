@@ -1,0 +1,1078 @@
+[
+ {
+  "id": "script_067:0000",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "When I open my eyes, the first thing I see is the twilight sky bleeding in through the broken window.{{TAG_01}}",
+  "jp": "目を覚ますと、ヒビ割れた窓越しに、夕焼け空が見えた。\\p;",
+  "ru": "Открыв глаза, первым делом вижу закатное небо, сочащееся сквозь разбитое окно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 0
+ },
+ {
+  "id": "script_067:0001",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "There isn’t a cloud to be seen, but it still feels a little chilly.{{TAG_01}}",
+  "jp": "雲ひとつないけど、どこか寒々しい空。\\p;",
+  "ru": "Ни облачка, но всё равно как-то зябко.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 1
+ },
+ {
+  "id": "script_067:0002",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So much so that I feel myself shivering.{{TAG_01}}",
+  "jp": "ブルルと身が震えた。\\p;",
+  "ru": "Аж дрожь пробирает.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 2
+ },
+ {
+  "id": "script_067:0003",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’s freezing...{{TAG_01}}",
+  "jp": "寒い。\\p;",
+  "ru": "Холодно…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 3
+ },
+ {
+  "id": "script_067:0004",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Only moments ago, it felt like I was in a dream taking place in the middle of the summer.{{TAG_01}}",
+  "jp": "ついさっきまで、真夏の夢の中にいた気がする。\\p;",
+  "ru": "Казалось, ещё мгновение назад я был во сне посреди разгара лета.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 4
+ },
+ {
+  "id": "script_067:0005",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That must be at least partially why the cold air feels so brutal.{{TAG_01}}",
+  "jp": "そのせいもあって、この冷気はキツい。\\p;",
+  "ru": "Отчасти поэтому этот холод так нещадно бьёт.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 5
+ },
+ {
+  "id": "script_067:0006",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I try to huddle up to keep warm, but my body doesn’t seem to want to listen to me.{{TAG_01}}",
+  "jp": "身を縮こまらせようとしたけど、うまく動かせなかった。\\p;",
+  "ru": "Пытаюсь сжаться, чтобы согреться, но тело словно не слушается.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 6
+ },
+ {
+  "id": "script_067:0007",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It feels like my consciousness hasn’t finished adjusting to where my body is yet.{{TAG_01}}",
+  "jp": "意識が、まだ身体にうまく馴染んでいない感じ。\\p;",
+  "ru": "Сознание ещё не до конца свыклось с тем, где находится тело.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 7
+ },
+ {
+  "id": "script_067:0008",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Where</i_block> <i_block>am</i_block> <i_block>I...?</i_block>{{TAG_01}}",
+  "jp": "ここはどこだろう――\\p;",
+  "ru": "<i_block>Где</i_block> <i_block>это</i_block> <i_block>я</i_block>…<i_block>?</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 8
+ },
+ {
+  "id": "script_067:0009",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I ask myself that, only to immediately learn the answer.{{TAG_01}}",
+  "jp": "自問して、すぐに理解した。\\p;",
+  "ru": "Спрашиваю себя — и тут же получаю ответ.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 9
+ },
+ {
+  "id": "script_067:0010",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’m inside the Green Frog train car.{{TAG_01}}",
+  "jp": "“青ガエル”の車内だ。\\p;",
+  "ru": "Я в вагоне «Зелёной лягушки».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 10
+ },
+ {
+  "id": "script_067:0011",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The body of the car is slanted pretty far in one direction; most of the windows are broken; and all the signs and other assorted items have fallen to the floor all around me.{{TAG_01}}",
+  "jp": "車体そのものはかなり傾いてしまっている。ほとんどの窓が割れていた。車内に展示してあったパネルなどは床に落ちて散乱している。\\p;",
+  "ru": "Вагон сильно накренён набок, большинство окон разбито, а стенды и всякие таблички попадали на пол вокруг меня.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 11
+ },
+ {
+  "id": "script_067:0012",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The outside of the car is a total mess, too.{{TAG_01}}",
+  "jp": "窓の外に見える景色も、ひどいものだ。\\p;",
+  "ru": "Снаружи творится не меньший бардак.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 12
+ },
+ {
+  "id": "script_067:0013",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Scramble Crossing itself caved in, with the asphalt jutting out toward the sky. It doesn’t look like it’s in any condition to walk on.{{TAG_01}}",
+  "jp": "スクランブル交差点のアスファルトは隆起したり陥没したりで、まともに歩ける状態じゃなさそう。\\p;",
+  "ru": "Сам Скрамбл-кроссинг провалился, асфальт вздыбился к небу. Ходить по такому явно нельзя.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 13
+ },
+ {
+  "id": "script_067:0014",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Out in the distance, 107 is on the verge of collapse.{{TAG_01}}",
+  "jp": "遠くにそびえている１０７も、崩落しかけている。\\p;",
+  "ru": "Вдали 107 вот-вот рухнет.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 14
+ },
+ {
+  "id": "script_067:0015",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Several men and women wrapped in blankets are huddling around a fire they made by the fallen statue of Hachiko.{{TAG_01}}",
+  "jp": "毛布に身をくるんだ何人かの男女が、倒れたハチ公像の周囲にしゃがみ込んで、火を焚いていた。\\p;",
+  "ru": "Несколько мужчин и женщин, закутанных в одеяла, сидят на корточках у огня, разожжённого возле поваленной статуи Хатико.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 15
+ },
+ {
+  "id": "script_067:0016",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The {{TAG_01}}Third Melt{{TAG_02}}.{{TAG_03}}",
+  "jp": "\\c:$W(45);サードメルト\\c:0;。\\p;",
+  "ru": "{{TAG_01}}Третий расплав{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 16
+ },
+ {
+  "id": "script_067:0017",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just remembering the sheer shock of when it hit almost makes it hard to breathe.{{TAG_01}}",
+  "jp": "あのときの衝撃を思い出し、たまらずゴクリと息を呑んだ。\\p;",
+  "ru": "Одно воспоминание о тогдашнем шоке — и уже трудно дышать.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 17
+ },
+ {
+  "id": "script_067:0018",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Shibuya has transformed into a city of death.{{TAG_01}}",
+  "jp": "渋谷は、死の街と化している。\\p;",
+  "ru": "Сибуя превратилась в город смерти.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 18
+ },
+ {
+  "id": "script_067:0019",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Did I come back to reali—{{TAG_01}}",
+  "jp": "この現実に、僕は、戻ってきたのか――\\p;",
+  "ru": "Неужели я вернулся в эту ре—{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 19
+ },
+ {
+  "id": "script_067:0020",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Look who’s awake.”{{TAG_01}}",
+  "jp": "〔セナ〕「目が覚めたか」\\p;",
+  "ru": "〔Сэна〕«Смотри-ка, очнулся».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 20
+ },
+ {
+  "id": "script_067:0021",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A gentle voice calls to me.{{TAG_01}}",
+  "jp": "かけられた、優しげな声。\\p;",
+  "ru": "Меня окликнул мягкий голос.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 21
+ },
+ {
+  "id": "script_067:0022",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A voice I know very well.{{TAG_01}}",
+  "jp": "僕がよく知る、その声。\\p;",
+  "ru": "Голос, который я очень хорошо знаю.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 22
+ },
+ {
+  "id": "script_067:0023",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Sena...”{{TAG_01}}",
+  "jp": "〔拓巳〕「セナ……」\\p;",
+  "ru": "〔Такуми〕«Сэна…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 23
+ },
+ {
+  "id": "script_067:0024",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "My senses gradually return to the rest of my body.{{TAG_01}}",
+  "jp": "だんだん、全身に感覚が蘇ってくる。\\p;",
+  "ru": "Чувства постепенно возвращаются ко всему телу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 24
+ },
+ {
+  "id": "script_067:0025",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I begin to better understand the situation I’m in.{{TAG_01}}",
+  "jp": "自分の置かれている状況が、理解できるようになってくる。\\p;",
+  "ru": "Я начинаю лучше понимать, в каком положении оказался.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 25
+ },
+ {
+  "id": "script_067:0026",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena’s arm is draped around my shoulders as we rest in a train car.{{TAG_01}}",
+  "jp": "僕は、セナに肩を抱かれて、シートに座っていた。\\p;",
+  "ru": "Я сижу на сиденье, приобнятый Сэной.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 26
+ },
+ {
+  "id": "script_067:0027",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The warmth of her body envelops me.{{TAG_01}}",
+  "jp": "包み込んでくれるような、セナの体温。\\p;",
+  "ru": "Меня окутывает тепло её тела.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 27
+ },
+ {
+  "id": "script_067:0028",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Thanks to her, the cold immediately fades away.{{TAG_01}}",
+  "jp": "この温もりのおかげで、寒さはすぐに吹き飛んでいった。\\p;",
+  "ru": "Благодаря ей холод тут же отступает.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 28
+ },
+ {
+  "id": "script_067:0029",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The faint sound of her breathing tells me it’s her. The <i_block>real</i_block> her.{{TAG_01}}",
+  "jp": "かすかな息遣いが、そこにセナがいてくれることを実感させてくれる。\\p;",
+  "ru": "Тихий звук её дыхания подтверждает: это она. <i_block>Настоящая</i_block> она.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 29
+ },
+ {
+  "id": "script_067:0030",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I can feel the steady beating of her heart.{{TAG_01}}",
+  "jp": "セナの胸の、確かな鼓動が伝わってくるようだ。\\p;",
+  "ru": "Я словно чувствую ровное биение её сердца.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 30
+ },
+ {
+  "id": "script_067:0031",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“You came back to me...”{{TAG_01}}",
+  "jp": "〔セナ〕「よかった……」\\p;",
+  "ru": "〔Сэна〕«Ты вернулся ко мне…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 31
+ },
+ {
+  "id": "script_067:0032",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Thank goodness...”{{TAG_01}}",
+  "jp": "〔セナ〕「戻って、こられたんだな」\\p;",
+  "ru": "〔Сэна〕«Слава богу…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 32
+ },
+ {
+  "id": "script_067:0033",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Have you... been by my side the entire time...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「ずっと、そばに、いてくれたの……？」\\p;",
+  "ru": "〔Такуми〕«Ты… всё это время была рядом…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 33
+ },
+ {
+  "id": "script_067:0034",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Yeah...”{{TAG_01}}",
+  "jp": "〔セナ〕「ああ……」\\p;",
+  "ru": "〔Сэна〕«Ага…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 34
+ },
+ {
+  "id": "script_067:0035",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Do you remember... what we talked about in that summer version of Shibuya?”{{TAG_01}}",
+  "jp": "〔セナ〕「あの、夏の渋谷で、話しただろ」\\p;",
+  "ru": "〔Сэна〕«Помнишь… о чём мы говорили в той летней Сибуе?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 35
+ },
+ {
+  "id": "script_067:0036",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“How this place has a high {{TAG_01}}GE rate{{TAG_02}}...”{{TAG_03}}",
+  "jp": "〔セナ〕「この場所は、\\c:$W(45);ＧＥレート\\c:0;の値が、高いんだ」\\p;",
+  "ru": "〔Сэна〕«То, что в этом месте высокий {{TAG_01}}уровень GE{{TAG_02}}…»{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 36
+ },
+ {
+  "id": "script_067:0037",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...and therefore, since the magnetic field is unstable, delusions can spread far more easily?”{{TAG_01}}",
+  "jp": "〔セナ〕「磁場が不安定で、それだけ、妄想の力も拡がりやすい」\\p;",
+  "ru": "〔Сэна〕«…И поэтому, раз магнитное поле нестабильно, фантазии распространяются куда легче?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 37
+ },
+ {
+  "id": "script_067:0038",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Yeah... I do... I do remember...”{{TAG_01}}",
+  "jp": "〔拓巳〕「覚えてる。覚えてるよ……」\\p;",
+  "ru": "〔Такуми〕«Ага… помню… помню я…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 38
+ },
+ {
+  "id": "script_067:0039",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Everything I just experienced feels like a dream, but I know it wasn’t one.{{TAG_01}}",
+  "jp": "あの夢は、夢のようで、でも夢じゃなかった。\\p;",
+  "ru": "Всё, что я только что пережил, похоже на сон, но я знаю, что это не сон.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 39
+ },
+ {
+  "id": "script_067:0040",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Because Sena and I share memories of those summer days we lived together.{{TAG_01}}",
+  "jp": "僕とセナは、あの夏の日々の記憶を、共有しているから。\\p;",
+  "ru": "Потому что у нас с Сэной общие воспоминания о тех летних днях.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 40
+ },
+ {
+  "id": "script_067:0041",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Mutual recognition.{{TAG_01}}",
+  "jp": "周囲共通認識。\\p;",
+  "ru": "Взаимное признание.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 41
+ },
+ {
+  "id": "script_067:0042",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Through that simple force, delusions can become reality.{{TAG_01}}",
+  "jp": "妄想は、現実にできる。\\p;",
+  "ru": "Благодаря этой простой силе иллюзии могут стать реальностью.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 42
+ },
+ {
+  "id": "script_067:0043",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Take a look.”{{TAG_01}}",
+  "jp": "〔セナ〕「見てみろ」\\p;",
+  "ru": "〔Сэна〕«Посмотри.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 43
+ },
+ {
+  "id": "script_067:0044",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena gestures toward the area near my waist.{{TAG_01}}",
+  "jp": "セナが、僕の腰のあたりを目だけで指し示す。\\p;",
+  "ru": "Сэна одними глазами указывает мне куда-то на пояс.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 44
+ },
+ {
+  "id": "script_067:0045",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I turn to look, and right there on the seat next to me...{{TAG_01}}",
+  "jp": "視線を向けると、すぐ横、シートの上に――\\p;",
+  "ru": "Я поворачиваю взгляд, и прямо рядом, на сиденье…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 45
+ },
+ {
+  "id": "script_067:0046",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...is a Seira Post-Awakening Version figure.{{TAG_01}}",
+  "jp": "星来覚醒後バージョンのフィギュアが、ちょこんと立っていた。\\p;",
+  "ru": "…стоит фигурка Сэйры в версии после пробуждения.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 46
+ },
+ {
+  "id": "script_067:0047",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It’s almost like she’s snuggling up to me.{{TAG_01}}",
+  "jp": "まるで、僕に寄り添うようにして。\\p;",
+  "ru": "Словно она прижалась ко мне.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 47
+ },
+ {
+  "id": "script_067:0048",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“It wasn’t there when I brought you here.”{{TAG_01}}",
+  "jp": "〔セナ〕「私がお前をここに連れてきたときには、なかった」\\p;",
+  "ru": "〔Сэна〕«Когда я тебя сюда привела, её здесь не было.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 48
+ },
+ {
+  "id": "script_067:0049",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“She must’ve been so worried about you that she flew in after you...”{{TAG_01}}",
+  "jp": "〔セナ〕「きっと、お前が心配で、飛んできたんだろう」\\p;",
+  "ru": "〔Сэна〕«Наверное, так за тебя волновалась, что прилетела следом…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 49
+ },
+ {
+  "id": "script_067:0050",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Seira...”{{TAG_01}}",
+  "jp": "〔拓巳〕「星来……」\\p;",
+  "ru": "〔Такуми〕«Сэйра…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 50
+ },
+ {
+  "id": "script_067:0051",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I dropped this figure in the chaos right before the {{TAG_01}}Third Melt{{TAG_02}} hit, and the two of us were separated. I thought I’d never see her again...{{TAG_03}}",
+  "jp": "この覚醒後バージョンは、\\c:$W(45);サードメルト\\c:0;直前の混乱で、落としてしまったものだ。離ればなれになり、もう会えないかと思っていたのに。\\p;",
+  "ru": "Эту фигурку я потерял в суматохе прямо перед {{TAG_01}}Третьим Расплавлением{{TAG_02}}, и мы расстались. Я думал, что больше её не увижу…{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 51
+ },
+ {
+  "id": "script_067:0052",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>So</i_block> <i_block>you’ve</i_block> <i_block>been</i_block> <i_block>by</i_block> <i_block>my</i_block> <i_block>side</i_block> <i_block>the</i_block> <i_block>entire</i_block> <i_block>time</i_block> <i_block>too,</i_block> <i_block>Seira...?</i_block>{{TAG_01}}",
+  "jp": "星来も、ずっと、そばにいてくれたんだね。\\p;",
+  "ru": "<i_block>Так</i_block> <i_block>значит,</i_block> <i_block>ты</i_block> <i_block>всё</i_block> <i_block>это</i_block> <i_block>время</i_block> <i_block>была</i_block> <i_block>рядом</i_block> <i_block>со</i_block> <i_block>мной,</i_block> <i_block>Сэйра</i_block>…<i_block>?</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 52
+ },
+ {
+  "id": "script_067:0053",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Thank you, Sena... Thank you, Seira...”{{TAG_01}}",
+  "jp": "〔拓巳〕「ありがとう、セナ。星来」\\p;",
+  "ru": "〔Такуми〕«Спасибо, Сэна… Спасибо, Сэйра…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 53
+ },
+ {
+  "id": "script_067:0054",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...”{{TAG_01}}",
+  "jp": "〔セナ〕「…………」\\p;",
+  "ru": "〔Сэна〕«……»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 54
+ },
+ {
+  "id": "script_067:0055",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“You told me... not to fight anymore.”{{TAG_01}}",
+  "jp": "〔セナ〕「お前は、私にもう戦うなと言ったな」\\p;",
+  "ru": "〔Сэна〕«Ты сказал мне… больше не сражаться.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 55
+ },
+ {
+  "id": "script_067:0056",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“To find a way to press on that doesn’t involve fighting.”{{TAG_01}}",
+  "jp": "〔セナ〕「戦い以外の方法を見つけろ、と」\\p;",
+  "ru": "〔Сэна〕«Найти способ идти дальше, не воюя.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 56
+ },
+ {
+  "id": "script_067:0057",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I want to stop the creation of any more of these living tragedies—{{TAG_01}}Gigalomaniacs{{TAG_02}}.”{{TAG_03}}",
+  "jp": "〔セナ〕「私は、\\c:$W(45);ギガロマニアックス\\c:0;という悲劇的な存在が生み出されるのを、止めたいんだ」\\p;",
+  "ru": "〔Сэна〕«Я хочу остановить появление новых таких живых трагедий — {{TAG_01}}гигаламаньяков{{TAG_02}}.»{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 57
+ },
+ {
+  "id": "script_067:0058",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A great darkness still exists in the world: the Committee of 300.{{TAG_01}}",
+  "jp": "世界にはまだ、３００人委員会という大きな闇が存在する。\\p;",
+  "ru": "В мире всё ещё существует великая тьма: Комитет 300.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 58
+ },
+ {
+  "id": "script_067:0059",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "For all I knew, thanks to their schemes, a second, or even third batch of us was being born into the world somewhere right now.{{TAG_01}}",
+  "jp": "ヤツらの陰謀によって、今日も世界のどこかで、第二、第三の僕らが生まれているかもしれない。\\p;",
+  "ru": "Кто знает — может, благодаря их козням прямо сейчас где-то в мире рождается второе или даже третье поколение таких, как мы.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 59
+ },
+ {
+  "id": "script_067:0060",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“My dad’s research can help me achieve that. I know it...”{{TAG_01}}",
+  "jp": "〔セナ〕「父さんの研究は、きっとその役に立つはずだ」\\p;",
+  "ru": "〔Сэна〕«Исследования отца наверняка мне в этом помогут. Я уверена…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 60
+ },
+ {
+  "id": "script_067:0061",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“But... that doesn’t change the fact that, at the end of the day, I’m still weak... I can’t do it alone...”{{TAG_01}}",
+  "jp": "〔セナ〕「だけど私は、ひとりじゃなにもできない、弱い人間だから」\\p;",
+  "ru": "〔Сэна〕«Но… это не меняет того, что в итоге я всё равно слабая… Одна я ничего не могу…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 61
+ },
+ {
+  "id": "script_067:0062",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“So... Nishijou? Will you... stay with me?”{{TAG_01}}",
+  "jp": "〔セナ〕「……一緒に、付いてきてくれるか？」\\p;",
+  "ru": "〔Сэна〕«Так что… Нисидзё? Ты… останешься со мной?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 62
+ },
+ {
+  "id": "script_067:0063",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“With you by my side... I feel like I can achieve anything.”{{TAG_01}}",
+  "jp": "〔セナ〕「お前と一緒なら、頑張れる気がするんだ」\\p;",
+  "ru": "〔Сэна〕«Если ты рядом… мне кажется, я смогу всё.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 63
+ },
+ {
+  "id": "script_067:0064",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...Yeah.”{{TAG_01}}",
+  "jp": "〔拓巳〕「……うん」\\p;",
+  "ru": "〔Такуми〕«…Угу.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 64
+ },
+ {
+  "id": "script_067:0065",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What path does she plan to take?{{TAG_01}}",
+  "jp": "セナがどんな道を目指そうとしているのか。\\p;",
+  "ru": "Какой путь она собирается выбрать?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 65
+ },
+ {
+  "id": "script_067:0066",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I don’t know.{{TAG_01}}",
+  "jp": "それは分からないけど。\\p;",
+  "ru": "Я не знаю.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 66
+ },
+ {
+  "id": "script_067:0067",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But... if I can lend her my strength...{{TAG_01}}",
+  "jp": "もし、セナの力になれるなら。\\p;",
+  "ru": "Но… если я могу ей помочь…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 67
+ },
+ {
+  "id": "script_067:0068",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If I can stop the creation of any more living tragedies, as she called them—{{TAG_01}}Gigalomaniacs{{TAG_02}}... then I will.{{TAG_03}}",
+  "jp": "そして、\\c:$W(45);ギガロマニアックス\\c:0;っていう悲劇的な存在が二度と生まれないようになるなら。\\p;",
+  "ru": "И если я смогу остановить появление новых живых трагедий, как она их назвала — {{TAG_01}}гигаламаньяков{{TAG_02}}… то я это сделаю.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 68
+ },
+ {
+  "id": "script_067:0069",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’m a delusion realbooted into being, and because of that, I’ve been gifted the ability to help the girl I love. Her aspirations are my aspirations.{{TAG_01}}",
+  "jp": "妄想からリアルブートされた僕は、僕だからこそ、セナの役に立てるし、僕もセナと同じ志を目指していきたい。\\p;",
+  "ru": "Я — иллюзия, реализованная в реальность, и именно поэтому я способен помочь девушке, которую люблю. Её стремления — мои стремления.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 69
+ },
+ {
+  "id": "script_067:0070",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I’ll go with you.”{{TAG_01}}",
+  "jp": "〔拓巳〕「一緒に、行くよ」\\p;",
+  "ru": "〔Такуми〕«Я пойду с тобой.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 70
+ },
+ {
+  "id": "script_067:0071",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "No matter where I go, I’ll always be an otaku at heart.{{TAG_01}}",
+  "jp": "どこにいたって、心はいつもオタだ。\\p;",
+  "ru": "Где бы я ни был, сердце моё всегда останется отаку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 71
+ },
+ {
+  "id": "script_067:0072",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "They say the otaku fandom has no borders.{{TAG_01}}",
+  "jp": "オタに国境はないとも言うし。\\p;",
+  "ru": "А отаку, как говорится, границ не знают.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 72
+ },
+ {
+  "id": "script_067:0073",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So I have no more reason to waver.{{TAG_01}}",
+  "jp": "だから僕はもう揺らがない。\\p;",
+  "ru": "Так что мне больше незачем колебаться.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 73
+ },
+ {
+  "id": "script_067:0074",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "For I have Sena and Seira by my side.{{TAG_01}}",
+  "jp": "セナと、星来がいるから、大丈夫。\\p;",
+  "ru": "Ведь со мной Сэна и Сэйра.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 74
+ },
+ {
+  "id": "script_067:0075",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“We’re gonna change the world.”{{TAG_01}}",
+  "jp": "〔拓巳〕「きっと、変えよう」\\p;",
+  "ru": "〔Такуми〕«Мы изменим мир.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 75
+ },
+ {
+  "id": "script_067:0076",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Together.”{{TAG_01}}",
+  "jp": "〔拓巳〕「ふたりで」\\p;",
+  "ru": "〔Такуми〕«Вместе.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 76
+ },
+ {
+  "id": "script_067:0077",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...Thank you.”{{TAG_01}}",
+  "jp": "〔セナ〕「……ありがとう」\\p;",
+  "ru": "〔Сэна〕«…Спасибо.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 77
+ },
+ {
+  "id": "script_067:0078",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena slips her hand into mine, her fingers just as cold as my own after staying out so long in the early-winter air.{{TAG_01}}",
+  "jp": "握ってきたセナの手も、握られた僕の手も、初冬の冷気に晒されて、冷え切っていた。\\p;",
+  "ru": "Сэна вкладывает свою руку в мою; её пальцы такие же холодные, как и мои, — оба мы долго пробыли на воздухе ранней зимой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 78
+ },
+ {
+  "id": "script_067:0079",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But very soon after that thought comes to pass, warmth is born.{{TAG_01}}",
+  "jp": "だけどすぐに、温もりが生まれてくる。\\p;",
+  "ru": "Но едва эта мысль успевает промелькнуть, как рождается тепло.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 79
+ },
+ {
+  "id": "script_067:0080",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "For all the things we can’t do alone...{{TAG_01}}",
+  "jp": "ひとりでは無理でも。\\p;",
+  "ru": "Даже то, что нам не под силу в одиночку…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 80
+ },
+ {
+  "id": "script_067:0081",
+  "file": "CHLCC_SE06.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...I’m confident we can accomplish them together.{{TAG_01}}",
+  "jp": "ふたりなら、きっと――\\p;",
+  "ru": "…вместе мы наверняка сможем.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 81
+ }
+]

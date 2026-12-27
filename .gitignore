@@ -1,0 +1,23 @@
+# --- build artefacts and temporary files ---
+build/
+dist/
+__pycache__/
+*.py[cod]
+*.bak
+*.tmp
+*.log
+
+# --- compiled scripts / archives (rebuilt by tools/pack.py) ---
+*.cpk
+*.scx
+
+# --- large source assets (taken from installed Impacto / English patch, see README) ---
+source/
+
+# --- local environments / editors ---
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

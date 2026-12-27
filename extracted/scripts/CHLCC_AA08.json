@@ -1,0 +1,5069 @@
+[
+ {
+  "id": "script_012:0000",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Another day, another round of running around the whole damn city searching for Seira.{{TAG_01}}",
+  "jp": "この日も、学校の授業が終わった後で、星来の捜索のために街に出た。\\p;",
+  "ru": "Ещё один день — и снова бегать по всему грёбаному городу в поисках Сэйры.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 0
+ },
+ {
+  "id": "script_012:0001",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Crowds were still <i_block>really</i_block> not my thing...{{TAG_01}}",
+  "jp": "人混みは相変わらず苦手だ。\\p;",
+  "ru": "Толпа — это по-прежнему <i_block>совсем</i_block> не моё...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 1
+ },
+ {
+  "id": "script_012:0002",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And to make matters worse, we were on Center{{TAG_01}}-gai{{TAG_02}}—one of the top three worst places of all considering how many people frequented it.{{TAG_03}}",
+  "jp": "センター街は特に人が多いから、あんまり歩きたくないんだけど。\\p;",
+  "ru": "И что хуже — мы были на Центр{{TAG_01}}-гае{{TAG_02}} — одном из трёх худших мест, учитывая, сколько там народу.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 2
+ },
+ {
+  "id": "script_012:0003",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...No, that was a shitty mindset.{{TAG_01}}",
+  "jp": "いや、そんな考え方じゃダメだ。\\p;",
+  "ru": "...Нет, так думать — дерьмово.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 3
+ },
+ {
+  "id": "script_012:0004",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If I didn’t get over my aversion to crowds, I’d never be a {{TAG_01}}normie{{TAG_02}}...{{TAG_03}}",
+  "jp": "これを克服しないと、\\c:$W(45);リア充\\c:0;にはなれない。\\p;",
+  "ru": "Если не переборю страх толпы, {{TAG_01}}нормисом{{TAG_02}} мне никогда не стать...{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 4
+ },
+ {
+  "id": "script_012:0005",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Staaaare...! Staaare staaaaaare...!”{{TAG_01}}",
+  "jp": "〔梢〕「む〜むむ〜」\\p;",
+  "ru": "〔Кодзуэ〕«Ммм...! Ммм-ммм...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 5
+ },
+ {
+  "id": "script_012:0006",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Kozupii was walking beside me, holding her colossal {{TAG_01}}DI-sword{{TAG_02}} at the ready.{{TAG_03}}",
+  "jp": "僕の隣では、こずぴぃが巨大な\\c:$W(45);ディソード\\c:0;を抱いたまま歩いている。\\p;",
+  "ru": "Кодзупи шла рядом со мной, держа наготове свой огромный {{TAG_01}}Ди-сорд{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 6
+ },
+ {
+  "id": "script_012:0007",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She stared down pretty much everyone who passed us by, and, honestly, it kinda threw off her cute loli vibe. I had to fix that.{{TAG_01}}",
+  "jp": "ロリ顔に似合わない鋭い視線を、すれ違う人たちへと送っていた。\\p;",
+  "ru": "Она сверлила взглядом почти каждого встречного, и, честно, это выбивало её из милого лоли-образа. Надо было это исправить.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 7
+ },
+ {
+  "id": "script_012:0008",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“K-Kozupii... You’re way, way too on edge...”{{TAG_01}}",
+  "jp": "〔拓巳〕「こ、こずぴぃ、いくらなんでも、構えすぎだよ」\\p;",
+  "ru": "〔Такуми〕«К-Кодзупи... Ты уж слишком, слишком напряжена...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 8
+ },
+ {
+  "id": "script_012:0009",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Upi?! Does Takumi-shan really thinks so?”{{TAG_01}}",
+  "jp": "〔梢〕「うぴ？　そうなのかーな？」\\p;",
+  "ru": "〔Кодзуэ〕«Упи? Такуми-схаан правда так думает?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 9
+ },
+ {
+  "id": "script_012:0010",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“But-but-buttery-but! Kozupii’s gotta be ready to bing-bang-crash Seira-shan the second she shees her!”{{TAG_01}}",
+  "jp": "〔梢〕「でもでもー、星来しゃんを見つけたら、すぐにドカバキグシャーってできるよーうにしないとなの」\\p;",
+  "ru": "〔Кодзуэ〕«Но-но-но! Кодзупи должна быть готова, как только увидит Сэйру-схан, — бах-бах-хрясь!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 10
+ },
+ {
+  "id": "script_012:0011",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“If Kozupii’s not ready-Freddy, then Seira-shan’ll rippity-snip Kozupii’s clothes into a million-kabillion pieces!”{{TAG_01}}",
+  "jp": "〔梢〕「でないとー、服をビリビーリビリーってされちゃうのれす」\\p;",
+  "ru": "〔Кодзуэ〕«Если Кодзупи не будет готова-готова, Сэйра-схан разрежет её одёжку на мильон-мильон кусочков!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 11
+ },
+ {
+  "id": "script_012:0012",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Sure,</i_block> <i_block>but</i_block> <i_block>it</i_block> <i_block>should</i_block> <i_block>be</i_block> <i_block>obvious</i_block> <i_block>that</i_block> <i_block>if</i_block> <i_block>you</i_block> <i_block>glare</i_block> <i_block>at</i_block> <i_block>literally</i_block> everyone<i_block>,</i_block> <i_block>you</i_block> <i_block>might</i_block> <i_block>as</i_block> <i_block>well</i_block> <i_block>be</i_block> <i_block>putting</i_block> <i_block>a</i_block> <i_block>massive</i_block> <i_block>target</i_block> <i_block>on</i_block> <i_block>your</i_block> <i_block>back</i_block> <i_block>that</i_block> <i_block>pings</i_block> <i_block>every</i_block> {{TAG_01}}<i_block>DQN</i_block>{{TAG_02}} <i_block>on</i_block> <i_block>the</i_block> <i_block>block...</i_block>{{TAG_03}}",
+  "jp": "だからって、道を行くすべての人間をそんな顔で凝視していたら、\\c:$W(45);ＤＱＮ\\c:0;あたりに絡まれそうだ……。\\p;",
+  "ru": "Конечно, но <i_block>очевидно</i_block> же: если сверлить взглядом буквально всех, ты просто вешаешь себе на спину огромную мишень с воплем «{{TAG_01}}DQN{{TAG_02}} — вот он!»...{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 12
+ },
+ {
+  "id": "script_012:0013",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But I wasn’t scared for her—I was scared for whoever might be unfortunate enough to come <i_block>after</i_block> her. She could pretty much {{TAG_01}}one-shot{{TAG_02}} anyone who so much as lifted a finger against her.{{TAG_03}}",
+  "jp": "なにが怖いって、こずぴぃの場合はその絡んできた\\c:$W(45);ＤＱＮ\\c:0;を逆に\\c:$W(46);フルボッコ\\c:0;にしそうなことだよね……。\\p;",
+  "ru": "Но боялся я не за неё — а за того бедолагу, которому не повезёт встать <i_block>после</i_block> неё. Она бы {{TAG_01}}в одну калитку{{TAG_02}} уложила любого, кто посмеет поднять на неё палец.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(46);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 13
+ },
+ {
+  "id": "script_012:0014",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Just ch-chill out a little...”{{TAG_01}}",
+  "jp": "〔拓巳〕「とりあえず、す、少し自重すべき」\\p;",
+  "ru": "〔Такуми〕«Просто чуть-чуть, ч-чуть расслабься...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 14
+ },
+ {
+  "id": "script_012:0015",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“If you don’t ease up, it’s just gonna wear you out.”{{TAG_01}}",
+  "jp": "〔拓巳〕「ずっとそんなじゃ、こずぴぃも、疲れるだろうし」\\p;",
+  "ru": "〔Такуми〕«Если не ослабишь хватку, просто выдохнешься.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 15
+ },
+ {
+  "id": "script_012:0016",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Mmm...”{{TAG_01}}",
+  "jp": "〔梢〕「んー……」\\p;",
+  "ru": "〔Кодзуэ〕«Мм-м...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 16
+ },
+ {
+  "id": "script_012:0017",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Okay-sies! Kozupii’ll do what Takumi-shan shays!”{{TAG_01}}",
+  "jp": "〔梢〕「ほいじゃあ、拓巳しゃんの言う通りにするのらー♪」\\p;",
+  "ru": "〔Кодзуэ〕«Ладно-т-с! Кодзупи сделает, как скажет Такуми-схан!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 17
+ },
+ {
+  "id": "script_012:0018",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Fortunately, she listened to me without me having to put in much effort.{{TAG_01}}",
+  "jp": "こずぴぃはあっさりと僕の忠告を受け入れた。\\p;",
+  "ru": "К счастью, она послушалась меня без особых усилий с моей стороны.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 18
+ },
+ {
+  "id": "script_012:0019",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Though she didn’t outright dispel her {{TAG_01}}DI-sword{{TAG_02}}, both her expression and general body language softened.{{TAG_03}}",
+  "jp": "\\c:$W(45);ディソード\\c:0;を消すことはしないものの、構えを解き、表情も和らげる。\\p;",
+  "ru": "{{TAG_01}}Ди-сорд{{TAG_02}} она, правда, не развеяла, но стойку сняла, и лицо её смягчилось.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 19
+ },
+ {
+  "id": "script_012:0020",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Um, hey-hey-José? Kozupii doesn’t wanna do nothing, though... Kozupii wants to be full of help!”{{TAG_01}}",
+  "jp": "〔梢〕「あのあーの、こずぴぃはね、拓巳しゃんの役に立ちたいのれす」\\p;",
+  "ru": "〔Кодзуэ〕«Эм, эй-эй, слушай? Кодзупи ведь не хочет бездельничать... Кодзупи хочет быть о-очень полезной!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 20
+ },
+ {
+  "id": "script_012:0021",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I-I mean, if you really want to be helpful, you could... s-service me...”{{TAG_01}}",
+  "jp": "〔拓巳〕「ご、ご奉仕的な意味で？」\\p;",
+  "ru": "〔Такуми〕«В смысле, если правда хочешь помочь, ты могла бы... о-обслужить меня...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 21
+ },
+ {
+  "id": "script_012:0022",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“...Sir Fish? Whozzat?”{{TAG_01}}",
+  "jp": "〔梢〕「……ごほーし？」\\p;",
+  "ru": "〔Кодзуэ〕«...Го-служба?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 22
+ },
+ {
+  "id": "script_012:0023",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Oh, uh... forget I said anything.”{{TAG_01}}",
+  "jp": "〔拓巳〕「あ、いや、なんでもない……」\\p;",
+  "ru": "〔Такуми〕«А, э... забудь, что я сказал.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 23
+ },
+ {
+  "id": "script_012:0024",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "On the one hand, having Kozupii as my personal maid would’ve been a cause for celebration... on the other, it would’ve absolutely been a cause for alarm. <i_block>Severe</i_block> alarm.{{TAG_01}}",
+  "jp": "こずぴぃが僕の個人的なメイドさんになってくれるのは、嬉しいような、迷惑なような。\\p;",
+  "ru": "С одной стороны, если бы Кодзупи стала моей личной горничной, это был бы повод для праздника... а с другой — абсолютно точно повод для тревоги. <i_block>Серьёзной</i_block> тревоги.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 24
+ },
+ {
+  "id": "script_012:0025",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If you knew her even slightly, you’d know that, on top of being clumsy beyond belief, not only did she have a few screws loose, but those screws might as well have already burst out of her skull and reached the goddamn stratosphere.{{TAG_01}}",
+  "jp": "なにしろこずぴぃって、ドジっ娘な上に、頭のネジが何本かぶっ飛んでるからな。\\p;",
+  "ru": "Если ты знаешь её хоть чуть-чуть, то в курсе: мало того что она невероятно неуклюжая, у неё ещё и пара винтиков в голове отсутствует — да они, возможно, уже вылетели из черепа и достигли, мать их, стратосферы.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 25
+ },
+ {
+  "id": "script_012:0026",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Well anyway-sies, Kozupii figured that if she hip-hopped to it, she could finish bashing every itty-bitty bit of her before Sena-shan even shows up and down!”{{TAG_01}}",
+  "jp": "〔梢〕「というわけでー、セナしゃんが来るまでに、こずぴぃがぜんぜんぜーんぶ、解決しちゃおうって思ったのらー♪」\\p;",
+  "ru": "〔Кодзуэ〕«Ну так вот-с, Кодзупи подумала: если поскакать-поскакать, она успеет разделать её всю-всю-всю до того, как Сэна-схан даже появится-объявится!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 26
+ },
+ {
+  "id": "script_012:0027",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her enthusiasm was real nice and all, but considering what had happened yesterday, even if we did run into Seira, she would probably just run away again without us being able to do a damn thing about it.{{TAG_01}}",
+  "jp": "その健気な気持ちは嬉しいけど、昨日のことを考えると、今、星来を見つけても、やっぱりなにもできないまま逃げられる気がする。\\p;",
+  "ru": "Её энтузиазм — это, конечно, мило, но если вспомнить вчерашнее, то, даже найдя Сэйру сейчас, мы, скорее всего, снова ничего не сможем сделать, и она сбежит.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 27
+ },
+ {
+  "id": "script_012:0028",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Speaking of Sena, where is she?”{{TAG_01}}",
+  "jp": "〔拓巳〕「ところで、セナは、どうしたの？」\\p;",
+  "ru": "〔Такуми〕«Кстати о Сэне — а где она?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 28
+ },
+ {
+  "id": "script_012:0029",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Even though she and Kozupii were in separate years, they were still pretty much inseparable; if you found one, chances were you’d find the other.{{TAG_01}}",
+  "jp": "セナとこずぴぃは学年が違うのに仲がよくて、いつも一緒に行動している。\\p;",
+  "ru": "Хотя они с Кодзупи в разных классах, они всё равно почти неразлучны: найдёшь одну — найдёшь и другую.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 29
+ },
+ {
+  "id": "script_012:0030",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d asked Kozupii earlier what her plan was for today, and she’d said that she and Sena were gonna go look for Seira.{{TAG_01}}",
+  "jp": "今日もこずぴぃに聞いたら、セナと一緒に星来を捜すと言ってたから、僕も付いてきたんだ。\\p;",
+  "ru": "Я ещё раньше спросил Кодзупи, какие у неё планы на сегодня, и она сказала, что они с Сэной пойдут искать Сэйру.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 30
+ },
+ {
+  "id": "script_012:0031",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I was pretty confident that Sena was the only one who was actually capable of figuring out how to kill Seira off, though—which was exactly why Kozupii had been the one I’d tagged along with.{{TAG_01}}",
+  "jp": "今、この状況で星来を殺せる方法を提示してくれそうなのは、セナぐらいしかいない気がしたから。\\p;",
+  "ru": "Только вот я был почти уверен, что придумать, как убить Сэйру, способна одна лишь Сэна — именно поэтому я и увязался за Кодзупи.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 31
+ },
+ {
+  "id": "script_012:0032",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "However, even though Sena was the one who actually mattered here, she was nowhere to be found.{{TAG_01}}",
+  "jp": "でも、その肝心のセナがいない。\\p;",
+  "ru": "Однако — та, кто здесь реально нужна, — Сэна — куда-то запропастилась.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 32
+ },
+ {
+  "id": "script_012:0033",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Sena-shan shaid she had some stuffs to do.”{{TAG_01}}",
+  "jp": "〔梢〕「セナしゃんはーね、用事があるんだってー」\\p;",
+  "ru": "〔Кодзуэ〕«Сэна-схан сказала, что у неё есть делишки.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 33
+ },
+ {
+  "id": "script_012:0034",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Wanna go see her-sies horsies?”{{TAG_01}}",
+  "jp": "〔梢〕「会いにいってみーる？」\\p;",
+  "ru": "〔Кодзуэ〕«Пойдём-пойдём к ней-с?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 34
+ },
+ {
+  "id": "script_012:0035",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Huh? You know where she is?”{{TAG_01}}",
+  "jp": "〔拓巳〕「え？　どこにいるか、知ってるの？」\\p;",
+  "ru": "〔Такуми〕«А? Ты знаешь, где она?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 35
+ },
+ {
+  "id": "script_012:0036",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Yuppy-puppy! She’s super close!”{{TAG_01}}",
+  "jp": "〔梢〕「すぐ近くなのら！」\\p;",
+  "ru": "〔Кодзуэ〕«Ага-ага! Совсем рядышком!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 36
+ },
+ {
+  "id": "script_012:0037",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was she now? Well, that was a load off my mind... Then again, if she had something she needed to do, it was probably best to leave her be...{{TAG_01}}",
+  "jp": "そうなのか。だとしても、用事があるって言うなら、会いに行っちゃまずいんじゃないかなぁ？\\p;",
+  "ru": "Вот как? Что ж, отлегло... Хотя, если у неё дела, лучше, наверное, не лезть.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 37
+ },
+ {
+  "id": "script_012:0038",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Now that I knew she had a reason for being gone, I started to hesitate—but instead of respecting that, Kozupii grabbed my hand and started pulling me along anyway.{{TAG_01}}",
+  "jp": "そう思って躊躇していたら、こずぴぃが僕の手を引っ張ってきた。\\p;",
+  "ru": "Теперь, зная, что у неё есть причина отлучиться, я замялся — но Кодзупи плевать хотела: она схватила меня за руку и потащила за собой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 38
+ },
+ {
+  "id": "script_012:0039",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“C’mooon! Let’s go-go-go, Takumi-shan!”{{TAG_01}}",
+  "jp": "〔梢〕「ほらほらー。拓巳しゃん、行きまーしょう♪」\\p;",
+  "ru": "〔Кодзуэ〕«Ну же-же! Пошли-пошли, Такуми-схан!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 39
+ },
+ {
+  "id": "script_012:0040",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Huh?! W-Wait a s—!”{{TAG_01}}{{TAG_02}}{{TAG_03}}",
+  "jp": "〔拓巳〕「え、ちょっ、待っ――」\\a:0;",
+  "ru": "〔Такуми〕«А?! П-Погоди чуть—!»{{TAG_01}}{{TAG_02}}{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\a:0;",
+   "{{TAG_02}}": "\\n;",
+   "{{TAG_03}}": "\\n;"
+  },
+  "line": 40
+ },
+ {
+  "id": "script_012:0041",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But before I could protest, Kozupii broke into a run with me in tow.{{TAG_01}}",
+  "jp": "抵抗する間もなく、こずぴぃは駆け出していた。\\p;",
+  "ru": "Но не успел я возмутиться, как Кодзупи припустила бегом, утащив меня за собой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 41
+ },
+ {
+  "id": "script_012:0042",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Right here-sies!”{{TAG_01}}",
+  "jp": "〔梢〕「ここだーよ」\\p;",
+  "ru": "〔Кодзуэ〕«Во-о-от здеся!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 42
+ },
+ {
+  "id": "script_012:0043",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Right here?”{{TAG_01}}",
+  "jp": "〔拓巳〕「ここって？」\\p;",
+  "ru": "〔Такуми〕«Здесь?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 43
+ },
+ {
+  "id": "script_012:0044",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Right here!”{{TAG_01}}",
+  "jp": "〔梢〕「ここー」\\p;",
+  "ru": "〔Кодзуэ〕«Здеся-а!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 44
+ },
+ {
+  "id": "script_012:0045",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Kozupii was pointing at a convenience store.{{TAG_01}}",
+  "jp": "こずぴぃが指差した先には、コンビニしかない。\\p;",
+  "ru": "Кодзупи указывала на комбини.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 45
+ },
+ {
+  "id": "script_012:0046",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was the stuff Sena had to do literally just stocking up on {{TAG_01}}Crunchy-kuns{{TAG_02}}?{{TAG_03}}",
+  "jp": "まさかセナの用事って、そこで\\c:$W(45);ガルガリ君\\c:0;を買い漁ることじゃないよね？\\p;",
+  "ru": "Неужели всё, что нужно Сэне, — это скупить {{TAG_01}}Гаргари-кунов{{TAG_02}}?{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 46
+ },
+ {
+  "id": "script_012:0047",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just the thought nearly made me burst out laughing.{{TAG_01}}",
+  "jp": "その光景を想像して、噴きそうになった。\\p;",
+  "ru": "От одной мысли меня чуть не разорвало от смеха.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 47
+ },
+ {
+  "id": "script_012:0048",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And considering her utter fixation on those things, it wasn’t like it was outside the realm of possibility. Fuhihi.{{TAG_01}}",
+  "jp": "セナのあの\\c:$W(45);ガルガリ君\\c:0;に対する執着ぶりを考えると、じゅうぶん有り得る話だ。ふひひ。\\p;",
+  "ru": "А вспомнив, как она помешана на этих штуках, я понял, что такое вполне возможно. Фухихи.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 48
+ },
+ {
+  "id": "script_012:0049",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "While I was lost in thought, Kozupii hurriedly entered the convenience store.{{TAG_01}}",
+  "jp": "などと考えているうちに、こずぴぃはさっさとコンビニに入っていってしまう。\\p;",
+  "ru": "Пока я раздумывал, Кодзупи уже шустро заскочила в магазин.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 49
+ },
+ {
+  "id": "script_012:0050",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I reluctantly followed suit.{{TAG_01}}",
+  "jp": "仕方なく僕も後に続いた。\\p;",
+  "ru": "Мне пришлось нехотя пойти следом.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 50
+ },
+ {
+  "id": "script_012:0051",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Good afternoon, happy customers.”{{TAG_01}}",
+  "jp": "〔セナ〕「いらっしゃいませー」\\p;",
+  "ru": "〔Сэна〕«Добрый день, дорогие покупатели».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 51
+ },
+ {
+  "id": "script_012:0052",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕<i_block>“What.”</i_block>{{TAG_01}}",
+  "jp": "〔拓巳〕「なん……だと……？」\\p;",
+  "ru": "〔Такуми〕<i_block>«Чё... за... херня...»</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 52
+ },
+ {
+  "id": "script_012:0053",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Sena-shaaan♪ We came to see what’s sup-sies!”{{TAG_01}}",
+  "jp": "〔梢〕「セナしゃーん♪　迎えに来たのら〜」\\p;",
+  "ru": "〔Кодзуэ〕«Сэна-шааан♪ Мы пришли посмотреть, как делишки!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 53
+ },
+ {
+  "id": "script_012:0054",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Wh—?! Kozue?! Oh god, and Nishijou, too?!”{{TAG_01}}",
+  "jp": "〔セナ〕「な……梢！？　それに、西條まで！？」\\p;",
+  "ru": "〔Сэна〕«Ч-Чё?! Кодзуэ?! И Нисидзё тут?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 54
+ },
+ {
+  "id": "script_012:0055",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“No way—you work here?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「まさか、ここでバイトを……？」\\p;",
+  "ru": "〔Такуми〕«Да ладно — ты тут работаешь?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 55
+ },
+ {
+  "id": "script_012:0056",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "S-See, now <i_block>this</i_block> was something I would’ve thought to be outside the realm of possibility.{{TAG_01}}",
+  "jp": "に、似合わない……。\\p;",
+  "ru": "Н-Не идёт ей <i_block>такое</i_block>…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 56
+ },
+ {
+  "id": "script_012:0057",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Okay, she had a job now. But why now?{{TAG_01}}",
+  "jp": "でもなぜいきなり？\\p;",
+  "ru": "Ладно, подработка. Но почему вдруг сейчас?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 57
+ },
+ {
+  "id": "script_012:0058",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "For starters, the entire world was my image world, which meant everything was just a delusion. So what was the point of being a wage slave?{{TAG_01}}",
+  "jp": "そもそも、ここは僕の心象世界であって妄想と言えるわけだから、バイトなんてする必要はない気がするんだけど。\\p;",
+  "ru": "Во-первых, весь этот мир — мой образный мир, то есть всё это лишь бред. Какой смысл вкалывать за зарплату?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 58
+ },
+ {
+  "id": "script_012:0059",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I wanted an answer, so I asked her for one.{{TAG_01}}",
+  "jp": "それについて聞いてみると、\\p;",
+  "ru": "Я хотел получить ответ и спросил её напрямик.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 59
+ },
+ {
+  "id": "script_012:0060",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I-It’s <i_block>because</i_block> it’s all a delusion that I’m d-doing this... It’s a simulation...”{{TAG_01}}",
+  "jp": "〔セナ〕「だ、だからこそのシミュレーションだ……」\\p;",
+  "ru": "〔Сэна〕«И-Именно <i_block>потому</i_block>, что это бред, я этим и занимаюсь... Это симуляция...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 60
+ },
+ {
+  "id": "script_012:0061",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As she answered me, she hid her face so that I couldn’t see how flustered she was.{{TAG_01}}",
+  "jp": "そっぽを向いたまま、仏頂面でそう答えられた。\\p;",
+  "ru": "Она ответила, отвернувшись и сохраняя каменное лицо, чтобы я не видел, как она смущена.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 61
+ },
+ {
+  "id": "script_012:0062",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Huh? What do you mean by that?”{{TAG_01}}",
+  "jp": "〔拓巳〕「シミュレーション？」\\p;",
+  "ru": "〔Такуми〕«Симуляция?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 62
+ },
+ {
+  "id": "script_012:0063",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Only in a delusional world can you try something, fail, then laugh it off and pretend like it never happened.”{{TAG_01}}",
+  "jp": "〔セナ〕「妄想の世界なら、失敗しても笑って片付けられるだろう」\\p;",
+  "ru": "〔Сэна〕«Только в мире бреда можно попробовать, провалиться, посмеяться и сделать вид, что ничего не было».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 63
+ },
+ {
+  "id": "script_012:0064",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Huh... It was honestly impressive how diligent she was.{{TAG_01}}",
+  "jp": "セナって、真面目だなぁ……。\\p;",
+  "ru": "Хм... Честно, поражала её добросовестность.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 64
+ },
+ {
+  "id": "script_012:0065",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Sena-shan said she didn’t have time for school right now-sies...”{{TAG_01}}",
+  "jp": "〔梢〕「セナしゃん、学校行ってる場合じゃなーいって言ってたのに」\\p;",
+  "ru": "〔Кодзуэ〕«Сэна-шан говорила, что ей сейчас не до школы-си...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 65
+ },
+ {
+  "id": "script_012:0066",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“But here she is having parts of time to work at work!”{{TAG_01}}",
+  "jp": "〔梢〕「バイトの練習してる場合はー、あったみたいだーね♪」\\p;",
+  "ru": "〔Кодзуэ〕«А на подработку-то времечко нашлось-си♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 66
+ },
+ {
+  "id": "script_012:0067",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Nn...”{{TAG_01}}",
+  "jp": "〔セナ〕「くっ……」\\p;",
+  "ru": "〔Сэна〕«Грх...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 67
+ },
+ {
+  "id": "script_012:0068",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Suddenly getting out from behind the counter, Sena then violently grabbed me by my shirt collar.{{TAG_01}}",
+  "jp": "と、セナはカウンターの中から出てくると、僕の胸元を掴んできた。\\p;",
+  "ru": "Тут Сэна вышла из-за прилавка и яростно вцепилась мне в воротник.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 68
+ },
+ {
+  "id": "script_012:0069",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Th-That’s it! Beat it, now!”{{TAG_01}}",
+  "jp": "〔セナ〕「い、今すぐ、出て行けっ」\\p;",
+  "ru": "〔Сэна〕«Х-Хватит! Убирайся сейчас же!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 69
+ },
+ {
+  "id": "script_012:0070",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Wait, wh-what did I do?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「ちょっ、な、なぜ僕……」\\p;",
+  "ru": "〔Такуми〕«Погоди, ч-что я такого сделал?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 70
+ },
+ {
+  "id": "script_012:0071",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I’m asking you, just shut up and scram! And take Kozue with you!”{{TAG_01}}",
+  "jp": "〔セナ〕「頼むから出て行けっ。あと梢も連れて行けっ」\\p;",
+  "ru": "〔Сэна〕«Я тебя прошу — заткнись и вали! И Кодзуэ с собой забери!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 71
+ },
+ {
+  "id": "script_012:0072",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The customers around us were starting to talk among themselves.{{TAG_01}}",
+  "jp": "周囲の客が、ざわざわと騒ぎ始める。\\p;",
+  "ru": "Покупатели вокруг начали перешёптываться.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 72
+ },
+ {
+  "id": "script_012:0073",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "At this rate, she’d get fired on the spot for being a {{TAG_01}}DQN{{TAG_02}} with a penchant for roughing up customers. Would getting canned be part of the simulation too?{{TAG_03}}",
+  "jp": "このままだと、セナは客に暴力を振るう\\c:$W(45);ＤＱＮ\\c:0;店員とされて、即クビになるだろう。そういうことも想定しての、シミュレーションなのか？\\p;",
+  "ru": "Так она мигом вылетит с работы как {{TAG_01}}DQN{{TAG_02}}-продавщица, распускающая руки. Или увольнение тоже предусмотрено симуляцией?{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 73
+ },
+ {
+  "id": "script_012:0074",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Whatever. For now, I should just shut up and do what she’d asked... otherwise she would probably gut me like a fish.{{TAG_01}}",
+  "jp": "ここは、抵抗しない方がいい……。本気で殺される。\\p;",
+  "ru": "Ладно. Пока лучше заткнуться и сделать, как она просит... иначе она меня, чего доброго, выпотрошит как рыбу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 74
+ },
+ {
+  "id": "script_012:0075",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "And b-besides, this hurt like hell...!{{TAG_01}}",
+  "jp": "というか、く、苦しい……！\\p;",
+  "ru": "К-К тому же это больно, чёрт...!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 75
+ },
+ {
+  "id": "script_012:0076",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I frantically nodded in agreement...{{TAG_01}}",
+  "jp": "僕はセナの言葉に必死でコクコクとうなずいた。\\p;",
+  "ru": "Я отчаянно закивал, соглашаясь...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 76
+ },
+ {
+  "id": "script_012:0077",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...and only then did she release me.{{TAG_01}}",
+  "jp": "それでようやく解放される。\\p;",
+  "ru": "...и только тогда она меня отпустила.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 77
+ },
+ {
+  "id": "script_012:0078",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“My shift ends soon. I’ll meet up with you after.”{{TAG_01}}",
+  "jp": "〔セナ〕「もうすぐバイトを切り上げて私も合流するからっ」\\p;",
+  "ru": "〔Сэна〕«Скоро смена кончится. Я к вам потом присоединюсь».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 78
+ },
+ {
+  "id": "script_012:0079",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“You two wait outside.”{{TAG_01}}",
+  "jp": "〔セナ〕「それまで、外で待ってろ……！」\\p;",
+  "ru": "〔Сэна〕«Ждите снаружи...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 79
+ },
+ {
+  "id": "script_012:0080",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Hehe, Sena-shan’s so blushy-crushy!”{{TAG_01}}",
+  "jp": "〔梢〕「セナしゃん、テレテレだったーね♪」\\p;",
+  "ru": "〔Кодзуэ〕«Сэна-сян вся тере-тере была, да♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 80
+ },
+ {
+  "id": "script_012:0081",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Blushy-crushy?”{{TAG_01}}",
+  "jp": "〔拓巳〕「テレテレ？」\\p;",
+  "ru": "〔Такуми〕«Тере-тере?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 81
+ },
+ {
+  "id": "script_012:0082",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Blushy-crushy♪”{{TAG_01}}",
+  "jp": "〔梢〕「テレテレー♪」\\p;",
+  "ru": "〔Кодзуэ〕«Тере-тере-е♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 82
+ },
+ {
+  "id": "script_012:0083",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So, in actual people words, did that mean Sena had been... embarrassed?{{TAG_01}}",
+  "jp": "照れていた、っていう意味かな？\\p;",
+  "ru": "Значит, если перевести на человеческий, Сэна... стеснялась?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 83
+ },
+ {
+  "id": "script_012:0084",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was that why she’d been so pissed?{{TAG_01}}",
+  "jp": "だからあんなに怒ってたって？\\p;",
+  "ru": "Так вот почему она так злилась?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 84
+ },
+ {
+  "id": "script_012:0085",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}Epic{{TAG_02}} {{TAG_03}}tsundere{{TAG_04}} characterization. Ten out of ten.{{TAG_05}}",
+  "jp": "\\c:$W(45);ツンデレ\\c:0;\\c:$W(46);乙\\c:0;……。\\p;",
+  "ru": "{{TAG_01}}Эпичная{{TAG_02}} {{TAG_03}}цундэрэ{{TAG_04}} характеристика. Десять из десяти.{{TAG_05}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(46);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\c:$W(45);",
+   "{{TAG_04}}": "\\c:0;",
+   "{{TAG_05}}": "\\p;"
+  },
+  "line": 85
+ },
+ {
+  "id": "script_012:0086",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Anyway, I decided it’d be best to just hang around outside for a while.{{TAG_01}}",
+  "jp": "とりあえず、しばらくここで待つことにした。\\p;",
+  "ru": "…Ладно, решил я, лучше просто потусоваться снаружи.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 86
+ },
+ {
+  "id": "script_012:0087",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I found myself leaning against a guardrail as I baked under the boiling sun. I was soaked in sweat; if I’d known how bad it was gonna be, I would’ve just waited in the nearby arcade.{{TAG_01}}",
+  "jp": "ガードレールに寄りかかって待っていただけだったけど、この暑さのせいで汗が止まらない。こんなことなら、ゲーセンの中にでも退避しておくんだった。\\p;",
+  "ru": "Я привалился к ограждению и жарился под кипящим солнцем. Весь взмок; знал бы, что так будет, подождал бы в ближайшем игровом центре.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 87
+ },
+ {
+  "id": "script_012:0088",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Thirty minutes later, Sena finally showed up.{{TAG_01}}",
+  "jp": "３０分ほど待ったところで、ようやくセナが現れた。\\p;",
+  "ru": "Спустя полчаса наконец появилась Сэна.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 88
+ },
+ {
+  "id": "script_012:0089",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Don’t blindside me like that again.”{{TAG_01}}",
+  "jp": "〔セナ〕「不意打ちをするな」\\p;",
+  "ru": "〔Сэна〕«Не подкрадывайся так больше.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 89
+ },
+ {
+  "id": "script_012:0090",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The second she came face-to-face with Kozupii, she immediately told her off.{{TAG_01}}",
+  "jp": "顔を合わせるなり、こずぴぃにそう釘を刺している。\\p;",
+  "ru": "Стоило ей оказаться лицом к лицу с Кодзупи, как она тут же её отчитала.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 90
+ },
+ {
+  "id": "script_012:0091",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“But Kozupii thought it’d be super-duper fun to check up on Sena-shan and see her working all hard and stuff! What’s the prob, Bob? Hehe♪”{{TAG_01}}",
+  "jp": "〔梢〕「でもでーも、セナしゃんの働く姿を見られて、よかったのら。えへっ」\\p;",
+  "ru": "〔Кодзуэ〕«Но-о-о, зато Кодзупи было супер-пупер интересно посмотреть, как Сэна-сян усердно-усердно трудится! В чём трабла-то? Хе-хе♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 91
+ },
+ {
+  "id": "script_012:0092",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“What are you, my mother?”{{TAG_01}}",
+  "jp": "〔セナ〕「お前は私の母親か」\\p;",
+  "ru": "〔Сэна〕«Ты мне мамочка, что ли?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 92
+ },
+ {
+  "id": "script_012:0093",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“As for you, Nishijou... Forget everything you saw and heard, or I’ll slit your throat.”{{TAG_01}}",
+  "jp": "〔セナ〕「西條、さっきのことは、忘れろ。でないと、斬る」\\p;",
+  "ru": "〔Сэна〕«А ты, Нисидзё... Забудь всё, что видел и слышал, или перережу тебе глотку.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 93
+ },
+ {
+  "id": "script_012:0094",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ha...ha... She was joking, right? ...R-Right?{{TAG_01}}",
+  "jp": "それはひょっとしてギャグで言っているのか？\\p;",
+  "ru": "Ха... ха... Она же шутит, да? ...Д-да?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 94
+ },
+ {
+  "id": "script_012:0095",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Oh god. Her eyes... Those eyes had murder in them...{{TAG_01}}",
+  "jp": "でも、目は笑っていない。\\p;",
+  "ru": "О боже. Её глаза... В них читалось убийство...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 95
+ },
+ {
+  "id": "script_012:0096",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She probably actually <i_block>would</i_block> slit my throat...{{TAG_01}}",
+  "jp": "セナなら、本気で斬りつけてくるかも……。\\p;",
+  "ru": "Она ведь и правда <i_block>перережет</i_block> мне глотку...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 96
+ },
+ {
+  "id": "script_012:0097",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“*sigh*... Well, I’m off now, so it’s snack time.”{{TAG_01}}",
+  "jp": "〔セナ〕「はぁ……。とりあえず、一服させてくれ」\\p;",
+  "ru": "〔Сэна〕«*вздох*... Ладно, я освободилась, дай хоть передохнуть.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 97
+ },
+ {
+  "id": "script_012:0098",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena was holding a bag from the convenience store.{{TAG_01}}",
+  "jp": "セナの手には、コンビニ袋。\\p;",
+  "ru": "В руке у Сэны был пакет из комбини.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 98
+ },
+ {
+  "id": "script_012:0099",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She then fished around inside of it, and, lo and behold, pulled out a very familiar popsicle.{{TAG_01}}",
+  "jp": "中から取り出したのは――\\p;",
+  "ru": "Она пошарила внутри и — о чудо — вытащила очень знакомое мороженое.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 99
+ },
+ {
+  "id": "script_012:0100",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“There it is... A {{TAG_01}}Crunchy-kun{{TAG_02}}...”{{TAG_03}}",
+  "jp": "〔拓巳〕「出た……\\c:$W(45);ガルガリ君\\c:0;」\\p;",
+  "ru": "〔Такуми〕«Явился... {{TAG_01}}Гаругари-кун{{TAG_02}}...»{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 100
+ },
+ {
+  "id": "script_012:0101",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She absolutely loved those things. Like, holy shit, you’d think she was {{TAG_01}}trolling{{TAG_02}} with how much of a slut she was for them.{{TAG_03}}",
+  "jp": "ホントにセナはこれが大好きだな。なんという\\c:$W(45);ガルガリ君\\c:0;\\c:$W(46);厨\\c:0;。\\p;",
+  "ru": "Она их прямо обожает. Блин, ну и {{TAG_01}}фанатичка{{TAG_02}} же она.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 101
+ },
+ {
+  "id": "script_012:0102",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her face lit up like a Christmas tree every time they came up in conversation.{{TAG_01}}",
+  "jp": "しかも\\c:$W(45);ガルガリ君\\c:0;のことを語るとき、セナは少し嬉しそうな顔をする。\\p;",
+  "ru": "Каждый раз, когда о них заходила речь, лицо у неё загоралось, как ёлка.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 102
+ },
+ {
+  "id": "script_012:0103",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“There is nothing better you can eat in the summertime.”{{TAG_01}}",
+  "jp": "〔セナ〕「夏に食べるこれは、最高だぞ」\\p;",
+  "ru": "〔Сэна〕«Летом нет ничего вкуснее.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 103
+ },
+ {
+  "id": "script_012:0104",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“In that regard, I suppose I should thank your delusions.”{{TAG_01}}",
+  "jp": "〔セナ〕「そういう意味では、お前の妄想に感謝しないとな」\\p;",
+  "ru": "〔Сэна〕«В этом смысле, пожалуй, стоит поблагодарить твои бредни.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 104
+ },
+ {
+  "id": "script_012:0105",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Oh,</i_block> <i_block>you’re</i_block> <i_block>happy</i_block> <i_block>it’s</i_block> <i_block>summertime</i_block> <i_block>in</i_block> <i_block>my</i_block> <i_block>image</i_block> <i_block>world,</i_block> <i_block>are</i_block> <i_block>you?</i_block>{{TAG_01}}",
+  "jp": "よくぞこの心象世界を夏にしてくれた、とでも言いたげだ。\\p;",
+  "ru": "<i_block>О,</i_block> <i_block>так</i_block> <i_block>ты</i_block> <i_block>рад,</i_block> <i_block>что</i_block> <i_block>лето</i_block> <i_block>в</i_block> <i_block>мире</i_block> <i_block>моего</i_block> <i_block>воображения,</i_block> <i_block>да?</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 105
+ },
+ {
+  "id": "script_012:0106",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Hmph.</i_block> <i_block>Well,</i_block> <i_block>if</i_block> <i_block>you’re</i_block> <i_block>feeling</i_block> <i_block>so</i_block> <i_block>grateful,</i_block> <i_block>then</i_block> <i_block>get</i_block> <i_block>on</i_block> <i_block>your</i_block> <i_block>knees</i_block> <i_block>and</i_block> <i_block>start</i_block> <i_block>licking</i_block> <i_block>the</i_block> {{TAG_01}}<i_block>Crunchy-kun</i_block>{{TAG_02}} <i_block>between</i_block> <i_block>my</i_block> <i_block>legs,</i_block> <i_block>you</i_block> <i_block>ch—</i_block> <i_block>...God,</i_block> <i_block>put</i_block> <i_block>a</i_block> <i_block>sock</i_block> <i_block>in</i_block> <i_block>it,</i_block> <i_block>man!</i_block>{{TAG_03}}",
+  "jp": "やれやれ。だったら、お礼として僕の股間の\\c:$W(45);ガルガリ君\\c:0;も舐めてほしいもんだよってやかましいわ！\\p;",
+  "ru": "<i_block>Хм.</i_block> <i_block>Ну,</i_block> <i_block>если</i_block> <i_block>ты</i_block> <i_block>так</i_block> <i_block>мне</i_block> <i_block>благодарен,</i_block> <i_block>то</i_block> <i_block>вставай</i_block> <i_block>на</i_block> <i_block>колени</i_block> <i_block>и</i_block> <i_block>начинай</i_block> <i_block>облизывать</i_block> <i_block>мой</i_block> {{TAG_01}}<i_block>Гаругари-кун</i_block>{{TAG_02}} <i_block>между</i_block> <i_block>моих</i_block> <i_block>ног,</i_block> <i_block>ты</i_block> <i_block>ж—</i_block> <i_block>...Боже,</i_block> <i_block>засунь</i_block> <i_block>себе</i_block> <i_block>в</i_block> <i_block>рот</i_block> <i_block>носок,</i_block> <i_block>мужик!</i_block>{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 106
+ },
+ {
+  "id": "script_012:0107",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The very second after she’d ripped open the packaging, Sena took a chunk out of the popsicle.{{TAG_01}}",
+  "jp": "セナは包装を破いて、\\c:$W(45);ガルガリ君\\c:0;をかじり始めた。\\p;",
+  "ru": "Едва разорвав упаковку, Сэна откусила от мороженого.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 107
+ },
+ {
+  "id": "script_012:0108",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Huh. She must not have gotten any for me or Kozupii.{{TAG_01}}",
+  "jp": "ちなみに、僕とこずぴぃの分はないらしい。\\p;",
+  "ru": "Хм. А нам с Кодзупи, похоже, не досталось.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 108
+ },
+ {
+  "id": "script_012:0109",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Well, whatever. I hadn’t been planning on asking for something, anyway.{{TAG_01}}",
+  "jp": "まあ、おごってくれって言うつもりはないけど。\\p;",
+  "ru": "Ну и ладно. Я и не собирался просить.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 109
+ },
+ {
+  "id": "script_012:0110",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "As I stood there leaning against the railing, Sena continued to eat her tasty-looking {{TAG_01}}Crunchy-kun{{TAG_02}}.{{TAG_03}}",
+  "jp": "セナはとてもおいしそうに\\c:$W(45);ガルガリ君\\c:0;を食べている。\\p;",
+  "ru": "Пока я стоял, прислонившись к перилам, Сэна продолжала есть свой аппетитный с виду {{TAG_01}}Гаругари-кун{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 110
+ },
+ {
+  "id": "script_012:0111",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Damn... The heat was making one of those look really good right about now...{{TAG_01}}",
+  "jp": "くそぅ。暑さのせいもあって、すごく、おいしそうです。\\p;",
+  "ru": "Чёрт... От жары это выглядело так соблазнительно...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 111
+ },
+ {
+  "id": "script_012:0112",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...You... want some, Nishijou?”{{TAG_01}}",
+  "jp": "〔セナ〕「……西條も、食べるか？」\\p;",
+  "ru": "〔Сэна〕«...Нисидзё, будешь?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 112
+ },
+ {
+  "id": "script_012:0113",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I must’ve been practically drooling for her to have asked that.{{TAG_01}}",
+  "jp": "どうやら僕は、かなり物欲しそうな目をしていたらしい。\\p;",
+  "ru": "Наверное, у меня был такой жадный вид, раз она это спросила.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 113
+ },
+ {
+  "id": "script_012:0114",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Oh, uh... Y-Yes. P-Please.”{{TAG_01}}",
+  "jp": "〔拓巳〕「あ、うん。く、ください」\\p;",
+  "ru": "〔Такуми〕«А, угу... Д-давай. П-пожалуйста.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 114
+ },
+ {
+  "id": "script_012:0115",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "God, if she’d had one to give, why couldn’t she have led with that?{{TAG_01}}",
+  "jp": "もう１本あるなら、なんで先に言ってくれないんだ。\\p;",
+  "ru": "Блин, если у неё есть ещё один, почему нельзя было сразу сказать?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 115
+ },
+ {
+  "id": "script_012:0116",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Wait. Her bag was empty.{{TAG_01}}",
+  "jp": "あれ、でもコンビニ袋には、もうなにも入ってないみたいだけど。\\p;",
+  "ru": "...Стоп. А пакет-то у неё пустой.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 116
+ },
+ {
+  "id": "script_012:0117",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Here.”{{TAG_01}}",
+  "jp": "〔セナ〕「……ほら」\\p;",
+  "ru": "〔Сэна〕«...Вот.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 117
+ },
+ {
+  "id": "script_012:0118",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With one small, curt gesture...{{TAG_01}}",
+  "jp": "ぶっきらぼうな様子で、セナは――\\p;",
+  "ru": "Неловко, грубовато — Сэна...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 118
+ },
+ {
+  "id": "script_012:0119",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Sena held out the {{TAG_01}}Crunchy-kun{{TAG_02}} she’d been working on to me.{{TAG_03}}",
+  "jp": "今の今まで自分がかじっていた\\c:$W(45);ガルガリ君\\c:0;を、僕の方に差し出してきた。\\p;",
+  "ru": "...протянула мне {{TAG_01}}Гаругари-кун{{TAG_02}}, который сама только что грызла.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 119
+ },
+ {
+  "id": "script_012:0120",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“We can share.”{{TAG_01}}",
+  "jp": "〔セナ〕「一緒に、食べよう」\\p;",
+  "ru": "〔Сэна〕«Давай съедим вместе.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 120
+ },
+ {
+  "id": "script_012:0121",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Sh-Share?! A <i_block>popsicle</i_block>?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「一緒にって……こ、これを！？」\\p;",
+  "ru": "〔Такуми〕«В-вместе?! <i_block>Эту штуку</i_block>?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 121
+ },
+ {
+  "id": "script_012:0122",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "If I had some of the popsicle she’d been licking and smacking on...{{TAG_01}}",
+  "jp": "セナのかじりかけのアイス。\\p;",
+  "ru": "Если я откушу от того мороженого, которое облизывала и грызла Сэна...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 122
+ },
+ {
+  "id": "script_012:0123",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...wouldn’t that constitute an indirect kiss?!{{TAG_01}}",
+  "jp": "それってつまり間接キスでは？\\p;",
+  "ru": "...разве это не косвенный поцелуй?!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 123
+ },
+ {
+  "id": "script_012:0124",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Waaahh?! Kozupii wants some too-sies!”{{TAG_01}}",
+  "jp": "〔梢〕「ふぇうー、こずぴぃもー」\\p;",
+  "ru": "〔Кодзуэ〕«Фя-а-а?! Кодзупи тоже хоцет!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 124
+ },
+ {
+  "id": "script_012:0125",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“N-Not happening. I can’t share this with anyone else—not even you, Kozue.”{{TAG_01}}",
+  "jp": "〔セナ〕「ダ、ダメだ。これについては、梢にも、譲れない……」\\p;",
+  "ru": "〔Сэна〕«Н-не выйдет. Это я никому уступить не могу... даже тебе, Кодзуэ.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 125
+ },
+ {
+  "id": "script_012:0126",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Sorry. You can have this instead.”{{TAG_01}}",
+  "jp": "〔セナ〕「悪いが、梢はこれを食べていてくれ」\\p;",
+  "ru": "〔Сэна〕«Прости. Вот, возьми лучше это.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 126
+ },
+ {
+  "id": "script_012:0127",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Huuuh...? But Kozupii dozen <i_block>want</i_block> {{TAG_01}}Pokky{{TAG_02}}yy...”{{TAG_03}}",
+  "jp": "〔梢〕「これ、『\\c:$W(45);ポッキィ\\c:0;』なのら……」\\p;",
+  "ru": "〔Кодзуэ〕«Э-э-э...? Но Кодзупи <i_block>хоцет</i_block> {{TAG_01}}Покки{{TAG_02}}и-и...»{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 127
+ },
+ {
+  "id": "script_012:0128",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Crestfallen, Kozupii stared at the box of {{TAG_01}}Pokky{{TAG_02}} Sena had handed her.{{TAG_03}}",
+  "jp": "こずぴぃはセナから渡された\\c:$W(45);ポッキィ\\c:0;の箱を見て、しょんぼりしている。\\p;",
+  "ru": "Кодзупи уныло уставилась на коробку {{TAG_01}}Покки{{TAG_02}}, которую протянула ей Сэна.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 128
+ },
+ {
+  "id": "script_012:0129",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Y-You’ll just have to make do.”{{TAG_01}}",
+  "jp": "〔セナ〕「しょ、しょうがないだろ……」\\p;",
+  "ru": "〔Сэна〕«П-придётся довольствоваться этим.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 129
+ },
+ {
+  "id": "script_012:0130",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I want to enjoy this with Nishijou.”{{TAG_01}}",
+  "jp": "〔セナ〕「私は、西條と一緒に食べたいんだ」\\p;",
+  "ru": "〔Сэна〕«Я хочу съесть его вместе с Нисидзё.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 130
+ },
+ {
+  "id": "script_012:0131",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Wh—?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「ちょっ」\\p;",
+  "ru": "〔Такуми〕«Ч-что?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 131
+ },
+ {
+  "id": "script_012:0132",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Where the hell had this straight-up <i_block>dere</i_block>dere Sena-shan come from?{{TAG_01}}",
+  "jp": "なにこのデレデレセナしゃん。\\p;",
+  "ru": "Что за <i_block>дере-дере</i_block> Сэна-сян такая?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 132
+ },
+ {
+  "id": "script_012:0133",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Go on, Nishijou.”{{TAG_01}}",
+  "jp": "〔セナ〕「さあ、西條」\\p;",
+  "ru": "〔Сэна〕«Давай, Нисидзё.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 133
+ },
+ {
+  "id": "script_012:0134",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She jutted the {{TAG_01}}Crunchy-kun{{TAG_02}} toward me.{{TAG_03}}",
+  "jp": "ぐいっと、\\c:$W(45);ガルガリ君\\c:0;をさらに突き出してくる。\\p;",
+  "ru": "Она ещё настойчивее сунула {{TAG_01}}Гаругари-куна{{TAG_02}} мне в лицо.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 134
+ },
+ {
+  "id": "script_012:0135",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Open wiiide.”{{TAG_01}}",
+  "jp": "〔セナ〕「あーんってしろ」\\p;",
+  "ru": "〔Сэна〕«Открывай ро-о-от.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 135
+ },
+ {
+  "id": "script_012:0136",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“—!”{{TAG_01}}",
+  "jp": "〔拓巳〕「……！」\\p;",
+  "ru": "〔Такуми〕«...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 136
+ },
+ {
+  "id": "script_012:0137",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Holy shit... I’d never seen her act like this before!{{TAG_01}}",
+  "jp": "ウ、ウソでしょ……。こんなセナ、見たことないぞ！？\\p;",
+  "ru": "Ох ни хрена... Я никогда не видел её такой!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 137
+ },
+ {
+  "id": "script_012:0138",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "With all hesitation eradicated, I bit into the nice, cold {{TAG_01}}Crunchy-kun{{TAG_02}} she was holding out to me.{{TAG_03}}",
+  "jp": "セナに差し出されるままに、ひんやりとした\\c:$W(45);ガルガリ君\\c:0;をかじる。\\p;",
+  "ru": "Отбросив все сомнения, я впился зубами в холодного {{TAG_01}}Гаругари-куна{{TAG_02}}, которого она мне протягивала.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 138
+ },
+ {
+  "id": "script_012:0139",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "An invigorating taste spread throughout my mouth.{{TAG_01}}",
+  "jp": "爽やかな味が口の中に広がった。\\p;",
+  "ru": "Освежающий вкус разлился во рту.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 139
+ },
+ {
+  "id": "script_012:0140",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I’d taken a bite from the same place Sena had...{{TAG_01}}",
+  "jp": "セナと同じところをかじってしまった……。\\p;",
+  "ru": "Я откусил с того же места, что и Сэна...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 140
+ },
+ {
+  "id": "script_012:0141",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...Taste good?”{{TAG_01}}",
+  "jp": "〔セナ〕「おいしいか……？」\\p;",
+  "ru": "〔Сэна〕«...Вкусно?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 141
+ },
+ {
+  "id": "script_012:0142",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Y-Yeah.”{{TAG_01}}",
+  "jp": "〔拓巳〕「う、うん」\\p;",
+  "ru": "〔Такуми〕«А-ага.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 142
+ },
+ {
+  "id": "script_012:0143",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Good.”{{TAG_01}}",
+  "jp": "〔セナ〕「よかった」\\p;",
+  "ru": "〔Сэна〕«Хорошо.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 143
+ },
+ {
+  "id": "script_012:0144",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“All right... Nishijou... Your turn... if you wouldn’t mind...?”{{TAG_01}}",
+  "jp": "〔セナ〕「なあ、西條……。その、私にも、やってくれないか？」\\p;",
+  "ru": "〔Сэна〕«Слушай... Нисидзё... Теперь твоя очередь... если ты не против?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 144
+ },
+ {
+  "id": "script_012:0145",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Huh? My turn to what, exactly...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「え、やるってなにを……」\\p;",
+  "ru": "〔Такуми〕«А? В смысле — что мне делать...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 145
+ },
+ {
+  "id": "script_012:0146",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“A-Are you dense? Tell me to open wiiide!”{{TAG_01}}",
+  "jp": "〔セナ〕「き、決まってるだろう！　あーん、をだっ！」\\p;",
+  "ru": "〔Сэна〕«Т-тупица! Скажи “открой ро-о-от”!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 146
+ },
+ {
+  "id": "script_012:0147",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“D-Don’t make me spell it out!”{{TAG_01}}",
+  "jp": "〔セナ〕「い、言わせるなっ」\\p;",
+  "ru": "〔Сэна〕«Н-не заставляй меня говорить это вслух!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 147
+ },
+ {
+  "id": "script_012:0148",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was I dense? Or was it just that unbelievable?{{TAG_01}}",
+  "jp": "決まってるのか……？\\p;",
+  "ru": "Это я туплю? Или просто в такое невозможно поверить?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 148
+ },
+ {
+  "id": "script_012:0149",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Despite how stunned I was, I somehow managed to get myself to take the {{TAG_01}}Crunchy-kun{{TAG_02}} from her.{{TAG_03}}",
+  "jp": "戸惑いつつも、なんとなく\\c:$W(45);ガルガリ君\\c:0;を受け取ってしまった。\\p;",
+  "ru": "Несмотря на всю растерянность, я кое-как взял {{TAG_01}}Гаругари-куна{{TAG_02}} у неё.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 149
+ },
+ {
+  "id": "script_012:0150",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Then, Sena slowly... timidly... parted her lips.{{TAG_01}}",
+  "jp": "セナが、おずおずと口を小さく開く。\\p;",
+  "ru": "Потом Сэна медленно... робко... приоткрыла губы.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 150
+ },
+ {
+  "id": "script_012:0151",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That vulnerable little expression on her face was so damn cute...!{{TAG_01}}",
+  "jp": "申し訳なさそうな表情が、かわいいですなぁ。\\p;",
+  "ru": "Это беззащитное выражение на её лице было до жути милым...!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 151
+ },
+ {
+  "id": "script_012:0152",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just like she’d done to me, I held out the tip of the popsicle to her.{{TAG_01}}",
+  "jp": "さっきセナがしたみたいに、僕はアイスの先を差し出した。\\p;",
+  "ru": "Как до этого она со мной, я поднёс ей кончик мороженого.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 152
+ },
+ {
+  "id": "script_012:0153",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Mmm...”{{TAG_01}}",
+  "jp": "〔セナ〕「ん……」\\p;",
+  "ru": "〔Сэна〕«Мм...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 153
+ },
+ {
+  "id": "script_012:0154",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...Yum.”{{TAG_01}}",
+  "jp": "〔セナ〕「……おいしい」\\p;",
+  "ru": "〔Сэна〕«...Вкусно.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 154
+ },
+ {
+  "id": "script_012:0155",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“C-Cool...”{{TAG_01}}",
+  "jp": "〔拓巳〕「そ、そう……」\\p;",
+  "ru": "〔Такуми〕«К-класс...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 155
+ },
+ {
+  "id": "script_012:0156",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Today... {{TAG_01}}Crunchy-kuns{{TAG_02}} taste far better than usual... I wonder why...”{{TAG_03}}",
+  "jp": "〔セナ〕「なぜだろうな。今日の\\c:$W(45);ガルガリ君\\c:0;は、いつもより、おいしく感じる」\\p;",
+  "ru": "〔Сэна〕«Сегодня... {{TAG_01}}Гаругари-куны{{TAG_02}} вкуснее, чем обычно... Интересно, почему...»{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 156
+ },
+ {
+  "id": "script_012:0157",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I bet it’s because... you’re the one sharing it with me.”{{TAG_01}}",
+  "jp": "〔セナ〕「きっと……西條に、食べさせてもらったからだ」\\p;",
+  "ru": "〔Сэна〕«Наверное... потому что их мне даёшь ты.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 157
+ },
+ {
+  "id": "script_012:0158",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Sena...”{{TAG_01}}",
+  "jp": "〔拓巳〕「セナ……」\\p;",
+  "ru": "〔Такуми〕«Сэна...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 158
+ },
+ {
+  "id": "script_012:0159",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Suddenly, a cold droplet fell onto my fingers.{{TAG_01}}",
+  "jp": "と、\\c:$W(45);ガルガリ君\\c:0;を持つ指に、冷たい滴が垂れた。\\p;",
+  "ru": "Внезапно на мои пальцы упала холодная капля.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 159
+ },
+ {
+  "id": "script_012:0160",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“O-Oh god, it’s melting...”{{TAG_01}}",
+  "jp": "〔拓巳〕「あ、溶けかけてる」\\p;",
+  "ru": "〔Такуми〕«О-О чёрт, он тает…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 160
+ },
+ {
+  "id": "script_012:0161",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That didn’t surprise me, considering how hot it was out here.{{TAG_01}}",
+  "jp": "この暑さじゃ、それも当然だ。\\p;",
+  "ru": "Впрочем, в такую жару это неудивительно.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 161
+ },
+ {
+  "id": "script_012:0162",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "We had to finish it fast; my hands were getting sticky.{{TAG_01}}",
+  "jp": "早く食べないと。\\p;",
+  "ru": "Надо съесть поскорее — руки уже липнут.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 162
+ },
+ {
+  "id": "script_012:0163",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Nishijou. Stay still.”{{TAG_01}}",
+  "jp": "〔セナ〕「西條……じっとしていろ」\\p;",
+  "ru": "〔Сэна〕«Нисидзё. Не шевелись.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 163
+ },
+ {
+  "id": "script_012:0164",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Huh?”{{TAG_01}}",
+  "jp": "〔拓巳〕「へ……？」\\p;",
+  "ru": "〔Такуми〕«А…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 164
+ },
+ {
+  "id": "script_012:0165",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Let me... I’ll get it.”{{TAG_01}}",
+  "jp": "〔セナ〕「今、きれいにしてやる」\\p;",
+  "ru": "〔Сэна〕«Сейчас… я всё вытру.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 165
+ },
+ {
+  "id": "script_012:0166",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Before I could realize what she’d just said...{{TAG_01}}",
+  "jp": "言うなり、セナは。\\p;",
+  "ru": "Не успел я сообразить, что она сказала…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 166
+ },
+ {
+  "id": "script_012:0167",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Sena slowly began to lick my fingers.{{TAG_01}}",
+  "jp": "溶けた\\c:$W(45);ガルガリ君\\c:0;の滴でベタベタになった僕の指を、ゆっくりと舐めた。\\p;",
+  "ru": "…Сэна медленно облизала мои пальцы, липкие от тающего Гаригари-куна.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 167
+ },
+ {
+  "id": "script_012:0168",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Wh-What?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「え、ええっ……！？」\\p;",
+  "ru": "〔Такуми〕«Ч-Чего?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 168
+ },
+ {
+  "id": "script_012:0169",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The soft, wet sensation sent chills down my spine.{{TAG_01}}",
+  "jp": "その柔らかな感触に、僕はゾクリとしてしまった。\\p;",
+  "ru": "От этого мягкого, влажного ощущения по спине пробежал холодок.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 169
+ },
+ {
+  "id": "script_012:0170",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Panicking, I tried to pull my hand back.{{TAG_01}}",
+  "jp": "慌てて、手を引っ込めようとした。\\p;",
+  "ru": "В панике я попытался отдёрнуть руку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 170
+ },
+ {
+  "id": "script_012:0171",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“No. I didn’t get it all.”{{TAG_01}}",
+  "jp": "〔セナ〕「ダメだ。まだ、濡れてる」\\p;",
+  "ru": "〔Сэна〕«Нельзя. Ещё мокро.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 171
+ },
+ {
+  "id": "script_012:0172",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She gently placed her hands atop mine.{{TAG_01}}",
+  "jp": "セナが僕の手に、両手をそっと重ねてくる。\\p;",
+  "ru": "Она мягко накрыла мою руку обеими ладонями.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 172
+ },
+ {
+  "id": "script_012:0173",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She wasn’t putting any strength into her grip, so it would’ve been easy to pull away... but I couldn’t bring myself to.{{TAG_01}}",
+  "jp": "強く掴まれたわけでもないのに、僕は動けなくなった。\\p;",
+  "ru": "Она не сжимала сильно, так что вырвать руку было бы легко… но я не смог.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 173
+ },
+ {
+  "id": "script_012:0174",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Mm...”{{TAG_01}}",
+  "jp": "〔セナ〕「ん……」\\p;",
+  "ru": "〔Сэна〕«Мм…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 174
+ },
+ {
+  "id": "script_012:0175",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her tongue—so pink and vivid—danced around my hand, coating it in saliva.{{TAG_01}}",
+  "jp": "セナの鮮やかなピンク色の舌が、ぬるぬると蠢く。\\p;",
+  "ru": "Её язык — такой розовый, яркий — юрко заскользил по моей руке.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 175
+ },
+ {
+  "id": "script_012:0176",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She carefully and diligently licked not just my fingers, but the spaces in between, too.{{TAG_01}}",
+  "jp": "指だけじゃなくて、指と指の間まで、セナは丁寧に舐めてくれた。\\p;",
+  "ru": "Она старательно облизала не только пальцы, но и промежутки между ними.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 176
+ },
+ {
+  "id": "script_012:0177",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her tongue was slightly cold to the touch, likely because she had just been having some of the {{TAG_01}}Crunchy-kun{{TAG_02}} herself.{{TAG_03}}",
+  "jp": "\\c:$W(45);ガルガリ君\\c:0;を食べていたからだろう。その舌は、僕には少し冷たく感じた。\\p;",
+  "ru": "Наверное, потому что она сама только что ела {{TAG_01}}Гаригари-куна{{TAG_02}}. Её язык показался мне слегка прохладным.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 177
+ },
+ {
+  "id": "script_012:0178",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Oh... It’s still melting...”{{TAG_01}}",
+  "jp": "〔セナ〕「あ……、また、垂れそうだぞ……」\\p;",
+  "ru": "〔Сэна〕«Ах… Опять капает…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 178
+ },
+ {
+  "id": "script_012:0179",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena’s tongue lapped up the new droplets that were streaming down the popsicle.{{TAG_01}}",
+  "jp": "今にも垂れそうになっている\\c:$W(45);ガルガリ君\\c:0;の滴を、セナは舌で受け止めた。\\p;",
+  "ru": "Сэна языком подхватывала новые капли, стекающие по эскимо.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 179
+ },
+ {
+  "id": "script_012:0180",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“C-Come on, Nishijou... I need you to... lick too...”{{TAG_01}}",
+  "jp": "〔セナ〕「な、なあ、西條も……舐めてくれ」\\p;",
+  "ru": "〔Сэна〕«Н-ну же, Нисидзё… Ты тоже… лизни…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 180
+ },
+ {
+  "id": "script_012:0181",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Wh-What th—?! Wh-What am I... licking, exactly...?”{{TAG_01}}",
+  "jp": "〔拓巳〕「な、舐め……って、ど、どど、どこを……」\\p;",
+  "ru": "〔Такуми〕«Ч-Чего…?! Ч-Что именно я… должен лизать…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 181
+ },
+ {
+  "id": "script_012:0182",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I-Idiot. What’s going through your head right now?”{{TAG_01}}",
+  "jp": "〔セナ〕「バ、バカ、なにを変な想像をしているんだ……」\\p;",
+  "ru": "〔Сэна〕«И-Идиот. Что у тебя в голове?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 182
+ },
+ {
+  "id": "script_012:0183",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Obviously I mean... the {{TAG_01}}Crunchy-kun{{TAG_02}}...”{{TAG_03}}",
+  "jp": "〔セナ〕「\\c:$W(45);ガルガリ君\\c:0;をに、決まってるだろう……」\\p;",
+  "ru": "〔Сэна〕«Ясное дело… {{TAG_01}}Гаригари-куна{{TAG_02}}…{{TAG_03}}»",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 183
+ },
+ {
+  "id": "script_012:0184",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "R-Right... That...{{TAG_01}}",
+  "jp": "で、ですよね……。\\p;",
+  "ru": "В-верно… Конечно…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 184
+ },
+ {
+  "id": "script_012:0185",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Or... would you rather... lick something else...?”{{TAG_01}}",
+  "jp": "〔セナ〕「それとも、舐めたいのか？」\\p;",
+  "ru": "〔Сэна〕«Или… ты хотел бы… лизнуть что-то другое…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 185
+ },
+ {
+  "id": "script_012:0186",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“C-Come again?!”{{TAG_01}}",
+  "jp": "〔拓巳〕「は、はい？」\\p;",
+  "ru": "〔Такуми〕«Ч-Что, прости?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 186
+ },
+ {
+  "id": "script_012:0187",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Do you want to lick... <i_block>my</i_block> fingers?”{{TAG_01}}",
+  "jp": "〔セナ〕「私の指、舐めたい……のか？」\\p;",
+  "ru": "〔Сэна〕«Ты хочешь лизнуть… <i_block>мои</i_block> пальцы?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 187
+ },
+ {
+  "id": "script_012:0188",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“If you wanted to... I’d be... fine with it...”{{TAG_01}}",
+  "jp": "〔セナ〕「別に、舐めさせてやっても、いいが……」\\p;",
+  "ru": "〔Сэна〕«Если хочешь… я не против…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 188
+ },
+ {
+  "id": "script_012:0189",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>u</i_block> {{TAG_01}}<i_block>srs</i_block>{{TAG_02}}<i_block>?</i_block>{{TAG_03}}",
+  "jp": "\\c:$W(45);ｍｊｄ\\c:0;？\\p;",
+  "ru": "<i_block>Ты</i_block> {{TAG_01}}<i_block>серьёзно</i_block>{{TAG_02}}<i_block>?</i_block>{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 189
+ },
+ {
+  "id": "script_012:0190",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Fwaaaahhh! <i_block>Don’t.</i_block> <i_block>Leave.</i_block> <i_block>Kozupii.</i_block> <i_block>Ouuut!</i_block>”{{TAG_01}}",
+  "jp": "〔梢〕「ふぇうー！　こずぴぃをほったらかしにしーなーいーでー！」\\p;",
+  "ru": "〔Кодзуэ〕«Фуааа! <i_block>Не</i_block> <i_block>оставляй</i_block> <i_block>Кодзупи</i_block> <i_block>в стороне!</i_block>»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 190
+ },
+ {
+  "id": "script_012:0191",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Kozupii wants INNNNNN!”{{TAG_01}}",
+  "jp": "〔梢〕「こずぴぃも混ざるー！」\\p;",
+  "ru": "〔Кодзуэ〕«Кодзупи тоже хочет туда-а!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 191
+ },
+ {
+  "id": "script_012:0192",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Kozupii rushed in and wrapped her arms around Sena from behind in a massive hug.{{TAG_01}}",
+  "jp": "と、こずぴぃが勢いよくセナに抱きついてきた。\\p;",
+  "ru": "И тут Кодзупи бросилась и крепко обняла Сэну сзади.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 192
+ },
+ {
+  "id": "script_012:0193",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "However, when she did that, Sena’s body struck my hand...{{TAG_01}}",
+  "jp": "その拍子に、セナの身体が僕の手に当たって。\\p;",
+  "ru": "Но от этого тело Сэны толкнуло мою руку…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 193
+ },
+ {
+  "id": "script_012:0194",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...and the impact caused the half-melted {{TAG_01}}Crunchy-kun{{TAG_02}}...{{TAG_03}}",
+  "jp": "衝撃で、半分溶けかかっていた\\c:$W(45);ガルガリ君\\c:0;が棒から離れ――\\p;",
+  "ru": "…и от толчка наполовину растаявший {{TAG_01}}Гаригари-кун{{TAG_02}}…{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 194
+ },
+ {
+  "id": "script_012:0195",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...to come crashing to the ground.{{TAG_01}}",
+  "jp": "ベチョッと、地面に落ちた。\\p;",
+  "ru": "…шлёпнулся на землю.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 195
+ },
+ {
+  "id": "script_012:0196",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The three of us simply stared at the pale-blue wreckage.{{TAG_01}}",
+  "jp": "水色の残骸を、３人で見下ろす。\\p;",
+  "ru": "Мы втроём молча уставились на голубые обломки.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 196
+ },
+ {
+  "id": "script_012:0197",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Aah...”{{TAG_01}}",
+  "jp": "〔セナ〕「あぁぁ……」\\p;",
+  "ru": "〔Сэна〕«А-ах…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 197
+ },
+ {
+  "id": "script_012:0198",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Upi...! That wasn’t Kozupii’s fault, wuzzit? Did Kozupii do’d that...?”{{TAG_01}}",
+  "jp": "〔梢〕「うぴ〜……。もしかーして、こずぴぃのせいかなー？　かなー？」\\p;",
+  "ru": "〔Кодзуэ〕«Упи…! Это не Кодзупи виновата, да-а? Кодзупи так сделала?..»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 198
+ },
+ {
+  "id": "script_012:0199",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Uh... It’s okay, she can just go buy ano—”{{TAG_01}}",
+  "jp": "〔拓巳〕「え、と、それなら、もう１本、買って……」\\p;",
+  "ru": "〔Такуми〕«Э-э… Ничего, она же может просто купить ещё…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 199
+ },
+ {
+  "id": "script_012:0200",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...!”{{TAG_01}}",
+  "jp": "〔セナ〕「…………っ」\\p;",
+  "ru": "〔Сэна〕«…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 200
+ },
+ {
+  "id": "script_012:0201",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Before I could even finish my sentence, Sena suddenly leapt away from me.{{TAG_01}}",
+  "jp": "僕の言葉の途中で、セナがサッと飛び退いた。\\p;",
+  "ru": "Не успел я договорить, как Сэна резко отскочила от меня.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 201
+ },
+ {
+  "id": "script_012:0202",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Even with Kozupii hanging from her back, she was ridiculously fast.{{TAG_01}}",
+  "jp": "こずぴぃを背負ったままなのに、すごい速さだった。\\p;",
+  "ru": "И ведь на спине у неё висела Кодзупии — но скорость была просто бешеной.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 202
+ },
+ {
+  "id": "script_012:0203",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She tried to hide it with her hands, but not only was her face even redder than before, but her entire body was trembling. She was glaring daggers at me... And I’d thought there’d been murder in her eyes <i_block>before</i_block>...{{TAG_01}}",
+  "jp": "さっきよりも真っ赤になった顔を自らの手で隠すようにしつつ、僕をにらんでプルプル震えていた。\\p;",
+  "ru": "Она попыталась прикрыть лицо руками, но оно стало ещё краснее, чем прежде, а всё тело мелко дрожало. Она сверлила меня взглядом… А я-то думал, что <i_block>раньше</i_block> в её глазах был убийственный блеск…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 203
+ },
+ {
+  "id": "script_012:0204",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“N-Nishijou... I’m going to...”{{TAG_01}}",
+  "jp": "〔セナ〕「に、西條、お前……！」\\p;",
+  "ru": "〔Сэна〕«Н-Нисидзё… я тебя…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 204
+ },
+ {
+  "id": "script_012:0205",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I’m going to k... <i_block>kill</i_block> <i_block>you</i_block>!”{{TAG_01}}",
+  "jp": "〔セナ〕「お前、ころ、殺す……！」\\p;",
+  "ru": "〔Сэна〕«Я тебя у… <i_block>убью</i_block> <i_block>тебя</i_block>!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 205
+ },
+ {
+  "id": "script_012:0206",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>EEEEEK!</i_block>{{TAG_01}}",
+  "jp": "ひぃぃぃ！\\p;",
+  "ru": "<i_block>Хи-и-и!</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 206
+ },
+ {
+  "id": "script_012:0207",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Why</i_block> <i_block>me?!</i_block> <i_block>It</i_block> <i_block>wasn’t</i_block> <i_block>my</i_block> <i_block>fault</i_block> <i_block>the</i_block> {{TAG_01}}<i_block>Crunchy-kun</i_block>{{TAG_02}} <i_block>got</i_block> <i_block>dropped—Kozupii</i_block> <i_block>was</i_block> <i_block>the</i_block> <i_block>one</i_block> <i_block>who</i_block> <i_block>nearly</i_block> <i_block>knocked</i_block> <i_block>us</i_block> <i_block>all</i_block> <i_block>on</i_block> <i_block>our</i_block> <i_block>asses!</i_block>{{TAG_03}}",
+  "jp": "\\c:$W(45);ガルガリ君\\c:0;が落ちたのは、僕じゃなくてこずぴぃのせいなのに！\\p;",
+  "ru": "<i_block>Почему</i_block> <i_block>я?!</i_block> <i_block>Это</i_block> <i_block>не</i_block> <i_block>моя</i_block> <i_block>вина,</i_block> <i_block>что</i_block> {{TAG_01}}<i_block>Хрум-кун</i_block>{{TAG_02}} <i_block>упал</i_block> <i_block>—</i_block> <i_block>это</i_block> <i_block>Кодзупии</i_block> <i_block>всех</i_block> <i_block>и</i_block> <i_block>снесла!</i_block>{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 207
+ },
+ {
+  "id": "script_012:0208",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "What the hell had happened?! That deredere Sena from a minute ago must’ve been one of my delusions!{{TAG_01}}",
+  "jp": "ついさっきまでのデレデレセナは、僕の妄想だったんだ！\\p;",
+  "ru": "Что, чёрт возьми, произошло?! Та Сэна-дередэрэ, что была минуту назад, наверняка мне просто привиделась!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 208
+ },
+ {
+  "id": "script_012:0209",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I should’ve known Sena would’ve never been that affectionate!{{TAG_01}}",
+  "jp": "セナがあんなにデレるはずがない！\\p;",
+  "ru": "Надо было сразу понять: Сэна никогда бы так не миловалась!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 209
+ },
+ {
+  "id": "script_012:0210",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "In the end, I was forced to run for my life for well over ten minutes.{{TAG_01}}",
+  "jp": "結局その後、僕は渋谷の街を１０分以上、逃げ回る羽目になった。\\p;",
+  "ru": "В итоге мне пришлось больше десяти минут бегать по Сибуе, спасая свою шкуру.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 210
+ },
+ {
+  "id": "script_012:0211",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Eventually, though, Sena calmed down, and my cross-Shibuyan marathon came to an end.{{TAG_01}}",
+  "jp": "セナはしばらくして落ち着き、\\p;",
+  "ru": "Наконец Сэна успокоилась, и мой забег по Сибуе закончился.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 211
+ },
+ {
+  "id": "script_012:0212",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Sorry. But it’s not like it’s my fault I got pissed—you only have yourself to blame.”{{TAG_01}}",
+  "jp": "〔セナ〕「済まなかった。だが、お前が、悪いんだからな……」\\p;",
+  "ru": "〔Сэна〕«Прости. Но я не виновата, что разозлилась — сам виноват.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 212
+ },
+ {
+  "id": "script_012:0213",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That had been how she’d apologized to me.{{TAG_01}}",
+  "jp": "そんな言葉をかけてきた。\\p;",
+  "ru": "Вот такие слова она мне сказала.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 213
+ },
+ {
+  "id": "script_012:0214",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I really couldn’t tell if she was actually sorry or if she was still angry with me.{{TAG_01}}",
+  "jp": "謝られているのか、怒られているのか、よく分からない……。\\p;",
+  "ru": "Так и не понял, извиняется она или всё ещё злится.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 214
+ },
+ {
+  "id": "script_012:0215",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Regardless, though, this whole thing had made one thing quite clear to me: 3D girls really were scary... and today, I’d gotten a taste of just how terrifying they could be.{{TAG_01}}",
+  "jp": "いずれにせよ三次元はやっぱり恐ろしい。その恐ろしさの片鱗を今日、味わった。\\p;",
+  "ru": "Так или иначе, эта история ясно дала понять одно: трёхмерные девушки и правда страшны… и сегодня я на своей шкуре ощутил, насколько.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 215
+ },
+ {
+  "id": "script_012:0216",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "After that, we searched for Seira all the way into the night, but we never found a trace.{{TAG_01}}",
+  "jp": "ちなみに、星来の捜索はその後も夜まで続けたけど、この日はなんの収穫もなかった。\\p;",
+  "ru": "После этого мы искали Сэйру до самой ночи, но так и не нашли никаких следов.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 216
+ },
+ {
+  "id": "script_012:0217",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Hehe, Sena-shan’s so blushy-crushy!”{{TAG_01}}",
+  "jp": "〔梢〕「セナしゃん、テレテレだったーね♪」\\p;",
+  "ru": "〔Кодзуэ〕«Хи-хи, Сэна-шан такая телилась-смущалась!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 217
+ },
+ {
+  "id": "script_012:0218",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Blushy-crushy?”{{TAG_01}}",
+  "jp": "〔拓巳〕「テレテレ？」\\p;",
+  "ru": "〔Такуми〕«Телилась-смущалась?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 218
+ },
+ {
+  "id": "script_012:0219",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Blushy-crushy♪”{{TAG_01}}",
+  "jp": "〔梢〕「テレテレー♪」\\p;",
+  "ru": "〔Кодзуэ〕«Телилась-смущалась♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 219
+ },
+ {
+  "id": "script_012:0220",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So, in actual people words, did that mean Sena had been... embarrassed?{{TAG_01}}",
+  "jp": "照れていた、っていう意味かな？\\p;",
+  "ru": "Так, а на человеческом это значит, Сэна… смущалась?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 220
+ },
+ {
+  "id": "script_012:0221",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Was that why she’d been so pissed?{{TAG_01}}",
+  "jp": "だからあんなに怒ってたって？\\p;",
+  "ru": "И поэтому так разозлилась?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 221
+ },
+ {
+  "id": "script_012:0222",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}Epic{{TAG_02}} {{TAG_03}}tsundere{{TAG_04}} characterization. Ten out of ten.{{TAG_05}}",
+  "jp": "\\c:$W(45);ツンデレ\\c:0;\\c:$W(46);乙\\c:0;……。\\p;",
+  "ru": "{{TAG_01}}Эпичное{{TAG_02}} {{TAG_03}}цундере{{TAG_04}}, десять из десяти.{{TAG_05}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(46);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\c:$W(45);",
+   "{{TAG_04}}": "\\c:0;",
+   "{{TAG_05}}": "\\p;"
+  },
+  "line": 222
+ },
+ {
+  "id": "script_012:0223",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...Anyway, I decided it’d be best to just hang around outside for a while.{{TAG_01}}",
+  "jp": "とりあえず、しばらくここで待つことにした。\\p;",
+  "ru": "…Ладно, лучше просто постоять тут снаружи немного.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 223
+ },
+ {
+  "id": "script_012:0224",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I found myself leaning against a guardrail as I baked under the boiling sun. I was soaked in sweat; if I’d known how bad it was gonna be, I would’ve just waited in the nearby arcade.{{TAG_01}}",
+  "jp": "ガードレールに寄りかかって待っていただけだったけど、この暑さのせいで汗が止まらない。こんなことなら、ゲーセンの中にでも退避しておくんだった。\\p;",
+  "ru": "Я стоял, прислонившись к ограждению, и плавился под палящим солнцем. Весь взмок; знал бы, насколько всё будет плохо, подождал бы в ближайшем игровом зале.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 224
+ },
+ {
+  "id": "script_012:0225",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Want some too-too, Takumi-shan?”{{TAG_01}}",
+  "jp": "〔梢〕「拓巳しゃんも食べまーすか？」\\p;",
+  "ru": "〔Кодзуэ〕«Такуми-шан тоже хочет ням-ням?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 225
+ },
+ {
+  "id": "script_012:0226",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Kozupii offered me some {{TAG_01}}Pokky{{TAG_02}}.{{TAG_03}}",
+  "jp": "こずぴぃが、『\\c:$W(45);ポッキィ\\c:0;』を差し出してきた。\\p;",
+  "ru": "Кодзупии протянула мне {{TAG_01}}Покки{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 226
+ },
+ {
+  "id": "script_012:0227",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She must’ve gotten it earlier at the convenience store; it was also worth mentioning that she didn’t just have a single box, but three of them.{{TAG_01}}",
+  "jp": "さっきコンビニで買ってきたらしい。しかも持っているコンビニ袋の中には、一箱じゃなくて、三箱ぐらい入っていた。\\p;",
+  "ru": "Видимо, она купила их раньше в комбини; стоит ещё отметить, что у неё была не одна пачка, а три.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 227
+ },
+ {
+  "id": "script_012:0228",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“I-I’m good.”{{TAG_01}}",
+  "jp": "〔拓巳〕「い、いや、いらない」\\p;",
+  "ru": "〔Такуми〕«Н-нет, не надо.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 228
+ },
+ {
+  "id": "script_012:0229",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "On a day as hot as this, if I was gonna have anything, it’d be a {{TAG_01}}Crunchy-kun{{TAG_02}}.{{TAG_03}}",
+  "jp": "こういう暑い日は、むしろ\\c:$W(45);ガルガリ君\\c:0;が食べたい気分だよ。\\p;",
+  "ru": "В такой жаркий день мне больше хотелось {{TAG_01}}Хрум-куна{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 229
+ },
+ {
+  "id": "script_012:0230",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "{{TAG_01}}Pokky{{TAG_02}} without anything to wash it down would’ve just made me thirsty. Her dumbass should’ve known that.{{TAG_03}}",
+  "jp": "飲み物もなしで\\c:$W(45);ポッキィ\\c:0;なんて食べたら、喉が渇いてきちゃうんじゃないか？\\p;",
+  "ru": "{{TAG_01}}Покки{{TAG_02}} без запивки только разожжёт жажду. Эта дурочка должна бы знать.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 230
+ },
+ {
+  "id": "script_012:0231",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Thirty minutes later, Sena finally showed up.{{TAG_01}}",
+  "jp": "３０分ほど待ったところで、ようやくセナが現れた。\\p;",
+  "ru": "Спустя тридцать минут наконец появилась Сэна.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 231
+ },
+ {
+  "id": "script_012:0232",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Don’t blindside me like that again.”{{TAG_01}}",
+  "jp": "〔セナ〕「不意打ちをするな」\\p;",
+  "ru": "〔Сэна〕«Не нападай больше так со спины.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 232
+ },
+ {
+  "id": "script_012:0233",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The second she came face-to-face with Kozupii, she immediately told her off.{{TAG_01}}",
+  "jp": "顔を合わせるなり、こずぴぃにそう釘を刺している。\\p;",
+  "ru": "Едва поравнявшись с Кодзупии, она тут же отчитала её.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 233
+ },
+ {
+  "id": "script_012:0234",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“But Kozupii thought it’d be super-duper fun to check up on Sena-shan and see her working all hard and stuff! What’s the prob, Bob? Hehe♪”{{TAG_01}}",
+  "jp": "〔梢〕「でもでーも、セナしゃんの働く姿を見られて、よかったのら。えへっ」\\p;",
+  "ru": "〔Кодзуэ〕«Но Кодзупии было так весело-весело посмотреть, как Сэна-шан усердно работает! В чём беда-то, а? Хи-хи♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 234
+ },
+ {
+  "id": "script_012:0235",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“What are you, my mother?”{{TAG_01}}",
+  "jp": "〔セナ〕「お前は私の母親か」\\p;",
+  "ru": "〔Сэна〕«Ты мне кто, мать?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 235
+ },
+ {
+  "id": "script_012:0236",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“As for you, Nishijou... Forget everything you saw and heard, or I’ll slit your throat.”{{TAG_01}}",
+  "jp": "〔セナ〕「西條、さっきのことは、忘れろ。でないと、斬る」\\p;",
+  "ru": "〔Сэна〕«А ты, Нисидзё… забудь всё, что видел и слышал, иначе перережу глотку.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 236
+ },
+ {
+  "id": "script_012:0237",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ha...ha... She was joking, right? ...R-Right?{{TAG_01}}",
+  "jp": "それはひょっとしてギャグで言っているのか？\\p;",
+  "ru": "Ха-ха… Шутит ведь, да? …Д-да?{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 237
+ },
+ {
+  "id": "script_012:0238",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Oh god. Her eyes... Those eyes had murder in them...{{TAG_01}}",
+  "jp": "でも、目は笑っていない。\\p;",
+  "ru": "О боже. Её глаза… В них читалось убийство…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 238
+ },
+ {
+  "id": "script_012:0239",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She probably actually <i_block>would</i_block> slit my throat...{{TAG_01}}",
+  "jp": "セナなら、本気で斬りつけてくるかも……。\\p;",
+  "ru": "Она ведь и правда может <i_block>перерезать</i_block> мне глотку…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 239
+ },
+ {
+  "id": "script_012:0240",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...Shit. I forgot to grab some {{TAG_01}}Crunchy-kuns{{TAG_02}} before I left...”{{TAG_03}}",
+  "jp": "〔セナ〕「あ、しまった。\\c:$W(45);ガルガリ君\\c:0;を買ってくるのを忘れた」\\p;",
+  "ru": "〔Сэна〕«…Чёрт. Забыла купить {{TAG_01}}Гаргари-куна{{TAG_02}} перед выходом…»{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 240
+ },
+ {
+  "id": "script_012:0241",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena clicked her tongue in frustration.{{TAG_01}}",
+  "jp": "セナは軽く舌打ちした。\\p;",
+  "ru": "Сэна с досадой прищёлкнула языком.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 241
+ },
+ {
+  "id": "script_012:0242",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The one surefire way to cheer this chick up was a {{TAG_01}}Crunchy-kun{{TAG_02}}—and since I knew all about that stupid quirk of hers, I could’ve clicked my tongue right along with her.{{TAG_03}}",
+  "jp": "\\c:$W(45);ガルガリ君\\c:0;さえ食べていればこの女は機嫌がよくなる。そんなアホな性質があることを知ってる僕にしても、舌打ちしたい気分だよ。\\p;",
+  "ru": "Единственный верный способ поднять этой девчонке настроение — {{TAG_01}}Гаргари-кун{{TAG_02}}, и раз уж я знал всю эту её дурацкую заморочку, мог бы прищёлкнуть языком вместе с ней.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 242
+ },
+ {
+  "id": "script_012:0243",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Did I seriously have to go searching for Seira with Sena all pissy like this? This was gonna suck ass...{{TAG_01}}",
+  "jp": "このまま、不機嫌なセナと一緒に星来を捜しに行かなくちゃならないのか。気が重い。\\p;",
+  "ru": "Неужели мне правда придётся искать Сэйру вместе с такой вот злющей Сэной? Вот же задница…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 243
+ },
+ {
+  "id": "script_012:0244",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“You know-sies, Sena-shan’s been working sooooo hard today, Kozupii thinks she deserves a li’l treat to make out for it!”{{TAG_01}}",
+  "jp": "〔梢〕「んじゃーね。頑張って働いたセナしゃんには、ごっほうびに、これあーげる♪」\\p;",
+  "ru": "〔Кодзуэ〕«Знаете-знаете-с, Сэна-шан сегодня так-так-так старалась-то! Кодзупии кажется, ей полагается наградочка-с!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 244
+ },
+ {
+  "id": "script_012:0245",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just like she’d done with me a few seconds ago, Kozupii offered her some {{TAG_01}}Pokky{{TAG_02}}.{{TAG_03}}",
+  "jp": "こずぴぃが、さっき僕にやったのと同じように、セナにも\\c:$W(45);ポッキィ\\c:0;を差し出した。\\p;",
+  "ru": "Точно так же, как пару секунд назад мне, Кодзупии протянула ей {{TAG_01}}Покки{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 245
+ },
+ {
+  "id": "script_012:0246",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Hm? Oh, thanks.”{{TAG_01}}",
+  "jp": "〔セナ〕「ん？　ああ、ありがとう」\\p;",
+  "ru": "〔Сэна〕«Хм? А, спасибо».{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 246
+ },
+ {
+  "id": "script_012:0247",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Oh! But-but-buttery-but! Whenever there’s Pokky, you can’t just eat it the <i_block>normanimal</i_block> way!”{{TAG_01}}",
+  "jp": "〔梢〕「あ、でーもでーも、普通には食べさせてあげないのれーす」\\p;",
+  "ru": "〔Кодзуэ〕«А, но-но-не-е-так! Покки ведь <i_block>обычнормальненько</i_block> есть нельзя-с!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 247
+ },
+ {
+  "id": "script_012:0248",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Smiling innocently, Kozupii took a single stick out of the box.{{TAG_01}}",
+  "jp": "こずぴぃは無邪気に笑うと、ぽっきぃを１本、箱から取り出した。\\p;",
+  "ru": "Невинно улыбаясь, Кодзупии вытащила из коробки одну палочку.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 248
+ },
+ {
+  "id": "script_012:0249",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Then, she put the end of it in her mouth.{{TAG_01}}",
+  "jp": "それを、自ら口にくわえる。\\p;",
+  "ru": "И зажала её конец у себя во рту.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 249
+ },
+ {
+  "id": "script_012:0250",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Okay-dokie-artichokie! Here, Sena-shan! Chooomp!”{{TAG_01}}",
+  "jp": "〔梢〕「さあセナしゃん。どーうぞ♪」\\p;",
+  "ru": "〔Кодзуэ〕«Оки-доки-артишоки-с! Ну, Сэна-шан! Ам-с!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 250
+ },
+ {
+  "id": "script_012:0251",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Huh? What are you doing?”{{TAG_01}}",
+  "jp": "〔セナ〕「なに？　どういう意味だ？」\\p;",
+  "ru": "〔Сэна〕«Хм? Что ты делаешь?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 251
+ },
+ {
+  "id": "script_012:0252",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Take a wibble nibble of the tip!”{{TAG_01}}",
+  "jp": "〔梢〕「この先っちょを、カジカジするのら〜♪」\\p;",
+  "ru": "〔Кодзуэ〕«Кус-кус-кусни кончик-с!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 252
+ },
+ {
+  "id": "script_012:0253",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“...!”{{TAG_01}}",
+  "jp": "〔拓巳〕「……っ！」\\p;",
+  "ru": "〔Такуми〕«…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 253
+ },
+ {
+  "id": "script_012:0254",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "C-Could it be? Could it well and truly be?! Among the most legendary of urban legends, rumored only to exist within the highest echelons of the heavens above... the fabled {{TAG_01}}Pokky{{TAG_02}} game?!{{TAG_03}}",
+  "jp": "そ、それはまさか、都市伝説の中でも特Ｓ級にランクされる、あの幻の『\\c:$W(45);ポッキィ\\c:0;ゲーム』のことかーッ！？\\p;",
+  "ru": "Ч-Что это? Неужели это оно?! Среди самых легендарных городских легенд, о которых лишь шепчутся на высших ступенях небес… та самая {{TAG_01}}«Покки-игра»{{TAG_02}}?!{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 254
+ },
+ {
+  "id": "script_012:0255",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The rules were simple: each player held an end of the same {{TAG_01}}Pokky{{TAG_02}} stick in their mouth, then they slowly nibbled away at it until one of them let go. Whoever let go first lost. It was kinda like the spaghetti from that one movie.{{TAG_03}}",
+  "jp": "互いが\\c:$W(45);ポッキィ\\c:0;の両端を口にくわえ、徐々にかじっていき、先に口から\\c:$W(45);ポッキィ\\c:0;を離した方が負けというゲームだ。\\p;",
+  "ru": "Правила просты: каждый зажимает в зубах по концу одной {{TAG_01}}палочки Покки{{TAG_02}} и медленно откусывает, пока кто-то не отпустит. Кто отпустил первым — проиграл. Вроде спагетти из того фильма.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 255
+ },
+ {
+  "id": "script_012:0256",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "However, the true meaning behind the game lay not in winning or losing.{{TAG_01}}",
+  "jp": "だがこのゲームの本質は、勝敗じゃない。\\p;",
+  "ru": "Но истинный смысл игры не в победе и не в поражении.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 256
+ },
+ {
+  "id": "script_012:0257",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The more you bit into the stick, the shorter it became. The shorter it became, the less space between the mouths of the players.{{TAG_01}}",
+  "jp": "かじっていけばいくほど、\\c:$W(45);ポッキィ\\c:0;はだんだん短くなっていくわけで、互いの口と口が触れ合いそうになる。\\p;",
+  "ru": "Чем больше откусываешь, тем короче становится палочка. А чем короче — тем меньше расстояние между ртами.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 257
+ },
+ {
+  "id": "script_012:0258",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "“Aah, staaaahp! If you don’t let go, we’re gonna end up kissing...! But... I guess I don’t mind if you don’t...”{{TAG_01}}",
+  "jp": "“ああ、らめぇ、このままじゃキスしちゃう、でもちょっとぐらいなら……”\\p;",
+  "ru": "«Ааа, прек-рати! Так мы же поцелуемся…! Но… я вроде не против, если ты не против…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 258
+ },
+ {
+  "id": "script_012:0259",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was an awesome game, with tension—both normal <i_block>and</i_block> sexual—constantly rising and falling as things swung between total calm and unfathomable arousal...!{{TAG_01}}",
+  "jp": "そんな、冷静と情熱の間で揺れるギリギリの緊張感が素敵なゲームなのだ。\\p;",
+  "ru": "Это была офигенная игра — напряжение, обычное <i_block>и</i_block> сексуальное, то и дело взлетает и падает, качаясь между полным спокойствием и невообразимым возбуждением…!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 259
+ },
+ {
+  "id": "script_012:0260",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Goddamn</i_block> {{TAG_01}}<i_block>normies</i_block>{{TAG_02}}<i_block>!</i_block> <i_block>I’ll</i_block> <i_block>make</i_block> <i_block>each</i_block> <i_block>and</i_block> <i_block>every</i_block> <i_block>one</i_block> <i_block>of</i_block> <i_block>you</i_block> <i_block>pay</i_block> <i_block>for</i_block> <i_block>doing</i_block> <i_block>this</i_block> <i_block>shit</i_block> <i_block>every</i_block> <i_block>single</i_block> <i_block>day</i_block> <i_block>at</i_block> <i_block>all</i_block> <i_block>the</i_block> <i_block>parties</i_block> <i_block>you</i_block> <i_block>go</i_block> <i_block>to!</i_block>{{TAG_03}}",
+  "jp": "おのれ\\c:$W(45);リア充\\c:0;どもめ！　コンパとかでこんなエロいことを毎日のようにやってるなんて許せん！\\p;",
+  "ru": "<i_block>Блядские</i_block> {{TAG_01}}<i_block>нормисы</i_block>{{TAG_02}}<i_block>!</i_block> <i_block>Я</i_block> <i_block>заставлю</i_block> <i_block>каждого</i_block> <i_block>из</i_block> <i_block>вас</i_block> <i_block>заплатить</i_block> <i_block>за</i_block> <i_block>то</i_block> <i_block>что</i_block> <i_block>вы</i_block> <i_block>делаете</i_block> <i_block>это</i_block> <i_block>дерьмо</i_block> <i_block>каждый</i_block> <i_block>божий</i_block> <i_block>день</i_block> <i_block>на</i_block> <i_block>всех</i_block> <i_block>вечеринках</i_block> <i_block>куда</i_block> <i_block>вы</i_block> <i_block>ходите</i_block> <i_block>!</i_block>{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 260
+ },
+ {
+  "id": "script_012:0261",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>...Okay,</i_block> <i_block>maybe</i_block> <i_block>not.</i_block> <i_block>I’m</i_block> <i_block>on</i_block> <i_block>my</i_block> <i_block>way</i_block> <i_block>to</i_block> <i_block>becoming</i_block> <i_block>a</i_block> {{TAG_01}}<i_block>normie</i_block>{{TAG_02}} <i_block>myself,</i_block> <i_block>after</i_block> <i_block>all.</i_block>{{TAG_03}}",
+  "jp": "って、僕も近いうちに\\c:$W(45);リア充\\c:0;になるんだった。\\p;",
+  "ru": "…<i_block>Ладно,</i_block> <i_block>может,</i_block> <i_block>и</i_block> <i_block>нет.</i_block> <i_block>Я</i_block> <i_block>ведь</i_block> <i_block>и</i_block> <i_block>сам</i_block> <i_block>скоро</i_block> <i_block>стану</i_block> {{TAG_01}}<i_block>нормисом</i_block>{{TAG_02}} <i_block>в</i_block> <i_block>конце</i_block> <i_block>концов.</i_block>{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 261
+ },
+ {
+  "id": "script_012:0262",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>No</i_block> <i_block>more</i_block> <i_block>jealous</i_block> <i_block>otaku</i_block> <i_block>vibes</i_block> <i_block>from</i_block> <i_block>me.</i_block> <i_block>I’m</i_block> <i_block>a</i_block> <i_block>big</i_block> <i_block>boy</i_block> <i_block>now,</i_block> <i_block>fuhihi.</i_block>{{TAG_01}}",
+  "jp": "オタ的な嫉妬はもうやめよう。大人になるんだ、ふひひ。\\p;",
+  "ru": "<i_block>Хватит</i_block> <i_block>с</i_block> <i_block>меня</i_block> <i_block>завистливых</i_block> <i_block>мыслей</i_block> <i_block>отаку.</i_block> <i_block>Я</i_block> <i_block>теперь</i_block> <i_block>уже</i_block> <i_block>большой,</i_block> <i_block>взрослый</i_block> <i_block>мальчик,</i_block> <i_block>фухихи.</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 262
+ },
+ {
+  "id": "script_012:0263",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So, Kozupii and Sena were about to play that super sexy {{TAG_01}}Pokky{{TAG_02}} game, huh?{{TAG_03}}",
+  "jp": "で、僕がつい興奮しちゃう\\c:$W(45);ポッキィ\\c:0;ゲームを、セナとこずぴぃがやるって？\\p;",
+  "ru": "Значит, Кодзупии и Сэна сейчас сыграют в ту самую суперсексуальную {{TAG_01}}«Покки-игру»{{TAG_02}}, да?{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 263
+ },
+ {
+  "id": "script_012:0264",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "*gulp*...{{TAG_01}}",
+  "jp": "……ゴクリ。\\p;",
+  "ru": "*Глоток*…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 264
+ },
+ {
+  "id": "script_012:0265",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I would’ve loved to participate myself, but I knew for a fact that doing something that embarrassing with a 3D girl out in public would’ve made all of Shibuya point and laugh at me.{{TAG_01}}",
+  "jp": "できれば僕も参加したいけど、この衆人環視の中、三次元女子相手にそんな恥ずかしいことしたら、それこそ渋谷中の笑い者だ。\\p;",
+  "ru": "Я бы и сам с радостью поучаствовал, но точно знал: сделай я такое постыдное с 3D-девчонкой на людях — весь Сибуя тыкал бы в меня пальцем и ржал.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 265
+ },
+ {
+  "id": "script_012:0266",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "So in that case, it was best that I devoted myself to the position of a very, <i_block>very</i_block> engaged observer.{{TAG_01}}",
+  "jp": "というわけで、僕は観測者の立場に徹しよう。\\p;",
+  "ru": "Так что лучше всего было посвятить себя роли очень, <i_block>очень</i_block> внимательного наблюдателя.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 266
+ },
+ {
+  "id": "script_012:0267",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Kozue, what kind of stupid—”{{TAG_01}}{{TAG_02}}{{TAG_03}}",
+  "jp": "〔セナ〕「梢、なにをバカな――」\\a:0;",
+  "ru": "〔Сэна〕«Кодзуэ, что за дурацк—»{{TAG_01}}{{TAG_02}}{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\a:0;",
+   "{{TAG_02}}": "\\n;",
+   "{{TAG_03}}": "\\n;"
+  },
+  "line": 267
+ },
+ {
+  "id": "script_012:0268",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Do it! Dewey-dewey-dew it!”{{TAG_01}}",
+  "jp": "〔梢〕「やってー。やってやってー」\\p;",
+  "ru": "〔Кодзуэ〕«Ну сделай! Сде-е-елай-с!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 268
+ },
+ {
+  "id": "script_012:0269",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I don’t know if I—”{{TAG_01}}{{TAG_02}}{{TAG_03}}",
+  "jp": "〔セナ〕「できるはずが――」\\a:0;",
+  "ru": "〔Сэна〕«Да не смогу я—»{{TAG_01}}{{TAG_02}}{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\a:0;",
+   "{{TAG_02}}": "\\n;",
+   "{{TAG_03}}": "\\n;"
+  },
+  "line": 269
+ },
+ {
+  "id": "script_012:0270",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Fweeeeh...? Sena-shan, do you... not like Kozupii...?”{{TAG_01}}",
+  "jp": "〔梢〕「ふぇう〜……セナしゃん、こずぴぃのこと、嫌いなのかな〜？」\\p;",
+  "ru": "〔Кодзуэ〕«Фъю-у…? Сэна-шан, ты… не любишь Кодзупии…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 270
+ },
+ {
+  "id": "script_012:0271",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Of course I like you, I just—”{{TAG_01}}{{TAG_02}}{{TAG_03}}",
+  "jp": "〔セナ〕「いや、そうじゃなく――」\\a:0;",
+  "ru": "〔Сэна〕«Да нет же, я не то хотела—»{{TAG_01}}{{TAG_02}}{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\a:0;",
+   "{{TAG_02}}": "\\n;",
+   "{{TAG_03}}": "\\n;"
+  },
+  "line": 271
+ },
+ {
+  "id": "script_012:0272",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Then pleaaase? Kozupii really, really wants Sena-shan to...”{{TAG_01}}",
+  "jp": "〔梢〕「じゃあ、やってほしいのれす……」\\p;",
+  "ru": "〔Кодзуэ〕«Тогда пожа-а-алуйста? Кодзупии очень-очень хочет, чтобы Сэна-шан…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 272
+ },
+ {
+  "id": "script_012:0273",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Kozupii had tears in her eyes now. Still holding the {{TAG_01}}Pokky{{TAG_02}} stick in her mouth, she hit Sena with the puppy dog eyes.{{TAG_03}}",
+  "jp": "こずぴぃは\\c:$W(45);ポッキィ\\c:0;をくわえたまま、目をウルウルさせている。\\p;",
+  "ru": "В глазах Кодзупии уже стояли слёзы. Так и держа {{TAG_01}}палочку Покки{{TAG_02}} в зубах, она давила на Сэну жалостливым взглядом.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 273
+ },
+ {
+  "id": "script_012:0274",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>Aw...</i_block> <i_block>Kozupii...</i_block> <i_block>You’re</i_block> <i_block>so</i_block> <i_block>pitiful,</i_block> <i_block>Kozupii...</i_block>{{TAG_01}}",
+  "jp": "くっ、こずぴぃかわいそうだよこずぴぃ。\\p;",
+  "ru": "<i_block>Ох</i_block>… <i_block>Кодзупии</i_block>… <i_block>Такая</i_block> <i_block>жалкая,</i_block> <i_block>бедная</i_block> <i_block>Кодзупии</i_block>…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 274
+ },
+ {
+  "id": "script_012:0275",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena, meanwhile, couldn’t {{TAG_01}}read the room{{TAG_02}} for shit.{{TAG_03}}",
+  "jp": "というかセナはもっと\\c:$W(45);空気嫁\\c:0;。\\p;",
+  "ru": "А вот Сэна, как назло, {{TAG_01}}читать атмосферу{{TAG_02}} вообще не умела.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 275
+ },
+ {
+  "id": "script_012:0276",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“C’mon Kozue, don’t cry...”{{TAG_01}}",
+  "jp": "〔セナ〕「おい、泣くな梢……」\\p;",
+  "ru": "〔Сэна〕«Да ладно тебе, Кодзуэ, не плачь…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 276
+ },
+ {
+  "id": "script_012:0277",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena, at a loss for what to do, looked to me for help.{{TAG_01}}",
+  "jp": "オロオロし始めたセナは、救いを求めるように僕を見た。\\p;",
+  "ru": "Сэна, совсем растерявшись, посмотрела на меня в поисках спасения.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 277
+ },
+ {
+  "id": "script_012:0278",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Nishijou, you do it instea—”{{TAG_01}}",
+  "jp": "〔セナ〕「西條。代わりに、梢の相手を――」\\p;",
+  "ru": "〔Сэна〕«Нисидзё, сыграй лучше ты вмест—»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 278
+ },
+ {
+  "id": "script_012:0279",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“{{TAG_01}}But I refuse{{TAG_02}}!”{{TAG_03}}",
+  "jp": "〔拓巳〕「だが断る！」\\p;",
+  "ru": "〔Такуми〕«{{TAG_01}}Но я отказываюсь{{TAG_02}}!»{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 279
+ },
+ {
+  "id": "script_012:0280",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“What?!”{{TAG_01}}",
+  "jp": "〔セナ〕「なっ！？」\\p;",
+  "ru": "〔Сэна〕«Чё?!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 280
+ },
+ {
+  "id": "script_012:0281",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Throwing away the opportunity to, in her words, get a chu-chu kissy-poo from Kozupii felt like it would rend my very soul, but...{{TAG_01}}",
+  "jp": "確かに、こずぴぃとチュッチュできるかもしれないシチュエーションは捨てがたい。\\p;",
+  "ru": "Упустить шанс на “чмок-чмок” от Кодзупи, как она выражается, — всё равно что душу из себя вырвать, но...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 281
+ },
+ {
+  "id": "script_012:0282",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I would’ve sacrificed both my body <i_block>and</i_block> soul to moe over a hot and steamy {{TAG_01}}yuri{{TAG_02}} scene between her and Sena!{{TAG_03}}",
+  "jp": "だけど僕は、せっかくだからセナとこずぴぃの\\c:$W(45);百合\\c:0;シーンを見て萌える方を選ぶぜ！\\p;",
+  "ru": "Но я бы отдал и тело, <i_block>и</i_block> душу, лишь бы умилиться сочной сцене {{TAG_01}}юри{{TAG_02}} между ней и Сэной!{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 282
+ },
+ {
+  "id": "script_012:0283",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“C’mon, Sena-shaaan... Please can we do-do-do it...?”{{TAG_01}}",
+  "jp": "〔梢〕「セナしゃん、や〜ろ〜う〜よ〜」\\p;",
+  "ru": "〔Кодзуэ〕«Сэна-шааан, ну дава-а-ай... Давай уже сде-ла-ем...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 283
+ },
+ {
+  "id": "script_012:0284",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Nn... A-All right, fine. Fine! Just stop crying!”{{TAG_01}}",
+  "jp": "〔セナ〕「くっ、わ、分かった！　分かったから、泣くな」\\p;",
+  "ru": "〔Сэна〕«Нн... Л-ладно, чёрт. Ладно! Только не реви!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 284
+ },
+ {
+  "id": "script_012:0285",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>SCORE!</i_block> {{TAG_01}}<i_block>GJ</i_block>{{TAG_02}}<i_block>,</i_block> <i_block>Kozupii!</i_block>{{TAG_03}}",
+  "jp": "よし……！　こずぴぃ\\c:$W(45);\\rs;ＧＪ\\rt;グッジョブ\\re;\\c:0;！\\p;",
+  "ru": "<i_block>ЕСТЬ!</i_block> {{TAG_01}}<i_block>ЗАЧЁТ</i_block>{{TAG_02}}<i_block>,</i_block> <i_block>Кодзупи!</i_block>{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 285
+ },
+ {
+  "id": "script_012:0286",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I involuntarily pumped my fist.{{TAG_01}}",
+  "jp": "思わずガッツポーズしてしまった。\\p;",
+  "ru": "Я невольно вскинул кулак в победном жесте.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 286
+ },
+ {
+  "id": "script_012:0287",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Mmf, laik thith...?”{{TAG_01}}",
+  "jp": "〔セナ〕「ふぉ、ふぉうふぁ……？」\\p;",
+  "ru": "〔Сэна〕«Мф, фтак, фто ли...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 287
+ },
+ {
+  "id": "script_012:0288",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Mmfhehe!”{{TAG_01}}",
+  "jp": "〔梢〕「えっへへ〜♪」\\p;",
+  "ru": "〔Кодзуэ〕«Мф-хе-хе♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 288
+ },
+ {
+  "id": "script_012:0289",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Ehmaifoingthithrithe?”{{TAG_01}}",
+  "jp": "〔セナ〕「ふぃふぁふふぁいふぁ？」\\p;",
+  "ru": "〔Сэна〕«Я ваф прафвильно фделаю...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 289
+ },
+ {
+  "id": "script_012:0290",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Ignoring whatever muffled mumbles Sena was making, Kozupii started nibbling away at the {{TAG_01}}Pokky{{TAG_02}} stick like some kind of squirrel.{{TAG_03}}",
+  "jp": "こずぴぃはセナの言葉を無視して、リスのように\\c:$W(45);ポッキィ\\c:0;を細かくかじり始めた。\\p;",
+  "ru": "Не обращая внимания на невнятное мычание Сэны, Кодзупи, точно белка, стала мелкими укусами грызть палочку {{TAG_01}}Покки{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 290
+ },
+ {
+  "id": "script_012:0291",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The distance between her and Sena slowly shrank.{{TAG_01}}",
+  "jp": "セナとの距離が、徐々に縮まっていく。\\p;",
+  "ru": "Расстояние между ней и Сэной медленно сокращалось.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 291
+ },
+ {
+  "id": "script_012:0292",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Even the passersby stopped to watch along with me.{{TAG_01}}",
+  "jp": "僕だけでなく、周囲を歩いている連中も驚いたように注目し始めた。\\p;",
+  "ru": "Даже прохожие остановились поглазеть вместе со мной.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 292
+ },
+ {
+  "id": "script_012:0293",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Including morons who stopped to take pictures with their phones...{{TAG_01}}",
+  "jp": "中には、ケータイで写真を撮るバカまでいる。\\p;",
+  "ru": "Включая придурков, что достали телефоны и стали фоткать...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 293
+ },
+ {
+  "id": "script_012:0294",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I would’ve preferred to hog this fanservice all to myself, but I didn’t bother stopping them.{{TAG_01}}",
+  "jp": "できればこの萌えシーンは独り占めしたいところだけど、僕はあえて周囲を止めなかった。\\p;",
+  "ru": "Я предпочёл бы оставить этот фан-сервис себе, но останавливать их не стал.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 294
+ },
+ {
+  "id": "script_012:0295",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena must’ve been super embarrassed that this many people were watching her.{{TAG_01}}",
+  "jp": "これだけの人間に注目されれば、こずぴぃはともかく、セナは照れまくるはず。\\p;",
+  "ru": "Когда столько народу на тебя пялится, Сэна наверняка жутко смущалась.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 295
+ },
+ {
+  "id": "script_012:0296",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Honestly, this kind of ruled. It was pretty fun to sit back and watch her squirm, fuhihi...{{TAG_01}}",
+  "jp": "その様子を眺めて楽しむのもまた\\rs;一興\\rt;いっきょう\\re;じゃね、ふひひ。\\p;",
+  "ru": "Честно, это было в кайф. Так прикольно — сидеть и смотреть, как она ёрзает, фу-хи-хи...{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 296
+ },
+ {
+  "id": "script_012:0297",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“H-Hfey...! Waid a thegond...!”{{TAG_01}}",
+  "jp": "〔セナ〕「お、おひ……、ひょっひょふぁっへ……」\\p;",
+  "ru": "〔Сэна〕«Э-эй...! Пафти фекунду...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 297
+ },
+ {
+  "id": "script_012:0298",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“♪♪♪”{{TAG_01}}",
+  "jp": "〔梢〕「〜〜♪」\\p;",
+  "ru": "〔Кодзуэ〕«♪♪♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 298
+ },
+ {
+  "id": "script_012:0299",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“F-Fothue...?! Fhat’re...?”{{TAG_01}}",
+  "jp": "〔セナ〕「ふぉ、ふぉふへ……ふぁへっへ……」\\p;",
+  "ru": "〔Сэна〕«Ф-фто...?! Фто вы...?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 299
+ },
+ {
+  "id": "script_012:0300",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "HELL. FUCKING. YES!{{TAG_01}}",
+  "jp": "おおおお！\\p;",
+  "ru": "ДА. БЛЯДЬ. ЕСТЬ!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 300
+ },
+ {
+  "id": "script_012:0301",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Just like that, girls... God, there was nothing more delicious than watching a hot {{TAG_01}}yuri{{TAG_02}} scene between a cool-headed beaut and an adorable loli... I was so fucking hard right now.{{TAG_03}}",
+  "jp": "いいよ〜。クール美女とロリ美少女の\\c:$W(45);百合\\c:0;シーン最高だよ〜。\\p;",
+  "ru": "Да-а, детки... Бля, нет ничего вкуснее сочной {{TAG_01}}юри{{TAG_02}}-сцены между холодной красоткой и милашкой-лоли... У меня уже так член стоит.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 301
+ },
+ {
+  "id": "script_012:0302",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But then, as if Kozupii had read my mind, she immediately stopped in place.{{TAG_01}}",
+  "jp": "ひとりで興奮してたら、心を読まれたのか、こずぴぃが動きを止めた。\\p;",
+  "ru": "Но тут Кодзупи, будто прочитав мои мысли, разом замерла.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 302
+ },
+ {
+  "id": "script_012:0303",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She then shot a glance right at me.{{TAG_01}}",
+  "jp": "チラリと、僕の方へ視線をよこしてくる。\\p;",
+  "ru": "А потом бросила на меня мимолётный взгляд.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 303
+ },
+ {
+  "id": "script_012:0304",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena also looked my way.{{TAG_01}}",
+  "jp": "それにつられて、セナも僕を見た。\\p;",
+  "ru": "Сэна тоже посмотрела в мою сторону.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 304
+ },
+ {
+  "id": "script_012:0305",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Then, before I knew it, Sena had immediately turned beet red; she must’ve realized I wasn’t the only one taking in the sight.{{TAG_01}}",
+  "jp": "途端に、あたふたし出す。\\p;",
+  "ru": "И тут же Сэна вспыхнула до корней волос — до неё дошло, что глазею не только я.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 305
+ },
+ {
+  "id": "script_012:0306",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“—! Fthop! Fhon’t loog!”{{TAG_01}}",
+  "jp": "〔セナ〕「ふぃ、ふぃふふぁ、ふぁふぁっ」\\p;",
+  "ru": "〔Сэна〕«—! Фтой! Не фмотри!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 306
+ },
+ {
+  "id": "script_012:0307",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Taking on the Gendo pose, I urged them onward.{{TAG_01}}",
+  "jp": "見てるのは僕だけじゃないわけだが。\\p;",
+  "ru": "Приняв позу Гэндо, я велел им продолжать.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 307
+ },
+ {
+  "id": "script_012:0308",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Pay neither them nor I any mind. Proceed.”{{TAG_01}}",
+  "jp": "〔拓巳〕「構わん。続けろ」\\p;",
+  "ru": "〔Такуми〕«Не обращайте ни на них, ни на меня внимания. Продолжайте.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 308
+ },
+ {
+  "id": "script_012:0309",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Mmm...”{{TAG_01}}",
+  "jp": "〔梢〕「ん〜〜〜」\\p;",
+  "ru": "〔Кодзуэ〕«Ммм...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 309
+ },
+ {
+  "id": "script_012:0310",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Nn...”{{TAG_01}}",
+  "jp": "〔セナ〕「う……」\\p;",
+  "ru": "〔Сэна〕«Нн...»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 310
+ },
+ {
+  "id": "script_012:0311",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Mmm...!”{{TAG_01}}",
+  "jp": "〔梢〕「んん〜〜〜」\\p;",
+  "ru": "〔Кодзуэ〕«Ммм...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 311
+ },
+ {
+  "id": "script_012:0312",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Nn...! Nn...nnnn...!”{{TAG_01}}",
+  "jp": "〔セナ〕「う、お、お……」\\p;",
+  "ru": "〔Сэна〕«Нн...! Нн...нннн...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 312
+ },
+ {
+  "id": "script_012:0313",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Mmmmm, hehe...!”{{TAG_01}}",
+  "jp": "〔梢〕「んんん〜〜〜」\\p;",
+  "ru": "〔Кодзуэ〕«Ммммм, хе-хе...!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 313
+ },
+ {
+  "id": "script_012:0314",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Kozupii steadily continued to nibble away at the {{TAG_01}}Pokky{{TAG_02}} stick.{{TAG_03}}",
+  "jp": "こずぴぃがどんどん\\c:$W(45);ポッキィ\\c:0;をかじっていく。\\p;",
+  "ru": "Кодзупи всё так же продолжала откусывать палочку {{TAG_01}}Покки{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 314
+ },
+ {
+  "id": "script_012:0315",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The distance between her and Sena narrowed even further.{{TAG_01}}",
+  "jp": "さらにセナとの距離が近付く。\\p;",
+  "ru": "Расстояние между ней и Сэной стало ещё меньше.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 315
+ },
+ {
+  "id": "script_012:0316",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Their lips were bound to meet any moment now.{{TAG_01}}",
+  "jp": "今にも、互いの唇が触れ合いそうだ。\\p;",
+  "ru": "Ещё мгновение — и их губы неминуемо соприкоснутся.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 316
+ },
+ {
+  "id": "script_012:0317",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Here we go...! AAAAAALL ABOAAAAARD THE HYPE TRAIIIIIIIN! CHOO CHOOOOOOO! {{TAG_01}}roflmao{{TAG_02}}{{TAG_03}}",
+  "jp": "うは\\c:$W(45);ｗｗｗ\\c:0;み\\c:$W(45);ｗ\\c:0;な\\c:$W(45);ｗ\\c:0;ぎ\\c:$W(45);ｗ\\c:0;っ\\c:$W(45);ｗ\\c:0;て\\c:$W(45);ｗ\\c:0;き\\c:$W(45);ｗ\\c:0;た\\c:$W(45);ｗ\\c:0;\\p;",
+  "ru": "Поехали...! ВСЕ НА БОРТ ГИПЕРПОЕЗДААА! ТУ-ТУУУУУ! {{TAG_01}}ржунимагу{{TAG_02}}{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 317
+ },
+ {
+  "id": "script_012:0318",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena-shan was so cute when she was all bashful!{{TAG_01}}",
+  "jp": "恥じらうセナしゃんかわいいです！\\p;",
+  "ru": "Сэна-шан такая ми-илая, когда смущается!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 318
+ },
+ {
+  "id": "script_012:0319",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "<i_block>You’re</i_block> <i_block>doing</i_block> <i_block>a</i_block> <i_block>damn</i_block> <i_block>good</i_block> <i_block>job,</i_block> <i_block>Kozupii!</i_block> <i_block>Keep</i_block> <i_block>it</i_block> <i_block>up!</i_block>{{TAG_01}}",
+  "jp": "いいぞこずぴぃもっとやれ！\\p;",
+  "ru": "<i_block>Ты</i_block> <i_block>отлично</i_block> <i_block>справляешься</i_block> <i_block>с</i_block> <i_block>этим</i_block> <i_block>делом,</i_block> <i_block>Кодзупи!</i_block> <i_block>Так</i_block> <i_block>и</i_block> <i_block>продолжай!</i_block>{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 319
+ },
+ {
+  "id": "script_012:0320",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“No morf...!”{{TAG_01}}",
+  "jp": "〔セナ〕「ダメ……っ」\\p;",
+  "ru": "〔Сэна〕«Нель… зя…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 320
+ },
+ {
+  "id": "script_012:0321",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Waaamyuuu...!”{{TAG_01}}",
+  "jp": "〔梢〕「ふゆ〜……」\\p;",
+  "ru": "〔Кодзуэ〕«Фую-у-у…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 321
+ },
+ {
+  "id": "script_012:0322",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Suddenly, Sena jerked backward, snapping the now very, <i_block>very</i_block> short {{TAG_01}}Pokky{{TAG_02}} stick right in half.{{TAG_03}}",
+  "jp": "セナが無理に動いたせいで、かなりの短さになっていた\\c:$W(45);ポッキィ\\c:0;が真っ二つに折れてしまった。\\p;",
+  "ru": "Внезапно Сэна дёрнулась назад, и палочка {{TAG_01}}«Покки»{{TAG_02}}, ставшая уже совсем, <i_block>совсем</i_block> крошечной, переломилась пополам.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 322
+ },
+ {
+  "id": "script_012:0323",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She then took another step back; it was as if she couldn’t bear to stay so close to Kozupii for even a second longer.{{TAG_01}}",
+  "jp": "耐えかねたかのように、セナがこずぴぃから離れる。\\p;",
+  "ru": "Тогда она отступила ещё на шаг — словно не могла вынести близости к Кодзупи даже секундой дольше.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 323
+ },
+ {
+  "id": "script_012:0324",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Hahh, hahh...”{{TAG_01}}",
+  "jp": "〔セナ〕「はあ、はあ……」\\p;",
+  "ru": "〔Сэна〕«Хах… хах…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 324
+ },
+ {
+  "id": "script_012:0325",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Her breath was ragged, and her face definitely hadn’t gotten any less red.{{TAG_01}}",
+  "jp": "顔を赤くしたまま、息を荒げている。\\p;",
+  "ru": "Дыхание у неё было рваное, а лицо так и не побледнело.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 325
+ },
+ {
+  "id": "script_012:0326",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Upuu...! But Kozupii didn’t even get a single chu-chu kissy-poo with Sena-shan!”{{TAG_01}}",
+  "jp": "〔梢〕「うぷ〜、セナしゃんとチュッてできなかったのら……」\\p;",
+  "ru": "〔Кодзуэ〕«Упу-у…! А ведь Кодзупи так и не получила ни одного тю-тю-поцелуйчика с Сэна-сян!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 326
+ },
+ {
+  "id": "script_012:0327",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“L-Like hell you would!”{{TAG_01}}",
+  "jp": "〔セナ〕「す、するかっ」\\p;",
+  "ru": "〔Сэна〕«Н-ни за что!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 327
+ },
+ {
+  "id": "script_012:0328",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“But! But-but-buttery-but!”{{TAG_01}}",
+  "jp": "〔梢〕「でもでーもー……」\\p;",
+  "ru": "〔Кодзуэ〕«Но-о-о… но-о-о…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 328
+ },
+ {
+  "id": "script_012:0329",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Kozupii thoughted and still thinks it would be really good if it was with Sena-shan!”{{TAG_01}}",
+  "jp": "〔梢〕「こずぴぃは、セナしゃんとなら、してもいいなーって、思ってたのーにー」\\p;",
+  "ru": "〔Кодзуэ〕«Кодзупи подумала, что с Сэна-сян было бы тоже хорошо-о…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 329
+ },
+ {
+  "id": "script_012:0330",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“B-But... we’re both girls!”{{TAG_01}}",
+  "jp": "〔セナ〕「だ、だって、私たちは、女同士だろっ」\\p;",
+  "ru": "〔Сэна〕«Н-но… мы же обе девчонки!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 330
+ },
+ {
+  "id": "script_012:0331",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“So? That’s A-okay for Kozu-pay!”{{TAG_01}}",
+  "jp": "〔梢〕「こずぴぃは平気だよー♪」\\p;",
+  "ru": "〔Кодзуэ〕«А Кодзупи-пай не против-о♪»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 331
+ },
+ {
+  "id": "script_012:0332",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Well, i-it isn’t for me!”{{TAG_01}}",
+  "jp": "〔セナ〕「私は、む、無理なんだっ」\\p;",
+  "ru": "〔Сэна〕«А я… н-не могу так!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 332
+ },
+ {
+  "id": "script_012:0333",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Dammit, why am I so...?”{{TAG_01}}",
+  "jp": "〔セナ〕「クソッ、なんで私がこんな……！」\\p;",
+  "ru": "〔Сэна〕«Чёрт, почему это со мной так…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 333
+ },
+ {
+  "id": "script_012:0334",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena met my eyes...{{TAG_01}}",
+  "jp": "と、そこで僕はセナと目が合った。\\p;",
+  "ru": "И тут я встретился с Сэной взглядом…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 334
+ },
+ {
+  "id": "script_012:0335",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "...and her look immediately turned into a murderous glare.{{TAG_01}}",
+  "jp": "途端に、その目が細められていく。\\p;",
+  "ru": "…и её глаза мгновенно сузились.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 335
+ },
+ {
+  "id": "script_012:0336",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A chill ran down my spine.{{TAG_01}}",
+  "jp": "ゾクリとした。\\p;",
+  "ru": "По спине пробежал холодок.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 336
+ },
+ {
+  "id": "script_012:0337",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Shit... and I’d thought there’d been murder in her eyes <i_block>before</i_block>...{{TAG_01}}",
+  "jp": "やばい、すごい殺気だ。\\p;",
+  "ru": "Чёрт… а ведь я думал, что убийство в её глазах было <i_block>раньше</i_block>…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 337
+ },
+ {
+  "id": "script_012:0338",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I wasn’t sure what exactly I’d done, but it felt like I’d just tripped a {{TAG_01}}death flag{{TAG_02}}.{{TAG_03}}",
+  "jp": "というか今、理由は分からないけど、\\c:$W(45);死亡フラグ\\c:0;が立った気がする。\\p;",
+  "ru": "Не знаю, что именно я сделал, но, кажется, только что поднял {{TAG_01}}флаг смерти{{TAG_02}}.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 338
+ },
+ {
+  "id": "script_012:0339",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Nishijou... I told you <i_block>not</i_block> <i_block>to</i_block> <i_block>look</i_block>.”{{TAG_01}}",
+  "jp": "〔セナ〕「西條……見るな、と言っただろ」\\p;",
+  "ru": "〔Сэна〕«Нисидзё… Я ведь сказала <i_block>не</i_block> <i_block>смей</i_block> <i_block>смотреть</i_block>.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 339
+ },
+ {
+  "id": "script_012:0340",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Wh—”{{TAG_01}}",
+  "jp": "〔拓巳〕「ちょっ……」\\p;",
+  "ru": "〔Такуми〕«П-постой…!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 340
+ },
+ {
+  "id": "script_012:0341",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“I take it you’re the one who planted those strange ideas into Kozue’s head?”{{TAG_01}}",
+  "jp": "〔セナ〕「さては、お前が梢に妙なことを吹き込んだな……？」\\p;",
+  "ru": "〔Сэна〕«Ага, так это ты вбил Кодзуэ в голову всякую дурь…?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 341
+ },
+ {
+  "id": "script_012:0342",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“<i_block>I’ll</i_block> <i_block>fucking</i_block> <i_block>kill</i_block> <i_block>you!</i_block>”{{TAG_01}}",
+  "jp": "〔セナ〕「……斬る！」\\p;",
+  "ru": "〔Сэна〕«<i_block>Я</i_block> <i_block>тебя</i_block> <i_block>нахуй</i_block> <i_block>убью!</i_block>»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 342
+ },
+ {
+  "id": "script_012:0343",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Eeeek!”{{TAG_01}}",
+  "jp": "〔拓巳〕「ひぃっ！」\\p;",
+  "ru": "〔Такуми〕«Хи-и-и!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 343
+ },
+ {
+  "id": "script_012:0344",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She was genuinely about to cut me into pieces!{{TAG_01}}",
+  "jp": "セナは本気で斬りかかってきた。\\p;",
+  "ru": "Она и впрямь собиралась меня зарубить!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 344
+ },
+ {
+  "id": "script_012:0345",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Kozupii! S-S-S-Save me!”{{TAG_01}}",
+  "jp": "〔拓巳〕「こずぴぃ、た、た、助けてっ」\\p;",
+  "ru": "〔Такуми〕«Кодзупи! С-с-спаси меня!»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 345
+ },
+ {
+  "id": "script_012:0346",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Kozue",
+  "speaker_jp": "梢",
+  "en": "〔Kozue〕“Upii?”{{TAG_01}}",
+  "jp": "〔梢〕「うぴ？」\\p;",
+  "ru": "〔Кодзуэ〕«Упи?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 346
+ },
+ {
+  "id": "script_012:0347",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Kozupii, however, showed no signs of intending to help me; she simply stared at me vacantly.{{TAG_01}}",
+  "jp": "こずぴぃはきょとんとしているだけで、助ける素振りすら見せてくれなかった。\\p;",
+  "ru": "Но Кодзупи даже не думала помогать — она лишь безмятежно хлопала глазами.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 347
+ },
+ {
+  "id": "script_012:0348",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "In the end, I was forced to run for my life for well over ten minutes.{{TAG_01}}",
+  "jp": "結局その後、僕は渋谷の街を１０分以上、逃げ回る羽目になった。\\p;",
+  "ru": "В итоге мне пришлось больше десяти минут носиться по Сибуе, спасая свою жизнь.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 348
+ },
+ {
+  "id": "script_012:0349",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Eventually, though, Sena calmed down, and my cross-Shibuyan marathon came to an end.{{TAG_01}}",
+  "jp": "セナはしばらくして落ち着き、\\p;",
+  "ru": "Спустя какое-то время Сэна успокоилась, и мой сибуйский марафон закончился.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 349
+ },
+ {
+  "id": "script_012:0350",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Sorry. I shouldn’t have taken that out on you.”{{TAG_01}}",
+  "jp": "〔セナ〕「八つ当たりして、悪かったな……」\\p;",
+  "ru": "〔Сэна〕«Прости… Не стоило на тебе срываться.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 350
+ },
+ {
+  "id": "script_012:0351",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That had been her apology.{{TAG_01}}",
+  "jp": "そう謝ってきた。\\p;",
+  "ru": "Так она извинилась.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 351
+ },
+ {
+  "id": "script_012:0352",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Watching those two girls play the {{TAG_01}}Pokky{{TAG_02}} game had somehow almost ended up with one of them murdering me out of frustration. And not even the sexual kind...{{TAG_03}}",
+  "jp": "女子同士の\\c:$W(45);ポッキィ\\c:0;ゲームを見ていたら、なぜか八つ当たりで殺されそうになったでござる。\\p;",
+  "ru": "Стоило мне посмотреть, как две девчонки играют в {{TAG_01}}«Покки»{{TAG_02}}, как одна из них чуть не убила меня с досады. И даже не в сексуальном смысле…{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 352
+ },
+ {
+  "id": "script_012:0353",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Regardless, though, this whole thing had made one thing quite clear to me: 3D girls really were scary... and today, I’d gotten a taste of just how terrifying they could be.{{TAG_01}}",
+  "jp": "三次元はやっぱり恐ろしい。その恐ろしさの片鱗を今日、味わった。\\p;",
+  "ru": "Как бы то ни было, эта история ясно показала одно: 3D-девочки и правда страшны… и сегодня я отведал их пугающей сути.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 353
+ },
+ {
+  "id": "script_012:0354",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "After that, we searched for Seira all the way into the night, but we never found a trace.{{TAG_01}}",
+  "jp": "ちなみに、星来の捜索はその後も夜まで続けたけど、この日はなんの収穫もなかった。\\p;",
+  "ru": "После этого мы искали Сэйру до самой ночи, но так и не нашли и следа.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 354
+ },
+ {
+  "id": "script_012:0355",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "But I wasn’t done just yet, so I made my way to the corner with the box-sized freezer.{{TAG_01}}",
+  "jp": "だが僕はまっすぐ外には出ず、冷凍ケースの置いてあるコーナーに向かった。\\p;",
+  "ru": "Но я ещё не закончил — и направился в угол, где стоял морозильный ларь.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 355
+ },
+ {
+  "id": "script_012:0356",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Grabbing a {{TAG_01}}Crunchy-kun{{TAG_02}} from its interior, I rushed back to the counter so I could give it to Sena.{{TAG_03}}",
+  "jp": "中から\\c:$W(45);ガルガリ君\\c:0;を１個取ると、急いでレジに戻ってセナに差し出す。\\p;",
+  "ru": "Достав оттуда {{TAG_01}}«Гаргари-кун»{{TAG_02}}, я поспешил к кассе, чтобы вручить его Сэне.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 356
+ },
+ {
+  "id": "script_012:0357",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“You buying this?”{{TAG_01}}",
+  "jp": "〔セナ〕「買うのか？」\\p;",
+  "ru": "〔Сэна〕«Покупаешь?»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 357
+ },
+ {
+  "id": "script_012:0358",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“Y... Yeah...”{{TAG_01}}",
+  "jp": "〔拓巳〕「う、うん」\\p;",
+  "ru": "〔Такуми〕«У-угу…»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 358
+ },
+ {
+  "id": "script_012:0359",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Copy that.”{{TAG_01}}",
+  "jp": "〔セナ〕「そうか」\\p;",
+  "ru": "〔Сэна〕«Понятно.»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 359
+ },
+ {
+  "id": "script_012:0360",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Sena, even though she’d been in a terrible mood before, seemed to actually be experiencing a modicum of joy—joy she was clearly embarrassed to be feeling. Or at least, it seemed that way to me.{{TAG_01}}",
+  "jp": "あれだけ不機嫌だったセナが、ほんのかすかにではあったけれど、嬉しそうにはにかんだ……ように見えた。\\p;",
+  "ru": "Сэна, ещё недавно в жутком настроении, кажется, всё-таки испытывала крошечную радость — и явно стеснялась этого. По крайней мере, мне так показалось.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 360
+ },
+ {
+  "id": "script_012:0361",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "That was likely the first time I’d ever seen her make a face like that.{{TAG_01}}",
+  "jp": "セナがそんな顔をするところを見るのは、おそらく初めてで。\\p;",
+  "ru": "Такое лицо у Сэны я, наверное, видел впервые.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 361
+ },
+ {
+  "id": "script_012:0362",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was an incredible sight... so much so that it was hard to not be outright bewitched by it right then and there.{{TAG_01}}",
+  "jp": "僕は驚くよりも先に、見惚れてしまった。\\p;",
+  "ru": "Я даже не успел удивиться — просто засмотрелся.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 362
+ },
+ {
+  "id": "script_012:0363",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "It was also worth noting that she was kind of terrible at scanning the barcode on the {{TAG_01}}Crunchy-kun{{TAG_02}}—she probably didn’t exactly know what she was doing yet.{{TAG_03}}",
+  "jp": "セナは慣れていない様子で、\\c:$W(45);ガルガリ君\\c:0;をバーコードで読み取る。\\p;",
+  "ru": "Сэна, похоже, ещё не наловчилась — штрихкод с {{TAG_01}}«Гаргари-куна»{{TAG_02}} она считывала неуверенно.{{TAG_03}}",
+  "tags": {
+   "{{TAG_01}}": "\\c:$W(45);",
+   "{{TAG_02}}": "\\c:0;",
+   "{{TAG_03}}": "\\p;"
+  },
+  "line": 363
+ },
+ {
+  "id": "script_012:0364",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“That’ll be 63 yen.”{{TAG_01}}",
+  "jp": "〔セナ〕「６３円です」\\p;",
+  "ru": "〔Сэна〕«С вас 63 иены.{{TAG_01}}»",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 364
+ },
+ {
+  "id": "script_012:0365",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "I handed over a 100-yen coin, then three 1-yen coins.{{TAG_01}}",
+  "jp": "僕は財布から１００円玉を１枚と、１円玉を３枚、セナに手渡した。\\p;",
+  "ru": "Я протянул ей монету в 100 иен и три монеты по 1 иене.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 365
+ },
+ {
+  "id": "script_012:0366",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“And 40 yen’s your change.”{{TAG_01}}",
+  "jp": "〔セナ〕「４０円のお返しです」\\p;",
+  "ru": "〔Сэна〕«Сдача — 40 иен.{{TAG_01}}»",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 366
+ },
+ {
+  "id": "script_012:0367",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She took out four 10-yen coins from the register, then handed me the change... <i_block>by</i_block> <i_block>enveloping</i_block> <i_block>my</i_block> <i_block>hand</i_block> <i_block>with</i_block> <i_block>both</i_block> <i_block>of</i_block> <i_block>hers</i_block>.{{TAG_01}}",
+  "jp": "レジから１０円玉を４枚取り出したセナは、僕の差し出した手を両手で包み込むようにしながら、お釣りを渡してくれた。\\p;",
+  "ru": "Она достала из кассы четыре монеты по 10 иен и протянула мне сдачу... <i_block>обхватив</i_block> <i_block>мою</i_block> <i_block>руку</i_block> <i_block>обеими</i_block> <i_block>ладонями</i_block> <i_block>сверху</i_block> <i_block>и</i_block> <i_block>снизу</i_block>.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 367
+ },
+ {
+  "id": "script_012:0368",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "No way...{{TAG_01}}",
+  "jp": "これは……。\\p;",
+  "ru": "Это же…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 368
+ },
+ {
+  "id": "script_012:0369",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "The legendary Double Hand Grasp Technique?!{{TAG_01}}",
+  "jp": "伝説の技『包み渡し』じゃないかッ！\\p;",
+  "ru": "Легендарный приём «Обволакивающая передача»?!{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 369
+ },
+ {
+  "id": "script_012:0370",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "A devilish ability employed by young women working at convenience stores, restaurants, and all other manner of customer service—the technique involved covering both the top and bottom of a customer’s hand with their own in order to prevent any money from falling to the ground.{{TAG_01}}",
+  "jp": "コンビニや飲食店なんかで、若い女の子の店員がたまに使ってくる魔性の技。小銭が下に落ちないように、客の差し出した手を上下から包み込むようにしてお釣りを渡す技。\\p;",
+  "ru": "Дьявольский приём, которым иногда пользуются молодые продавщицы в комбини и кафе. Чтобы мелочь не упала на пол, они обхватывают руку клиента сверху и снизу, отдавая сдачу.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 370
+ },
+ {
+  "id": "script_012:0371",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "For reasons that should be obvious, any male targeted by the skill had a 400% chance of falling head over heels for the succubus responsible. Aah, to be topped and bottomed like that...{{TAG_01}}",
+  "jp": "この技を食らった男の客は、４００％の確率で店員さんに惚れる。\\p;",
+  "ru": "Мужчина, получивший такой приём, на четыреста процентов влюбляется в эту суккубу-продавщицу. Ах, когда тебя так обволакивают сверху и снизу…{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 371
+ },
+ {
+  "id": "script_012:0372",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“S-Sena... You’re gonna be an amazing cashier.”{{TAG_01}}",
+  "jp": "〔拓巳〕「セ、セナは……いい店員さんに、なるよ」\\p;",
+  "ru": "〔Такуми〕«С-Сэна… из тебя выйдет отличная кассирша.{{TAG_01}}»",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 372
+ },
+ {
+  "id": "script_012:0373",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Why do you say that?”{{TAG_01}}",
+  "jp": "〔セナ〕「なぜそう思う？」\\p;",
+  "ru": "〔Сэна〕«Почему ты так думаешь?{{TAG_01}}»",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 373
+ },
+ {
+  "id": "script_012:0374",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Takumi",
+  "speaker_jp": "拓巳",
+  "en": "〔Takumi〕“C... Call it a hunch.”{{TAG_01}}",
+  "jp": "〔拓巳〕「僕の、勘、かな」\\p;",
+  "ru": "〔Такуми〕«П… просто предчувствие.{{TAG_01}}»",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 374
+ },
+ {
+  "id": "script_012:0375",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She could’ve given me a smile too if she’d <i_block>really</i_block> wanted to sell it, but the beautiful bundle of hands had been more than enough to satisfy me.{{TAG_01}}",
+  "jp": "笑顔が足りない気がするけど、『包み渡し』が使える時点で、じゅうぶん合格だ。\\p;",
+  "ru": "Улыбки, кажется, не хватало, но если она <i_block>по-настоящему</i_block> хотела меня очаровать — «обволакивающей передачи» вполне хватило.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 375
+ },
+ {
+  "id": "script_012:0376",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“...”{{TAG_01}}",
+  "jp": "〔セナ〕「…………」\\p;",
+  "ru": "〔Сэна〕«…………»{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 376
+ },
+ {
+  "id": "script_012:0377",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“When you of all people say that... I almost find myself believing it.”{{TAG_01}}",
+  "jp": "〔セナ〕「西條にそう言ってもらえると、勇気が出るな」\\p;",
+  "ru": "〔Сэна〕«Когда это говоришь именно ты… я почти готова поверить.{{TAG_01}}»",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 377
+ },
+ {
+  "id": "script_012:0378",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "Sena",
+  "speaker_jp": "セナ",
+  "en": "〔Sena〕“Thank you, Nishijou. Really.”{{TAG_01}}",
+  "jp": "〔セナ〕「……ありがとうございました」\\p;",
+  "ru": "〔Сэна〕«Спасибо, Нисидзё. Правда.{{TAG_01}}»",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 378
+ },
+ {
+  "id": "script_012:0379",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "She gave a slight bow of her head in gratitude.{{TAG_01}}",
+  "jp": "セナは小さく頭を下げた。\\p;",
+  "ru": "Сэна чуть поклонилась в знак благодарности.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 379
+ },
+ {
+  "id": "script_012:0380",
+  "file": "CHLCC_AA08.scx",
+  "speaker_en": "",
+  "speaker_jp": "",
+  "en": "Later, after her shift had ended for the day, we continued searching for Seira... but no dice.{{TAG_01}}",
+  "jp": "その後、セナのバイトが終わってから星来を捜したけど、結局この日は見つけることができなかった。\\p;",
+  "ru": "После смены мы ещё поискали Сэйру, но в тот день так и не нашли.{{TAG_01}}",
+  "tags": {
+   "{{TAG_01}}": "\\p;"
+  },
+  "line": 380
+ }
+]
