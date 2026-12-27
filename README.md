@@ -1,6 +1,6 @@
 # CHAOS;HEAD Love Chu☆Chu! — русский патч v0.1
 
-**Первый в мире нативный русификатор для свежего ПК-порта CHAOS;HEAD Love Chu☆Chu! (PS3) от Committee of Zero на движке Impacto.**
+**Русификатор для свежего ПК-порта CHAOS;HEAD Love Chu☆Chu! (PS3) от Committee of Zero на движке Impacto.**
 
 Автор: **de mork** · Версия: **v0.1** · Платформы: **Windows · Linux · Steam Deck**
 
@@ -8,7 +8,7 @@
 
 ## Что это
 
-Полный русский перевод визуальной новеллы **CHAOS;HEAD Love Chu☆Chu!** (CHAOS;HEAD らぶChu☆Chu!),
+Полный русский нейро-перевод визуальной новеллы **CHAOS;HEAD Love Chu☆Chu!** (CHAOS;HEAD らぶChu☆Chu!),
 оформленный как отдельный профиль патча **`Russian`** в [Impacto](https://github.com/CommitteeOfZero/impacto).
 
 Патч устанавливается рядом с Impacto и **не заменяет оригинальные файлы игры** — английский и японский
