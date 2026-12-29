@@ -684,7 +684,7 @@
     "speaker_jp": "",
     "en": "Or another Ayase. Or another Sena. ...Though any of them worked, really, {{TAG_01}}ofc{{TAG_02}}.{{TAG_03}}",
     "jp": "あるいは、『あやせかよ』『セナかよ』でも\\c:$W(45);おｋ\\c:0;。\\p;",
-    "ru": "А может, вторая Аясэ. Или вторая Сэна. Впрочем, любая из них {{TAG_01}}сойдёт{{TAG_02}}.{{TAG_03}}",
+    "ru": "А может, вторая Аясэ. Или вторая Сэна. Впрочем, любая из них {{TAG_01}}ofc{{TAG_02}}.{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -2100,7 +2100,7 @@
     "speaker_jp": "",
     "en": "<i_block>Lol,</i_block> {{TAG_01}}{{TAG_02}}{{TAG_03}}<i_block>epic</i_block>{{TAG_04}} {{TAG_05}}<i_block>chuunibyou</i_block>{{TAG_06}} <i_block>line,</i_block> <i_block>bro.</i_block> <i_block>Ten</i_block> <i_block>out</i_block> <i_block>of</i_block> <i_block>ten.</i_block>{{TAG_07}}",
     "jp": "\\lf:288;\\lc;\\c:$W(45);中二病\\c:0;\\c:$W(46);乙\\c:0;。\\pe;",
-    "ru": "<i_block>Лол,</i_block> {{TAG_01}}{{TAG_02}}{{TAG_03}}<i_block>эпичная</i_block>{{TAG_04}} {{TAG_05}}<i_block>чунибё</i_block>{{TAG_06}} <i_block>реплика,</i_block> <i_block>бро.</i_block> <i_block>Десять</i_block> <i_block>из</i_block> <i_block>десяти.</i_block>{{TAG_07}}",
+    "ru": "<i_block>Lol,</i_block> {{TAG_01}}{{TAG_02}}{{TAG_03}}<i_block>эпичная</i_block>{{TAG_04}} {{TAG_05}}<i_block>чунибё</i_block>{{TAG_06}} <i_block>реплика,</i_block> <i_block>бро.</i_block> <i_block>Десять</i_block> <i_block>из</i_block> <i_block>десяти.</i_block>{{TAG_07}}",
     "tags": {
       "{{TAG_01}}": "\\lf:288;",
       "{{TAG_02}}": "\\lc;",
@@ -2399,7 +2399,7 @@
     "speaker_jp": "",
     "en": "{{TAG_01}}See you later, virginity! H-scenes {{TAG_02}}FTW{{TAG_03}}! {{TAG_04}}GG ez{{TAG_05}}!{{TAG_06}}{{TAG_07}}",
     "jp": "\\s:1128;童貞卒業チャンスが再び\\c:$W(45);ｋｔｋｒ\\c:0;！　これで勝つる！\\s:1000;\\pe;",
-    "ru": "{{TAG_01}}Прощай, девственность! Эччи-сцены {{TAG_02}}КТКТР{{TAG_03}}! {{TAG_04}}ГГ изи{{TAG_05}}!{{TAG_06}}{{TAG_07}}",
+    "ru": "{{TAG_01}}Прощай, девственность! Эччи-сцены {{TAG_02}}FTW{{TAG_03}}! {{TAG_04}}GG ez{{TAG_05}}!{{TAG_06}}{{TAG_07}}",
     "tags": {
       "{{TAG_01}}": "\\s:1128;",
       "{{TAG_02}}": "\\c:$W(45);",
@@ -4833,7 +4833,7 @@
     "speaker_jp": "拓巳",
     "en": "〔Takumi〕“WHOA, SWEET! {{TAG_01}}YURI{{TAG_02}} FTW!”{{TAG_03}}",
     "jp": "〔拓巳〕「おおっ！　\\c:$W(45);百合\\c:0;キター！　イイ！」\\p;",
-    "ru": "〔Такуми〕«ВАУ, ЗДОРОВО! {{TAG_01}}ЮРИ{{TAG_02}} РУЛИТ!»{{TAG_03}}",
+    "ru": "〔Такуми〕«ВАУ, ЗДОРОВО! {{TAG_01}}ЮРИ{{TAG_02}} FTW!»{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -5999,7 +5999,7 @@
     "speaker_jp": "",
     "en": "{{TAG_01}}Lol{{TAG_02}} wtf, was I really thinking about what would happen if the two of us got together?{{TAG_03}}",
     "jp": "って、恋人になった後のこと考えてる僕キモス\\c:$W(45);ｗ\\c:0;\\p;",
-    "ru": "{{TAG_01}}Ахах{{TAG_02}}, ну и мерзкий же я тип — размечтался о том, что будет, если мы начнём встречаться.{{TAG_03}}",
+    "ru": "{{TAG_01}}Lol{{TAG_02}} wtf, ну и мерзкий же я тип — размечтался о том, что будет, если мы начнём встречаться.{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -6014,7 +6014,7 @@
     "speaker_jp": "",
     "en": "Honestly, we’d probably go steady for a while, but after a few years, we’d fall into a rut, constantly getting into arguments over the dumbest shit before eventually breaking it off completely, lmao.{{TAG_01}}",
     "jp": "梨深と付き合うことになって、数年後にマンネリ化して、些細なことでケンカして別れるかもしれない、とか考えちゃっててバカス\\c:$W(45);ｗ\\c:0;\\p;",
-    "ru": "Честно, я уже представлял, как мы встречаемся, а через пару лет всё становится пресным, мы ссоримся из-за всякой ерунды и в итоге расстаёмся, ага, смешно.{{TAG_01}}",
+    "ru": "Честно, я уже представлял, как мы встречаемся, а через пару лет всё становится пресным, мы ссоримся из-за всякой ерунды и в итоге расстаёмся, ага, lmao.{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },
@@ -6538,7 +6538,7 @@
     "speaker_jp": "拓巳",
     "en": "〔Takumi〕“N-No random shit that makes me blush allowed! STFU!”{{TAG_01}}",
     "jp": "〔拓巳〕「は、恥ずかしいセリフ禁止！」\\p;",
-    "ru": "〔Такуми〕«Н-Никакой пошлятины, от которой я краснею! Завали!»{{TAG_01}}",
+    "ru": "〔Такуми〕«Н-Никакой пошлятины, от которой я краснею! STFU!»{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },
@@ -6752,7 +6752,7 @@
     "speaker_jp": "",
     "en": "{{TAG_01}}Lol{{TAG_02}} wtf, was I really thinking about what would happen if the two of us got together?{{TAG_03}}",
     "jp": "って、恋人になった後のこと考えてる僕キモス\\c:$W(45);ｗ\\c:0;\\p;",
-    "ru": "{{TAG_01}}Лол{{TAG_02}}, я что, реально прикидывал, что будет, если мы с ней сойдёмся?{{TAG_03}}",
+    "ru": "{{TAG_01}}Lol{{TAG_02}} wtf, я что, реально прикидывал, что будет, если мы с ней сойдёмся?{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -6767,7 +6767,7 @@
     "speaker_jp": "",
     "en": "Honestly, we’d probably go steady for a while, but after a few years, we’d fall into a rut, constantly getting into arguments over the dumbest shit before eventually breaking it off completely, lmao.{{TAG_01}}",
     "jp": "梨深と付き合うことになって、数年後にマンネリ化して、些細なことでケンカして別れるかもしれない、とか考えちゃっててバカス\\c:$W(45);ｗ\\c:0;\\p;",
-    "ru": "Честно говоря, мы бы, наверное, какое-то время встречались, но через пару лет скатились бы в рутину, ссорились бы из-за всякой херни, а потом в итоге разошлись бы к чертям, лмао.{{TAG_01}}",
+    "ru": "Честно говоря, мы бы, наверное, какое-то время встречались, но через пару лет скатились бы в рутину, ссорились бы из-за всякой херни, а потом в итоге разошлись бы к чертям, lmao.{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },

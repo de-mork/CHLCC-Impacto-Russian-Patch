@@ -1118,7 +1118,7 @@
     "speaker_jp": "拓巳",
     "en": "〔Takumi〕“A-And even if you weren’t breaking and entering, you can’t just dig through someone’s computer, either! WTF!”{{TAG_01}}",
     "jp": "〔拓巳〕「そ、それ以上に、他人のＰＣの中を漁るのは、ダメ、絶対！」\\p;",
-    "ru": "〔Такуми〕«Т-тем более рыться в чужом компьютере — нельзя, категорически!»{{TAG_01}}",
+    "ru": "〔Такуми〕«Т-тем более рыться в чужом компьютере — нельзя, категорически! WTF!»{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },
@@ -1547,7 +1547,7 @@
     "speaker_jp": "",
     "en": "<i_block>Are</i_block> <i_block>you</i_block> <i_block>joking?!</i_block> <i_block>Hell</i_block> <i_block>yeah</i_block> <i_block>they’re</i_block> <i_block>to</i_block> <i_block>my</i_block> <i_block>liking,</i_block> <i_block>you</i_block> <i_block>spoony</i_block> <i_block>bard!</i_block> <i_block>Girls</i_block> <i_block>lying</i_block> <i_block>spread-eagle</i_block> <i_block>is</i_block> <i_block>the</i_block> <i_block>hottest</i_block> <i_block>shit</i_block> <i_block>ever,</i_block> <i_block>and</i_block> <i_block>it’s</i_block> <i_block>even</i_block> <i_block>better</i_block> <i_block>when</i_block> <i_block>they</i_block> <i_block>keep</i_block> <i_block>some</i_block> <i_block>of</i_block> <i_block>their</i_block> <i_block>clothes</i_block> <i_block>on!</i_block> <i_block>(NOTE:</i_block> <i_block>This</i_block> <i_block>is</i_block> <i_block>only</i_block> <i_block>true</i_block> <i_block>in</i_block> {{TAG_01}}<i_block>2D</i_block>{{TAG_02}} <i_block>because</i_block> <i_block>3D</i_block> <i_block>is</i_block> <i_block>gay</i_block> <i_block>and</i_block> <i_block>I’m</i_block> <i_block>not</i_block> <i_block>into</i_block> <i_block>it</i_block> <i_block>fuhihi</i_block> <i_block>lmao.)</i_block>{{TAG_03}}",
     "jp": "好きですとも。寝そべり最高だろそれで服が半脱ぎとかだとなお萌えるけどねちなみにそれは\\c:$W(45);虹画像\\c:0;限定な三次元とかどうでもいいですからふひひ\\c:$W(46);ｗｗｗ\\c:0;\\p;",
-    "ru": "<i_block>Да</i_block> <i_block>вы</i_block> <i_block>издеваетесь?!</i_block> <i_block>Конечно</i_block> <i_block>люблю!</i_block> <i_block>Развалившиеся</i_block> <i_block>девки</i_block> — <i_block>это</i_block> <i_block>самое</i_block> <i_block>горячее,</i_block> <i_block>а</i_block> <i_block>если</i_block> <i_block>ещё</i_block> <i_block>и</i_block> <i_block>полураздеты</i_block> — <i_block>вообще</i_block> <i_block>улёт!</i_block> (<i_block>Прим.:</i_block> <i_block>лишь</i_block> <i_block>для</i_block> {{TAG_01}}<i_block>2Д</i_block>{{TAG_02}}<i_block>;</i_block> <i_block>3Д</i_block> — <i_block>для</i_block> <i_block>гомиков,</i_block> <i_block>а</i_block> <i_block>мне</i_block> <i_block>фиолетово,</i_block> <i_block>фухихи,</i_block> <i_block>ахаха.</i_block>){{TAG_03}}",
+    "ru": "<i_block>Да</i_block> <i_block>вы</i_block> <i_block>издеваетесь?!</i_block> <i_block>Конечно</i_block> <i_block>люблю!</i_block> <i_block>Развалившиеся</i_block> <i_block>девки</i_block> — <i_block>это</i_block> <i_block>самое</i_block> <i_block>горячее,</i_block> <i_block>а</i_block> <i_block>если</i_block> <i_block>ещё</i_block> <i_block>и</i_block> <i_block>полураздеты</i_block> — <i_block>вообще</i_block> <i_block>улёт!</i_block> (<i_block>Прим.:</i_block> <i_block>лишь</i_block> <i_block>для</i_block> {{TAG_01}}<i_block>2Д</i_block>{{TAG_02}}<i_block>;</i_block> <i_block>3Д</i_block> — <i_block>для</i_block> <i_block>гомиков,</i_block> <i_block>а</i_block> <i_block>мне</i_block> <i_block>фиолетово,</i_block> <i_block>фухихи,</i_block> <i_block>lmao.</i_block>){{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -2930,7 +2930,7 @@
     "speaker_jp": "",
     "en": "<i_block>Lolwut?</i_block> {{TAG_01}}<i_block>K</i_block>{{TAG_02}} <i_block>then,</i_block> <i_block>one</i_block> <i_block>does</i_block> <i_block>not</i_block> <i_block>simply</i_block> <i_block>say</i_block> <i_block>no</i_block> <i_block>to</i_block> <i_block>that,</i_block> {{TAG_03}}<i_block>OFC</i_block>{{TAG_04}} {{TAG_05}}<i_block>lmao</i_block>{{TAG_06}}{{TAG_07}}",
     "jp": "うは\\c:$W(45);ｗｗｗ\\c:0;\\c:$W(46);おｋ\\c:0;\\c:$W(45);ｗｗｗ\\c:0;\\p;",
-    "ru": "<i_block>Чё</i_block> <i_block>за</i_block> <i_block>нах?</i_block>{{TAG_01}}<i_block>Ладно</i_block>{{TAG_02}} <i_block>тогда,</i_block> <i_block>нельзя</i_block> <i_block>просто</i_block> <i_block>взять</i_block> <i_block>и</i_block> <i_block>сказать</i_block> <i_block>«нет»</i_block>{{TAG_03}}<i_block>ОФК</i_block>{{TAG_04}} {{TAG_05}}<i_block>ржунимагу</i_block>{{TAG_06}}{{TAG_07}}",
+    "ru": "<i_block>Lol</i_block> <i_block>wut</i_block> <i_block>?</i_block>{{TAG_01}}<i_block>Ладно</i_block>{{TAG_02}} <i_block>тогда,</i_block> <i_block>нельзя</i_block> <i_block>просто</i_block> <i_block>взять</i_block> <i_block>и</i_block> <i_block>сказать</i_block> <i_block>«нет»</i_block>{{TAG_03}}<i_block>OFC</i_block>{{TAG_04}} {{TAG_05}}<i_block>lmao</i_block>{{TAG_06}}{{TAG_07}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -4393,7 +4393,7 @@
     "speaker_jp": "",
     "en": "Way I saw it, though, both these girls were equally schizo, fuhihi {{TAG_01}}lol{{TAG_02}}olol{{TAG_03}}",
     "jp": "僕からすれば、どっちも似たり寄ったりのデンパ女ですけどね、ふひひ\\c:$W(45);ｗ\\c:0;\\p;",
-    "ru": "По мне, так обе — одинаково поехавшие шизофренички, фухихи{{TAG_01}}лол{{TAG_02}}олол{{TAG_03}}",
+    "ru": "По мне, так обе — одинаково поехавшие шизофренички, фухихи{{TAG_01}}lol{{TAG_02}}olol{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -4977,7 +4977,7 @@
     "speaker_jp": "",
     "en": "I’d almost just spat out my Cola, {{TAG_01}}LMAO{{TAG_02}}.{{TAG_03}}",
     "jp": "コーラ噴いた\\c:$W(45);ｗｗｗ\\c:0;\\p;",
-    "ru": "Я чуть колой не подавился, {{TAG_01}}ахаха{{TAG_02}}{{TAG_03}}",
+    "ru": "Я чуть колой не подавился, {{TAG_01}}LMAO{{TAG_02}}{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",

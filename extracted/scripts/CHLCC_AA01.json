@@ -469,7 +469,7 @@
     "speaker_jp": "拓巳",
     "en": "〔Takumi〕“I know it’s not... because... back in Scramble Crossing, it was raining... Back when you and I... k-ki...”{{TAG_01}}",
     "jp": "〔拓巳〕「だって、僕が……あの雨のスクランブル交差点で……き、君と……キ……」\\p;",
-    "ru": "〔Такуми〕«Потому что... в тот дождливый день на перекрёстке... я с тобой... к-ки...»{{TAG_01}}",
+    "ru": "〔Такуми〕«П-п-по... потому что... в тот дождливый день на перекрёстке... я с тобой... п-по...»{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },
@@ -482,7 +482,7 @@
     "speaker_jp": "拓巳",
     "en": "〔Takumi〕“K-K... Ki...!”{{TAG_01}}",
     "jp": "〔拓巳〕「キキ……キ……」\\p;",
-    "ru": "〔Такуми〕«К-к... Ки...!»{{TAG_01}}",
+    "ru": "〔Такуми〕«П-п... По...!»{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },
@@ -495,7 +495,7 @@
     "speaker_jp": "梨深",
     "en": "〔Rimi〕“Ki...? Um...”{{TAG_01}}",
     "jp": "〔梨深〕「き……？　んー……」\\p;",
-    "ru": "〔Рими〕«Ки...? Эм...»{{TAG_01}}",
+    "ru": "〔Рими〕«По...? Эм...»{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },
@@ -508,7 +508,7 @@
     "speaker_jp": "梨深",
     "en": "〔Rimi〕“Oh! {{TAG_01}}King Arthur{{TAG_02}}?”{{TAG_03}}",
     "jp": "〔梨深〕「\\c:$W(45);きっちょむさん\\c:0;！」\\p;",
-    "ru": "〔Рими〕«О! {{TAG_01}}Киччому-сан{{TAG_02}}?»{{TAG_03}}",
+    "ru": "〔Рими〕«О! {{TAG_01}}Повелитель Артур{{TAG_02}}?»{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -523,7 +523,7 @@
     "speaker_jp": "拓巳",
     "en": "〔Takumi〕“Wow! That’s <i_block>exactly</i_block> what I was thinking of! {{TAG_01}}Epic{{TAG_02}} sauce, Rimi!”{{TAG_03}}",
     "jp": "〔拓巳〕「と、とんち話、\\c:$W(45);乙\\c:0;」\\p;",
-    "ru": "〔Такуми〕«Т-тонти-банаси… {{TAG_01}}<i_block>зачёт</i_block>{{TAG_02}}, Рими!»{{TAG_03}}",
+    "ru": "〔Такуми〕«Вот это да! {{TAG_01}}<i_block>Именно</i_block>{{TAG_02}} об этом я и думал! Зачёт, Рими!»{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -538,7 +538,7 @@
     "speaker_jp": "",
     "en": "Of all the things she could’ve come up with, why {{TAG_01}}King Arthur{{TAG_02}}?{{TAG_03}}",
     "jp": "なんでそこで、\\c:$W(45);きっちょむさん\\c:0;なんだよ。\\p;",
-    "ru": "Из всего, что она могла бы ляпнуть, почему именно {{TAG_01}}король Артур{{TAG_02}}?{{TAG_03}}",
+    "ru": "Из всего, что она могла бы ляпнуть, почему именно {{TAG_01}}Повелитель Артур{{TAG_02}}?{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -566,7 +566,7 @@
     "speaker_jp": "",
     "en": "Anyway, back to what I’d been saying. Uh... after I’d destroyed {{TAG_01}}Noah II{{TAG_02}}, I’d ended up in Scramble Crossing. It was raining, and then... Rimi and I... k-kissed.{{TAG_03}}",
     "jp": "つまりええと、\\c:$W(45);ノアⅡ\\c:0;を破壊した後、あの雨のスクランブル交差点で、梨深と……キ、キスをしたのは――\\p;",
-    "ru": "Так, вернёмся к тому, что я говорил. Э-э... после того, как я уничтожил {{TAG_01}}Ноа II{{TAG_02}}, я оказался на перекрёстке Сибуи. Шёл дождь, а потом... мы с Рими... по-поцеловались.{{TAG_03}}",
+    "ru": "Так, вернёмся к тому, что я говорил. Э-э... после того, как я уничтожил {{TAG_01}}Ноа II{{TAG_02}}, я оказался на перекрёстке Сибуи. Шёл дождь, а потом... мы с Рими... поцеловались.{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -3836,7 +3836,7 @@
     "speaker_jp": "",
     "en": "Jesus Christ, {{TAG_01}}lol{{TAG_02}}, I was definitely suffering from a chronic case of {{TAG_03}}chuunibyou{{TAG_04}}.{{TAG_05}}",
     "jp": "これはひどい\\c:$W(45);中二病\\c:0;でつね\\c:$W(46);ｗ\\c:0;\\p;",
-    "ru": "Это просто жесть, {{TAG_01}}лол{{TAG_02}}! У меня, похоже, хронический {{TAG_03}}чунибё{{TAG_04}}.{{TAG_05}}",
+    "ru": "Это просто жесть, {{TAG_01}}lol{{TAG_02}}! У меня, похоже, хронический {{TAG_03}}чунибё{{TAG_04}}.{{TAG_05}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(46);",
       "{{TAG_02}}": "\\c:0;",
@@ -4483,7 +4483,7 @@
     "speaker_jp": "拓巳",
     "en": "〔Takumi〕“HOOOOLY SHIT! Lag-free responses FTW!”{{TAG_01}}",
     "jp": "〔拓巳〕「ＳＵＧＥＥＥＥ！　タイムラグなしで返事キター！」\\p;",
-    "ru": "〔Такуми〕«СУГЕ-Е-Е! Ответ без таймлага — зачёт!»{{TAG_01}}",
+    "ru": "〔Такуми〕«СУГЕ-Е-Е! Ответ без таймлага — FTW!»{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },
@@ -4496,7 +4496,7 @@
     "speaker_jp": "",
     "en": "<i_block>H</i_block> <i_block>Y</i_block> <i_block>P</i_block> <i_block>E</i_block>  <i_block>T</i_block> <i_block>R</i_block> <i_block>A</i_block> <i_block>I</i_block> <i_block>N</i_block>  <i_block>C</i_block> <i_block>O</i_block> <i_block>M</i_block> <i_block>I</i_block> <i_block>N</i_block> <i_block>G</i_block>  <i_block>T</i_block> <i_block>H</i_block> <i_block>R</i_block> <i_block>O</i_block> <i_block>U</i_block> <i_block>G</i_block> <i_block>H</i_block>  {{TAG_01}}<i_block>rofl</i_block>{{TAG_02}}{{TAG_03}}",
     "jp": "み\\c:$W(45);ｗ\\c:0;な\\c:$W(45);ｗ\\c:0;ぎ\\c:$W(45);ｗ\\c:0;っ\\c:$W(45);ｗ\\c:0;て\\c:$W(45);ｗ\\c:0;き\\c:$W(45);ｗ\\c:0;た\\c:$W(45);ｗ\\c:0;\\p;",
-    "ru": "<i_block>П</i_block> <i_block>А</i_block> <i_block>Р</i_block> <i_block>О</i_block> <i_block>В</i_block> <i_block>О</i_block> <i_block>З</i_block>  <i_block>Х</i_block> <i_block>А</i_block> <i_block>Й</i_block> <i_block>П</i_block> <i_block>А</i_block>  <i_block>П</i_block> <i_block>Р</i_block> <i_block>И</i_block> <i_block>Б</i_block> <i_block>Ы</i_block> <i_block>Л</i_block>  <i_block>К</i_block>  <i_block>Н</i_block> <i_block>А</i_block> <i_block>М</i_block>  {{TAG_01}}<i_block>ору</i_block>{{TAG_02}}{{TAG_03}}",
+    "ru": "<i_block>П</i_block> <i_block>А</i_block> <i_block>Р</i_block> <i_block>О</i_block> <i_block>В</i_block> <i_block>О</i_block> <i_block>З</i_block>  <i_block>Х</i_block> <i_block>А</i_block> <i_block>Й</i_block> <i_block>П</i_block> <i_block>А</i_block>  <i_block>П</i_block> <i_block>Р</i_block> <i_block>И</i_block> <i_block>Б</i_block> <i_block>Ы</i_block> <i_block>Л</i_block>  <i_block>К</i_block>  <i_block>Н</i_block> <i_block>А</i_block> <i_block>М</i_block>  {{TAG_01}}<i_block>rofl</i_block>{{TAG_02}}{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -4682,7 +4682,7 @@
     "speaker_jp": "拓巳",
     "en": "〔Takumi〕“You should get an Academy Award for that. {{TAG_01}}GJ{{TAG_02}}.”{{TAG_03}}",
     "jp": "〔拓巳〕「演出\\c:$W(45);\\rs;ＧＪ\\rt;グッジョブ\\re;\\c:0;」\\p;",
-    "ru": "〔Такуми〕«За такую постановку тебе “Оскар” давать надо. {{TAG_01}}Зачёт{{TAG_02}}».{{TAG_03}}",
+    "ru": "〔Такуми〕«За такую постановку тебе “Оскар” давать надо. {{TAG_01}}GJ{{TAG_02}}».{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -4801,7 +4801,7 @@
     "speaker_jp": "拓巳",
     "en": "〔Takumi〕“Erin’s classic catchphrase FTW...!”{{TAG_01}}",
     "jp": "〔拓巳〕「エリンの決めゼリフ、キター！」\\p;",
-    "ru": "〔Такуми〕«Коронная фраза Эрин, зашла...!»{{TAG_01}}",
+    "ru": "〔Такуми〕«Коронная фраза Эрин — FTW...!»{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },
@@ -5748,7 +5748,7 @@
     "speaker_jp": "拓巳",
     "en": "〔Takumi〕“Obviously, {{TAG_01}}WTF{{TAG_02}}?! It’d be a pretty shitty eroge if you were stuck with some uggo or a DQN. Would make for F-tier fap material!”{{TAG_03}}",
     "jp": "〔拓巳〕「当たり前じゃないか。エロゲでブスや\\c:$W(45);ＤＱＮ\\c:0;を攻略したいと思うわけ？　\\c:$W(46);誰得\\c:0;だよ」\\p;",
-    "ru": "〔Такуми〕«Ну а то, {{TAG_01}}какого хрена{{TAG_02}}?! В эроге тебе нужна уродина или DQN? Кому это надо!»{{TAG_03}}",
+    "ru": "〔Такуми〕«Ну а то, {{TAG_01}}WTF{{TAG_02}}?! В эроге тебе нужна уродина или DQN? Кому это надо!»{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(46);",
       "{{TAG_02}}": "\\c:0;",

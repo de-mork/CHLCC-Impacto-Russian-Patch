@@ -897,7 +897,7 @@
     "speaker_jp": "",
     "en": "Dayum, {{TAG_01}}lol{{TAG_02}}. Talk about moe, fuhihi.{{TAG_03}}",
     "jp": "やべえ\\c:$W(45);ｗ\\c:0;萌えるんですけど\\c:$W(45);ｗ\\c:0;ふひひ\\c:$W(45);ｗｗｗ\\c:0;\\p;",
-    "ru": "Ну ваще {{TAG_01}}лол{{TAG_02}}. Это же моэ, фухихи.{{TAG_03}}",
+    "ru": "Ну ваще {{TAG_01}}lol{{TAG_02}}. Это же моэ, фухихи.{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -2352,7 +2352,7 @@
     "speaker_jp": "",
     "en": "Not that I couldn’t get behind a little roleplay to that effect, lol.{{TAG_01}}",
     "jp": "まあ、言うことを聞かされるのがイヤってわけじゃないけどね、プレイ的な意味で\\c:$W(45);ｗ\\c:0;\\p;",
-    "ru": "Не то чтобы я был против немного ролевой игры в этом духе, лол.{{TAG_01}}",
+    "ru": "Не то чтобы я был против немного ролевой игры в этом духе, lol.{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },
@@ -2731,7 +2731,7 @@
     "speaker_jp": "",
     "en": "<i_block>Son</i_block> <i_block>of</i_block> <i_block>a</i_block> <i_block>bitch...!</i_block> <i_block>She</i_block> <i_block>just</i_block> had <i_block>to</i_block> <i_block>have</i_block> <i_block>the</i_block> <i_block>last</i_block> <i_block>word,</i_block> <i_block>huh?!</i_block> <i_block>And</i_block> <i_block>it</i_block> <i_block>wasn’t</i_block> <i_block>even</i_block> <i_block>witty</i_block> <i_block>or</i_block> <i_block>clever</i_block> <i_block>or</i_block> <i_block>anything!</i_block> <i_block>God,</i_block> <i_block>was</i_block> <i_block>it</i_block> <i_block>really</i_block> <i_block>so</i_block> <i_block>hard</i_block> <i_block>to</i_block> {{TAG_01}}<i_block>read</i_block> <i_block>the</i_block> <i_block>goddamn</i_block> <i_block>room</i_block>{{TAG_02}}<i_block>?!</i_block> <i_block>If</i_block> <i_block>it</i_block> <i_block>weren’t</i_block> <i_block>for</i_block> <i_block>her,</i_block> <i_block>Ayase</i_block> <i_block>wouldn’t</i_block> <i_block>have</i_block> <i_block>even</i_block> <i_block>thought</i_block> <i_block>of</i_block> <i_block>staying</i_block> <i_block>the</i_block> <i_block>night!</i_block> <i_block>...Okay,</i_block> <i_block>on</i_block> <i_block>second</i_block> <i_block>thought,</i_block> <i_block>carry</i_block> <i_block>on,</i_block> <i_block>Rimi,</i_block> {{TAG_03}}<i_block>lol</i_block>{{TAG_04}}<i_block>.</i_block> <i_block>So</i_block> <i_block>much</i_block> <i_block>win...!</i_block>{{TAG_05}}",
     "jp": "チクショウ、なんで梨深はああいう捨てゼリフ（？）を吐いていくんだよ、煽りやがって、あの\\c:$W(45);空気嫁\\c:0;！　いいぞもっとやれ\\c:$W(46);ｗ\\c:0;\\p;",
-    "ru": "<i_block>Сука...!</i_block> <i_block>Вечно</i_block> <i_block>ей</i_block> <i_block>надо</i_block> <i_block>последнее</i_block> <i_block>слово</i_block> <i_block>оставить,</i_block> <i_block>а?!</i_block> <i_block>И</i_block> <i_block>ни</i_block> <i_block>остроты,</i_block> <i_block>ни</i_block> <i_block>ума</i_block> <i_block>—</i_block> <i_block>вообще</i_block> <i_block>ничего!</i_block> <i_block>Господи,</i_block> <i_block>неужели</i_block> <i_block>так</i_block> <i_block>трудно</i_block> {{TAG_01}}<i_block>читать</i_block> <i_block>эту</i_block> <i_block>чёртову</i_block> <i_block>атмосферу</i_block>{{TAG_02}}<i_block>?!</i_block> <i_block>Не</i_block> <i_block>будь</i_block> <i_block>её,</i_block> <i_block>Аясэ</i_block> <i_block>и</i_block> <i_block>ночевать</i_block> <i_block>бы</i_block> <i_block>не</i_block> <i_block>осталась!</i_block> <i_block>...Ладно,</i_block> <i_block>передумал,</i_block> <i_block>продолжай,</i_block> <i_block>Рими,</i_block> {{TAG_03}}<i_block>лол</i_block>{{TAG_04}}<i_block>.</i_block> <i_block>Столько</i_block> <i_block>выигрыша...!</i_block>{{TAG_05}}",
+    "ru": "<i_block>Сука...!</i_block> <i_block>Вечно</i_block> <i_block>ей</i_block> <i_block>надо</i_block> <i_block>последнее</i_block> <i_block>слово</i_block> <i_block>оставить,</i_block> <i_block>а?!</i_block> <i_block>И</i_block> <i_block>ни</i_block> <i_block>остроты,</i_block> <i_block>ни</i_block> <i_block>ума</i_block> <i_block>—</i_block> <i_block>вообще</i_block> <i_block>ничего!</i_block> <i_block>Господи,</i_block> <i_block>неужели</i_block> <i_block>так</i_block> <i_block>трудно</i_block> {{TAG_01}}<i_block>читать</i_block> <i_block>эту</i_block> <i_block>чёртову</i_block> <i_block>атмосферу</i_block>{{TAG_02}}<i_block>?!</i_block> <i_block>Не</i_block> <i_block>будь</i_block> <i_block>её,</i_block> <i_block>Аясэ</i_block> <i_block>и</i_block> <i_block>ночевать</i_block> <i_block>бы</i_block> <i_block>не</i_block> <i_block>осталась!</i_block> <i_block>...Ладно,</i_block> <i_block>передумал,</i_block> <i_block>продолжай,</i_block> <i_block>Рими,</i_block> {{TAG_03}}<i_block>lol</i_block>{{TAG_04}}<i_block>.</i_block> <i_block>Столько</i_block> <i_block>выигрыша...!</i_block>{{TAG_05}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",

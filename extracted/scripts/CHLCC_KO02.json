@@ -229,7 +229,7 @@
     "speaker_jp": "",
     "en": "<i_block>Erin-san,</i_block> <i_block>you</i_block> <i_block>and</i_block> <i_block>I</i_block> <i_block>both</i_block> <i_block>know</i_block> <i_block>how</i_block> <i_block>forced</i_block> <i_block>that</i_block> <i_block>overly</i_block> <i_block>cheery,</i_block> <i_block>hyper-cutesy</i_block> <i_block>loli</i_block> <i_block>tone</i_block> <i_block>is.</i_block> <i_block>Makes</i_block> <i_block>my</i_block> <i_block>skin</i_block> <i_block>crawl,</i_block> {{TAG_01}}<i_block>lol</i_block>{{TAG_02}}<i_block>.</i_block>{{TAG_03}}",
     "jp": "エリンさん、わざとらしいロリロリ口調がきめえっす\\c:$W(45);ｗ\\c:0;\\p;",
-    "ru": "Эрин-сан, <i_block>нарочито-милый</i_block> <i_block>лоли-тон</i_block> <i_block>аж</i_block> <i_block>корёжит</i_block>, {{TAG_01}}<i_block>лол</i_block>{{TAG_02}}<i_block>.</i_block>{{TAG_03}}",
+    "ru": "Эрин-сан, <i_block>нарочито-милый</i_block> <i_block>лоли-тон</i_block> <i_block>аж</i_block> <i_block>корёжит</i_block>, {{TAG_01}}<i_block>lol</i_block>{{TAG_02}}<i_block>.</i_block>{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -1554,7 +1554,7 @@
     "speaker_jp": "拓巳",
     "en": "〔Takumi〕“Zantetsuken... FTW...”{{TAG_01}}",
     "jp": "〔拓巳〕「\\rs;斬鉄剣\\rt;ざんてつけん\\re;\\c:$W(45);乙\\c:0;」\\p;",
-    "ru": "〔Такуми〕«Дзантэцукэн... зачёт...»{{TAG_01}}",
+    "ru": "〔Такуми〕«Дзантэцукэн... FTW...»{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },

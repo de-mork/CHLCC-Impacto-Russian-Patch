@@ -697,7 +697,7 @@
     "speaker_jp": "",
     "en": "<i_block>STFUUUUUUUUU</i_block> <i_block>KOZUPIIIIIII!</i_block>{{TAG_01}}",
     "jp": "こずぴぃＵＺＥＥＥＥ！\\p;",
-    "ru": "<i_block>ДА ЗАТКНИИИИСЬ</i_block> <i_block>КОДЗУ-ПИИИИ!</i_block>{{TAG_01}}",
+    "ru": "<i_block>STFUUUUUUUUU</i_block> <i_block>КОДЗУ-ПИИИИ!</i_block>{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },
@@ -1009,7 +1009,7 @@
     "speaker_jp": "",
     "en": "Whew... Cola on a hot summer day was a godsend. Truly, elixir intellectualis, {{TAG_01}}lol{{TAG_02}}.{{TAG_03}}",
     "jp": "ふぅー。夏の暑い日に飲むコーラうめぇ\\c:$W(45);ｗ\\c:0;\\p;",
-    "ru": "Фух... В жару кола — просто благословение небес. Воистину эликсир интеллекта, {{TAG_01}}лол{{TAG_02}}.{{TAG_03}}",
+    "ru": "Фух... В жару кола — просто благословение небес. Воистину эликсир интеллекта, {{TAG_01}}lol{{TAG_02}}.{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -1466,7 +1466,7 @@
     "speaker_jp": "",
     "en": "Fuhihi, broke-ass loser. {{TAG_01}}Pwned{{TAG_02}}, {{TAG_03}}lmao{{TAG_04}}{{TAG_05}}",
     "jp": "ふひひ、貧乏人が。ざまぁ\\c:$W(45);ｗｗｗ\\c:0;\\p;",
-    "ru": "Хи-хи-хи, нищебродка. {{TAG_01}}Получила{{TAG_02}}, {{TAG_03}}ах-ха-ха{{TAG_04}}{{TAG_05}}",
+    "ru": "Хи-хи-хи, нищебродка. {{TAG_01}}Pwned{{TAG_02}}, {{TAG_03}}lmao{{TAG_04}}{{TAG_05}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",

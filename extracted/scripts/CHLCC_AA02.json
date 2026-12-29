@@ -1610,7 +1610,7 @@
     "speaker_jp": "",
     "en": "<i_block>That’s</i_block> <i_block>nice.</i_block> <i_block>Now</i_block> <i_block>time</i_block> <i_block>for</i_block> <i_block>the</i_block> <i_block>scene</i_block> <i_block>to</i_block> <i_block>fade</i_block> <i_block>to</i_block> <i_block>black,</i_block> <i_block>lol.</i_block>{{TAG_01}}",
     "jp": "といったところでオチですね、分かります。\\p;",
-    "ru": "<i_block>Вот</i_block> <i_block>и</i_block> <i_block>всё.</i_block> <i_block>А</i_block> <i_block>теперь</i_block> <i_block>пора</i_block> <i_block>уходить</i_block> <i_block>в</i_block> <i_block>затемнение,</i_block> <i_block>ха</i_block> <i_block>ха</i_block> <i_block>лол.</i_block>{{TAG_01}}",
+    "ru": "<i_block>Вот</i_block> <i_block>и</i_block> <i_block>всё.</i_block> <i_block>А</i_block> <i_block>теперь</i_block> <i_block>пора</i_block> <i_block>уходить</i_block> <i_block>в</i_block> <i_block>затемнение,</i_block> <i_block>ха</i_block> <i_block>ха</i_block> <i_block>lol.</i_block>{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },
@@ -2584,7 +2584,7 @@
     "speaker_jp": "",
     "en": "Sure, I’d usually say, “Catfight FTW!” but that didn’t exactly apply right now!{{TAG_01}}",
     "jp": "修羅場キター！　って、喜んでる場合じゃねえ！\\p;",
-    "ru": "Обычно я бы сказал «Даёшь драку!», но сейчас явно не тот случай!{{TAG_01}}",
+    "ru": "Обычно я бы сказал «Catfight FTW!», но сейчас явно не тот случай!{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },

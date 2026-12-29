@@ -1967,7 +1967,7 @@
     "speaker_jp": "",
     "en": "...JK sry lol.{{TAG_01}}",
     "jp": "……ウソですサーセン。\\p;",
-    "ru": "...Шучу, сорян, лол.{{TAG_01}}",
+    "ru": "...Шучу, сорян, lol.{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },
@@ -4293,7 +4293,7 @@
     "speaker_jp": "",
     "en": "{{TAG_01}}<i_block>But</i_block> <i_block>that’s</i_block> <i_block>what’s</i_block> <i_block>so</i_block> <i_block>good</i_block> <i_block>about</i_block> <i_block>her.</i_block>{{TAG_02}} <i_block>Ayase</i_block> <i_block>just</i_block> gets <i_block>it,</i_block> <i_block>lol.</i_block>{{TAG_03}}",
     "jp": "だがそれがいい。あやせは“分かってる”ね。\\p;",
-    "ru": "{{TAG_01}}<i_block>Но</i_block> <i_block>именно</i_block> <i_block>этим</i_block> <i_block>она</i_block> <i_block>и</i_block> <i_block>хороша.</i_block>{{TAG_02}} <i_block>Аясэ</i_block> <i_block>просто</i_block> <i_block>понимает,</i_block> <i_block>что</i_block> <i_block>к</i_block> <i_block>чему,</i_block> <i_block>лол.</i_block>{{TAG_03}}",
+    "ru": "{{TAG_01}}<i_block>Но</i_block> <i_block>именно</i_block> <i_block>этим</i_block> <i_block>она</i_block> <i_block>и</i_block> <i_block>хороша.</i_block>{{TAG_02}} <i_block>Аясэ</i_block> <i_block>просто</i_block> <i_block>понимает,</i_block> <i_block>что</i_block> <i_block>к</i_block> <i_block>чему,</i_block> <i_block>lol.</i_block>{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",

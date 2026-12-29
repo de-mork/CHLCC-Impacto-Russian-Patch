@@ -201,7 +201,7 @@
     "speaker_jp": "",
     "en": "Then again, it wasn’t like she’d <i_block>said</i_block> anything like, “We should go out!” or whatever, so I was the only one agonizing over all this stuff like a weirdo, {{TAG_01}}lol{{TAG_02}}.{{TAG_03}}",
     "jp": "と言うか、“付き合ってほしい”って言われたわけじゃないのに、こんなことをひとりで悶々と考えてる僕きめえ\\c:$W(45);ｗ\\c:0;\\p;",
-    "ru": "То есть, мне ведь не <i_block>говорили</i_block> «давай встречаться», а я тут один мучительно накручиваю — {{TAG_01}}лол{{TAG_02}}.{{TAG_03}}",
+    "ru": "То есть, мне ведь не <i_block>говорили</i_block> «давай встречаться», а я тут один мучительно накручиваю — {{TAG_01}}lol{{TAG_02}}.{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -3395,7 +3395,7 @@
     "speaker_jp": "",
     "en": "<i_block>WTF,</i_block> <i_block>TAKUMI?!</i_block> <i_block>STFUUUUUU!</i_block>{{TAG_01}}",
     "jp": "ＵＺＥＥＥＥＥＥ！\\p;",
-    "ru": "<i_block>ОХУЕТЬ,</i_block> <i_block>ТАКУМИ?!</i_block> <i_block>ЗАТКНИСЬ УЖЕ!</i_block>{{TAG_01}}",
+    "ru": "<i_block>WTF,</i_block> <i_block>ТАКУМИ?!</i_block> <i_block>STFUUUUUU!</i_block>{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },

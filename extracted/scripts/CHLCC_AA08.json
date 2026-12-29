@@ -3805,7 +3805,7 @@
     "speaker_jp": "",
     "en": "<i_block>SCORE!</i_block> {{TAG_01}}<i_block>GJ</i_block>{{TAG_02}}<i_block>,</i_block> <i_block>Kozupii!</i_block>{{TAG_03}}",
     "jp": "よし……！　こずぴぃ\\c:$W(45);\\rs;ＧＪ\\rt;グッジョブ\\re;\\c:0;！\\p;",
-    "ru": "<i_block>ЕСТЬ!</i_block> {{TAG_01}}<i_block>ЗАЧЁТ</i_block>{{TAG_02}}<i_block>,</i_block> <i_block>Кодзу-пии!</i_block>{{TAG_03}}",
+    "ru": "<i_block>ЕСТЬ!</i_block> {{TAG_01}}<i_block>GJ</i_block>{{TAG_02}}<i_block>,</i_block> <i_block>Кодзу-пии!</i_block>{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -4229,7 +4229,7 @@
     "speaker_jp": "",
     "en": "Here we go...! AAAAAALL ABOAAAAARD THE HYPE TRAIIIIIIIN! CHOO CHOOOOOOO! {{TAG_01}}roflmao{{TAG_02}}{{TAG_03}}",
     "jp": "うは\\c:$W(45);ｗｗｗ\\c:0;み\\c:$W(45);ｗ\\c:0;な\\c:$W(45);ｗ\\c:0;ぎ\\c:$W(45);ｗ\\c:0;っ\\c:$W(45);ｗ\\c:0;て\\c:$W(45);ｗ\\c:0;き\\c:$W(45);ｗ\\c:0;た\\c:$W(45);ｗ\\c:0;\\p;",
-    "ru": "Поехали...! ВСЕ НА БОРТ ГИПЕРПОЕЗДААА! ТУ-ТУУУУУ! {{TAG_01}}ржунимагу{{TAG_02}}{{TAG_03}}",
+    "ru": "Поехали...! ВСЕ НА БОРТ ГИПЕРПОЕЗДААА! ТУ-ТУУУУУ! {{TAG_01}}roflmao{{TAG_02}}{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",

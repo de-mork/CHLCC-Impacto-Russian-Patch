@@ -201,7 +201,7 @@
     "speaker_jp": "",
     "en": "...Eugh. Jesus, {{TAG_01}}lol{{TAG_02}}, I disgusted even <i_block>myself</i_block> sometimes, {{TAG_03}}lmao{{TAG_04}}.{{TAG_05}}",
     "jp": "うは\\c:$W(45);ｗ\\c:0;僕きめえ\\c:$W(45);ｗｗｗ\\c:0;\\p;",
-    "ru": "...Ух. Господи, {{TAG_01}}лол{{TAG_02}}, я сам себе иногда <i_block>противен</i_block>, {{TAG_03}}лмао{{TAG_04}}.{{TAG_05}}",
+    "ru": "...Ух. Господи, {{TAG_01}}lol{{TAG_02}}, я сам себе иногда <i_block>противен</i_block>, {{TAG_03}}lmao{{TAG_04}}.{{TAG_05}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -751,7 +751,7 @@
     "speaker_jp": "",
     "en": "<i_block>Yeah,</i_block> {{TAG_01}}<i_block>soz</i_block>{{TAG_02}}<i_block>,</i_block> <i_block>this</i_block> <i_block>shit’s</i_block> <i_block>just</i_block> <i_block>awkward</i_block> <i_block>and</i_block> <i_block>embarrassing,</i_block> <i_block>that’s</i_block> <i_block>all,</i_block> <i_block>lol.</i_block>{{TAG_03}}",
     "jp": "単純に、照れくさいだけですから。サーセン。\\p;",
-    "ru": "<i_block>Да,</i_block> {{TAG_01}}<i_block>сорян</i_block>{{TAG_02}}<i_block>,</i_block> <i_block>просто</i_block> <i_block>неловко</i_block> <i_block>и</i_block> <i_block>стыдно,</i_block> <i_block>вот</i_block> <i_block>и</i_block> <i_block>всё,</i_block> <i_block>лол.</i_block>{{TAG_03}}",
+    "ru": "<i_block>Да,</i_block> {{TAG_01}}<i_block>soz</i_block>{{TAG_02}}<i_block>,</i_block> <i_block>просто</i_block> <i_block>неловко</i_block> <i_block>и</i_block> <i_block>стыдно,</i_block> <i_block>вот</i_block> <i_block>и</i_block> <i_block>всё,</i_block> <i_block>lol.</i_block>{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -2405,7 +2405,7 @@
     "speaker_jp": "",
     "en": "Holy <i_block>shit</i_block>, she was thirsty for the D, lololol.{{TAG_01}}",
     "jp": "ホントにあやせは僕にメロメロだな。\\p;",
-    "ru": "Ох <i_block>бля</i_block>, а она по мне просто истекает, ахахаха.{{TAG_01}}",
+    "ru": "Ох <i_block>бля</i_block>, а она по мне просто истекает, lololol.{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },

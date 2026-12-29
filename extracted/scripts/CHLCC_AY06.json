@@ -2299,7 +2299,7 @@
     "speaker_jp": "",
     "en": "<i_block>God,</i_block> <i_block>I</i_block> <i_block>wish</i_block> <i_block>I</i_block> <i_block>was</i_block> <i_block>that</i_block> <i_block>couch,</i_block> {{TAG_01}}<i_block>lmao</i_block>{{TAG_02}}<i_block>.</i_block>{{TAG_03}}",
     "jp": "僕はあのソファになりたいです\\c:$W(45);ｗ\\c:0;\\p;",
-    "ru": "<i_block>Господи,</i_block> <i_block>хотел</i_block> <i_block>бы</i_block> <i_block>я</i_block> <i_block>быть</i_block> <i_block>тем</i_block> <i_block>диваном,</i_block> {{TAG_01}}<i_block>ахах</i_block>{{TAG_02}}<i_block>.</i_block>{{TAG_03}}",
+    "ru": "<i_block>Господи,</i_block> <i_block>хотел</i_block> <i_block>бы</i_block> <i_block>я</i_block> <i_block>быть</i_block> <i_block>тем</i_block> <i_block>диваном,</i_block> {{TAG_01}}<i_block>lmao</i_block>{{TAG_02}}<i_block>.</i_block>{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",

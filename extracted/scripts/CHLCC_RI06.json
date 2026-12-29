@@ -307,7 +307,7 @@
     "speaker_jp": "拓巳",
     "en": "〔Takumi〕“{{TAG_01}}Soz{{TAG_02}}!”{{TAG_03}}",
     "jp": "〔拓巳〕「サーセン」\\p;",
-    "ru": "〔Такуми〕«{{TAG_01}}Сор{{TAG_02}}ян{{TAG_03}}!»",
+    "ru": "〔Такуми〕«{{TAG_01}}Soz{{TAG_02}}!»{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -961,7 +961,7 @@
     "speaker_jp": "",
     "en": "<i_block>Yeah,</i_block> <i_block>that’d</i_block> <i_block>probably</i_block> <i_block>help...</i_block> <i_block>Soz...</i_block>{{TAG_01}}",
     "jp": "おっしゃる通りです、サーセン……。\\p;",
-    "ru": "<i_block>Да,</i_block> <i_block>это</i_block> <i_block>бы</i_block> <i_block>помогло</i_block>… <i_block>Сорян</i_block>…{{TAG_01}}",
+    "ru": "<i_block>Да,</i_block> <i_block>это</i_block> <i_block>бы</i_block> <i_block>помогло</i_block>… <i_block>Soz</i_block>…{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },
