@@ -964,7 +964,7 @@
     "speaker_jp": "",
     "en": "It was because she was only just now realizing just how much of an {{TAG_01}}otaku freak{{TAG_02}} I really was, wasn’t it?!{{TAG_03}}",
     "jp": "僕の\\c:$W(45);キモオタ\\c:0;ぶりに絶望したんだ！\\p;",
-    "ru": "До неё только сейчас дошло, какой я {{TAG_01}}конченый отаку{{TAG_02}}!{{TAG_03}}",
+    "ru": "До неё только сейчас дошло, какой я {{TAG_01}}конченый отаку-фрик{{TAG_02}}!{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",

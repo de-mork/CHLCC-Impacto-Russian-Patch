@@ -99,7 +99,7 @@
     "speaker_jp": "",
     "en": "<i_block>I’m</i_block> <i_block>not</i_block> <i_block>an</i_block> {{TAG_01}}<i_block>otaku</i_block> <i_block>freak</i_block>{{TAG_02}}<i_block>.</i_block>{{TAG_03}}",
     "jp": "僕は、\\c:$W(45);キモオタ\\c:0;じゃない。\\p;",
-    "ru": "<i_block>Я</i_block> <i_block>не</i_block> <i_block>какой-то</i_block> {{TAG_01}}<i_block>ебаный</i_block> <i_block>отаку-задрот</i_block>{{TAG_02}}<i_block>.</i_block>{{TAG_03}}",
+    "ru": "<i_block>Я</i_block> <i_block>не</i_block> <i_block>какой-то</i_block> {{TAG_01}}<i_block>ебаный</i_block> <i_block>отаку-фрик</i_block>{{TAG_02}}<i_block>.</i_block>{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -4053,7 +4053,7 @@
     "speaker_jp": "エリン",
     "en": "〔Erin〕“A wholly useless {{TAG_01}}otaku freak{{TAG_02}} like you could never even hope to summon my dearest older sister.”{{TAG_03}}",
     "jp": "〔エリン〕「おぬしのような中途半端な\\c:$W(45);キモオタ\\c:0;では、姉様を呼び寄せることなどできんわ」\\p;",
-    "ru": "〔Эрин〕«Сколь бы ты ни тужился, жалкий {{TAG_01}}отаку-извращенец{{TAG_02}}, тебе не призвать мою дражайшую сестрицу».{{TAG_03}}",
+    "ru": "〔Эрин〕«Сколь бы ты ни тужился, жалкий {{TAG_01}}отаку-фрик{{TAG_02}}, тебе не призвать мою дражайшую сестрицу».{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",

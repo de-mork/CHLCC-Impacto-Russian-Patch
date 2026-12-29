@@ -4538,7 +4538,7 @@
     "speaker_jp": "",
     "en": "<i_block>Otherwise</i_block> <i_block>I’ll</i_block> <i_block>just</i_block> <i_block>look</i_block> <i_block>like</i_block> <i_block>some</i_block> <i_block>insane</i_block> {{TAG_01}}<i_block>otaku</i_block> <i_block>freak</i_block>{{TAG_02}} <i_block>talking</i_block> <i_block>to</i_block> <i_block>his</i_block> <i_block>monitor...</i_block>{{TAG_03}}",
     "jp": "でないと、僕はモニタに話しかける、頭のおかしい\\c:$W(45);キモオタ\\c:0;になってしまう。\\p;",
-    "ru": "<i_block>Иначе</i_block> <i_block>я</i_block> <i_block>буду</i_block> <i_block>выглядеть</i_block> <i_block>как</i_block> <i_block>какой-то</i_block> <i_block>чокнутый</i_block> {{TAG_01}}<i_block>отаку</i_block> <i_block>придурок,</i_block>{{TAG_02}} <i_block>говорящий</i_block> <i_block>со</i_block> <i_block>своим</i_block> <i_block>монитором...</i_block>{{TAG_03}}",
+    "ru": "<i_block>Иначе</i_block> <i_block>я</i_block> <i_block>буду</i_block> <i_block>выглядеть</i_block> <i_block>как</i_block> <i_block>какой-то</i_block> <i_block>чокнутый</i_block> {{TAG_01}}<i_block>отаку-фрик,</i_block>{{TAG_02}} <i_block>говорящий</i_block> <i_block>со</i_block> <i_block>своим</i_block> <i_block>монитором...</i_block>{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",

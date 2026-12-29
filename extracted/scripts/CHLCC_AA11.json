@@ -2165,7 +2165,7 @@
     "speaker_jp": "",
     "en": "I-I’d do it. I’d do it, goddammit. I wouldn’t let her get to me. My life as an {{TAG_01}}otaku freak{{TAG_02}} ended here...! I was becoming a {{TAG_03}}normie{{TAG_04}} TODAY! That’d been the whole purpose of that test before, after all!{{TAG_05}}",
     "jp": "や、やってやる。やってやるぞ。僕をナメるな。もう\\c:$W(45);キモオタ\\c:0;では終わらない。僕は、\\c:$W(46);リア充\\c:0;になるんだ。そのための試練なんだ。\\p;",
-    "ru": "Я… я сделаю это. Сделаю, чёрт возьми. Не дам себя запугать. Моя жизнь как {{TAG_01}}мерзкого отаку{{TAG_02}} кончается здесь…! Я стану {{TAG_03}}нормисом{{TAG_04}} СЕГОДНЯ ЖЕ! Ради этого и было то испытание!{{TAG_05}}",
+    "ru": "Я… я сделаю это. Сделаю, чёрт возьми. Не дам себя запугать. Моя жизнь как {{TAG_01}}отаку-фрика{{TAG_02}} кончается здесь…! Я стану {{TAG_03}}нормисом{{TAG_04}} СЕГОДНЯ ЖЕ! Ради этого и было то испытание!{{TAG_05}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -3605,7 +3605,7 @@
     "speaker_jp": "",
     "en": "This wasn’t something someone striving to be a normie would do—this was way closer to something a degenerate {{TAG_01}}otaku <i_block>freak</i_block>{{TAG_02}} would do.{{TAG_03}}",
     "jp": "僕は\\c:$W(45);リア充\\c:0;を目指しているのに、これじゃ、\\c:$W(45);リア充\\c:0;じゃなくて、変態\\c:$W(46);キモオタ\\c:0;だ……。\\p;",
-    "ru": "Я ведь стремлюсь стать {{TAG_01}}нормисом{{TAG_02}}, а выходит не нормис, а извращенец-<i_block>задрот</i_block>…{{TAG_03}}",
+    "ru": "Я ведь стремлюсь стать {{TAG_01}}нормисом{{TAG_02}}, а выходит не нормис, а отаку-фрик…{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(46);",
       "{{TAG_02}}": "\\c:0;",

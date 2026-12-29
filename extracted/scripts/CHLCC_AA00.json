@@ -1075,7 +1075,7 @@
     "speaker_jp": "",
     "en": "<i_block>I’m</i_block> <i_block>not</i_block> <i_block>some</i_block> {{TAG_01}}<i_block>otaku</i_block> <i_block>freak</i_block>{{TAG_02}} <i_block>anymore!</i_block>{{TAG_03}}",
     "jp": "僕だってもう\\c:$W(45);キモオタ\\c:0;じゃない。\\p;",
-    "ru": "<i_block>Я</i_block> <i_block>ведь</i_block> <i_block>уже</i_block> <i_block>не</i_block> {{TAG_01}}<i_block>мерзкий отаку</i_block>{{TAG_02}}<i_block>!</i_block>{{TAG_03}}",
+    "ru": "<i_block>Я</i_block> <i_block>ведь</i_block> <i_block>уже</i_block> <i_block>не</i_block> {{TAG_01}}<i_block>отаку-фрик</i_block>{{TAG_02}}<i_block>!</i_block>{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -1384,7 +1384,7 @@
     "speaker_jp": "",
     "en": "Didn’t they know there was nothing uglier than a jealous {{TAG_01}}otaku freak{{TAG_02}}? Fuhihi.{{TAG_03}}",
     "jp": "\\c:$W(45);キモオタ\\c:0;の嫉妬ほど醜いものはないよね、ふひひ。\\p;",
-    "ru": "Ведь нет ничего уродливее зависти {{TAG_01}}мерзкого отаку{{TAG_02}}, фухихи.{{TAG_03}}",
+    "ru": "Ведь нет ничего уродливее зависти {{TAG_01}}отаку-фрика{{TAG_02}}, фухихи.{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
