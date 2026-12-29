@@ -98,12 +98,21 @@ CYR_ITALIC_START = 2453 + len(CYR_EXTRA)
 
 
 def ru_charset_dict() -> dict:
-    """English charset from source + appended Cyrillic (normal, then italic copies)."""
+    """English charset from source + appended Cyrillic (normal, then italic copies).
+
+    The compiler charset maps <i>Cyrillic</i> to the italic glyph units
+    2522..2590 (right after the normal Cyrillic block 2453..2521).  Both runs
+    must be present in CharsetStr so that UpdateCharset assigns Alphabet flags
+    to the italic glyph IDs as well; otherwise the line breaker treats those
+    characters as breakable anywhere and splits Russian words mid-word in the
+    backlog and italic dialogue.  CharacterToSc3 still keeps the first (normal)
+    occurrence, so input encoding is unchanged.
+    """
     base = parse_charset_lua(CHARSET_EN)
     cs = base["CharsetStr"]
-    for ch in CYR_EXTRA + CYR_EXTRA:
-        if ch not in cs:
-            cs += ch
+    if len(cs) != CYR_ITALIC_START - len(CYR_EXTRA):
+        raise ValueError(f"unexpected English charset length: {len(cs)}")
+    cs += CYR_EXTRA + CYR_EXTRA
     alpha = base["AlphabetChars"]
     for ch in CYR_UPPER + CYR_LOWER:
         if ch not in alpha:

@@ -205,7 +205,7 @@
     "speaker_jp": "",
     "en": "<i_block>Because</i_block> <i_block>I</i_block> <i_block>for</i_block> <i_block>one</i_block> <i_block>sure</i_block> <i_block>as</i_block> <i_block>hell</i_block> <i_block>don’t</i_block> <i_block>have</i_block> <i_block>the</i_block> <i_block>balls</i_block> <i_block>to</i_block> <i_block>pin</i_block> <i_block>down</i_block> <i_block>someone</i_block> <i_block>like</i_block> <i_block>her!</i_block> <i_block>You</i_block> <i_block>think</i_block> <i_block>I</i_block> <i_block>could</i_block> <i_block>go</i_block> <i_block>after</i_block> <i_block>some</i_block> <i_block>chick</i_block> <i_block>who</i_block> <i_block>pretended</i_block> <i_block>to</i_block> <i_block>be</i_block> <i_block>this</i_block> <i_block>fucking</i_block> <i_block>anachronistic-ass</i_block> <i_block>samurai</i_block> <i_block>thing</i_block> <i_block>who</i_block> <i_block>cut</i_block> <i_block>down</i_block> <i_block>anyone</i_block> <i_block>and</i_block> <i_block>everyone?!</i_block> <i_block>Are</i_block> <i_block>you</i_block> <i_block>fucking</i_block> <i_block>insane?!</i_block>{{TAG_01}}",
     "jp": "誰彼構わず斬ろうとするような、時代錯誤のサムライ気取り女を押し倒す勇気は、僕にはないぞゴルァ！\\p;",
-    "ru": "<i_block>Да у меня точно кишка тонка такую, как она, уложить! Думаешь, я полезу к девке, что корчит из себя ёбаного самурая из прошлого века и рубит всех подряд?! Ты совсем спятил?!</i_block>{{TAG_01}}",
+    "ru": "<i_block>Да у меня точно кишка тонка такую, как она, уложить! Думаешь, я полезу к девке, что корчит из себя ёбаного самурая из прошлого века и рубит всех подряд?! Ты совсем спятила?!</i_block>{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },
@@ -939,7 +939,7 @@
     "speaker_jp": "",
     "en": "<i_block>If</i_block> <i_block>you</i_block> <i_block>weren’t</i_block> <i_block>feeling</i_block> <i_block>so</i_block> <i_block>sick,</i_block> <i_block>you’d</i_block> <i_block>slice</i_block> <i_block>me</i_block> <i_block>to</i_block> <i_block>pieces</i_block> <i_block>with</i_block> <i_block>your</i_block> {{TAG_01}}<i_block>DI-sword</i_block>{{TAG_02}}<i_block>?</i_block> <i_block>Is</i_block> <i_block>that</i_block> <i_block>what</i_block> <i_block>you’re</i_block> <i_block>trying</i_block> <i_block>to</i_block> <i_block>tell</i_block> <i_block>me?</i_block>{{TAG_03}}",
     "jp": "よければ、僕を\\c:$W(45);ディソード\\c:0;でバラバラにできたのに、とでも言い出すつもりか？\\p;",
-    "ru": "<i_block>Будь</i_block> <i_block>ты</i_block> <i_block>не</i_block> <i_block>такой</i_block> <i_block>больной,</i_block> <i_block>ты</i_block> <i_block>бы</i_block> <i_block>давно</i_block> <i_block>меня</i_block> <i_block>изрубила</i_block> <i_block>на</i_block> <i_block>мелкие</i_block> <i_block>куски</i_block> <i_block>своим</i_block> {{TAG_01}}<i_block>Ди-мечом</i_block>{{TAG_02}}<i_block>?</i_block> <i_block>Это</i_block> <i_block>ты</i_block> <i_block>хочешь</i_block> <i_block>мне</i_block> <i_block>этим</i_block> <i_block>сказать?</i_block>{{TAG_03}}",
+    "ru": "<i_block>Будь</i_block> <i_block>ты</i_block> <i_block>не</i_block> <i_block>такая</i_block> <i_block>больная,</i_block> <i_block>ты</i_block> <i_block>бы</i_block> <i_block>давно</i_block> <i_block>меня</i_block> <i_block>изрубила</i_block> <i_block>на</i_block> <i_block>мелкие</i_block> <i_block>куски</i_block> <i_block>своим</i_block> {{TAG_01}}<i_block>Ди-мечом</i_block>{{TAG_02}}<i_block>?</i_block> <i_block>Это</i_block> <i_block>ты</i_block> <i_block>хочешь</i_block> <i_block>мне</i_block> <i_block>этим</i_block> <i_block>сказать?</i_block>{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -967,7 +967,7 @@
     "speaker_jp": "",
     "en": "<i_block>A-And</i_block> <i_block>p-pray</i_block> <i_block>tell,</i_block> <i_block>wh-what</i_block> <i_block>were</i_block> <i_block>you</i_block> <i_block>planning</i_block> <i_block>to</i_block> <i_block>do</i_block> <i_block>with</i_block> <i_block>me</i_block> <i_block>after</i_block> <i_block>that?</i_block>{{TAG_01}}",
     "jp": "か、片付けて、なにをしようとするつもりなんだ？\\p;",
-    "ru": "<i_block>И</i_block> <i_block>с-скажи</i_block> <i_block>на</i_block> <i_block>милость,</i_block> <i_block>ч-что</i_block> <i_block>ты</i_block> <i_block>со</i_block> <i_block>мной</i_block> <i_block>собирался</i_block> <i_block>делать</i_block> <i_block>после</i_block> <i_block>всего</i_block> <i_block>этого?</i_block>{{TAG_01}}",
+    "ru": "<i_block>И</i_block> <i_block>с-скажи</i_block> <i_block>на</i_block> <i_block>милость,</i_block> <i_block>ч-что</i_block> <i_block>ты</i_block> <i_block>со</i_block> <i_block>мной</i_block> <i_block>собиралась</i_block> <i_block>делать</i_block> <i_block>после</i_block> <i_block>всего</i_block> <i_block>этого?</i_block>{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },
