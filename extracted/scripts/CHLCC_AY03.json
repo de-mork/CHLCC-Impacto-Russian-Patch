@@ -2843,7 +2843,7 @@
     "speaker_jp": "",
     "en": "Ayase lowered herself further to the ground. Holding her {{TAG_01}}DI-sword{{TAG_02}} aloft...{{TAG_03}}",
     "jp": "あやせが腰を低くして、\\c:$W(45);ディソード\\c:0;を水平に……。\\pnc;",
-    "ru": "Аясэ присела ещё ниже, держа {{TAG_01}}ди-меч{{TAG_02}} на весу…{{TAG_03}}",
+    "ru": "Аясэ присела ещё ниже, держа {{TAG_01}}Ди-меч{{TAG_02}} на весу…{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",

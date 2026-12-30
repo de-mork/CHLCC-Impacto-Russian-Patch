@@ -4610,7 +4610,7 @@
     "speaker_jp": "梨深",
     "en": "〔Rimi〕“Seira-chan dies here. By my hand.”{{TAG_01}}",
     "jp": "〔梨深〕「星来ちゃんは、あたしがここで殺す」\\p;",
-    "ru": "〔Рими〕«Сэйра-тян умрёт здесь. От моей руки».{{TAG_01}}",
+    "ru": "〔Рими〕«Сэйра-тан умрёт здесь. От моей руки».{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },
@@ -6473,7 +6473,7 @@
     "speaker_jp": "拓巳",
     "en": "〔Takumi〕“I went through so much thanks to you constantly jerking me around! And that’s not even mentioning how you <i_block>literally</i_block> <i_block>almost</i_block> <i_block>killed</i_block> <i_block>me</i_block>!”{{TAG_01}}",
     "jp": "〔拓巳〕「僕は、さんざん梨深に振り回されて、すごく苦労したんだぞっ。挙げ句、殺されそうになった！」\\p;",
-    "ru": "〔Такуми〕«Я из-за тебя столько натерпелся, пока ты мной крутила! И это не считая того, что ты меня <i_block>буквально</i_block> <i_block>чуть</i_block> <i_block>не убила</i_block> <i_block>меня</i_block>!»{{TAG_01}}",
+    "ru": "〔Такуми〕«Я из-за тебя столько натерпелся, пока ты мной крутила! И это не считая того, что ты <i_block>буквально</i_block> <i_block>чуть</i_block> <i_block>не убила</i_block> <i_block>меня</i_block>!»{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },

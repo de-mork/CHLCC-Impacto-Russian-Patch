@@ -426,7 +426,7 @@
     "speaker_jp": "",
     "en": "Back when {{TAG_01}}New Gen{{TAG_02}} had been happening, things had never ended well when I left my door unlocked; because of that, ever since I’d woken up in this image world, I’d been making absolutely sure to lock my door whenever possible.{{TAG_03}}",
     "jp": "\\c:$W(45);ニュージェネ事件\\c:0;に巻き込まれたとき、鍵をかけずに出かけて、ひどい目に遭った。だから、この心象世界に来てからはちゃんと鍵を閉めるようにしているんだ。\\p;",
-    "ru": "Когда разразился {{TAG_01}}Нью-Джен{{TAG_02}}, я вышел, не заперев дверь, и сильно за это поплатился. Поэтому, очутившись в этом иллюзорном мире, я всегда на всякий случай запираю дверь.{{TAG_03}}",
+    "ru": "Когда разразился {{TAG_01}}Нью-Ген{{TAG_02}}, я вышел, не заперев дверь, и сильно за это поплатился. Поэтому, очутившись в этом иллюзорном мире, я всегда на всякий случай запираю дверь.{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",
@@ -2599,7 +2599,7 @@
     "speaker_jp": "あやせ",
     "en": "〔Ayase〕“But never mind that. Shall we continue? As you were saying, you wish for me to moan as if I am spreading my pu—”{{TAG_01}}{{TAG_02}}{{TAG_03}}",
     "jp": "〔あやせ〕「それより、続きをしないの？　さっき、拓巳が言いかけた、くぱ――」\\a:0;",
-    "ru": "〔Аясэ〕«Но не в этом дело. Продолжим? Ты ведь хотел, чтобы я постанала, будто раздвигаю свою щёл—»{{TAG_01}}{{TAG_02}}{{TAG_03}}",
+    "ru": "〔Аясэ〕«Но не в этом дело. Продолжим? Ты ведь хотел, чтобы я стонала, будто раздвигаю свою пи—»{{TAG_01}}{{TAG_02}}{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\a:0;",
       "{{TAG_02}}": "\\n;",
@@ -4473,7 +4473,7 @@
     "speaker_jp": "拓巳",
     "en": "〔Takumi〕“Erin? Erin-chan? C-Come out, come out, wherever you are...”{{TAG_01}}",
     "jp": "〔拓巳〕「エリーン？　エリンちゃーん？　で、出ておいでー？」\\p;",
-    "ru": "〔Такуми〕«Эрин? Эрин-тян? В-выходи, выходи, где бы ты ни была...»{{TAG_01}}",
+    "ru": "〔Такуми〕«Эрин? Эрин-тан? В-выходи, выходи, где бы ты ни была...»{{TAG_01}}",
     "tags": {
       "{{TAG_01}}": "\\p;"
     },
@@ -4553,7 +4553,7 @@
     "speaker_jp": "",
     "en": "<i_block>Granted,</i_block> <i_block>up</i_block> <i_block>until</i_block> <i_block>recently,</i_block> <i_block>I</i_block> was <i_block>talking</i_block> <i_block>to</i_block> <i_block>my</i_block> <i_block>Seira</i_block> <i_block>wallpaper,</i_block> {{TAG_01}}<i_block>luls</i_block>{{TAG_02}}<i_block>.</i_block>{{TAG_03}}",
     "jp": "まあ、ついこの間まではモニタの中の星来に実際に話しかけてましたけどね\\c:$W(45);ｗｗｗ\\c:0;\\p;",
-    "ru": "<i_block>Правда,</i_block> <i_block>до</i_block> <i_block>недавних</i_block> <i_block>пор</i_block> <i_block>я</i_block> и <i_block>правда</i_block> <i_block>разговаривал</i_block> <i_block>со</i_block> <i_block>своей</i_block> <i_block>Сэйрой-обоями,</i_block> {{TAG_01}}<i_block>лол</i_block>{{TAG_02}}<i_block>.</i_block>{{TAG_03}}",
+    "ru": "<i_block>Правда,</i_block> <i_block>до</i_block> <i_block>недавних</i_block> <i_block>пор</i_block> <i_block>я</i_block> и <i_block>правда</i_block> <i_block>разговаривал</i_block> <i_block>со</i_block> <i_block>своей</i_block> <i_block>Сэйрой-обоями,</i_block> {{TAG_01}}<i_block>luls</i_block>{{TAG_02}}<i_block>.</i_block>{{TAG_03}}",
     "tags": {
       "{{TAG_01}}": "\\c:$W(45);",
       "{{TAG_02}}": "\\c:0;",

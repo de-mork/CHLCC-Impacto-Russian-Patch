@@ -60,6 +60,13 @@ SUBTITLE_FONT_MAP = {
     "Swanky and Moo Moo": "Pacifico",
 }
 
+# The Cyrillic-capable replacement fonts have tighter Latin advances than the
+# original Lilita One / Sour Gummy / Swanky fonts.  Add tracking to the romaji
+# karaoke styles (proportional to font size) so Latin letters do not stick
+# together, while translated (Cyrillic) styles keep their original spacing.
+ROMAJI_SPACING_RATIO = 0.03
+ROMAJI_SPACING_MIN = 0.75
+
 
 # --------------------------------------------------------------------------- helpers
 
@@ -300,6 +307,17 @@ def rewrite_subtitles(records: list[dict], rep: Report, charset: set[str]):
                 fields = body.strip().split(",")
                 if len(fields) >= 2 and fields[1].strip() in SUBTITLE_FONT_MAP:
                     fields[1] = SUBTITLE_FONT_MAP[fields[1].strip()]
+                    if (len(fields) >= 14 and
+                            fields[0].strip().lower().startswith("romaji")):
+                        try:
+                            size = float(fields[2])
+                            spacing = float(fields[13])
+                        except ValueError:
+                            size = spacing = None
+                        if spacing is not None:
+                            delta = max(ROMAJI_SPACING_MIN,
+                                        size * ROMAJI_SPACING_RATIO)
+                            fields[13] = f"{spacing + delta:.2f}"
                     line = "Style:" + lead + ",".join(fields)
                     lines[i] = line + ("\r" if cr else "")
                 continue
